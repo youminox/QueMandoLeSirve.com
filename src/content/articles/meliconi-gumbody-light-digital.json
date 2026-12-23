@@ -1,0 +1,272 @@
+{
+  "id": 97,
+  "slug": "meliconi-gumbody-light-digital",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-universales",
+  "title": "Meliconi Gumbody Light Digital: Análisis del Mando Antigolpes",
+  "metaDescription": "Analizamos el Meliconi Gumbody Light Digital con carcasa de goma protectora contra caídas: ideal para hogares con niños, residencias y hoteles en España.",
+  "primaryKeyword": "meliconi gumbody light digital",
+  "secondaryKeywords": [
+    "mando universal antigolpes goma",
+    "meliconi fully 8",
+    "mando resistente caidas"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Meliconi Gumbody Light Digital",
+  "amazonBrandsModels": [
+    "Meliconi Gumbody Light Digital",
+    "Meliconi Fully 8",
+    "One For All Contour TV URC1210",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) gran angular de alta potencia",
+    "compatibility": "Televisores (LED, OLED, Smart TV) + TDT/Decodificadores según modo",
+    "programming": "Código de 4 dígitos / Búsqueda automática / Función Learn"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1765,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Meliconi Gumbody Light Digital es uno de los mandos universales más resistentes a caídas gracias a su funda integral de goma termoplástica suave, pensada para hogares con niños pequeños, personas mayores, apartamentos turísticos y residencias. Controla televisores y decodificadores básicos mediante infrarrojos con función de aprendizaje (Learn), aunque no incluye control por voz Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comparativa del Meliconi Gumbody Light Digital frente a sus rivales universales",
+    "headers": [
+      "Modelo",
+      "Dispositivos",
+      "Protección física",
+      "Aprendizaje IR (Learn)",
+      "Teclas retroiluminadas",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Meliconi Gumbody Light Digital",
+        "1–2 equipos (TV + TDT)",
+        "Cuerpo integral de goma antigolpes",
+        "Sí (copia teclas originales)",
+        "No (alto contraste)",
+        "15 € – 22 € / $17 – $24"
+      ],
+      [
+        "Meliconi Fully 8",
+        "Hasta 8 dispositivos",
+        "Plástico ABS estándar",
+        "Sí",
+        "No",
+        "14 € – 19 € / $15 – $21"
+      ],
+      [
+        "One For All Contour TV URC1210",
+        "1 televisor",
+        "Plástico ABS compacto",
+        "Sí",
+        "No",
+        "10 € – 15 € / $11 – $17"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "Hasta 4 dispositivos",
+        "ABS ergonómico con agarre",
+        "Sí",
+        "No",
+        "24 € – 32 € / $26 – $35"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Meliconi Gumbody Light Digital",
+      "badge": "Más Resistente",
+      "bestFor": "Hogares con niños, personas mayores, hoteles y pisos de alquiler",
+      "signalType": "IR gran angular",
+      "compatibilityScope": "Más de 1500 marcas de TV (Samsung, LG, Sony, Philips, Hisense, TCL) y TDT",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "15 € – 22 € / $17 – $24",
+      "keySpecs": [
+        "Revestimiento completo de goma suave absorbente de impactos (Gumbody)",
+        "Base de datos IR actualizada para televisores y sintonizadores TDT",
+        "Función Learn para clonar botones específicos de otro mando IR",
+        "Modo Hotel bloqueable para limitar el volumen máximo y evitar desconfiguración"
+      ],
+      "pros": [
+        "Soporta caídas repetidas al suelo sin abrirse la tapa de las pilas ni romperse la carcasa",
+        "Tacto antideslizante muy agradable y seguro para manos con poca fuerza",
+        "Incluye modo simplificado/bloqueo de programación para hoteles o personas mayores"
+      ],
+      "cons": [
+        "No controla mandos que operen exclusivamente por Bluetooth o radiofrecuencia",
+        "El cuerpo de goma atrae algo de polvo si se apoya en superficies sucias"
+      ],
+      "analysis": "El Meliconi Gumbody Light Digital resuelve un problema cotidiano que casi ningún fabricante de televisores tiene en cuenta: la fragilidad extrema de los mandos modernos. Su armazón interior queda completamente envuelto por una carcasa elástica de goma de tacto blando que amortigua caídas desde el sofá, la mesa o la cama, protegiendo tanto la placa electrónica como el diodo infrarrojo delantero. Además de su resistencia física, destaca por su versatilidad en España y Latinoamérica gracias a una base de datos IR muy completa para televisores y decodificadores TDT externos. Si alguna tecla secundaria de tu tele no responde con el código estándar, la función Learn permite copiarla directamente enfrentando el mando original. También incorpora un práctico modo de bloqueo de ajustes que impide que niños o huéspedes de un alojamiento turístico desprogramen el código por accidente.",
+      "queryES": "meliconi gumbody light digital mando universal",
+      "queryUS": "meliconi gumbody universal remote control"
+    },
+    {
+      "name": "Meliconi Fully 8",
+      "badge": "Multiequipo Económico",
+      "bestFor": "Salones con TV, decodificador, barra de sonido y reproductor antiguo",
+      "signalType": "IR",
+      "compatibilityScope": "Hasta 8 dispositivos (TV, TDT, SAT, DVD, Audio, AUX)",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Control independiente de hasta 8 aparatos distintos",
+        "Botones dedicados de selección de dispositivo en la parte superior",
+        "Función de aprendizaje IR tecla por tecla",
+        "Memoria permanente que conserva los códigos al cambiar las pilas"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio si tienes varios aparatos en el mueble del salón",
+        "Mismo catálogo amplio de códigos europeos y globales que el Gumbody",
+        "Incluye teclas de reproducción multimedia completas"
+      ],
+      "cons": [
+        "Carcasa de plástico rígido sin protección especial frente a golpes",
+        "Mayor densidad de botones, menos intuitivo para usuarios mayores"
+      ],
+      "analysis": "El Meliconi Fully 8 es el hermano polivalente dentro del mismo catálogo italiano. Renuncia a la funda de goma protectora del Gumbody Light Digital a cambio de ofrecer control simultáneo sobre ocho equipos diferentes mediante botones de selector superior. Es una opción más lógica si tu prioridad es despejar la mesa del salón unificando el televisor, el decodificador de televisión por cable, el amplificador de audio y un reproductor Blu-ray, siempre que no necesites protección extra contra caídas.",
+      "queryES": "meliconi fully 8 mando universal",
+      "queryUS": "meliconi fully 8 universal remote"
+    },
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Reemplazo sencillo y barato de un único televisor",
+      "signalType": "IR",
+      "compatibilityScope": "Televisores de todas las marcas principales",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "10 € – 15 € / $11 – $17",
+      "keySpecs": [
+        "Configuración en menos de 30 segundos por marca o código",
+        "Función de aprendizaje (Copy) integrada",
+        "Botón dedicado de acceso a menú Smart TV",
+        "Diseño ligero y estrecho"
+      ],
+      "pros": [
+        "Muy fácil de configurar gracias a los códigos directos por marca",
+        "Precio muy contenido para un segundo televisor de dormitorio o cocina",
+        "Buena respuesta de cruceta y botones numéricos"
+      ],
+      "cons": [
+        "No tiene recubrimiento antigolpes ni protección contra salpicaduras",
+        "Limitado a un único aparato (no gestiona un TDT externo a la vez)"
+      ],
+      "analysis": "El One For All Contour TV URC1210 compite directamente en precio con el Meliconi Gumbody Light Digital cuando solo necesitas controlar un televisor sin complicaciones. Su base de datos de marcas es excelente y la programación mediante pulsación directa de tecla numérica facilita mucho la puesta en marcha. Sin embargo, su chasis de plástico convencional no resiste igual el maltrato diario ni ofrece el agarre antideslizante del Meliconi.",
+      "queryES": "one for all contour tv urc1210",
+      "queryUS": "one for all urc1210 contour tv remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Gama Media Multidispositivo",
+      "bestFor": "Control combinado de Smart TV, barra de sonido y decodificador",
+      "signalType": "IR gran angular (160°)",
+      "compatibilityScope": "Hasta 4 dispositivos simultáneos (TV, STB, Audio, Streaming IR)",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Ángulo de emisión IR ultra amplio de hasta 160 grados",
+        "Tecla de actividad 'Ver TV' que agrupa volumen de barra y canales de TV/deco",
+        "Función de aprendizaje para botones faltantes",
+        "Acabado ergonómico con parte trasera texturizada"
+      ],
+      "pros": [
+        "No exige apuntar con precisión milimétrica gracias a su LED gran angular",
+        "Permite controlar el volumen de la barra de sonido sin cambiar de modo",
+        "Excelente calidad de pulsación en todos los botones"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un mando básico",
+        "No cuenta con funda de goma integral antigolpes"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 sube un peldaño en ergonomía y gestión multiequipo. Su punto fuerte es la combinación de dispositivos bajo una misma actividad, permitiendo que los botones de volumen actúen sobre tu barra de sonido mientras los de canal cambian el decodificador. Es superior al Meliconi en instalaciones de cine en casa complejas, aunque el Gumbody Light Digital sigue ganando en resistencia pura frente a caídas y simplicidad de uso.",
+      "queryES": "one for all evolve 4 urc7145",
+      "queryUS": "one for all evolve 4 urc7145 remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-gumbody-proteccion-antigolpes",
+      "heading": "Diseño Gumbody: por qué la funda de goma marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de mandos a distancia fallan por dos motivos mecánicos: la rotura de las pestañas de la tapa de pilas tras una caída al suelo o el desprendimiento de las soldaduras del diodo infrarrojo delantero por el impacto seco. El Meliconi Gumbody Light Digital ataca ambos puntos débiles recubriendo toda la estructura rígida interna con una envoltura continua de goma elástica.",
+        "Al caer sobre baldosa, tarima o mármol, la goma absorbe la energía del golpe y evita que el compartimento de las pilas salga disparado. Además, la textura ligeramente rugosa de los laterales impide que el mando resbale de la mano o del reposabrazos del sofá con tanta facilidad como los mandos brillantes de plástico pulido."
+      ],
+      "bullets": [
+        "Protege el emisor LED frontal al quedar ligeramente hundido respecto al borde de goma.",
+        "Botones de goma sellados que resisten mejor pequeñas salpicaduras accidentales que las teclas plásticas con ranuras abiertas.",
+        "Peso equilibrado que transmite sensación de solidez sin resultar cansado."
+      ]
+    },
+    {
+      "id": "compatibilidad-y-programacion-paso-a-paso",
+      "heading": "Compatibilidad y cómo programar el Meliconi Gumbody Light Digital",
+      "level": 2,
+      "paragraphs": [
+        "El Gumbody Light Digital funciona con prácticamente cualquier televisor vendido en los últimos veinte años que disponga de receptor infrarrojo: Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL, Xiaomi (para funciones IR), Toshiba, Grundig o TD Systems. También es compatible con la mayoría de sintonizadores TDT externos y decodificadores digitales.",
+        "La programación admite tres vías: introducción directa del código de 4 dígitos de tu marca (disponible en el manual y en el buscador web de Meliconi), búsqueda automática secuencial cuando desconoces la marca exacta, y copia directa mediante la función Learn si el mando original aún funciona parcialmente."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En televisores Smart TV recientes de marcas como Samsung o LG, el mando original suele ser Bluetooth, pero el televisor sigue manteniendo un receptor infrarrojo oculto en el marco inferior. Por eso el Meliconi Gumbody Light Digital puede encenderlos, subir el volumen y navegar por los menús sin problemas."
+      }
+    },
+    {
+      "id": "modo-hotel-y-bloqueo-para-mayores",
+      "heading": "Modo Hotel y bloqueo infantil: ventajas ocultas",
+      "level": 2,
+      "paragraphs": [
+        "Una característica poco conocida del Meliconi Gumbody Light Digital es su orientación hacia alojamientos turísticos, residencias y usuarios mayores. Permite activar un bloqueo de teclas de programación para que nadie pueda borrar el código configurado manteniendo pulsado un botón por error.",
+        "Asimismo, ofrece un modo simplificado o de restricción que evita accesos accidentales a la resintonización de canales del televisor. Para pisos de alquiler vacacional o habitaciones de familiares mayores, esto ahorra incontables llamadas de soporte pidiendo ayuda porque 'la tele se ha quedado sin señal'."
+      ]
+    },
+    {
+      "id": "limitaciones-frente-a-mandos-bluetooth",
+      "heading": "Qué NO puede hacer este mando (limitaciones reales)",
+      "level": 2,
+      "paragraphs": [
+        "Es importante tener claras sus fronteras técnicas antes de comprar. Al ser un mando exclusivamente infrarrojo, el Meliconi Gumbody Light Digital no incorpora micrófono para búsquedas por voz con Google Assistant o Alexa, ni puntero giroscópico tipo LG Magic Remote.",
+        "Tampoco sirve para dispositivos que carecen por completo de sensor infrarrojo, como el Amazon Fire TV Stick, el Chromecast con Google TV (salvo para el televisor al que va conectado) o los decodificadores Bluetooth de ciertos operadores si no tienen receptor IR habilitado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Meliconi Gumbody Light Digital y cuándo elegir otro",
+    "paragraphs": [
+      "Compra el Meliconi Gumbody Light Digital si en tu casa los mandos sufren caídas constantes, si buscas un mando robusto para niños o personas mayores, o si gestionas un apartamento turístico donde necesitas durabilidad y un código protegido contra desconfiguraciones accidentales. Su combinación de goma protectora, memoria permanente y función Learn lo sitúa por encima de los mandos universales de plástico barato.",
+      "Por el contrario, elige el Meliconi Fully 8 o el One For All Evolve 4 si necesitas controlar tres o más equipos independientes (por ejemplo, TV + barra de sonido + decodificador satélite) desde un único mando y el riesgo de golpes es bajo. Y si tu prioridad absoluta es hablar al micrófono en un Smart TV, necesitarás un repuesto original Bluetooth de la marca de tu televisor en lugar de un universal infrarrojo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Meliconi Gumbody Light Digital sirve para Smart TV Samsung o LG?",
+      "answer": "Sí. Todos los televisores Smart TV de Samsung y LG conservan el receptor infrarrojo tradicional para comandos estándar, por lo que podrás encender el televisor, cambiar canales, ajustar el volumen y abrir el menú Smart sin inconvenientes."
+    },
+    {
+      "question": "¿Se borran los códigos cuando se agotan las pilas?",
+      "answer": "No. El mando cuenta con memoria no volátil que conserva el código programado y los botones copiados por Learn durante el cambio de pilas."
+    },
+    {
+      "question": "¿Tiene botones de acceso directo a Netflix o YouTube?",
+      "answer": "No incluye teclas con logotipos de plataformas de streaming, pero puedes usar el botón Home/Smart para abrir el menú principal de aplicaciones del televisor o asignar una tecla mediante la función Learn."
+    },
+    {
+      "question": "¿Sirve para controlar un Fire TV Stick o un Chromecast?",
+      "answer": "No directamente, porque esos reproductores reciben órdenes por Bluetooth y carecen de sensor infrarrojo propio. Sin embargo, si tienes HDMI-CEC activado en el televisor, las flechas direccionales del Meliconi pueden mover los menús en muchos casos."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

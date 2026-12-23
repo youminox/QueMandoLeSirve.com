@@ -1,0 +1,213 @@
+{
+  "id": 37,
+  "slug": "como-saber-que-mando-original-usa-mi-televisor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Saber Qué Mando Original Usa tu Televisor por la Etiqueta",
+  "metaDescription": "Aprende a leer el código exacto en la pegatina trasera de tu televisor Samsung, LG, Sony, Xiaomi o Hisense para identificar el mando compatible sin fallar.",
+  "primaryKeyword": "como saber que mando original usa mi televisor",
+  "secondaryKeywords": [
+    "identificar modelo tv etiqueta trasera",
+    "buscar referencia mando compatible"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como saber que mando original usa mi televisor",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Samsung AA59-00741A",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR / Bluetooth / RF según etiqueta del TV",
+    "compatibility": "Samsung, LG, Sony, Philips, Xiaomi, Hisense y TCL",
+    "programming": "Identificación por Model Code / P/N trasero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber exactamente qué mando original usa tu televisor, mira la pegatina blanca o plateada situada en la parte trasera (junto a las tomas HDMI o en el centro) y anota el campo 'Model' o 'Model No.', nunca el número de serie (S/N). Con ese código de modelo —por ejemplo UE55TU7005K o 55UP75006LF— puedes localizar al instante la referencia exacta del mando (BN59, AKB, RMF o EN2) en la web de repuestos o en Amazon.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Comodín universal",
+      "bestFor": "Televisores cuya referencia original está descatalogada o resulta difícil de encontrar",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Más de 700 marcas de televisores LED, LCD, OLED y Plasma",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 14 € / $12 – $15",
+      "keySpecs": [
+        "No requiere conocer la referencia exacta del mando original",
+        "Programación en segundos por código de marca o búsqueda automática",
+        "Incluye función de aprendizaje infrarrojo",
+        "Cuerpo ligero con teclas numéricas completas"
+      ],
+      "pros": [
+        "Resuelve el problema si el repuesto original ya no se fabrica",
+        "Compatible con marcas blancas y modelos antiguos",
+        "Precio muy accesible"
+      ],
+      "cons": [
+        "No replica micrófonos Bluetooth ni punteros aéreos",
+        "Limitado a un solo televisor"
+      ],
+      "analysis": "Cuando la etiqueta trasera corresponde a un televisor antiguo o a una marca blanca cuyos mandos originales desaparecieron del mercado, buscar la referencia exacta puede ser frustrante. El One For All Contour TV URC1210 actúa como comodín seguro: en lugar de necesitar el código del mando, solo necesitas saber la marca del televisor (o usar su búsqueda automática) para recuperar el control completo de encendido, volumen, canales y menús.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All Contour TV universal remote"
+    },
+    {
+      "name": "Samsung AA59-00741A Infrarrojo",
+      "badge": "Repuesto directo Samsung",
+      "bestFor": "Cualquier televisor Samsung identificado con código UE, QE, UN o QN en la etiqueta",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Televisores Samsung LED, Crystal UHD y QLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "7 € – 12 € / $8 – $12",
+      "keySpecs": [
+        "Funciona sin emparejamiento en la mayoría de televisores Samsung",
+        "Teclado numérico completo y botones de acceso directo",
+        "Ideal como mando principal económico o secundario"
+      ],
+      "pros": [
+        "Cero configuración al insertar las pilas",
+        "Cubre varias generaciones de televisores Samsung"
+      ],
+      "cons": [
+        "Sin comandos de voz Bluetooth",
+        "Requiere apuntar al sensor inferior de la pantalla"
+      ],
+      "analysis": "Si al revisar la etiqueta trasera ves un modelo de Samsung (como UE43AU7175 o UN50TU7000) y solo buscas un reemplazo fiable sin complicarte con emparejamientos Bluetooth, el AA59-00741A es compatible directo por infrarrojos con prácticamente toda la gama Samsung moderna y clásica.",
+      "queryES": "Samsung AA59-00741A mando original",
+      "queryUS": "Samsung AA59-00741A remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-esta-etiqueta-televisor",
+      "heading": "Dónde encontrar el código del modelo en la etiqueta trasera",
+      "level": 2,
+      "paragraphs": [
+        "Todos los televisores vendidos en España, Europa y América llevan una etiqueta identificativa en la carcasa posterior, normalmente en el lado izquierdo o derecho cerca de los conectores HDMI y USB. Si el televisor está colgado en la pared con un soporte fijo muy pegado, puedes usar la cámara frontal de tu móvil en modo vídeo con flash para leerla sin descolgar la pantalla.",
+        "También existe una vía sin mover el televisor: si todavía puedes encenderlo con el botón físico oculto bajo el marco y manejas algo los menús con una app móvil, entra en Ajustes > Soporte técnico > Acerca de este TV. Allí aparece exactamente el mismo 'Código de modelo' que figura en la pegatina trasera."
+      ],
+      "bullets": [
+        "Busca siempre 'Model Code', 'Model No.' o 'Modelo'.",
+        "Ignora el 'Serial No.' (S/N): es un número único de tu unidad y no sirve para buscar mandos.",
+        "Tampoco confundas el código de modelo con el 'FCC ID' o la fecha de fabricación."
+      ]
+    },
+    {
+      "id": "prefijos-mandos-por-marca",
+      "heading": "Cómo interpretar las referencias de mando según cada fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante utiliza un prefijo distinto para identificar sus mandos a distancia originales. A veces ese código aparece impreso en pequeño en la parte frontal inferior del mando antiguo (debajo de las teclas de colores o del logotipo), o bien dentro de la tapa de las pilas.",
+        "Conocer estos prefijos te evita comprar un mando que parece igual por fuera pero trabaja con otro protocolo (por ejemplo, un mando infrarrojo en lugar de uno Bluetooth con voz)."
+      ],
+      "table": {
+        "caption": "Prefijos oficiales de modelos de TV y referencias de mando original",
+        "headers": [
+          "Marca",
+          "Ejemplo código en etiqueta del TV",
+          "Prefijo del mando original",
+          "Protocolo habitual en Smart TV"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "UE55TU7005K / QE55Q60A / UN50AU8000",
+            "BN59-xxxxx / AA59-xxxxx / TMxxxx",
+            "IR básico o Bluetooth + IR (One Remote)"
+          ],
+          [
+            "LG",
+            "55UP75006LF / OLED55C24LA",
+            "AKBxxxxxxx / AN-MRxxxx (Magic)",
+            "IR estándar o Bluetooth + Puntero (Magic)"
+          ],
+          [
+            "Sony Bravia",
+            "KD-55X80J / XR-55A80L",
+            "RMF-TXxxx / RMT-TXxxx",
+            "IR (RMT) o Bluetooth con voz (RMF)"
+          ],
+          [
+            "Hisense",
+            "55A6BG / 55U7KQ",
+            "EN2xxxx / ERFxxxx",
+            "IR (EN2) o Bluetooth con voz (ERF)"
+          ],
+          [
+            "Xiaomi",
+            "L55M6-6AEU / ELA4797EU",
+            "XMRM-xxx / Mi Remote BT",
+            "Bluetooth LE con micrófono (encendido IR)"
+          ],
+          [
+            "TCL",
+            "55C645 / 50P635",
+            "RC802V / RC902V / RC833",
+            "IR + Bluetooth en modelos Google TV"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-mando-ir-vs-voz",
+      "heading": "Por qué dos mandos idénticos por fuera pueden no servirte",
+      "level": 2,
+      "paragraphs": [
+        "En plataformas como Amazon es muy común ver dos mandos de Samsung o LG exactamente iguales en fotografía, pero con precios de 8 euros y 22 euros. El motivo es que muchas réplicas baratas suprimen el módulo Bluetooth y el micrófono, dejando únicamente el emisor infrarrojo.",
+        "En marcas como Xiaomi o Sony Google TV, elegir bien la referencia resulta todavía más crítico: los mandos XMRM de Xiaomi funcionan casi en su totalidad por Bluetooth (salvo el botón de encendido por IR). Si compras una copia sin Bluetooth, no podrás moverte por los menús de Android TV."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de comprar",
+        "text": "Introduce en el buscador el código exacto de la etiqueta de tu televisor seguido de 'mando original' (ejemplo: 'KD-55X80J mando original'). Así confirmarás si tu tele traía un mando RMT infrarrojo o un RMF con micrófono Bluetooth."
+      }
+    },
+    {
+      "id": "que-hacer-si-etiqueta-borrada",
+      "heading": "Qué hacer si la etiqueta está borrada o el mando original se perdió",
+      "level": 2,
+      "paragraphs": [
+        "Si la pegatina trasera está rayada, ilegible o el televisor está encastrado en un mueble, aún puedes identificarlo revisando la factura de compra, el correo de confirmación de la tienda o la caja original si la conservas. Otra opción rápida es mirar la aplicación oficial de la marca en tu móvil (SmartThings en Samsung, LG ThinQ, Google Home) si alguna vez vinculaste el televisor a tu cuenta.",
+        "Si no logras dar con el modelo exacto de ninguna manera, un mando universal infrarrojo de marca reconocida (como One For All) con función de búsqueda automática te permitirá recuperar el control de la pantalla sin arriesgarte a pedir un repuesto incompatible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos finales para acertar con tu repuesto",
+    "paragraphs": [
+      "Una vez tengas el código del modelo de tu televisor anotado, decide si quieres mantener exactamente las funciones avanzadas de fábrica (micrófono, puntero aéreo de LG, carga solar) o si te basta con encender, cambiar canales y abrir tus aplicaciones con las flechas. Si quieres conservar voz y puntero, busca la referencia original exacta (BN59, AN-MR, RMF-TX o ERF) verificando que incluya Bluetooth.",
+      "Si prefieres gastar lo mínimo posible y no usas la búsqueda por voz, un repuesto infrarrojo específico de la marca o un mando universal económico de un dispositivo suele funcionar de inmediato con mayor resistencia ante caídas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La última letra del código del mando (por ejemplo BN59-01312A frente a F o G) importa mucho?",
+      "answer": "En la mayoría de casos comparten el mismo protocolo y funcionan igual en el televisor; la letra final suele cambiar únicamente los botones de plataformas de streaming según el país de venta (por ejemplo Rakuten TV en Europa frente a Hulu en EE. UU.)."
+    },
+    {
+      "question": "¿Sirve el número de serie (S/N) para buscar el mando compatible?",
+      "answer": "No. El número de serie identifica tu unidad concreta para garantías, pero los listados de compatibilidad de mandos siempre se indexan por el 'Model Code' o 'Model No.'."
+    },
+    {
+      "question": "¿Puedo usar un mando infrarrojo clásico en un televisor QLED o OLED moderno?",
+      "answer": "Sí, marcas como Samsung y LG conservan los códigos infrarrojos tradicionales en sus televisores más recientes. Perderás el micrófono y el puntero, pero encenderán, cambiarán de canal y abrirán el menú Smart sin problemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

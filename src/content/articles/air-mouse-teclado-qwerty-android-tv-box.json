@@ -1,0 +1,286 @@
+{
+  "id": 166,
+  "slug": "air-mouse-teclado-qwerty-android-tv-box",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Mejores Air Mouse con Teclado QWERTY para Android TV Box",
+  "metaDescription": "Ranking de los mejores mandos Air Mouse giroscópicos y miniteclados con letra Ñ y retroiluminación para Android TV Box, Nvidia Shield, Kodi y Mini PC.",
+  "primaryKeyword": "air mouse teclado qwerty android tv box",
+  "secondaryKeywords": [
+    "mando puntero giroscopio mini pc",
+    "teclado inalambrico retroiluminado smart tv"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: air mouse teclado qwerty android tv box",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "Rii i4 Mini Bluetooth",
+    "Rii i8+ Wireless",
+    "WeChip W1 Air Mouse"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "RF 2.4 GHz (USB Dongle) / Bluetooth 5.0 / IR Learning",
+    "compatibility": "Android TV Box, Nvidia Shield, Fire TV (OTG), Kodi, Windows y Linux",
+    "programming": "Plug & Play (receptor USB) o emparejamiento Bluetooth directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar un Android TV Box, Kodi o un Mini PC desde el sofá sin pelearte con el teclado en pantalla, el WeChip W1 destaca como el Air Mouse doble cara más equilibrado por su giroscopio de 6 ejes y teclado QWERTY trasero completo. Si prefieres formato gamepad compacto con touchpad y letra Ñ nativa, el Rii i4 Mini Bluetooth evita ocupar puertos USB gracias a su doble conectividad.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores Air Mouse y teclados QWERTY para Android TV Box",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Conexión",
+      "Giroscopio / Touchpad",
+      "Retroiluminación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "WeChip W1 Air Mouse",
+        "Mando doble cara (TV + QWERTY)",
+        "RF 2.4 GHz + IR Learning",
+        "Giroscopio 6 ejes",
+        "No",
+        "15 € – 22 € / $16 – $23"
+      ],
+      [
+        "Rii i4 Mini Bluetooth",
+        "Miniteclado con touchpad",
+        "Bluetooth + RF 2.4 GHz",
+        "Touchpad multitáctil + rueda",
+        "Sí (blanca)",
+        "24 € – 32 € / $25 – $35"
+      ],
+      [
+        "WeChip G20S Pro BT",
+        "Mando voz Air Mouse (sin teclado)",
+        "Bluetooth 5.0 + RF 2.4 GHz",
+        "Giroscopio 6 ejes + Voz",
+        "Sí (blanca)",
+        "14 € – 19 € / $15 – $20"
+      ],
+      [
+        "Rii i8+ Wireless",
+        "Miniteclado clásico",
+        "RF 2.4 GHz (USB)",
+        "Touchpad integrado",
+        "Sí (RGB 3 colores)",
+        "16 € – 23 € / $17 – $24"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WeChip W1 Air Mouse",
+      "badge": "Mejor doble cara",
+      "bestFor": "Usuarios de Android TV Box, Kodi y navegadores web en el televisor",
+      "signalType": "RF 2.4 GHz + IR Learning",
+      "compatibilityScope": "Android TV Box, Nvidia Shield, Mini PC Windows/Linux, proyectores Android",
+      "powerOrBattery": "Batería recargable integrada (Micro-USB)",
+      "priceRange": "15 € – 22 € / $16 – $23",
+      "keySpecs": [
+        "Giroscopio de 6 ejes para mover el puntero con la muñeca",
+        "Teclado QWERTY completo en la cara trasera con bloqueo automático de cara inactiva",
+        "Botón de encendido programable por infrarrojos (IR Learning)",
+        "Alcance inalámbrico de hasta 10 metros mediante nano receptor USB"
+      ],
+      "pros": [
+        "La cara que apunta hacia abajo se desactiva automáticamente para evitar pulsaciones accidentales",
+        "Muy ligero y cómodo para manejar con una sola mano en modo mando",
+        "Permite clonar el botón de encendido del televisor por IR"
+      ],
+      "cons": [
+        "Sin retroiluminación en el teclado trasero",
+        "Usa conector Micro-USB en lugar de USB-C"
+      ],
+      "analysis": "El WeChip W1 resuelve el mayor defecto de los TV Box chinos y reproductores multimedia: tener que escribir contraseñas largas o buscar películas letra por letra con la cruceta. Por delante funciona como un mando de televisor tradicional con cruceta, volumen y puntero aéreo gracias a su giroscopio de 6 ejes; al darle la vuelta, un sensor de gravedad desactiva los botones frontales y habilita un teclado QWERTY completo de 45 teclas. Además, su tecla Power aprende el código infrarrojo de tu televisor para que no necesites dos mandos para encender la pantalla y el TV Box. La respuesta del cursor es fluida y estable, ideal para aplicaciones no adaptadas a Android TV como navegadores o gestores de archivos.",
+      "queryES": "wechip w1 air mouse teclado",
+      "queryUS": "wechip w1 air mouse keyboard"
+    },
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Más versátil (Dual BT + 2.4G)",
+      "bestFor": "Quienes buscan teclado con letra Ñ, touchpad y conexión sin receptor USB",
+      "signalType": "Bluetooth 4.0 + RF 2.4 GHz",
+      "compatibilityScope": "Android TV, Fire TV, Nvidia Shield, Smart TV LG/Samsung, iPadOS y PC",
+      "powerOrBattery": "Batería Li-Ion recargable (700 mAh)",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Doble modo inalámbrico con conmutador rápido entre Bluetooth y USB 2.4 GHz",
+        "Touchpad multitáctil en el centro con rueda física de desplazamiento",
+        "Teclado QWERTY español con tecla Ñ (según variante ES)",
+        "Retroiluminación blanca uniforme para uso nocturno"
+      ],
+      "pros": [
+        "No gasta puertos USB si tu reproductor tiene Bluetooth",
+        "Rueda de scroll física muy superior a deslizar dos dedos en pantallas grandes",
+        "Construcción sólida con goma antideslizante en los laterales"
+      ],
+      "cons": [
+        "No tiene giroscopio Air Mouse para apuntar al aire",
+        "Precio ligeramente superior a los modelos solo 2.4 GHz"
+      ],
+      "analysis": "El Rii i4 sube el listón frente a los miniteclados económicos al incorporar Bluetooth nativo además del clásico dongle USB de 2.4 GHz. Esto lo convierte en el compañero perfecto para dispositivos con pocos puertos como Chromecast con Google TV, Fire TV Stick o tabletas, aunque también funciona de maravilla en cualquier Android TV Box. Su distribución recuerda a un mando de consola compacto, dejando el touchpad y los botones izquierdo y derecho del ratón al alcance de ambos pulgares. La inclusión de una rueda de scroll dedicada agiliza muchísimo la navegación por listas largas en Kodi, Plex o páginas web. Asegúrate de seleccionar la variante con distribución española si necesitas la letra Ñ física.",
+      "queryES": "rii i4 mini teclado bluetooth espanol",
+      "queryUS": "rii i4 mini bluetooth keyboard"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Mejor con voz y luz",
+      "bestFor": "Usuarios que prefieren dictado por voz en lugar de teclado físico",
+      "signalType": "Bluetooth 5.0 + RF 2.4 GHz + IR Learning",
+      "compatibilityScope": "Android TV Box, Nvidia Shield, Google TV, proyectores y Windows",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $20",
+      "keySpecs": [
+        "Doble conectividad Bluetooth 5.0 y receptor USB 2.4 GHz incluido",
+        "Micrófono integrado compatible con Google Assistant",
+        "Giroscopio de 6 ejes de alta precisión",
+        "Retroiluminación LED blanca en todos los botones"
+      ],
+      "pros": [
+        "Botones retroiluminados muy visibles a oscuras",
+        "Funciona tanto por Bluetooth como por dongle USB",
+        "Dos teclas programables por infrarrojos (Power y Mute)"
+      ],
+      "cons": [
+        "No incluye teclado QWERTY físico en la parte trasera",
+        "El micrófono por Bluetooth puede requerir ajuste en algunas ROMs AOSP"
+      ],
+      "analysis": "Aunque no lleva teclado QWERTY físico, el WeChip G20S Pro BT merece estar en esta selección porque cubre la necesidad de quienes prefieren dictar búsquedas por voz y mover un puntero aéreo con total comodidad nocturna. Su retroiluminación LED blanca es nítida y se apaga tras unos segundos de inactividad para ahorrar pilas AAA. Gracias al chip dual Bluetooth 5.0 y 2.4 GHz, puedes emparejarlo directamente con una Nvidia Shield o usarlo con el receptor USB en un Mini PC. Es la opción más ergonómica si ves series a oscuras y solo necesitas abrir apps, pausar contenido y usar el cursor puntual en menús rebeldes.",
+      "queryES": "wechip g20s pro bt air mouse",
+      "queryUS": "wechip g20s pro bt air mouse"
+    },
+    {
+      "name": "Rii i8+ Wireless",
+      "badge": "Económico retroiluminado",
+      "bestFor": "Presupuestos ajustados que necesitan teclado completo con luz RGB",
+      "signalType": "RF 2.4 GHz (USB Dongle)",
+      "compatibilityScope": "Android TV Box, Raspberry Pi, Smart TV compatibles HID, Windows",
+      "powerOrBattery": "Batería BL-5C recargable extraíble",
+      "priceRange": "16 € – 23 € / $17 – $24",
+      "keySpecs": [
+        "Teclado QWERTY completo (versión ES con Ñ disponible)",
+        "Retroiluminación LED en tres colores seleccionables (rojo, verde, azul)",
+        "Touchpad de alta sensibilidad con soporte para clic con un toque",
+        "Batería reemplazable tipo Nokia BL-5C"
+      ],
+      "pros": [
+        "Muy barato y fácil de encontrar en versión española con Ñ",
+        "Batería extraíble que puedes sustituir si se degrada con los años",
+        "Teclas multimedia directas para subir volumen y silenciar"
+      ],
+      "cons": [
+        "Carece de Bluetooth y de giroscopio Air Mouse",
+        "El tacto de los botones es algo gomoso para textos largos"
+      ],
+      "analysis": "El Rii i8+ es un clásico veterano que sigue vendiéndose por miles gracias a su fiabilidad plug-and-play y su precio contenido. Basta conectar su minirreceptor USB guardado bajo la tapa trasera a cualquier Android TV Box para tener un teclado completo en español (con Ñ y acentos según versión) y un touchpad funcional en segundos. Aunque carece de puntero giroscópico y requiere obligatoriamente un puerto USB libre, su batería extraíble BL-5C y la retroiluminación tricolor lo mantienen como una compra segura para quienes escriben búsquedas frecuentes en YouTube, Kodi o navegadores de salón.",
+      "queryES": "rii i8 plus teclado inalambrico espanol",
+      "queryUS": "rii i8 plus wireless keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "air-mouse-vs-miniteclado-touchpad",
+      "heading": "Air Mouse giroscópico frente a miniteclado con touchpad: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "No todos los mandos para Android TV Box resuelven el problema de la misma manera. Un Air Mouse con giroscopio de 6 ejes transforma el movimiento de tu muñeca en el desplazamiento del cursor sobre la pantalla, exactamente igual que un puntero láser. Permite manejar el sistema con una sola mano desde cualquier postura en el sofá, pero requiere algo de pulso al hacer clic en botones pequeños.",
+        "Un miniteclado con touchpad (como los Rii i4 o i8+) se sujeta con las dos manos, de forma similar a un mando de consola portátil. Es mucho más cómodo para escribir contraseñas complejas, direcciones IP o búsquedas largas en Kodi, y el touchpad ofrece precisión milimétrica sin que tiemble la muñeca, aunque obliga a usar ambas manos."
+      ],
+      "bullets": [
+        "Elige Air Mouse doble cara (WeChip W1) si alternas entre ver películas con una mano y escribir puntualmente.",
+        "Elige miniteclado con touchpad (Rii i4 / i8+) si navegas mucho por internet, usas escritorio remoto o gestionas archivos."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En modelos Android TV certificados (como Chromecast o Xiaomi TV Box S), la letra Ñ física del teclado solo escribirá 'ñ' si seleccionas 'Español' en Ajustes > Sistema > Teclado > Teclado físico dentro de Android."
+      },
+      "table": null
+    },
+    {
+      "id": "conexion-bluetooth-vs-dongle-24ghz",
+      "heading": "Bluetooth o receptor USB 2.4 GHz: compatibilidad real con TV Box y Sticks",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de Android TV Box chinos llevan dos o tres puertos USB-A donde puedes enchufar directamente el dongle de 2.4 GHz sin instalar controladores. Esta conexión tiene una ventaja enorme: funciona incluso dentro del menú de recuperación o en aplicaciones antiguas donde el Bluetooth aún no ha cargado.",
+        "Sin embargo, si usas un dongle HDMI tipo Fire TV Stick, Realme TV Stick o Chromecast con Google TV, no tienes puerto USB-A libre salvo que compres un cable OTG divisor. En esos casos, un modelo con Bluetooth integrado como el Rii i4 o el WeChip G20S Pro BT te ahorra adaptadores adicionales y cables colgando detrás del televisor."
+      ],
+      "bullets": [
+        "Evita conectar el receptor USB 2.4 GHz justo al lado de un disco duro USB 3.0 sin apantallar, ya que genera interferencias y saltos en el puntero.",
+        "Si notas retardo en el cursor, usa un alargador USB corto de 15 cm para sacar el dongle de detrás del televisor."
+      ],
+      "callout": null,
+      "table": null
+    },
+    {
+      "id": "funcion-ir-learning-apagar-tv",
+      "heading": "La importancia del botón IR Learning para no usar dos mandos",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que marca la diferencia en el uso diario es la función IR Learning (aprendizaje por infrarrojos). Mientras el Air Mouse controla el TV Box por radiofrecuencia de 2.4 GHz o Bluetooth, el televisor sigue esperando una señal infrarroja tradicional para encenderse o apagarse.",
+        "Modelos como el WeChip W1 y el G20S Pro BT permiten clonar el botón de encendido de tu televisor apuntando ambos mandos frente a frente durante tres segundos. De este modo, el botón rojo superior envía la orden IR al televisor y el resto del mando controla el TV Box, eliminando la necesidad de tener el mando original de la tele sobre la mesa."
+      ],
+      "bullets": [],
+      "callout": null,
+      "table": null
+    },
+    {
+      "id": "problemas-comunes-teclado-android-tv",
+      "heading": "Soluciones rápidas si el teclado no escribe la Ñ o el puntero se desvía",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual conectar un teclado QWERTY español a un TV Box y comprobar que al pulsar la Ñ aparece un punto y coma. Esto ocurre porque Android asigna por defecto la distribución 'English (US)' a cualquier teclado USB HID externo. Basta entrar en los ajustes de teclado físico de Android y añadir la distribución español.",
+        "Si por el contrario el puntero de un Air Mouse empieza a derivar hacia una esquina de la pantalla sin que muevas la mano, el giroscopio ha perdido el punto cero. Coloca el mando totalmente plano sobre una mesa durante cinco segundos o pulsa la combinación de calibración del fabricante (habitualmente OK + Vol- durante 3 segundos) para recentrar el sensor."
+      ],
+      "bullets": [
+        "Recalibra el giroscopio sobre una superficie plana si el cursor se mueve solo.",
+        "Activa el teclado virtual Gboard junto al físico si en alguna app específica necesitas emojis o dictado."
+      ],
+      "callout": null,
+      "table": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un Air Mouse o miniteclado QWERTY",
+    "paragraphs": [
+      "Lo primero es comprobar los puertos disponibles de tu dispositivo y la iluminación de tu salón. Si ves televisión a oscuras, descarta cualquier modelo sin retroiluminación porque acertar las teclas diminutas de un QWERTY trasero sin luz resulta frustrante. Modelos como el Rii i4 o el WeChip G20S Pro BT iluminan cada carácter de forma uniforme sin deslumbrar.",
+      "En segundo lugar, decide si necesitas letra Ñ física. En Amazon España conviven versiones internacionales (layout US) y versiones españolas (layout ES) del mismo producto bajo títulos muy parecidos. Revisa las fotos reales de compradores y la ficha técnica para confirmar que la tecla Ñ aparece impresa junto a la L. Finalmente, valora si prefieres pilas AAA intercambiables (fáciles de reponer al instante) o batería recargable interna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estos mandos Air Mouse para Smart TV Samsung o LG?",
+      "answer": "Los modelos con receptor USB 2.4 GHz (como WeChip W1 o Rii i8+) funcionan de forma básica en casi cualquier Smart TV Samsung Tizen o LG webOS para mover el puntero y escribir en el navegador o YouTube, aunque botones específicos como 'Home' o 'Menú' pueden no responder igual que el mando original."
+    },
+    {
+      "question": "¿Cómo se programa la tecla de encendido IR en un Air Mouse WeChip?",
+      "answer": "Mantén pulsado el botón Power del WeChip hasta que el LED parpadee lentamente, alinea el emisor frontal del mando original de tu TV a 2 cm del WeChip y pulsa el botón Power del mando original. Cuando el LED parpadee rápido y quede fijo, el código habrá quedado guardado."
+    },
+    {
+      "question": "¿Puedo usar un teclado Rii i8+ en un Fire TV Stick o Chromecast?",
+      "answer": "Sí, pero como el Rii i8+ utiliza receptor USB de 2.4 GHz y esos dispositivos no tienen puerto USB-A libre, necesitarás un cable adaptador OTG con alimentación para Fire TV o un hub USB-C con Power Delivery para Chromecast con Google TV. Si quieres evitar cables extra, compra la versión Bluetooth como el Rii i4."
+    },
+    {
+      "question": "¿Cuánto dura la batería de un miniteclado retroiluminado?",
+      "answer": "Con un uso diario de unas dos horas en el salón, una carga completa suele durar entre 2 y 4 semanas dependiendo de cuánto mantengas encendida la retroiluminación LED. Todos entran en modo reposo automático tras unos 30 segundos sin tocar teclas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": 174,
+  "slug": "mejores-mandos-aire-acondicionado-midea-carrier-gree",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mejores Mandos para Aires Midea, Carrier, Gree y Marcas Blancas",
+  "metaDescription": "Ahorra tiempo encontrando el mando compatible para aires fabricados por Midea y Gree: Carrier, Cecotec, Comfee, Daitsu, Mundoclima, Johnson y Vaillant.",
+  "primaryKeyword": "mejores mandos aire acondicionado midea carrier gree",
+  "secondaryKeywords": [
+    "mando minisplit marcas blancas cecotec comfee daitsu",
+    "repuesto rg10a yan1f1"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos aire acondicionado midea carrier gree",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Midea R51M/E",
+    "Gree YAN1F1",
+    "Chunghop K-1028E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (Tramas completas Midea / Gree)",
+    "compatibility": "Midea, Carrier, Gree, Comfee, Cecotec, Daitsu, Mundoclima, Johnson",
+    "programming": "Directo sin código (OEM) o búsqueda de 4 dígitos (universal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1681,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todos los aires acondicionados y minisplits de marcas blancas vendidos en España y Latinoamérica —como Carrier, Comfee, Cecotec, Daitsu, Mundoclima, Johnson o Vaillant— están fabricados internamente por Midea o por Gree. Si identificas de cuál de los dos gigantes procede tu equipo, un repuesto directo como el Midea RG10A, el Midea R51M/E o el Gree YAN1F1 funcionará al instante sin programar códigos.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos compatibles para splits fabricados por Midea y Gree",
+    "headers": [
+      "Modelo",
+      "Fabricante base",
+      "Marcas compatibles habituales",
+      "Configuración",
+      "Pantalla retroiluminada",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Midea RG10A(B2S)/BGEF",
+        "Midea (modernos)",
+        "Midea, Carrier, Comfee, Cecotec, Mundoclima",
+        "Directa sin código",
+        "Sí",
+        "10 € – 15 €"
+      ],
+      [
+        "Midea R51M/E",
+        "Midea (clásicos)",
+        "Midea, Carrier, Comfee, Kaysun, Beko",
+        "Directa sin código",
+        "No",
+        "8 € – 13 €"
+      ],
+      [
+        "Gree YAN1F1",
+        "Gree",
+        "Gree, Daitsu, Johnson, Vaillant, Sinclair",
+        "Directa sin código",
+        "Sí (según versión)",
+        "9 € – 14 €"
+      ],
+      [
+        "Chunghop K-1028E",
+        "Universal 1000 en 1",
+        "Midea, Gree y más de 100 marcas",
+        "Código 4 dígitos / búsqueda",
+        "Sí (LED verde/naranja)",
+        "8 € – 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Estándar Midea moderno",
+      "bestFor": "Splits y minisplits recientes de Midea, Carrier, Comfee, Cecotec AirClima y Mundoclima",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Equipos inverter modernos basados en plataforma Midea (series RG10A / RG10B)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Pantalla LCD amplia con retroiluminación",
+        "Funciones Follow Me (sensor en el mando), Turbo, Sleep y Eco",
+        "Control independiente de lamas verticales",
+        "No requiere programación de códigos"
+      ],
+      "pros": [
+        "Funciona directamente tras insertar pilas en la mayoría de splits Midea posteriores a 2018",
+        "Conserva funciones avanzadas como Follow Me y limpieza automática",
+        "Lectura muy clara de iconos y temperatura"
+      ],
+      "cons": [
+        "Algunas funciones como Breeze Away solo actúan si el split físico las soporta",
+        "No es compatible con equipos fabricados por Gree"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es el mando de nueva generación que ha sustituido a los antiguos mandos blancos ovalados en casi todo el catálogo del grupo Midea. Esto incluye marcas muy populares en España y Latinoamérica como Carrier (gamas residenciales), Comfee, Cecotec, Mundoclima, Kaysun y algunos modelos de Beko o Bosch. Su mayor ventaja frente a un mando universal es que mantiene intactas todas las funciones específicas del fabricante, incluida la tecla Follow Me (que usa el sensor térmico del propio mando) y el modo Eco/Gear de reducción de consumo inverter. No tienes que introducir ningún código: pones dos pilas AAA y responde al momento.",
+      "queryES": "mando aire acondicionado midea rg10a carrier comfee",
+      "queryUS": "midea rg10a b2s bgef replacement ac remote"
+    },
+    {
+      "name": "Midea R51M/E",
+      "badge": "Clásico Midea / Carrier",
+      "bestFor": "Equipos Midea, Carrier, Kaysun o Comfee fabricados entre 2008 y 2018",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits Midea de generación anterior (protocolo R51M / R51D)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Tapa deslizante inferior o botones directos según lote",
+        "Modos Auto, Cool, Dry, Heat y Fan",
+        "Botón dedicado de Turbo y Swing",
+        "Sin necesidad de configuración"
+      ],
+      "pros": [
+        "Compatible con millones de aparatos Carrier y Midea veteranos que siguen funcionando",
+        "Muy barato y fácil de conseguir",
+        "Botones grandes de encendido y temperatura"
+      ],
+      "cons": [
+        "Pantalla LCD sin retroiluminación nocturna",
+        "Diseño algo anticuado frente a la serie RG10A"
+      ],
+      "analysis": "Si tu split lleva instalado más de seis o siete años bajo marcas como Carrier, Kaysun, Midea o Technibel, es muy probable que su mando original tuviera la forma clásica de la serie R51M/E. Aunque muchos códigos básicos coinciden con los modelos nuevos, contar con el repuesto exacto R51M/E garantiza que el temporizador On/Off, el modo silencioso y el ajuste paso a paso de la trampilla funcionen sin sorpresas. Es una solución de menos de diez euros que evita tener que pelearse con tablas de códigos universales.",
+      "queryES": "mando aire acondicionado midea r51m carrier",
+      "queryUS": "midea r51m e replacement ac remote"
+    },
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Estándar Gree / Daitsu",
+      "bestFor": "Aires acondicionados Gree, Daitsu, Johnson, Vaillant, Sinclair y modelos OEM de Gree",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Toda la familia Gree YAN1F1 / YAN1F6 / YB1FA",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Teclas dedicadas X-FAN (autolimpieza), I FEEL y Turbo",
+        "Indicador de temperatura ambiente en pantalla",
+        "Bloqueo infantil mediante combinación de teclas",
+        "Listo para usar sin programación"
+      ],
+      "pros": [
+        "Cubre prácticamente toda la gama residencial de Daitsu, Johnson y Gree",
+        "Conserva funciones exclusivas de Gree como X-FAN e I FEEL",
+        "Construcción sólida y pantalla muy legible"
+      ],
+      "cons": [
+        "No sirve para máquinas fabricadas por Midea o Carrier",
+        "Algunas copias económicas omiten la luz trasera de pantalla"
+      ],
+      "analysis": "Así como Midea fabrica para Carrier o Cecotec, el otro gran gigante chino —Gree— produce los equipos internos de marcas muy habituales en España como Daitsu, Johnson, Sinclair y varias series de Vaillant o Hisense. El Gree YAN1F1 es el mando por excelencia para toda esa familia. Frente a un mando universal genérico, su valor está en conservar las teclas propias de Gree: X-FAN (que mantiene el ventilador girando unos minutos tras apagar para secar el evaporador y evitar malos olores) e I FEEL (que mide la temperatura desde el mando). Si tu mando perdido tenía un aspecto similar y botones grises o blancos bajo la pantalla, este repuesto encaja al instante.",
+      "queryES": "mando aire acondicionado gree yan1f1 daitsu johnson",
+      "queryUS": "gree yan1f1 replacement ac remote"
+    },
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Comodín universal",
+      "bestFor": "Casos en los que no sabes quién fabricó tu marca blanca o necesitas un mando de emergencia para varios splits",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 1,000 códigos de aire acondicionado incluyendo Midea, Gree, Haier, LG, Daikin y Samsung",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $13",
+      "keySpecs": [
+        "Búsqueda automática paso a paso y entrada directa de código",
+        "Linterna LED superior integrada",
+        "Botones rápidos 'Frío rápido' y 'Calor rápido'",
+        "Memoria permanente al cambiar las pilas"
+      ],
+      "pros": [
+        "Si falla un código de Midea o Gree, permite barrer el catálogo completo en 2 minutos",
+        "Precio mínimo como mando de respaldo",
+        "Fácil de configurar incluso sin manual usando la tecla SET"
+      ],
+      "cons": [
+        "Puede omitir funciones muy específicas como X-FAN o brisa suave",
+        "Plástico básico y pantalla con ángulos de visión justos"
+      ],
+      "analysis": "El Chunghop K-1028E es el clásico mando universal '1000 en 1' que todo técnico de climatización lleva en la caja de herramientas. Su punto fuerte no es la elegancia, sino su altísima tasa de éxito cuando te enfrentas a un minisplit antiguo o a una marca blanca descatalogada cuyo fabricante OEM desconoces. Mediante el botón SET puedes activar la búsqueda automática: el mando irá probando códigos de Midea, Gree, Haier, Aux o TCL uno tras otro hasta que escuches el pitido del split. Aunque no ofrece funciones exclusivas de gama alta, resuelve el encendido, la temperatura, el modo y la velocidad del ventilador por menos de diez euros.",
+      "queryES": "chunghop k-1028e mando universal aire acondicionado",
+      "queryUS": "chunghop k-1028e universal ac remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "midea-vs-gree-quien-fabrico-tu-split",
+      "heading": "Cómo saber si tu aire de marca blanca lo fabricó Midea o Gree",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica coexisten decenas de marcas comerciales de climatización que no tienen fábrica propia, sino que encargan sus equipos a dos gigantes asiáticos: Midea y Gree. Averiguar cuál de los dos diseñó tu aparato te permite comprar un repuesto directo por diez euros en lugar de pelearte con códigos universales.",
+        "El truco más rápido es mirar la etiqueta plateada del lateral derecho de la unidad interior o de la unidad exterior en la fachada. También puedes fijarte en el nombre de las funciones del manual o en los códigos de error del display: los equipos Midea suelen mostrar códigos como E1, P0 o EC y hablan de 'Follow Me', mientras que los Gree muestran códigos como E6, F0 o H3 y llaman 'I FEEL' o 'X-FAN' a sus funciones."
+      ],
+      "table": {
+        "caption": "Mapa de marcas blancas y fabricantes OEM habituales",
+        "headers": [
+          "Marca comercial",
+          "Fabricante habitual",
+          "Mando directo recomendado"
+        ],
+        "rows": [
+          [
+            "Carrier (residencial) / Comfee / Cecotec",
+            "Midea",
+            "Midea RG10A(B2S)/BGEF o R51M/E"
+          ],
+          [
+            "Mundoclima / Kaysun / Kosner",
+            "Midea (mayoría de series)",
+            "Midea RG10A(B2S)/BGEF"
+          ],
+          [
+            "Daitsu / Johnson / Sinclair",
+            "Gree (mayoría de series)",
+            "Gree YAN1F1"
+          ],
+          [
+            "Vaillant (series ClimaVAIR)",
+            "Gree",
+            "Gree YAN1F1"
+          ],
+          [
+            "Hisense / Kelon / Ferroli",
+            "Hisense / Midea / AUX (mixto)",
+            "Chunghop K-1028E"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-midea-rg10a-vs-r51m",
+      "heading": "Diferencias prácticas entre Midea RG10A y Midea R51M/E",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio universo Midea conviven dos generaciones principales de mandos. La serie R51M/E dominó durante más de una década en splits convencionales y primeros inverter de Carrier, Midea y Kaysun. La serie RG10A llegó con los equipos más recientes de refrigerante R32 y conectividad Wi-Fi opcional.",
+        "Aunque las órdenes básicas de encendido y temperatura en grados Celsius suelen ser compatibles entre ambas series, lo recomendable es respetar la generación de tu aparato. Si tu split tiene menos de cinco años o llevaba un mando cuadrado moderno con pantalla grande retroiluminada, elige el RG10A(B2S)/BGEF. Si tiene más de siete años y pantalla estrecha sin luz, el R51M/E es el reemplazo natural."
+      ]
+    },
+    {
+      "id": "cuando-usar-mando-universal-chunghop",
+      "heading": "Cuándo conviene elegir el Chunghop K-1028E frente a un repuesto OEM",
+      "level": 2,
+      "paragraphs": [
+        "Algunas marcas blancas cambian de proveedor de un año para otro: por ejemplo, una serie concreta de Ferroli o Equation (Leroy Merlin) puede venir fabricada por AUX o TCL en lugar de Midea o Gree. Si no conservas el mando roto ni el manual original para comprobar la forma de los botones, comprar un repuesto OEM específico tiene cierto riesgo.",
+        "En ese escenario, el Chunghop K-1028E elimina las dudas porque incluye los códigos de Midea (040–059), Gree (020–039), AUX, Haier, TCL y decenas de marcas asiáticas en un mismo chip. Una vez localizado el código que hace pitar al split, anótalo con rotulador en el interior de la tapa de las pilas para no volver a buscarlo nunca."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Después de programar cualquier mando universal, prueba siempre si el modo Calor (Heat) y la velocidad del ventilador responden antes de dar por bueno el código."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar con tu mando de aire acondicionado",
+    "paragraphs": [
+      "Identificar el fabricante original detrás de la pegatina de tu split es la forma más rápida de recuperar todas las funciones de fábrica por unos diez euros. Si tu equipo es Carrier, Comfee, Cecotec o Mundoclima reciente, el Midea RG10A(B2S)/BGEF es la apuesta más completa; si es un modelo veterano de esas mismas marcas, el Midea R51M/E encaja mejor.",
+      "Para splits Daitsu, Johnson, Vaillant o Gree, elige directamente el Gree YAN1F1 para no perder funciones útiles como el secado automático X-FAN. Y si tienes dudas sobre quién fabricó tu aparato o gestionas varios splits de marcas distintas en un piso de alquiler, el universal Chunghop K-1028E te sacará del apuro en dos minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Midea RG10A sirve para un aire acondicionado Carrier?",
+      "answer": "Sí, en la gran mayoría de splits domésticos Carrier comercializados en Europa y Latinoamérica fabricados por Midea, el RG10A o el R51M/E funcionan directamente sin introducir códigos."
+    },
+    {
+      "question": "¿Por qué el mando universal enciende mi Daitsu pero no activa el modo X-FAN?",
+      "answer": "Los mandos universales como el Chunghop K-1028E envían las órdenes estándar (encendido, frío, calor, ventilador y lamas), pero suelen omitir teclas propietarias como X-FAN o I FEEL. Para conservarlas, necesitas el repuesto Gree YAN1F1."
+    },
+    {
+      "question": "¿Qué hago si la pantalla del mando marca Fahrenheit en lugar de Celsius?",
+      "answer": "En la mayoría de mandos Midea y Gree se cambia manteniendo pulsados a la vez los botones de subir y bajar temperatura (+ y -) durante 3 segundos, o pulsando el botón Temp/Timer según el modelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

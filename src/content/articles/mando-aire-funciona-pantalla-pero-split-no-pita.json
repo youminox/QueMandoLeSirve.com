@@ -1,0 +1,195 @@
+{
+  "id": 92,
+  "slug": "mando-aire-funciona-pantalla-pero-split-no-pita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "El Mando Tiene Pantalla Pero el Split No Pita: Diagnóstico Real",
+  "metaDescription": "Verifica paso a paso si falló el diodo IR del mando, el código de transmisión, el receptor óptico del split o la luz solar directa sobre el sensor interior.",
+  "primaryKeyword": "mando aire acondicionado enciende pantalla pero split no responde",
+  "secondaryKeywords": [
+    "aire acondicionado no pita con el mando",
+    "fallo receptor placa display split"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre mando aire acondicionado enciende pantalla pero split no responde",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "Sensibo Sky"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz) con trama completa de estado",
+    "compatibility": "Equipos split y minisplit (Daikin, Mitsubishi, LG, Fujitsu, Midea, Carrier)",
+    "programming": "Diagnóstico óptico por cámara + reset eléctrico del split"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1285,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que la pantalla LCD del mando muestre la temperatura y los iconos no garantiza que esté enviando señal infrarroja ni que el split pueda leerla. En el 80 % de los casos el problema se divide en cuatro causas: pilas con voltaje insuficiente para el LED emisor (aunque aún enciendan el LCD), desajuste accidental de código en mandos universales, bloqueo del receptor del split o saturación por luz solar directa.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Repuesto universal de prueba y uso",
+      "bestFor": "Descartar si falla el mando original o el receptor del split",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Más de 1,000 códigos de splits y minisplits inverter",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $13",
+      "keySpecs": [
+        "1,000 códigos integrados para marcas europeas, asiáticas y americanas",
+        "Búsqueda automática que hace pitar al split al encontrar el código",
+        "Pantalla retroiluminada con temperatura, modo, fan y swing",
+        "Linterna LED integrada"
+      ],
+      "pros": [
+        "Permite comprobar al instante si el receptor del split funciona",
+        "Precio mínimo como mando de respaldo",
+        "Compatible con Daikin, Mitsubishi, Fujitsu, LG, Samsung, Midea y Gree"
+      ],
+      "cons": [
+        "No reproduce funciones propietarias muy específicas como limpieza de filtro o sensores i-See",
+        "Plástico sencillo"
+      ],
+      "analysis": "Cuando sospechas que el diodo infrarrojo de tu mando original murió (o si el mando recibió un golpe y la pantalla funciona pero no emite), un Chunghop K-1028E es la herramienta más rápida para salir de dudas y recuperar el control del aire acondicionado. Su modo de búsqueda automática recorre los códigos de 000 a 999 enviando una orden de encendido cada segundo: si el split pita durante el escaneo, confirmas que la placa receptora de la unidad interior está sana y el fallo estaba únicamente en el mando viejo.",
+      "queryES": "Chunghop K-1028E mando aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Control Wi-Fi inteligente",
+      "bestFor": "Splits cuyo mando original falla o para automatizar encendido desde el móvil",
+      "signalType": "Emisor IR 360° + Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Cualquier aire acondicionado split o minisplit con mando IR",
+      "powerOrBattery": "Alimentación USB 5V incluida",
+      "priceRange": "89 € – 109 € / $89 – $99",
+      "keySpecs": [
+        "Emisores infrarrojos de alta potencia frente a la unidad interior",
+        "Control total desde iOS, Android, Alexa y Google Home",
+        "Geolocalización y programación horaria",
+        "Sensor de temperatura y humedad ambiente"
+      ],
+      "pros": [
+        "Elimina la dependencia del mando físico de mano",
+        "Potencia IR muy superior a un mando con pilas gastadas"
+      ],
+      "cons": [
+        "Si el receptor óptico interno del split está averiado, tampoco podrá recibir la orden"
+      ],
+      "analysis": "Si tu mando original falló y quieres dar el salto al control desde el móvil o por voz, Sensibo Sky coloca un emisor IR alimentado por cable cerca del split. No obstante, solo debes comprarlo tras verificar que la unidad interior responde al botón físico de emergencia y que su receptor IR no está quemado.",
+      "queryES": "Sensibo Sky controlador aire acondicionado",
+      "queryUS": "Sensibo Sky smart AC controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-camara-movil-diodo-ir",
+      "heading": "Paso 1: Comprueba el LED infrarrojo con la cámara del móvil",
+      "level": 2,
+      "paragraphs": [
+        "La pantalla LCD de un mando de aire acondicionado consume microamperios y puede seguir encendida con pilas casi agotadas (por debajo de 2.2 V en conjunto). Sin embargo, el diodo LED infrarrojo necesita picos de corriente mucho mayores para transmitir toda la trama de temperatura, modo y velocidad del ventilador.",
+        "Antes de abrir el mando o llamar al técnico, cambia las pilas por unas alcalinas nuevas (evita recargables de 1.2 V si el mando es exigente) y haz la prueba óptica con tu teléfono."
+      ],
+      "bullets": [
+        "Abre la app de cámara del móvil (en iPhone usa la cámara frontal/selfie, ya que la trasera suele bloquear el espectro IR).",
+        "Apunta el extremo frontal del mando directamente hacia la lente a unos 10 cm.",
+        "Pulsa el botón de Encendido o sube la temperatura: deberías ver un parpadeo violeta o blanco brillante durante medio segundo.",
+        "Si ves un destello muy débil o nulo pese a tener pilas nuevas, el diodo IR tiene una soldadura fría o el cristal oscilador interno se dañó tras una caída."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-sintomas",
+      "heading": "Tabla de diagnóstico rápido según el síntoma",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fallas de comunicación están en el mando. Esta matriz te permite aislar en dos minutos si el problema viene del transmisor, del entorno o de la unidad interior."
+      ],
+      "table": {
+        "caption": "Diagnóstico de comunicación entre mando y split",
+        "headers": [
+          "Qué observas",
+          "Causa más probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "El móvil NO ve luz IR con pilas nuevas",
+            "Diodo IR roto, pista sulfatada o cristal 4 MHz dañado",
+            "Revisar sulfato en muelles o sustituir mando"
+          ],
+          [
+            "El móvil SÍ ve luz IR, pero el split no pita",
+            "Código cambiado (mandos universales), bloqueo o fallo en receptor del split",
+            "Resetear split desde disyuntor 3 minutos"
+          ],
+          [
+            "Funciona de noche pero falla a mediodía",
+            "Luz solar o lámpara fluorescente/LED saturando el fotodiodo",
+            "Cerrar persiana o acercar el mando a 20 cm"
+          ],
+          [
+            "El split tampoco arranca con el botón manual",
+            "Fallo de alimentación, fusible de placa o tarjeta principal",
+            "Comprobar térmico/magnetotérmico y llamar al SAT"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fallos-en-el-split-receptor-y-reset",
+      "heading": "Paso 2: Verifica el botón manual y el receptor del split",
+      "level": 2,
+      "paragraphs": [
+        "Levanta la tapa frontal de la unidad interior (la misma que abres para limpiar los filtros de polvo). En el lado derecho verás un pequeño botón físico etiquetado como AUTO/COOL, ON/OFF o Emergency Switch. Púlsalo una vez con un objeto plástico.",
+        "Si el split pita y arranca el ventilador, la placa principal y la alimentación eléctrica están bien; el fallo queda acotado al mando a distancia o al pequeño módulo receptor (display IR) que va conectado por un cable plano a la placa."
+      ],
+      "callout": {
+        "label": "Reinicio eléctrico obligatorio",
+        "text": "Muchos receptores IR de splits inverter se quedan bloqueados tras una microsubida de tensión. Baja el interruptor automático (magnetotérmico) del aire acondicionado durante 3 a 5 minutos completos para descargar los condensadores de la placa display y vuelve a subirlo."
+      }
+    },
+    {
+      "id": "errores-ocultos-modo-bloqueo-y-luz",
+      "heading": "Paso 3: Bloqueo infantil, código errado e interferencia solar",
+      "level": 2,
+      "paragraphs": [
+        "Algunos mandos originales (como Daikin, Haier o Midea) incluyen un icono de candado cuando se pulsan + y - a la vez, aunque en ese caso suelen bloquear las teclas del mando antes que la emisión. En cambio, en mandos universales tipo Chunghop o KT-9018E basta con tocar por descuido la tecla SET para que el código de tres dígitos cambie y el split ignore la señal aunque el LED infrarrojo parpadee con fuerza.",
+        "Por último, nunca subestimes la iluminación ambiental. Si entra sol directo sobre el visor oscuro del split o hay una bombilla halógena/LED defectuosa parpadeando cerca del techo, el fotoreceptor interno de 38 kHz queda cegado por ruido óptico. Acerca el mando a menos de 30 centímetros del visor tapando con la mano la luz lateral para confirmarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar el mando y cuándo comprar uno nuevo",
+    "paragraphs": [
+      "Si el mando no emite luz en la cámara del móvil, abre el compartimento de las pilas y busca restos verdosos o blancos de sulfato en los muelles metálicos; limpiarlos con alcohol isopropílico y un bastoncillo recupera muchos mandos en cinco minutos. Si no hay sulfato y el mando sufrió un golpe, reparar el resonador cerámico o el diodo IR cuesta más tiempo que reemplazarlo.",
+      "Antes de comprar un mando nuevo, asegúrate de que el split responde al botón manual de emergencia y que bajando la luz eléctrica 5 minutos no revive el receptor. Si el receptor del split está dañado (algo habitual en habitaciones con mucha humedad o condensación sobre la placa display), ningún mando infrarrojo funcionará hasta sustituir esa pequeña plaquita receptora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi split pita pero no enciende las aspas ni el compresor?",
+      "answer": "Si pita al recibir la orden del mando, la comunicación infrarroja funciona correctamente. El problema está en el modo seleccionado (por ejemplo, modo Calor cuando hace 28 °C en la sala), un temporizador activo o una avería mecánica/eléctrica en el motor o placa de potencia."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables en el mando del aire acondicionado?",
+      "answer": "Algunas marcas funcionan sin problema, pero muchas pilas NiMH entregan 1.2 V nominales frente a 1.5 V de una alcalina. Eso puede mantener encendida la pantalla LCD mientras deja al LED infrarrojo sin alcance suficiente."
+    },
+    {
+      "question": "¿Qué hago si mi mando universal dejó de controlar el split de un día para otro?",
+      "answer": "Comprueba el número de código en la esquina de la pantalla (por ejemplo, 045 o 612). Si cambió accidentalmente, vuelve a introducir el código de tu marca con la tecla SET o lanza la búsqueda automática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

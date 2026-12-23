@@ -1,0 +1,210 @@
+{
+  "id": 60,
+  "slug": "codigos-mando-universal-tv-sony-bravia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Sony Bravia (Lista Completa)",
+  "metaDescription": "Encuentra los códigos universales exactos para televisores Sony Bravia LED, Android TV y Google TV, más el truco de escaneo automático por infrarrojos.",
+  "primaryKeyword": "codigos mando universal tv sony bravia",
+  "secondaryKeywords": [
+    "programar control remoto universal sony",
+    "codigos 4 digitos sony tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv sony bravia",
+  "amazonBrandsModels": [
+    "One For All URC4912",
+    "Sony RMT-TX300E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR Sony SIRC (40 kHz) / Bluetooth Voz",
+    "compatibility": "Sony Bravia LED, OLED, Android TV y Google TV",
+    "programming": "Código de 3, 4 o 5 dígitos / Escaneo automático"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1496,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de mando universal más efectivos para televisores Sony Bravia son 1825, 1505 y 0000 en formato de 4 dígitos, 10000 y 10810 en mandos de 5 dígitos (RCA o GE), y 001 o 011 en controles de 3 dígitos. Todos los Bravia mantienen receptor infrarrojo activo con protocolo SIRC de 40 kHz, incluso los modelos recientes con Google TV y mando Bluetooth original.",
+  "comparisonTable": {
+    "caption": "Códigos universales verificados para televisores Sony Bravia según longitud de dígito",
+    "headers": [
+      "Tipo de mando universal",
+      "Códigos principales (Bravia LED / OLED)",
+      "Códigos alternativos (Android TV / antiguos)",
+      "Marca habitual del mando"
+    ],
+    "rows": [
+      [
+        "3 dígitos",
+        "001, 011, 002",
+        "026, 056, 080, 111",
+        "Genéricos básicos, Chunghop, antiguos"
+      ],
+      [
+        "4 dígitos",
+        "1825, 1505, 0000",
+        "0010, 0011, 0102, 0353, 1651",
+        "One For All, Philips Universal, Vivanco"
+      ],
+      [
+        "5 dígitos",
+        "10000, 10810, 11685",
+        "10834, 11317, 11651, 12778",
+        "RCA, GE, DirecTV, Dish, Steren"
+      ],
+      [
+        "Sin código (reemplazo directo)",
+        "Plug & Play sin programación",
+        "Aprendizaje IR tecla a tecla",
+        "One For All URC4912 / Sony RMT-TX300E"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC4912 (Reemplazo Sony TV)",
+      "badge": "Sin códigos",
+      "bestFor": "Quienes quieren reemplazar el mando Sony Bravia sin buscar códigos",
+      "signalType": "IR (40 kHz compatible Sony SIRC)",
+      "compatibilityScope": "Sony Bravia LCD, LED, OLED, Android TV y Google TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Preprogramado de fábrica para Sony Bravia",
+        "Función de aprendizaje IR para copiar botones faltantes",
+        "4 accesos directos a plataformas de streaming",
+        "Alcance infrarrojo de hasta 10 metros"
+      ],
+      "pros": [
+        "Funciona al instante tras colocar las pilas",
+        "Conserva menús propios de Sony (Action Menu, Home, Input)",
+        "Permite clonar botones de una barra de sonido por IR"
+      ],
+      "cons": [
+        "No incluye micrófono Bluetooth para Google Assistant",
+        "Sin retroiluminación en el teclado"
+      ],
+      "analysis": "El One For All URC4912 evita por completo la prueba de códigos porque replica el mapa hexadecimal completo del protocolo Sony SIRC desde fábrica. Es la opción más fiable cuando el mando original RMF-TX se rompe o pierde respuesta en botones críticos como Home o Ajustes, manteniendo además la posibilidad de aprender comandos de audio externos.",
+      "queryES": "One For All URC4912 mando Sony",
+      "queryUS": "One For All Sony replacement remote"
+    },
+    {
+      "name": "Sony RMT-TX300E (Original / Equivalente OEM)",
+      "badge": "Teclas exactas",
+      "bestFor": "Televisores Bravia con botones dedicados Netflix y YouTube por IR",
+      "signalType": "IR (Sony SIRC)",
+      "compatibilityScope": "Series Bravia W, X, XE, XF y modelos estándar sin voz",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $13 – $20",
+      "keySpecs": [
+        "Distribución idéntica al mando de fábrica Sony",
+        "Botones físicos dedicados para Netflix, YouTube y Google Play",
+        "Emisor IR de amplio ángulo",
+        "Cero configuración previa requerida"
+      ],
+      "pros": [
+        "Ergonomía y serigrafía exacta de Sony",
+        "Respuesta inmediata en menús TDT, HDMI y ajustes de imagen",
+        "Compatible con televisores Sony desde 2015 hasta modelos actuales"
+      ],
+      "cons": [
+        "No controla decodificadores ni equipos de otras marcas",
+        "Carece de búsqueda por voz Bluetooth"
+      ],
+      "analysis": "Si tu pantalla Sony Bravia no necesita control por voz, el RMT-TX300E ofrece compatibilidad nativa con el receptor infrarrojo de la gran mayoría de televisores de la marca. A diferencia de un control universal multipropósito, incluye las teclas de acceso directo a subtítulos, guía TDT y cambio de entrada con el etiquetado exacto del menú Sony.",
+      "queryES": "Sony RMT-TX300E mando original",
+      "queryUS": "Sony RMT-TX300U replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sony-usa-protocolo-sirc",
+      "heading": "Por qué el protocolo Sony SIRC facilita la programación universal",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de fabricantes que cambian el juego de códigos según la gama o el país de ensamblaje, Sony mantiene desde hace décadas su protocolo propio llamado SIRC (Sony Infrared Remote Control) operando a una frecuencia portadora de 40 kHz. Esta estandarización implica que un código de encendido o volumen de un televisor Sony Trinitron antiguo comparte la misma estructura lógica que un Sony Bravia OLED reciente.",
+        "Incluso en televisores Bravia con Android TV o Google TV cuyo mando original se comunica por Bluetooth para el micrófono, el chasis del televisor conserva el receptor infrarrojo frontal. Al presionar el botón de encendido en un mando de fábrica, este suele emitir por IR; por eso cualquier control remoto universal bien programado puede encender la pantalla, navegar por los menús, cambiar entradas HDMI y ajustar el volumen sin emparejamiento previo."
+      ],
+      "bullets": [
+        "Frecuencia estándar de Sony: 40 kHz (frente a los 38 kHz de Samsung o LG).",
+        "Los códigos principales (1825, 1505 o 10000) cubren más del 90 % de los Bravia actuales.",
+        "Las teclas direccionales y OK funcionan siempre por IR aunque el sistema operativo sea Google TV."
+      ]
+    },
+    {
+      "id": "como-introducir-codigo-paso-a-paso",
+      "heading": "Cómo introducir el código en tu mando universal paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento varía ligeramente según el fabricante del mando universal, pero la lógica de memoria EEPROM es idéntica en casi todos los modelos vendidos en España y Latinoamérica. Asegúrate de que el televisor Sony Bravia esté encendido manualmente desde el botón físico trasero o lateral antes de iniciar la programación.",
+        "Si el mando universal tiene botones de dispositivo (TV, DVD, AUX), selecciona primero el modo TV. Mantén pulsado el botón SETUP o CODE SEARCH (en mandos One For All suele ser la tecla Magic) hasta que el LED indicador quede fijo o parpadee dos veces, introduce uno de los códigos de la tabla superior y apunta hacia el logotipo inferior de Sony en el televisor."
+      ],
+      "bullets": [
+        "Prueba primero el botón Power: si el televisor se apaga, el código base es correcto.",
+        "Vuelve a encenderlo y verifica las teclas Volume+, Volume-, Channel y Home/Menu.",
+        "Si enciende pero los botones de dirección no responden, prueba el siguiente código de la lista (por ejemplo, pasa de 0000 a 1825)."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre botones Smart",
+        "text": "En mandos universales genéricos de 3 o 4 dígitos, las teclas de Netflix o Prime Video rara vez funcionan mediante código estándar. Para acceder a esas aplicaciones, utiliza el botón Home o Menu del mando universal y desplázate con las flechas hasta el icono correspondiente."
+      }
+    },
+    {
+      "id": "metodo-escaneo-automatico-sin-codigos",
+      "heading": "Truco de escaneo automático cuando ningún código responde",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste un control remoto universal de marca blanca o perdiste el manual de códigos, el método de búsqueda automática (Auto Code Search) recorre la base de datos interna del mando enviando ráfagas sucesivas de encendido hasta dar con el código Sony correcto.",
+        "Con el televisor Sony Bravia encendido, entra en modo programación pulsando SETUP + TV hasta que el LED quede fijo, y presiona repetidamente el botón Power (o Channel+) dejando un segundo de pausa entre cada pulsación. En algunos mandos basta con mantener pulsado el botón OK o Power durante unos segundos mientras apunta al televisor. En el instante exacto en que la pantalla se apague, pulsa OK o SETUP para guardar ese código en memoria."
+      ]
+    },
+    {
+      "id": "fallos-comunes-sony-bravia",
+      "heading": "Fallos habituales al programar un Sony Bravia y cómo resolverlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente ocurre al confundir un fallo de código con un problema de alcance o interferencia. Muchos televisores Sony Bravia de marco ultrafino ubican el sensor infrarrojo en la esquina inferior izquierda o justo debajo del LED de estado central. Si tienes una barra de sonido colocada delante de la pantalla, puede estar bloqueando físicamente el haz IR de 40 kHz.",
+        "Otro inconveniente habitual se da con el modo Hotel o el bloqueo de mando externo en ajustes de red. Si un mando universal recién programado enciende el televisor pero no permite subir el volumen, verifica en Ajustes > Sistema > Salida de audio que no esté fijado el sistema de audio externo por HDMI eARC sin control CEC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene dejar los códigos y comprar un mando dedicado Sony",
+    "paragraphs": [
+      "Un mando universal programado por códigos resuelve con solvencia el encendido, el cambio de canales de TDT, la selección de entradas HDMI y el control de volumen. Sin embargo, si utilizas a diario las aplicaciones de Android TV o Google TV, notarás que muchos mandos universales genéricos carecen de botones clave como Action Menu, Guía de TV, subtítulos o retroceso rápido.",
+      "Si el mando universal que ya tienes en casa no mapea correctamente las flechas de navegación o el botón Home, invertir en un reemplazo preprogramado para Sony como el One For All URC4912 o un repuesto OEM como el RMT-TX300E resulta más práctico que seguir probando códigos. Solo necesitarás un mando Bluetooth original (serie RMF-TX520E o RMF-TX800U) si usas habitualmente el micrófono de Google Assistant."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué código de 4 dígitos funciona mejor en un Sony Bravia Smart TV?",
+      "answer": "Los códigos 1825, 1505 y 0000 son los que ofrecen el mapeo más completo de flechas, botón OK, menú y volumen en la mayoría de televisores Sony Bravia fabricados desde 2013 hasta la actualidad."
+    },
+    {
+      "question": "¿Puedo usar un mando universal por infrarrojos en un Sony Bravia con Google TV?",
+      "answer": "Sí. Aunque el mando original de fábrica utilice Bluetooth para la búsqueda por voz, todos los televisores Sony Bravia con Android TV o Google TV conservan el receptor infrarrojo integrado para aceptar comandos de mandos universales."
+    },
+    {
+      "question": "¿Por qué el mando universal enciende mi televisor Sony pero no sube el volumen?",
+      "answer": "Esto sucede por dos motivos: o bien el código introducido corresponde a una versión antigua del protocolo SIRC y debes probar el siguiente código de la tabla (por ejemplo 1651 o 10810), o bien tienes conectada una barra de sonido por HDMI ARC/óptico y el televisor delegó el control de volumen en ese equipo."
+    },
+    {
+      "question": "¿Cómo sé si el sensor infrarrojo de mi Sony Bravia está funcionando?",
+      "answer": "Apunta un mando hacia la cámara trasera o delantera de tu teléfono móvil y pulsa cualquier tecla: verás un destello violeta en el LED del mando. Luego apunta al televisor; si el LED de estado blanco del Sony Bravia parpadea levemente al recibir la señal pero no obedece, el problema es el código programado y no el hardware del televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

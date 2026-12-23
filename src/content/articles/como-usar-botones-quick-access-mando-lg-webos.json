@@ -1,0 +1,223 @@
+{
+  "id": 150,
+  "slug": "como-usar-botones-quick-access-mando-lg-webos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Trucos del Mando LG webOS: Quick Access (1-9) y Atajos Ocultos",
+  "metaDescription": "Saca partido a los botones ocultos de tu mando LG: asigna apps o HDMI a los números 1-9 con Quick Access, menú de señal y atajo de silencio.",
+  "primaryKeyword": "como usar quick access botones colores mando lg",
+  "secondaryKeywords": [
+    "accesos directos numeros 1 al 9 lg webos",
+    "trucos mando magic remote"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar quick access botones colores mando lg",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + Bluetooth Low Energy (Magic Remote)",
+    "compatibility": "Televisores LG webOS 3.5 a webOS 24 (2017–2025)",
+    "programming": "Sin códigos (integrado en firmware webOS)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1634,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar Quick Access en un televisor LG con webOS, abre la aplicación o entrada HDMI que deseas guardar y mantén pulsado durante 3 segundos cualquier botón numérico del 1 al 9 (el 0 abre el menú de edición). Además, pulsando tres veces el botón Mute accedes al menú secreto de información de señal y restablecimiento AV, mientras que los botones de colores controlan funciones contextuales en TDT HbbTV y aplicaciones compatibles.",
+  "comparisonTable": {
+    "caption": "Mapa rápido de atajos ocultos en mandos LG webOS",
+    "headers": [
+      "Botón o combinación",
+      "Duración de pulsación",
+      "Función resultante",
+      "Versiones webOS"
+    ],
+    "rows": [
+      [
+        "Teclas 1 al 9",
+        "Pulsación larga (3 s)",
+        "Abre o asigna acceso directo Quick Access",
+        "webOS 3.5 – 24"
+      ],
+      [
+        "Tecla 0",
+        "Pulsación larga (3 s)",
+        "Abre el gestor visual de Quick Access",
+        "webOS 3.5 – 24"
+      ],
+      [
+        "Botón Mute (Silencio)",
+        "3 pulsaciones seguidas",
+        "Menú oculto de info, AV Reset y diagnóstico",
+        "webOS 4.0 – 24"
+      ],
+      [
+        "Botón Home (Casita)",
+        "Pulsación larga (2 s)",
+        "Muestra tarjetas recientes y apps abiertas",
+        "webOS 4.0 – 24"
+      ],
+      [
+        "Botón Input (Entradas)",
+        "Pulsación larga (2 s)",
+        "Abre el Panel de Casa (Home Dashboard)",
+        "webOS 4.5 – 24"
+      ],
+      [
+        "Botón Settings (Engranaje)",
+        "Pulsación larga (2 s)",
+        "Salta directo a Toda la configuración",
+        "webOS 3.5 – 24"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Oficial más completo",
+      "bestFor": "Televisores LG webOS recientes que necesitan puntero giroscópico, micrófono y teclas numéricas Quick Access",
+      "signalType": "IR 38 kHz + Bluetooth BLE",
+      "compatibilityScope": "Smart TV LG OLED, QNED, NanoCell y UHD 2021–2024 (retrocompatible en funciones básicas)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "32 € – 45 € / $34 – $49",
+      "keySpecs": [
+        "Puntero aéreo por giroscopio",
+        "Teclado numérico completo para Quick Access 1-9",
+        "Micrófono integrado para ThinQ AI y Alexa",
+        "Botón NFC Magic Tap en la zona inferior"
+      ],
+      "pros": [
+        "Permite asignar y lanzar los 9 accesos directos de Quick Access al instante",
+        "La rueda de desplazamiento agiliza listas largas en YouTube y ajustes",
+        "Controla decodificadores y barras de sonido mediante base de datos IR integrada"
+      ],
+      "cons": [
+        "No incluye retroiluminación en las teclas numéricas",
+        "Precio superior frente a mandos infrarrojos sencillos sin puntero"
+      ],
+      "analysis": "El LG Magic Remote MR24GA mantiene el teclado numérico físico del 0 al 9 que otros fabricantes han eliminado, algo imprescindible si utilizas Quick Access a diario para saltar entre HDMI 1 (consola), HDMI 2 (decodificador) y aplicaciones sin pasar por el carrusel de inicio. Su enlace Bluetooth gestiona voz, puntero y rueda central sin apuntar al televisor, mientras que el emisor infrarrojo conserva el encendido y el control de equipos externos. Si tu mando original perdió la sensibilidad del puntero o fallan las teclas de volumen, este modelo devuelve la experiencia completa de webOS.",
+      "queryES": "LG Magic Remote MR24GA mando original",
+      "queryUS": "LG Magic Remote MR24GA replacement"
+    },
+    {
+      "name": "LG AKB75095308",
+      "badge": "Alternativa IR económica",
+      "bestFor": "Quienes prefieren un mando clásico con botones grandes sin puntero aéreo ni emparejamiento Bluetooth",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Prácticamente todos los televisores LG LED, LCD y Smart TV webOS",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 14 € / $9 – $15",
+      "keySpecs": [
+        "Emisión infrarroja directa sin emparejamiento",
+        "Teclas numéricas 0-9 dedicadas para Quick Access",
+        "Botones de colores rojo, verde, amarillo y azul bien separados",
+        "Cuerpo ligero con menor consumo de pilas que un mando BLE"
+      ],
+      "pros": [
+        "Funciona nada más insertar las pilas sin vincular Bluetooth",
+        "Conserva las pulsaciones largas de Quick Access y el atajo triple de Mute",
+        "Ideal como segundo mando o para personas mayores que se marean con el puntero"
+      ],
+      "cons": [
+        "Sin micrófono para dictado por voz",
+        "Requiere línea de visión directa hacia el receptor IR del televisor"
+      ],
+      "analysis": "Aunque no incorpora giroscopio ni Bluetooth, el LG AKB75095308 ejecuta los códigos infrarrojos estándar de LG que el televisor interpreta exactamente igual para Quick Access, los botones de colores y los menús ocultos. Es una opción muy práctica como mando secundario en el dormitorio o para evitar que el puntero aparezca por accidente cuando solo quieres cambiar de canal TDT o ajustar el volumen. Sus teclas de goma tienen buen recorrido y resisten mejor las caídas que los mandos con rueda mecánica.",
+      "queryES": "LG AKB75095308 mando distancia original",
+      "queryUS": "LG AKB75095308 remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-configurar-quick-access-1-al-9",
+      "heading": "Cómo configurar y usar Quick Access en los botones del 1 al 9",
+      "level": 2,
+      "paragraphs": [
+        "Quick Access convierte los nueve botones numéricos del mando LG en lanzadores directos para aplicaciones de streaming, entradas HDMI externas o canales concretos de TDT y cable. Al mantener pulsado un número durante unos tres segundos, webOS evita el cambio de canal y ejecuta el destino guardado sin abrir el menú principal.",
+        "Para asignar un acceso nuevo existen dos métodos. El primero consiste en abrir la aplicación o seleccionar la entrada HDMI que quieres guardar (por ejemplo, YouTube o HDMI 2 donde conectas la consola) y mantener pulsado el número elegido del 1 al 9 durante tres segundos hasta que aparezca la notificación de confirmación en pantalla. El segundo método es mantener pulsado el botón 0 durante tres segundos: se abrirá el panel de edición de Quick Access con las nueve casillas disponibles para asignar, intercambiar o borrar accesos."
+      ],
+      "bullets": [
+        "Tecla 0 en pulsación larga: abre directamente el editor completo de Quick Access.",
+        "Teclas 1 al 9 en pulsación corta: siguen cambiando de canal en modo TV en vivo.",
+        "Teclas 1 al 9 en pulsación larga (2–3 segundos): lanzan la app o puerto HDMI asignado desde cualquier pantalla.",
+        "En televisores hotel o modo tienda, Quick Access puede aparecer deshabilitado hasta desactivar el modo comercial."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Reserva los números 1 al 4 para tus entradas HDMI o apps diarias y deja el 9 para el navegador web o ajustes de imagen; así no tendrás que memorizar combinaciones."
+      }
+    },
+    {
+      "id": "funcion-real-botones-colores-lg",
+      "heading": "Para qué sirven los botones de colores rojo, verde, amarillo y azul",
+      "level": 2,
+      "paragraphs": [
+        "Los cuatro botones de colores situados en la parte inferior del mando LG no tienen una función universal fija en todo webOS, sino que dependen del estándar HbbTV (televisión híbrida), de la aplicación abierta o de menús de diagnóstico. En canales de TDT en España y televisión digital en Latinoamérica con servicios interactivos, el botón rojo suele abrir plataformas como LovesTV o contenido a la carta de la cadena.",
+        "Dentro de aplicaciones como YouTube, Plex, reproductores USB o interfaces de decodificadores conectados por HDMI-CEC (Simplink), los colores cambian de pista de audio, activan subtítulos o filtran listas. Sin embargo, webOS no permite reasignar libremente los botones de colores como si fueran Quick Access de fábrica; para personalizar botones específicos fuera del estándar de LG habría que recurrir a soluciones de automatización por red local en modelos con modo desarrollador."
+      ],
+      "bullets": [
+        "Botón rojo en TDT española: abre LovesTV o el menú interactivo HbbTV de la emisora.",
+        "Botón verde o azul en listas de canales: alterna favoritos, orden alfabético o salto de página según la versión de webOS.",
+        "En reproductor multimedia USB: permiten cambiar relación de aspecto, pista de audio o subtítulos en pantalla."
+      ]
+    },
+    {
+      "id": "atajos-ocultos-mute-home-input",
+      "heading": "Atajos ocultos del Magic Remote: triple Mute, Home y Settings",
+      "level": 2,
+      "paragraphs": [
+        "Además de Quick Access, el firmware de LG esconde combinaciones rápidas muy útiles para resolver fallos sin navegar por cinco submenús. Si pulsas el botón Mute (silencio) tres veces seguidas en menos de dos segundos, aparece una ventana flotante con acceso directo al restablecimiento de imagen/sonido (AV Reset), el modo de demostración y los datos técnicos de emisión o número de serie.",
+        "De forma similar, mantener pulsado el botón Settings (rueda dentada) durante dos segundos salta directamente al menú completo de configuración sin detenerse en la barra lateral rápida. Mantener pulsado Input (enchufe) abre el Panel de Casa para gestionar dispositivos Matter, ThinQ o unidades USB conectadas, mientras que mantener pulsado Home muestra la barra de aplicaciones recientes para cerrar procesos bloqueados."
+      ]
+    },
+    {
+      "id": "solucion-fallos-quick-access-puntero",
+      "heading": "Qué hacer si Quick Access no responde o falla el puntero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pulsación larga en los números no abre la aplicación guardada, el motivo más habitual es que la app se desinstaló tras una actualización o que el mando perdió el registro Bluetooth con el televisor. Abre el menú de Quick Access manteniendo pulsado el botón 0 y comprueba si la casilla aparece vacía o con un icono de enlace roto.",
+        "Si el puntero del Magic Remote tampoco responde o se mueve a saltos, fuerza un reemparejamiento manteniendo pulsados a la vez los botones Home y Back durante 5 segundos hasta que el botón de encendido parpadee tres veces. Después pulsa la rueda central (OK) apuntando al televisor para registrar de nuevo el mando por Bluetooth."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de cambiar tu mando LG para usar Quick Access",
+    "paragraphs": [
+      "Si tu televisor LG venía con un mando básico sin puntero pero admite Magic Remote (prácticamente todos los webOS desde 2017 con Bluetooth integrado), puedes comprar un Magic Remote compatible y ganar voz, rueda y puntero sin perder Quick Access. Antes de elegir, verifica el año aproximado de tu televisor en la etiqueta trasera o en Ajustes > Soporte > Información del TV.",
+      "Para modelos de 2021 a 2024, los mandos de la serie MR21GA, MR22GA, MR23GA y MR24GA son los adecuados; para televisores entre 2018 y 2020 conviene buscar la serie AN-MR18BA, AN-MR19BA o AN-MR20GA. Si solo buscas un repuesto resistente que conserve los botones numéricos 1-9 y los de colores sin gastar de más, un mando infrarrojo original o equivalente como el AKB75095308 cumple perfectamente con los atajos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar Quick Access si tengo un mando LG básico sin puntero?",
+      "answer": "Sí. Quick Access funciona en el sistema webOS del televisor, no dentro del mando. Cualquier mando infrarrojo LG que tenga teclado numérico del 0 al 9 ejecuta la pulsación larga para asignar y abrir accesos directos."
+    },
+    {
+      "question": "¿Por qué no me deja asignar Netflix o Prime Video al número 1?",
+      "answer": "En algunas versiones de webOS el número 1 viene reservado por defecto o requiere borrar primero el acceso anterior desde el gestor del botón 0. Prueba a mantener pulsado el 0, elimina la casilla 1 y vuelve a asignar la aplicación."
+    },
+    {
+      "question": "¿Cómo desactivo el puntero del Magic Remote si me molesta al pulsar números?",
+      "answer": "El puntero se oculta automáticamente tras unos segundos de inactividad o al pulsar cualquier tecla de dirección de la cruceta alrededor de la rueda central."
+    },
+    {
+      "question": "¿Los botones de colores sirven para abrir Netflix o YouTube?",
+      "answer": "No de forma nativa. En mandos LG estándar los botones de colores están reservados para HbbTV en TDT y funciones internas de ciertas aplicaciones; para abrir apps con un toque debes usar Quick Access en los números del 1 al 9 o los botones dedicados de streaming."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

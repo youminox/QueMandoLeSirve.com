@@ -1,0 +1,336 @@
+{
+  "id": 205,
+  "slug": "mejores-mandos-barras-sonido-bose-yamaha-samsung-sony",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mejores Mandos para Barras de Sonido Bose, Yamaha, Samsung y Sony",
+  "metaDescription": "Encuentra el mando exacto para recuperar el control de graves, modos de cine y volumen en barras de sonido Bose, Yamaha, Samsung, Sony, LG y JBL.",
+  "primaryKeyword": "mejores mandos barras sonido bose yamaha samsung sony",
+  "secondaryKeywords": [
+    "repuesto control remoto barra sonido jbl lg",
+    "mando soundbar amazon"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos barras sonido bose yamaha samsung sony",
+  "amazonBrandsModels": [
+    "Bose Soundbar Universal Remote",
+    "Yamaha FSR78",
+    "Samsung AH59-02767A",
+    "Sony RMT-AH509U",
+    "LG AKB75595331"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Códigos dedicados por marca",
+    "compatibility": "Bose, Yamaha, Samsung, Sony y LG Soundbars",
+    "programming": "Sin código (Plug & Play IR) o código 4 dígitos en Bose"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "12 min de lectura",
+  "wordCount": 2465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada fabricante de barras de sonido utiliza códigos infrarrojos propietarios para ajustar el nivel del subwoofer, activar el modo nocturno o cambiar la entrada óptica. Aunque HDMI-CEC permite subir el volumen desde el mando del televisor, necesitarás el repuesto específico de tu marca —como el Bose Soundbar Universal Remote, Yamaha FSR78, Samsung AH59-02767A, Sony RMT-AH509U o LG AKB75595331— para recuperar la ecualización completa.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos de repuesto por marca de barra de sonido",
+    "headers": [
+      "Mando / Modelo",
+      "Marca compatible",
+      "Protocolo",
+      "Ajuste subwoofer y EQ",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Bose Soundbar Universal Remote",
+        "Bose Smart Soundbar 300/500/700/900",
+        "IR + RF (según equipo)",
+        "Sí (Bass y Diálogos)",
+        "2× AA"
+      ],
+      [
+        "Yamaha FSR78 (ZP60160)",
+        "Yamaha YAS-106 / 107 / 207 / ATS-1070",
+        "IR 38 kHz",
+        "Sí (Subwoofer + Clear Voice)",
+        "1× CR2025"
+      ],
+      [
+        "Samsung AH59-02767A",
+        "Samsung HW-M360 / M450 / M550 / N450",
+        "IR 38 kHz",
+        "Sí (Woofer + Sound Mode)",
+        "2× AAA"
+      ],
+      [
+        "Sony RMT-AH509U",
+        "Sony HT-S350 / HT-SD35 / HT-G700",
+        "IR 38 kHz",
+        "Sí (SW Vol + Voice/Night)",
+        "2× AAA"
+      ],
+      [
+        "LG AKB75595331",
+        "LG SK1 / SK5 / SL4 / SL6 / SN4",
+        "IR 38 kHz",
+        "Sí (Woofer Level + F/Effect)",
+        "2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bose Soundbar Universal Remote",
+      "badge": "El más completo para Bose",
+      "bestFor": "Dueños de barras Bose Smart Soundbar 300, 500, 600, 700, 900 y Ultra",
+      "signalType": "IR 38 kHz + programación multiequipo",
+      "compatibilityScope": "Barras Bose Smart Soundbar y televisores/decodificadores por código",
+      "powerOrBattery": "2× AA (incluidas habitualmente)",
+      "priceRange": "35 € – 49 € / $39 – $55",
+      "keySpecs": [
+        "Retroiluminación LED activada por movimiento",
+        "Control directo de grupos Bose Music y presets",
+        "Gestión de TV, consola y reproductor Blu-ray",
+        "Acabado mate antideslizante de tacto gomoso"
+      ],
+      "pros": [
+        "Permite controlar la barra y el televisor desde un único mando",
+        "Botones retroiluminados muy cómodos en salas a oscuras",
+        "Acceso directo a fuentes Bluetooth, TV y música"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al de un repuesto IR básico",
+        "Requiere configurar códigos de 4 o 5 dígitos para controlar televisores de terceros"
+      ],
+      "analysis": "Muchas barras recientes de Bose prescinden de un mando completo en la caja o incluyen una versión minimalista sin retroiluminación. El Bose Soundbar Universal Remote cubre exactamente ese hueco al ofrecer botones físicos dedicados para seis presets musicales, emparejamiento Bluetooth rápido y selección de entrada óptica o HDMI. Su principal ventaja técnica frente a clonadores genéricos es la integración con la iluminación contextual: solo se encienden las teclas válidas para el dispositivo activo en ese momento, evitando pulsaciones erróneas a oscuras. Además, incorpora sensor de movimiento para iluminarse al levantarlo de la mesa. Es la opción idónea si buscas recuperar el control físico sin depender de la app Bose Music en el teléfono para bajar unos decibelios al subwoofer por la noche.",
+      "queryES": "Bose Soundbar Universal Remote mando",
+      "queryUS": "Bose Soundbar Universal Remote"
+    },
+    {
+      "name": "Yamaha FSR78 (ZP60160)",
+      "badge": "Repuesto exacto Yamaha",
+      "bestFor": "Barras de sonido Yamaha series YAS y ATS (YAS-106, YAS-107, YAS-207)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Yamaha YAS-106, YAS-107, YAS-108, YAS-207, ATS-1060 y ATS-1070",
+      "powerOrBattery": "1× pila de botón CR2025",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Botón dedicado Clear Voice para realzar diálogos",
+        "Control independiente de volumen del subwoofer",
+        "Modos Surround 3D, Stereo y Bass Extension",
+        "Sin programación previa: inserta pila y funciona"
+      ],
+      "pros": [
+        "Incluye las teclas de ecualización exclusiva de Yamaha",
+        "Formato compacto y ligero que no ocupa espacio",
+        "Muy económico frente al recambio oficial en servicio técnico"
+      ],
+      "cons": [
+        "Usa pila de botón CR2025 en lugar de pilas AAA convencionales",
+        "Su alcance lateral es limitado si hay muebles bloqueando la barra"
+      ],
+      "analysis": "Las barras Yamaha de la familia YAS destacan por su procesamiento Clear Voice y la extensión de graves virtuales, dos parámetros que resultan inaccesibles si controlas el equipo únicamente por HDMI-CEC desde la tele. El mando Yamaha FSR78 (referencia de placa ZP60160) replica de fábrica cada código infrarrojo de estos modelos, incluyendo los selectores directos de entrada TV, HDMI, Analog y Bluetooth. Al ser un repuesto específico de arquitectura NEC a 38 kHz, no requiere emparejamiento ni búsqueda automática de códigos. Basta con retirar el plástico protector de la pila CR2025 y apuntar al receptor frontal de la barra. En pruebas de uso diario mantiene una respuesta inmediata a unos 7 metros en línea recta y recupera al instante la calibración del subwoofer.",
+      "queryES": "Yamaha FSR78 mando barra sonido",
+      "queryUS": "Yamaha FSR78 remote control"
+    },
+    {
+      "name": "Samsung AH59-02767A",
+      "badge": "Estándar Samsung Soundbar",
+      "bestFor": "Barras Samsung series HW-M, HW-N y HW-K compatibles",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Samsung HW-M360, HW-M450, HW-M550, HW-N400, HW-N450 y variantes",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Cruceta central para ajustes de nivel Woofer",
+        "Botón Sound Mode (Standard, Surround, Smart)",
+        "Selector directo Sound Control para agudos y graves",
+        "Diseño ergonómico curvado tipo barra Samsung"
+      ],
+      "pros": [
+        "Permite ajustar agudos, graves y sincronización de audio (Audio Sync)",
+        "Alimentación con 2 pilas AAA fáciles de encontrar",
+        "Respuesta rápida en la pulsación de encendido y silencio"
+      ],
+      "cons": [
+        "No es compatible con barras Samsung recientes que usan mando Bluetooth",
+        "En versiones compatibles de terceros la serigrafía puede borrarse tras meses de uso"
+      ],
+      "analysis": "Samsung alterna entre mandos infrarrojos clásicos y controles Bluetooth unificados según la generación de la barra. Si tu equipo pertenece a las gamas HW-M o HW-N, el modelo AH59-02767A es la pieza clave para no perder el control del subwoofer inalámbrico ni el ajuste de latencia Audio Sync cuando notas desfase entre los labios y el sonido. Su botón Sound Control da acceso cíclico a Treble, Bass y Audio Sync usando los botones de avance y retroceso, una lógica propia de Samsung que ningún mando universal básico de supermercado reproduce bien. Al funcionar mediante trenes de pulsos IR estándar de Samsung, ofrece compatibilidad directa sin emparejamiento previo y un alcance cercano a los 8 metros.",
+      "queryES": "Samsung AH59-02767A mando",
+      "queryUS": "Samsung AH59-02767A remote"
+    },
+    {
+      "name": "Sony RMT-AH509U",
+      "badge": "Control total Sony HT",
+      "bestFor": "Barras de sonido Sony HT-S350, HT-SD35, HT-S200F y HT-G700",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Sony HT-S350, HT-SD35, HT-S100F, HT-SF150 y HT-G700",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Botones directos Voice y Night para compresión dinámica",
+        "Ajuste independiente SW Volume (+/-) del cajón de graves",
+        "Modos Cinema, Music, Game, News y Sports",
+        "Cambio directo entre entradas TV, HDMI y Bluetooth"
+      ],
+      "pros": [
+        "Teclas físicas separadas para subir y bajar el subwoofer al instante",
+        "Acceso inmediato al modo nocturno para no molestar",
+        "Construcción sólida con buen recorrido de goma conductiva"
+      ],
+      "cons": [
+        "Sin retroiluminación en los botones",
+        "Es imprescindible apuntar hacia el receptor IR de la barra sin obstáculos"
+      ],
+      "analysis": "Sony diseña sus barras de sonido de la serie HT con botones dedicados para perfiles acústicos que cambian radicalmente la curva de respuesta: Cinema abre la escena virtual S-Force PRO, mientras que Voice eleva las frecuencias medias para entender mejor las series. El mando RMT-AH509U concentra todas estas funciones en un cuerpo estilizado con dos columnas claras: volumen principal a la izquierda y volumen del subwoofer a la derecha. Si usas un televisor de otra marca conectado por cable óptico, este control remoto se vuelve indispensable porque el televisor no podrá enviar órdenes de volumen a la barra Sony. Con dos pilas AAA alcanza una autonomía superior al año y responde con precisión incluso con ángulos de hasta 30 grados respecto al eje frontal.",
+      "queryES": "Sony RMT-AH509U mando",
+      "queryUS": "Sony RMT-AH509U remote"
+    },
+    {
+      "name": "LG AKB75595331",
+      "badge": "Especialista LG Soundbar",
+      "bestFor": "Barras de sonido LG SK1, SK5, SL4, SL6, SN4 y SP2",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "LG Soundbar series SK, SL, SJ, SN y modelos equivalentes",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $17",
+      "keySpecs": [
+        "Selector WOOFER LEVEL (+/-) dedicado",
+        "Botón SOUND EFFECT para modos ASC, Bass Blast y Cinema",
+        "Tecla F (Function) para alternar Óptico, HDMI, USB y Bluetooth",
+        "Control de reproducción y avance de pistas vía USB/BT"
+      ],
+      "pros": [
+        "Incluye ajuste directo del nivel de graves sin menús complejos",
+        "Permite activar o desactivar el modo nocturno y DRC",
+        "Compatible con la gran mayoría de barras LG de los últimos años"
+      ],
+      "cons": [
+        "No controla televisores LG (requiere usar el Magic Remote o CEC)",
+        "Cuerpo compacto que puede perderse fácilmente entre cojines"
+      ],
+      "analysis": "Las barras de sonido LG incorporan el sistema Adaptive Sound Control (ASC) y el modo Bass Blast, pero su comportamiento cambia por completo según la fuente de entrada. Cuando pierdes el control original, la tecla F (Function) del LG AKB75595331 resulta insustituible para saltar de la entrada óptica al enlace Bluetooth o reproducir música desde una memoria USB. Este repuesto mantiene exactamente la distribución compacta de LG, incorporando el ajuste independiente de subwoofer y los botones de reproducción multimedia en la zona superior. Aunque si tienes un televisor LG con SIMPLINK activado puedes gestionar el volumen general desde el Magic Remote, el AKB75595331 sigue siendo necesario para equilibrar agudos, graves y activar el modo noche en pisos compartidos.",
+      "queryES": "LG AKB75595331 mando barra sonido",
+      "queryUS": "LG AKB75595331 soundbar remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mando-tv-no-basta",
+      "heading": "Por qué el mando del televisor no sustituye al mando de tu barra de sonido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas una barra de sonido mediante HDMI ARC o eARC con el protocolo HDMI-CEC activado (Anynet+ en Samsung, Bravia Sync en Sony o SIMPLINK en LG), el mando del televisor puede encender la barra y subir o bajar el volumen maestro. Sin embargo, ese enlace bidireccional está limitado a comandos básicos de reproducción y nivel general.",
+        "Ningún televisor permite ajustar desde su mando original el nivel independiente del subwoofer inalámbrico, activar el modo nocturno (Night Mode / DRC) para comprimir explosiones o cambiar entre ecualizaciones como Clear Voice, Bass Blast o Surround 3D. Además, si tu televisor antiguo solo dispone de salida óptica TOSLINK o Bluetooth, ni siquiera el volumen básico quedará sincronizado con el control remoto de la tele."
+      ],
+      "bullets": [
+        "El ajuste del subwoofer (Woofer Level) solo responde a códigos IR propios de la marca.",
+        "La sincronización de audio (Audio Sync / AV Sync) para corregir retrasos labiales requiere el mando de la barra.",
+        "El cambio manual entre entrada óptica, HDMI In y emparejamiento Bluetooth depende de la tecla Source/Function del mando original."
+      ]
+    },
+    {
+      "id": "diferencias-entre-marcas",
+      "heading": "Particularidades técnicas por marca: Bose, Yamaha, Samsung, Sony, LG y JBL",
+      "level": 2,
+      "paragraphs": [
+        "No todas las barras de sonido utilizan la misma lógica infrarroja ni los mismos rangos de códigos. Mientras Yamaha y Sony mantienen una retrocompatibilidad muy estable entre generaciones (un mando RMT-AH509U suele operar sin problemas en varias series HT), Samsung divide sus barras entre modelos IR clásicos (AH59-02767A) y modelos recientes con mandos Bluetooth tipo One Remote.",
+        "En el caso de Bose y JBL, la situación tiene matices importantes. Las barras Bose Smart Soundbar combinan órdenes infrarrojas para las funciones esenciales con control vía red Wi-Fi desde la app Bose Music, por lo que su mando universal de repuesto añade retroiluminación y gestión de presets. Por su parte, las barras JBL (series Bar 2.1, 5.1 o 9.1) emplean mandos muy compactos con botón HDMI/BT y selector de graves en tres niveles (Bass Low/Mid/High) que conviene sustituir por el código exacto de la serie Bar."
+      ],
+      "table": {
+        "caption": "Funciones críticas que requieren el mando dedicado en cada fabricante",
+        "headers": [
+          "Fabricante",
+          "Función exclusiva del mando",
+          "Alternativa si no tienes mando"
+        ],
+        "rows": [
+          [
+            "Bose",
+            "Presets 1-6, Bass y modo Diálogo",
+            "App Bose Music (requiere Wi-Fi)"
+          ],
+          [
+            "Yamaha",
+            "Clear Voice y Bass Extension",
+            "App HT Controller / Sound Bar Controller (solo algunos modelos)"
+          ],
+          [
+            "Samsung",
+            "Sound Control (Treble/Bass/Sync)",
+            "App SmartThings (solo modelos Wi-Fi)"
+          ],
+          [
+            "Sony",
+            "Voice, Night y SW Volume",
+            "Botones táctiles superiores (solo volumen y entrada)"
+          ],
+          [
+            "LG",
+            "Woofer Level y Sound Effect",
+            "App LG Sound Bar (Bluetooth)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-verificar-codigo-exacto",
+      "heading": "Cómo comprobar la referencia exacta antes de pedir el repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un mando de repuesto en Amazon o en una tienda de electrónica, revisa siempre la etiqueta trasera o inferior de la barra de sonido, no la del subwoofer. El código de modelo completo (por ejemplo, HW-M450/ZF o HT-S350) determina la placa receptora de infrarrojos instalada en el equipo.",
+        "Si aún conservas el mando original aunque esté averiado o con la carcasa rota, abre el compartimento de las pilas o mira la parte inferior del frontal: casi todos los fabricantes imprimen allí la referencia de pieza exacta, como AH59-02767A, AKB75595331 o RMT-AH509U. Buscar por ese código alfanumérico garantiza que la distribución de botones y la frecuencia de modulación IR coincidan al 100 %."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu barra de sonido tiene menos de cuatro años y cuenta con conectividad Wi-Fi, prueba primero si el mando de un televisor de la misma marca (o un universal con aprendizaje como SofaBaton U2) puede clonar los códigos de volumen y entrada antes de gastar dinero."
+      }
+    },
+    {
+      "id": "alternativas-universales-vs-repuesto-directo",
+      "heading": "Mando de repuesto directo frente a mando universal programable",
+      "level": 2,
+      "paragraphs": [
+        "Para el 80 % de los usuarios, comprar el mando de repuesto específico de la marca (original o clónico compatible 1:1) es la solución más rápida y barata: cuesta entre 10 y 18 euros y funciona desde el primer segundo sin configurar códigos. Su único inconveniente es que sigues teniendo dos mandos sobre la mesa: el del televisor y el de la barra.",
+        "Si quieres unificar el televisor, la barra de sonido y un decodificador o reproductor en un solo controlador, la alternativa real pasa por un mando universal con base de datos ampliada y pantalla OLED (como SofaBaton U2) o un One For All con función Learning. Con estos equipos puedes asignar las teclas de volumen directamente a la barra mientras los botones numéricos y de navegación siguen controlando el televisor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el mando para tu barra de sonido",
+    "paragraphs": [
+      "El primer filtro es confirmar si tu barra funciona por infrarrojos (IR) o mediante Bluetooth. La inmensa mayoría de barras Yamaha, Sony, LG y JBL de gama media y entrada utilizan receptores infrarrojos de 38 kHz visibles tras una pequeña ventana translúcida en el frontal. En cambio, modelos concretos de Samsung de gama alta (Q-Series recientes) y ciertas barras Bose modernas integran mandos Bluetooth que requieren emparejamiento físico manteniendo pulsados dos botones simultáneamente. Comprar un mando IR para una barra exclusivamente Bluetooth no funcionará.",
+      "El segundo criterio es verificar la presencia de botones dedicados para el subwoofer y la fuente de entrada. Muchos mandos universales económicos de 8 euros solo cargan los códigos básicos de encendido, silencio y volumen general, dejando fuera las teclas SW+, Sound Mode o Audio Sync. Asegúrate en las fotografías del producto de que el diseño frontal coincide exactamente con las teclas que necesitas recuperar. Por último, valora el tipo de alimentación: los mandos que utilizan dos pilas AAA ofrecen mayor autonomía y repuestos más económicos que los formatos delgados basados en pilas de botón CR2025 o CR2032."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un mando universal de televisor para controlar mi barra de sonido?",
+      "answer": "Solo si el mando universal incluye categoría específica de Audio / Soundbar en su base de datos (como los modelos One For All de 4 o más dispositivos o SofaBaton). Aun así, los códigos universales suelen cubrir volumen y encendido, pero rara vez incluyen el ajuste del subwoofer o modos de cine."
+    },
+    {
+      "question": "¿Un mando compatible económico funciona igual que el original de Bose, Sony o Samsung?",
+      "answer": "En la transmisión de señal IR sí: envía exactamente los mismos códigos binarios de 38 kHz sin necesidad de programación. La diferencia está en la calidad de los plásticos, el tacto de la goma de los botones y, en el caso de Bose, la ausencia de retroiluminación o control de múltiples dispositivos en copias muy baratas."
+    },
+    {
+      "question": "¿Por qué mi barra de sonido no responde al mando nuevo aunque sea el modelo exacto?",
+      "answer": "Comprueba primero con la cámara de tu móvil si el LED infrarrojo frontal parpadea en color violeta al pulsar una tecla. Si emite luz y la barra no responde, verifica que no haya un objeto bloqueando el sensor frontal de la barra o si el mando requiere un emparejamiento Bluetooth inicial (habitual en modelos Samsung Q-Series y Bose recientes)."
+    },
+    {
+      "question": "¿Qué hago si mi barra de sonido JBL tampoco trae código en mandos universales?",
+      "answer": "Las barras JBL (Bar 2.0, Bar 2.1, Bar 5.1) utilizan códigos IR propios difíciles de encontrar en mandos universales antiguos. La solución más fiable es buscar el repuesto directo por el número de modelo exacto de tu barra JBL en Amazon o utilizar un mando con aprendizaje por base de datos en la nube como SofaBaton U2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

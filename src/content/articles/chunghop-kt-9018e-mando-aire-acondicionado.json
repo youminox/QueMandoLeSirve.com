@@ -1,0 +1,306 @@
+{
+  "id": 22,
+  "slug": "chunghop-kt-9018e-mando-aire-acondicionado",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Chunghop KT-9018E (4000 Códigos): Análisis para Aire Split",
+  "metaDescription": "Evaluamos el Chunghop KT-9018E con base de 4000 códigos y pantalla LCD amplia: en qué supera al K-1028E para marcas difíciles y equipos inverter antiguos.",
+  "primaryKeyword": "chunghop kt-9018e mando universal",
+  "secondaryKeywords": [
+    "mando 4000 codigos aire acondicionado",
+    "control remoto universal clima pantalla grande"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Chunghop KT-9018E",
+  "amazonBrandsModels": [
+    "Chunghop KT-9018E",
+    "Chunghop K-1028E",
+    "One For All URC1035",
+    "Midea RG10A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz de largo alcance (hasta 8-10 m)",
+    "compatibility": "4.000 códigos (splits, inverter, ventana y casete)",
+    "programming": "Código manual 4 dígitos o búsqueda automática"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Chunghop KT-9018E es el mando universal para aire acondicionado más recomendable cuando los modelos básicos de 1.000 códigos fallan con equipos inverter antiguos o marcas blancas. Su base de datos de 4.000 códigos, su pantalla LCD de alto contraste y sus teclas rápidas de frío y calor permiten controlar prácticamente cualquier split, minisplit o equipo de ventana en menos de dos minutos.",
+  "comparisonTable": {
+    "caption": "Comparativa del Chunghop KT-9018E frente a sus alternativas directas para aire acondicionado",
+    "headers": [
+      "Modelo",
+      "Base de códigos",
+      "Pantalla y luz",
+      "Alcance IR",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Chunghop KT-9018E",
+        "4.000 códigos",
+        "LCD amplia retroiluminada",
+        "8 – 10 m",
+        "Inverter antiguos y marcas difíciles"
+      ],
+      [
+        "Chunghop K-1028E",
+        "1.000 códigos",
+        "LCD compacta con LED",
+        "6 – 8 m",
+        "Splits estándar (LG, Samsung, Daikin)"
+      ],
+      [
+        "One For All URC1035",
+        "Base europea / global",
+        "LCD retroiluminada",
+        "8 m",
+        "Soporte oficial en Europa y buen tacto"
+      ],
+      [
+        "Midea RG10A",
+        "Dedicado Midea / OEM",
+        "LCD específica OEM",
+        "8 m",
+        "Splits Midea, Carrier o Beko"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Mejor en compatibilidad",
+      "bestFor": "Equipos inverter antiguos, marcas blancas y reemplazo todo terreno",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Más de 100 marcas: Daikin, Mitsubishi, Fujitsu, Carrier, Gree, Midea, Haier y OEM",
+      "powerOrBattery": "2× pilas AAA (no incluidas)",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Memoria de 4.000 códigos IR",
+        "Pantalla LCD XL retroiluminada",
+        "Teclas rápidas i.COOL e i.HEAT",
+        "Memoria permanente sin pilas"
+      ],
+      "pros": [
+        "Cubre tramas IR complejas de inverter y marcas blancas",
+        "Números grandes en pantalla fáciles de leer",
+        "Conserva el código al cambiar las pilas"
+      ],
+      "cons": [
+        "Sin Wi-Fi ni control desde el móvil",
+        "Plástico ligero sensible a caídas fuertes"
+      ],
+      "analysis": "El punto fuerte del Chunghop KT-9018E está en su microcontrolador con 4.000 códigos almacenados. A diferencia de los mandos genéricos que agrupan solo las tramas más populares de Daikin, LG o Samsung, el KT-9018E incorpora sub-códigos para splits chinos reetiquetados, equipos de conductos antiguos y máquinas Carrier o York de hace más de quince años. Su pantalla LCD ocupa casi la mitad superior del chasis, mostrando temperatura, velocidad del ventilador, oscilación de lamas y temporizador en un formato limpio. Además, añade dos accesos directos prácticos: i.COOL e i.HEAT, que fijan de golpe 20 °C en refrigeración o 26 °C en calefacción. El diodo emisor IR ofrece un ángulo de apertura amplio para no tener que apuntar milimétricamente hacia la unidad interior.",
+      "queryES": "Chunghop KT-9018E mando aire acondicionado 4000 codigos",
+      "queryUS": "Chunghop KT-9018E universal AC remote 4000 codes"
+    },
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Alternativa económica",
+      "bestFor": "Splits modernos de marcas comerciales y segundo mando de repuesto",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "1.000 códigos para marcas principales (Samsung, LG, Panasonic, Gree, Midea)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "7 € – 10 € / $8 – $11",
+      "keySpecs": [
+        "Base de 1.000 códigos infrarrojos",
+        "Pequeño LED superior tipo linterna",
+        "Teclas de acceso rápido frío/calor",
+        "Chasis estrecho y compacto"
+      ],
+      "pros": [
+        "Precio muy bajo para marcas conocidas",
+        "Tamaño reducido cómodo en mesita de noche",
+        "Búsqueda automática idéntica"
+      ],
+      "cons": [
+        "Pantalla más pequeña y peor contraste",
+        "Insuficiente en marcas blancas antiguas"
+      ],
+      "analysis": "El Chunghop K-1028E es el hermano menor del KT-9018E. Funciona bien si tu aire acondicionado es un split estándar de LG, Samsung, Haier o Midea fabricado en la última década, ya que sus 1.000 códigos cubren las familias habituales. Sin embargo, en equipos antiguos de marca poco difundida (como Airwell, Hiyasu o ciertos OEM), suele ocurrir que enciende el equipo pero no obedece al cambio de modo o al swing. En esos casos, el KT-9018E resuelve el problema gracias a sus 3.000 códigos extra y a una pantalla mucho más legible.",
+      "queryES": "Chunghop K-1028E mando universal aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote control"
+    },
+    {
+      "name": "One For All URC1035",
+      "badge": "Acabado superior",
+      "bestFor": "Usuarios que buscan garantía europea y botones más firmes",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Amplia base de marcas europeas y asiáticas de climatización",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Carcasa robusta con goma de mejor tacto",
+        "Pantalla retroiluminada en azul",
+        "Búsqueda automática y por marca",
+        "Manual detallado en español"
+      ],
+      "pros": [
+        "Botones y plástico superiores a los clones",
+        "Soporte técnico oficial en Europa",
+        "Retroiluminación nocturna uniforme"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el KT-9018E",
+        "Menor cobertura en splits asiáticos sin marca"
+      ],
+      "analysis": "Si priorizas la sensación en mano y la durabilidad física de las teclas por encima de tener la base de datos más extensa, el One For All URC1035 es un competidor sólido. Sus pulsadores de silicona tienen mayor recorrido y resisten mejor el desgaste diario. La configuración resulta muy guiada gracias a su manual traducido con precisión, aunque en máquinas industriales o marcas blancas muy específicas de Latinoamérica o España, la base de 4.000 códigos del Chunghop KT-9018E suele tener mayor tasa de acierto.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All URC1035 universal air conditioner remote"
+    },
+    {
+      "name": "Midea RG10A (Original / OEM)",
+      "badge": "Reemplazo directo OEM",
+      "bestFor": "Splits Midea, Carrier, Comfee, Beko o Mundoclima que usaban este chasis",
+      "signalType": "Infrarrojos (IR dedicado)",
+      "compatibilityScope": "Gama Midea y fabricantes OEM basados en placa Midea",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "11 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Plug & Play sin programación",
+        "Funciones Follow Me y Breeze Away",
+        "Saltos de medio grado (0,5 °C)",
+        "Diseño idéntico al original"
+      ],
+      "pros": [
+        "Conserva funciones exclusivas del fabricante",
+        "Cero configuración previa",
+        "Precisión en modos Eco y limpieza"
+      ],
+      "cons": [
+        "No sirve fuera del ecosistema Midea",
+        "No reutilizable en otra marca"
+      ],
+      "analysis": "Antes de comprar un mando universal, comprueba si tu split pertenece a la plataforma OEM de Midea (común bajo marcas como Carrier, Beko, Comfee o Mundoclima). El RG10A no es universal, pero conserva funciones que ningún mando de 4.000 códigos replica al 100%, como el sensor de temperatura integrado (Follow Me) o los saltos de 0,5 °C. Si necesitas esas funciones específicas, el RG10A es mejor compra; si tienes varios equipos distintos o desconoces el fabricante real, el Chunghop KT-9018E es la apuesta segura.",
+      "queryES": "mando Midea RG10A original aire acondicionado",
+      "queryUS": "Midea RG10A replacement remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-kt9018e-vs-k1028e",
+      "heading": "En qué supera realmente el KT-9018E al K-1028E",
+      "level": 2,
+      "paragraphs": [
+        "Ambos mandos pertenecen al catálogo de Chunghop y comparten la estética blanca clásica de climatización, pero por dentro responden a exigencias distintas. El K-1028E usa una memoria de 1.000 códigos para protocolos estándar; el KT-9018E cuadruplica esa capacidad hasta los 4.000 códigos.",
+        "Esta diferencia es decisiva en equipos inverter antiguos y marcas blancas (Johnson, Mundoclima, Daitsu, Mirage o York). En climatización, cada pulsación envía una trama completa con temperatura, modo, ventilador y lama. Si el código no coincide exactamente, el split pita pero ignora el modo calor. Tener 4.000 registros permite dar con la sub-variante exacta de tu placa."
+      ],
+      "bullets": [
+        "Pantalla LCD un 35% más grande con dígitos visibles a distancia.",
+        "Retroiluminación integrada para ajustar la temperatura a oscuras.",
+        "Botones físicos dedicados para Swing y temporizador dual ON/OFF."
+      ]
+    },
+    {
+      "id": "como-programar-chunghop-kt9018e",
+      "heading": "Cómo programar el Chunghop KT-9018E paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El KT-9018E admite dos métodos: código manual de 4 dígitos o escaneo automático. Realiza el proceso a unos dos metros frente al split para que la unidad interior reciba cada impulso con claridad.",
+        "Para el método manual, mantén pulsada la tecla SET tres segundos hasta que el código parpadee abajo a la derecha. Usa los botones de temperatura (+ / -) para elegir el número de tu marca y pulsa OK. Si el split pita y enciende, verifica también los modos frío, calor y ventilador."
+      ],
+      "table": {
+        "caption": "Rangos de códigos habituales en el Chunghop KT-9018E según marca",
+        "headers": [
+          "Marca",
+          "Rango de códigos",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "Daikin",
+            "0740 – 0759 / 0000 – 0019",
+            "Probar varios si falla el modo calor"
+          ],
+          [
+            "Mitsubishi",
+            "0551 – 0599 / 0800 – 0819",
+            "Separar Electric de Heavy Industries"
+          ],
+          [
+            "LG / Goldstar",
+            "0600 – 0609 / 1100 – 1119",
+            "Compatible con Art Cool y Dual Inverter"
+          ],
+          [
+            "Samsung",
+            "0610 – 0629 / 1200 – 1219",
+            "Verificar botón Swing tras fijar código"
+          ],
+          [
+            "Fujitsu / Hiyasu",
+            "0700 – 0719 / 0100 – 0119",
+            "Comparten la misma base de protocolos"
+          ],
+          [
+            "Midea / Carrier / Gree",
+            "0040 – 0059 / 0690 – 0699",
+            "Cubre la mayoría de minisplits actuales"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Búsqueda automática",
+        "text": "Si ningún código de la lista funciona, apunta al split apagado, mantén pulsado SET 6 segundos hasta que los números avancen solos y pulsa OK justo cuando el aparato pite y se encienda."
+      }
+    },
+    {
+      "id": "limitaciones-mandos-universales-clima",
+      "heading": "Qué funciones pierdes (y cuáles ganas) frente al mando original",
+      "level": 2,
+      "paragraphs": [
+        "El Chunghop KT-9018E controla con fiabilidad el encendido, temperatura entre 16 °C y 30 °C, los cinco modos básicos (Auto, Frío, Deshumidificación, Ventilación y Calor), velocidad de ventilador y oscilación de lamas.",
+        "No replicará funciones patentadas recientes como autolimpieza por ionizador, sensores de presencia humana o lectura de consumo en pantalla. A cambio, obtienes una interfaz universal muy clara y un coste de reposición mínimo."
+      ]
+    },
+    {
+      "id": "comprobaciones-antes-de-devolver",
+      "heading": "Si el split pita pero no enfría o no obedece bien",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente es detener la búsqueda automática en el primer código que hace pitar al equipo. Muchas marcas comparten código de encendido, pero cambian la codificación del modo calor o del ventilador.",
+        "Si enciende pero no cambia de modo, entra de nuevo en configuración y avanza uno o dos códigos consecutivos: suele haber entre tres y cinco variantes para una misma placa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el Chunghop KT-9018E",
+    "paragraphs": [
+      "Confirma primero que tu equipo funciona mediante receptor infrarrojo en la unidad interior. Los sistemas centralizados con termostato cableado en pared o ciertos equipos portátiles de radiofrecuencia no son compatibles con mandos IR universales.",
+      "Revisa también el sensor del split antes de culpar al mando viejo: apunta el emisor hacia la cámara de tu móvil mientras pulsas un botón; si ves una luz violeta parpadear pero el aire no reacciona, el fallo está en la placa receptora de la pared. Si no emite luz con pilas nuevas, el KT-9018E resolverá el problema al instante y es mucho mejor inversión que la versión de 1.000 códigos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Chunghop KT-9018E sirve para aires acondicionados portátiles?",
+      "answer": "Sí, siempre que el equipo portátil disponga de sensor infrarrojo frontal y usara originalmente un mando IR."
+    },
+    {
+      "question": "¿Se borra el código cuando se agotan las pilas?",
+      "answer": "No de inmediato. Conserva la memoria durante el cambio de pilas; solo tras varios días sin baterías podría volver al código de fábrica."
+    },
+    {
+      "question": "¿Puedo controlar dos aires acondicionados distintos con un solo KT-9018E?",
+      "answer": "No si son de marcas diferentes, ya que almacena un código activo a la vez. Si son dos splits idénticos de la misma marca, controlará ambos."
+    },
+    {
+      "question": "¿La pantalla se ilumina para verla de noche?",
+      "answer": "Sí, incorpora retroiluminación LCD que se activa al pulsar cualquier botón para usarlo a oscuras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

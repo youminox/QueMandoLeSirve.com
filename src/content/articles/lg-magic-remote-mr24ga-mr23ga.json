@@ -1,0 +1,272 @@
+{
+  "id": 4,
+  "slug": "lg-magic-remote-mr24ga-mr23ga",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "LG Magic Remote MR24GA y MR23GA: Análisis, Puntero y Modelos",
+  "metaDescription": "Análisis en profundidad del LG Magic Remote MR24GA y MR23GA con puntero giroscópico, rueda scroll, NFC y voz: qué televisores LG OLED y QNED son compatibles.",
+  "primaryKeyword": "lg magic remote mr24ga mr23ga",
+  "secondaryKeywords": [
+    "mando puntero lg webos",
+    "control remoto magico lg oled c3 c4",
+    "nfc voz lg magic remote"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de LG Magic Remote MR24GA",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "LG Magic Remote MR23GA",
+    "LG AN-MR21GA",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth + IR + NFC Magic Tap",
+    "compatibility": "LG webOS OLED, QNED, NanoCell y UHD 4K (2021–2025)",
+    "programming": "Auto-registro Bluetooth pulsando la rueda OK"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1621,
+  "requiresImage": true,
+  "image": "/images/articles/lg-magic-remote-mr24ga-mr23ga.webp",
+  "imageAlt": "Mando LG Magic Remote MR24GA negro ergonómico con rueda central apoyado en un sofá frente a un televisor OLED",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Los LG Magic Remote MR24GA (2024) y MR23GA (2023) son prácticamente idénticos en diseño y funcionamiento: integran puntero giroscópico tipo ratón, rueda scroll central, micrófono para webOS y chip NFC. Funcionan de forma nativa con todos los televisores LG OLED, QNED y UHD lanzados desde 2021 hasta 2025. Si tienes un LG anterior a 2020, necesitarás el AN-MR20GA o el AN-MR19BA.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos LG Magic Remote y repuestos infrarrojos",
+    "headers": [
+      "Modelo LG",
+      "Años TV compatibles",
+      "Puntero + Scroll",
+      "Voz + NFC",
+      "Protocolo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "LG Magic Remote MR24GA",
+        "2021 – 2025 (webOS 6 a 24)",
+        "Sí",
+        "Sí (ThinQ + Alexa + NFC)",
+        "Bluetooth + IR",
+        "42 € – 55 €"
+      ],
+      [
+        "LG Magic Remote MR23GA",
+        "2021 – 2024 (webOS 6 a 23)",
+        "Sí",
+        "Sí (ThinQ + Alexa + NFC)",
+        "Bluetooth + IR",
+        "35 € – 48 €"
+      ],
+      [
+        "LG AN-MR21GA",
+        "2021 – 2023",
+        "Sí",
+        "Sí (ThinQ + Alexa + NFC)",
+        "Bluetooth + IR",
+        "32 € – 45 €"
+      ],
+      [
+        "LG AKB75095308 (básico)",
+        "Todos los LG (2012 – 2025)",
+        "No",
+        "No",
+        "Solo IR 38 kHz",
+        "10 € – 15 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Modelo oficial 2024-2025",
+      "bestFor": "Televisores LG OLED C4, G4, B4, QNED y repuesto moderno 2021+",
+      "signalType": "Bluetooth + Infrarrojos + NFC",
+      "compatibilityScope": "Smart TV LG webOS series 2021, 2022, 2023, 2024 y 2025",
+      "powerOrBattery": "2× AA incluidas",
+      "priceRange": "42 € – 55 € / $45 – $59",
+      "keySpecs": [
+        "Puntero giroscópico en pantalla activado al mover la muñeca",
+        "Rueda de desplazamiento central (scroll) con clic OK",
+        "Chip NFC Magic Tap para duplicar pantalla o enviar audio al móvil",
+        "6 accesos directos inferiores (Netflix, Prime, Disney+, Rakuten/LG Channels, Alexa)"
+      ],
+      "pros": [
+        "Navegación web y escritura en teclado virtual tres veces más rápida que con cruceta",
+        "Emparejamiento Bluetooth inmediato sin necesidad de apuntar al televisor",
+        "Capacidad IR universal integrada para controlar decodificadores o barras de sonido"
+      ],
+      "cons": [
+        "Sin retroiluminación en las teclas (salvo ediciones Signature muy concretas)",
+        "Utiliza dos pilas AA que aumentan ligeramente el grosor y el peso"
+      ],
+      "analysis": "El LG Magic Remote MR24GA mantiene la silueta ergonómica estrenada en 2021 para apoyar el pulgar en la rueda central. Su ventaja diferencial es el puntero giroscópico: al mover la muñeca aparece un cursor en webOS que agiliza menús, YouTube y teclados virtuales sin abusar de la cruceta. El encendido opera por infrarrojos y el resto por Bluetooth, sumando chip NFC Magic Tap para enlazar el móvil. Frente al MR23GA, solo cambia la serigrafía inferior de apps y el año de firmware.",
+      "queryES": "LG Magic Remote MR24GA",
+      "queryUS": "LG Magic Remote MR24GA"
+    },
+    {
+      "name": "LG Magic Remote MR23GA",
+      "badge": "Mejor precio oficial",
+      "bestFor": "Quienes buscan ahorrar en el mismo mando para LG C2, C3, B3 o QNED",
+      "signalType": "Bluetooth + Infrarrojos + NFC",
+      "compatibilityScope": "Smart TV LG webOS 2021, 2022, 2023 y 2024",
+      "powerOrBattery": "2× AA",
+      "priceRange": "35 € – 48 € / $38 – $49",
+      "keySpecs": [
+        "Misma ergonomía, puntero giroscópico y rueda scroll que el MR24GA",
+        "Micrófono integrado para LG ThinQ y Amazon Alexa",
+        "Chip NFC Magic Tap integrado",
+        "Control universal de equipos HDMI conectados"
+      ],
+      "pros": [
+        "Idéntica calidad original LG a un precio habitualmente 8–10 € inferior",
+        "Totalmente intercambiable con el MR24GA en modelos 2021–2024"
+      ],
+      "cons": [
+        "Algunas unidades de terceros en marketplace imitan la carcasa sin llevar puntero real",
+        "Sin retroiluminación de botones"
+      ],
+      "analysis": "El LG Magic Remote MR23GA ofrece la misma sensibilidad de giroscopio y alcance Bluetooth que el MR24GA. Suministrado con las gamas LG OLED C3, G3 y QNED de 2023, es totalmente compatible con televisores de 2021 a 2024. Solo varían los accesos directos inferiores según región, por lo que si lo encuentras más barato que el MR24GA es la compra más inteligente.",
+      "queryES": "LG Magic Remote MR23GA original",
+      "queryUS": "LG Magic Remote MR23GA"
+    },
+    {
+      "name": "LG AKB75095308 (Mando IR básico)",
+      "badge": "Alternativa económica",
+      "bestFor": "Personas mayores, hoteles o segundo mando de batalla sin puntero",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Prácticamente todos los televisores LG LED, LCD y OLED desde 2012",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 15 € / $10 – $14",
+      "keySpecs": [
+        "Botones grandes de goma con números bien visibles",
+        "Funciona sin emparejamiento Bluetooth previo",
+        "Teclas directas de Netflix y Prime Video",
+        "Ligero y resistente a caídas cotidianas"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que un Magic Remote original",
+        "Evita el cursor flotante si a alguien en casa le resulta molesto"
+      ],
+      "cons": [
+        "Sin puntero, sin rueda scroll ni control por voz",
+        "Requiere apuntar directamente al receptor del televisor"
+      ],
+      "analysis": "No todo el mundo se siente cómodo con el puntero aéreo del Magic Remote, especialmente personas mayores que prefieren pulsar un número de canal concreto y subir el volumen con teclas grandes y firmes. El mando clásico infrarrojo de LG (referencia AKB75095308 y variantes) funciona nada más ponerle las pilas en cualquier televisor LG moderno, incluidos los OLED C3 y C4. Pierdes la búsqueda por voz, la rueda scroll y el cursor tipo ratón, pero ganas simplicidad absoluta por poco más de diez euros.",
+      "queryES": "Mando LG AKB75095308 original",
+      "queryUS": "LG AKB75095308 remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-mr24ga-vs-mr23ga",
+      "heading": "MR24GA vs MR23GA vs AN-MR21GA: qué cambia realmente entre generaciones",
+      "level": 2,
+      "paragraphs": [
+        "LG actualiza la nomenclatura de su Magic Remote cada primavera coincidiendo con la nueva hornada de televisores: MR21GA en 2021, MR22GA en 2022, MR23GA en 2023 y MR24GA en 2024. Sin embargo, el molde exterior, la electrónica del giroscopio, el micrófono y el protocolo Bluetooth son prácticamente los mismos desde 2021.",
+        "Lo único que varía de un año a otro es la serigrafía de los cuatro o seis accesos directos de plataformas en la parte inferior y el código de región (GA para Europa/Norteamérica con NFC, GN para versiones sin NFC en ciertos mercados). Por eso un MR23GA funciona perfectamente en un OLED C4 de 2024 y un MR24GA se enlaza sin problemas en un OLED C1 de 2021."
+      ]
+    },
+    {
+      "id": "puntero-giroscopico-y-rueda-scroll",
+      "heading": "Cómo funcionan el puntero giroscópico y la rueda scroll",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del Magic Remote es un sensor inercial de seis ejes que traduce el giro de la muñeca en movimiento suave sobre la pantalla. A diferencia de los antiguos mandos Wii que necesitaban una barra emisora de infrarrojos junto al televisor, el mando de LG calcula el desplazamiento de forma autónoma y lo envía por Bluetooth, por lo que no importa si estás sentado de lado o lejos de la tele.",
+        "Si el puntero aparece descentrado respecto a donde apuntas, basta con moverlo hacia el borde derecho o izquierdo de la pantalla durante un segundo para que se recalibre solo, o dejar el mando quieto sobre la mesa para que el cursor desaparezca y puedas usar la cruceta direccional clásica."
+      ],
+      "bullets": [
+        "Rueda central: gira para hacer scroll en listas largas de Netflix, YouTube o ajustes sin pulsar flechas.",
+        "Pulsación de rueda: actúa como botón OK/Confirmar y despierta el menú de información rápida en TDT.",
+        "Botón Configuración (engranaje): pulsación corta abre el menú rápido lateral; pulsación larga abre los ajustes completos."
+      ]
+    },
+    {
+      "id": "emparejamiento-y-compatibilidad-anos",
+      "heading": "Compatibilidad por años y cómo enlazarlo por Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy común al comprar un repuesto es asumir que el MR24GA o el MR23GA sirven para televisores LG de 2018, 2019 o 2020 (como las series C8, C9 o CX). LG cambió el protocolo de registro Bluetooth en 2021 con la llegada de webOS 6.0. Si intentas enlazar un MR24GA en un LG OLED C9 de 2019, funcionará el encendido y el volumen por infrarrojos, pero el televisor mostrará el mensaje «Este mando no es compatible» al intentar activar el puntero.",
+        "Para los modelos compatibles (2021 en adelante), el registro es inmediato: enciende la tele, apunta hacia ella y pulsa la rueda central (OK). Si había otro mando registrado antes, mantén pulsados a la vez los botones Home (casita) y Back (atrás) durante 5 segundos hasta que el botón de encendido parpadee tres veces para resetear el enlace."
+      ],
+      "callout": {
+        "label": "Cuidado con las copias sin Bluetooth",
+        "text": "En tiendas online abundan réplicas baratas con aspecto idéntico al MR24GA por 12-15 €. La mayoría carece de chip Bluetooth, micrófono y giroscopio: solo funcionan por infrarrojos."
+      }
+    },
+    {
+      "id": "tabla-modelos-compatibles",
+      "heading": "Qué Magic Remote necesita tu televisor LG según su año",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir el mando al carrito, localiza el año de fabricación o la letra de la serie en la etiqueta trasera de tu televisor LG."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad LG Magic Remote por año de televisor",
+        "headers": [
+          "Año y series LG",
+          "Mando Magic Remote compatible",
+          "¿Sirve el MR24GA / MR23GA?"
+        ],
+        "rows": [
+          [
+            "2024 – 2025 (C4, G4, B4, QNED85T)",
+            "MR24GA / MR23GA",
+            "Sí, compatibilidad total"
+          ],
+          [
+            "2021 – 2023 (C1, C2, C3, UP, UQ, UR)",
+            "AN-MR21GA / MR22GA / MR23GA / MR24GA",
+            "Sí, compatibilidad total"
+          ],
+          [
+            "2020 (CX, GX, UN, NANO)",
+            "AN-MR20GA",
+            "No (solo funcionará por IR básico)"
+          ],
+          [
+            "2018 – 2019 (C8, C9, SM, UM)",
+            "AN-MR18BA / AN-MR19BA",
+            "No (protocolo Bluetooth anterior)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un LG Magic Remote",
+    "paragraphs": [
+      "Verifica primero el año exacto de tu televisor LG en Ajustes > General > Dispositivos > TV > Información del TV (o en la pegatina trasera). Si tu tele es de 2021 o posterior, puedes elegir indistintamente entre el MR24GA y el MR23GA según cuál tenga mejor precio en ese momento, pues ofrecen las mismas prestaciones técnicas en puntero, NFC y voz.",
+      "Presta mucha atención al vendedor cuando busques por internet: un Magic Remote original con giroscopio, Bluetooth y micrófono difícilmente baja de los 32 euros. Si ves anuncios idénticos por 10 o 15 euros que no mencionan explícitamente «Bluetooth y puntero por voz», se trata de clones infrarrojos que te obligarán a mover el menú con flechas. Si precisamente prefieres un mando tradicional sin puntero para evitar movimientos accidentales del cursor, el modelo básico IR AKB75095308 es la opción oficial más barata y fiable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el LG MR24GA y el MR23GA?",
+      "answer": "Técnicamente son casi idénticos: ambos tienen puntero giroscópico, rueda scroll, micrófono y NFC. Solo cambian algunos botones directos de aplicaciones en la parte inferior y el año de fabricación."
+    },
+    {
+      "question": "¿Por qué no me funciona el puntero del MR24GA en mi LG de 2019?",
+      "answer": "Porque LG cambió el protocolo de emparejamiento Bluetooth en los televisores de 2021 en adelante. Un televisor de 2019 necesita el modelo AN-MR19BA para usar puntero y voz."
+    },
+    {
+      "question": "¿Cómo se desactiva el puntero si me molesta al ver la tele?",
+      "answer": "El puntero desaparece solo tras unos segundos sin mover el mando o al pulsar cualquiera de las cuatro teclas de flecha alrededor de la rueda central. No se puede desactivar de forma permanente desde el menú."
+    },
+    {
+      "question": "¿El Magic Remote puede controlar un decodificador de Movistar o una barra de sonido?",
+      "answer": "Sí. Desde el menú de Conector de Dispositivos de webOS puedes configurar el emisor infrarrojo del Magic Remote para cambiar de canal en decodificadores externos o controlar dispositivos por HDMI-CEC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

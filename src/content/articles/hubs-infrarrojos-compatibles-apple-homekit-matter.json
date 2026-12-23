@@ -1,0 +1,291 @@
+{
+  "id": 196,
+  "slug": "hubs-infrarrojos-compatibles-apple-homekit-matter",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Mejores Hubs Infrarrojos Compatibles con Apple HomeKit y Matter",
+  "metaDescription": "No todos los emisores IR funcionan con Siri ni Apple Casa. Comparamos los hubs certificados con Matter y HomeKit nativo: SwitchBot Hub 2, Aqara M2 y Tado V3+.",
+  "primaryKeyword": "hubs infrarrojos apple homekit matter",
+  "secondaryKeywords": [
+    "mando universal ir siri homekit",
+    "controlar tv aire acondicionado casa apple"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: hubs infrarrojos apple homekit matter",
+  "amazonBrandsModels": [
+    "SwitchBot Hub 2",
+    "Aqara Hub M2",
+    "Tado Smart AC Control V3+",
+    "Sensibo Air PRO"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz 360° + Wi-Fi 2,4 GHz + Matter / HomeKit",
+    "compatibility": "Apple Casa, Siri, iPhone, HomePod y equipos IR",
+    "programming": "Código QR HomeKit / Matter y aprendizaje IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 2056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los emisores infrarrojos económicos como BroadLink no tienen soporte nativo para Apple HomeKit. Para controlar tu aire acondicionado split, televisor o ventilador directamente desde la app Casa y Siri necesitas un puente certificado: el SwitchBot Hub 2 es la opción más versátil gracias a Matter sobre Wi-Fi y su sensor de temperatura integrado. Si buscas cableado Ethernet estable, elige el Aqara Hub M2, mientras que Tado V3+ y Sensibo Air PRO destacan específicamente en climatización.",
+  "comparisonTable": {
+    "caption": "Comparativa de emisores infrarrojos certificados para Apple HomeKit y Matter",
+    "headers": [
+      "Modelo",
+      "Integración Apple",
+      "Equipos soportados",
+      "Sensores integrados",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "SwitchBot Hub 2",
+        "Matter nativo (vía Wi-Fi)",
+        "Aire acondicionado, TV, audio y dispositivos IR",
+        "Temperatura, humedad y luz (en el cable)",
+        "USB-C 5V/2A"
+      ],
+      [
+        "Aqara Hub M2",
+        "HomeKit nativo + Matter",
+        "IR 360° + puente Zigbee 3.0 para sensores",
+        "Ninguno ambiental integrado",
+        "Micro-USB + Puerto RJ45 Ethernet"
+      ],
+      [
+        "Tado Smart AC Control V3+",
+        "HomeKit nativo",
+        "Aire acondicionado split, ventana y portátil",
+        "Temperatura y humedad de alta precisión",
+        "Cable USB con adaptador de pared"
+      ],
+      [
+        "Sensibo Air PRO",
+        "HomeKit nativo",
+        "Aire acondicionado / minisplit IR",
+        "Temperatura, humedad y calidad del aire (CO2/TVOC)",
+        "Micro-USB 5V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Usuarios de Apple Casa que desean controlar aire acondicionado y televisor vía Matter sin complicaciones.",
+      "signalType": "IR 38 kHz + Wi-Fi 2,4 GHz + Bluetooth + Matter",
+      "compatibilityScope": "Aires acondicionados, televisores, decodificadores y ventiladores IR; compatible con Apple HomeKit vía Matter",
+      "powerOrBattery": "Alimentación por USB-C (5V/2A) con sensor termo-higrómetro en el cable",
+      "priceRange": "69 € – 79 € / $69",
+      "keySpecs": [
+        "Certificación Matter integrada para aparecer nativamente en Apple Casa",
+        "Pantalla LED frontal con lectura de temperatura, humedad y dos botones táctiles",
+        "Base de datos con más de 83.000 mandos infrarrojos y modo aprendizaje",
+        "Alcance IR de hasta 30 metros en línea abierta"
+      ],
+      "pros": [
+        "Permite exportar mandos IR personalizados como interruptores o termostatos a HomeKit",
+        "El sensor de temperatura ubicado en el cable evita errores por el calor interno del hub",
+        "Incluye dos botones físicos programables para lanzar escenas sin usar el móvil"
+      ],
+      "cons": [
+        "Requiere un HomePod, HomePod mini o Apple TV como central de accesorios Matter",
+        "Solo se conecta a redes Wi-Fi de 2,4 GHz"
+      ],
+      "analysis": "El SwitchBot Hub 2 cambió las reglas del juego al ser uno de los primeros emisores infrarrojos en implementar Matter de forma nativa. Antes de su llegada, exponer un televisor antiguo o un minisplit dentro de la app Casa de iOS exigía servidores intermedios como Homebridge. Con este dispositivo, basta con vincular el mando en la app de SwitchBot y activar el puente Matter para que aparezca como un termostato o interruptor real en tu iPhone, iPad o Apple Watch. Un detalle de ingeniería muy acertado es haber trasladado el chip de temperatura y humedad fuera de la carcasa principal, incrustándolo en el propio cable USB-C: así el calor de la placa Wi-Fi nunca falsea los grados reales de la habitación. Además, su potencia de emisión infrarroja cubre salones amplios sin tener que orientarlo milimétricamente hacia el split.",
+      "queryES": "SwitchBot Hub 2 Matter HomeKit",
+      "queryUS": "SwitchBot Hub 2 Matter WiFi IR Blaster"
+    },
+    {
+      "name": "Aqara Hub M2",
+      "badge": "Más estable con Ethernet",
+      "bestFor": "Hogares con domótica Apple HomeKit que priorizan conexión por cable RJ45 y sensores Zigbee.",
+      "signalType": "IR 360° + Zigbee 3.0 + Ethernet / Wi-Fi",
+      "compatibilityScope": "Aires acondicionados, TV, altavoces IR y más de 50 sensores Aqara Zigbee",
+      "powerOrBattery": "Cable Micro-USB 5V/1A (soporta conexión Ethernet RJ45)",
+      "priceRange": "55 € – 65 € / $54 – $59",
+      "keySpecs": [
+        "Certificación Apple HomeKit nativa y actualización oficial a Matter",
+        "Anillo de emisores infrarrojos de 360 grados oculto bajo carcasa translúcida",
+        "Puerto Ethernet RJ45 trasero para evitar caídas de Wi-Fi",
+        "Altavoz integrado utilizable como timbre o sirena en HomeKit"
+      ],
+      "pros": [
+        "Estabilidad superior gracias a su puerto de red cableado",
+        "Los aires acondicionados configurados aparecen como termostatos nativos en Apple Casa",
+        "Funciona también como puente Zigbee para sensores de puertas o movimiento"
+      ],
+      "cons": [
+        "Los comandos de TV o ventilador suelen requerir crear escenas de Siri en lugar de controles nativos",
+        "Utiliza conector micro-USB en lugar de USB-C"
+      ],
+      "analysis": "El Aqara Hub M2 destaca por ofrecer doble utilidad en un formato compacto negro mate que pasa desapercibido en el mueble del televisor. Por un lado, actúa como centralita Zigbee 3.0 para sensores de ventana abierta o presencia; por otro, aloja una corona de diodos emisores de infrarrojos de 360 grados capaz de disparar órdenes simultáneas hacia el televisor frontal y el aire acondicionado situado en la pared lateral. Su compatibilidad directa con Apple HomeKit permite añadir el aire acondicionado como un accesorio de climatización completo en la app Casa, regulando modo frío, calor y temperatura consigna con Siri. A diferencia de otros hubs puramente inalámbricos, la presencia del puerto RJ45 garantiza latencia mínima y ejecución local fiable incluso cuando la red Wi-Fi de 2,4 GHz está saturada.",
+      "queryES": "Aqara Hub M2 HomeKit IR",
+      "queryUS": "Aqara Smart Hub M2 HomeKit IR"
+    },
+    {
+      "name": "Tado° Control de Climatización Inteligente V3+",
+      "badge": "Especialista en aire acondicionado",
+      "bestFor": "Quienes buscan automatizar un minisplit o split con geolocalización y pantalla táctil en pared.",
+      "signalType": "IR 38 kHz + Wi-Fi",
+      "compatibilityScope": "Aires acondicionados split, portátiles y de ventana con mando infrarrojo con pantalla",
+      "powerOrBattery": "Cable USB con adaptador de corriente incluido",
+      "priceRange": "89 € – 109 € / $89 – $99",
+      "keySpecs": [
+        "Código de emparejamiento Apple HomeKit impreso para alta inmediata",
+        "Pantalla matricial LED blanca táctil para cambiar grados sin móvil",
+        "Sensores internos calibrados de temperatura y humedad relativa",
+        "Detección de ventanas abiertas y geolocalización (Auto-Assist opcional)"
+      ],
+      "pros": [
+        "Interfaz en pared elegante que sustituye físicamente al mando del split",
+        "Lectura térmica muy precisa para programar automatizaciones reales en Casa",
+        "Base de datos exhaustiva de marcas europeas y latinoamericanas (Daikin, Mitsubishi, LG, Midea)"
+      ],
+      "cons": [
+        "Solo controla equipos de climatización; no sirve para televisores ni barras de sonido",
+        "Algunas funciones automáticas avanzadas requieren suscripción Auto-Assist"
+      ],
+      "analysis": "Si tu único objetivo es integrar el aire acondicionado en Apple HomeKit y olvidarte del mando original de plástico, el Tado V3+ es el controlador más refinado del mercado. Puede colocarse sobre una mesa con su soporte o fijarse en la pared frente al split, ofreciendo controles táctiles directos sobre una matriz LED minimalista. Al escanear su código HomeKit desde el iPhone, el equipo se registra al instante como termostato oficial en Apple Casa, permitiendo pedirle a Siri que fije la habitación a 23 grados antes de llegar. El emisor IR replica los estados completos que utilizan los mandos de climatización (donde cada pulsación envía modo, velocidad de ventilador y temperatura en una sola trama), evitando desincronizaciones entre la app y la unidad interior.",
+      "queryES": "Tado Smart AC Control V3+ HomeKit",
+      "queryUS": "Tado Smart AC Control V3+ HomeKit"
+    },
+    {
+      "name": "Sensibo Air PRO",
+      "badge": "Mejor con sensor de aire",
+      "bestFor": "Dormitorios y despachos que buscan control HomeKit del aire acondicionado más monitorización de CO2.",
+      "signalType": "IR + Wi-Fi 2,4 GHz + Bluetooth LE",
+      "compatibilityScope": "Cualquier aire acondicionado split, cassette o portátil con mando a distancia infrarrojo",
+      "powerOrBattery": "Alimentación USB 5V incluida",
+      "priceRange": "129 € – 149 € / $129 – $149",
+      "keySpecs": [
+        "Soporte oficial Apple HomeKit mediante código QR",
+        "Sensores integrados de temperatura, humedad, CO2 equivalente y TVOC",
+        "Función Pure Boost que activa la ventilación si baja la calidad del aire",
+        "Compatible con sensor de presencia Room Sensor opcional"
+      ],
+      "pros": [
+        "Expone tanto el termostato como la calidad del aire dentro de la app Apple Casa",
+        "Excelente alcance infrarrojo incluso montado en un lateral del split",
+        "Integración simultánea con Apple HomeKit, Alexa y Google Home"
+      ],
+      "cons": [
+        "Precio elevado si necesitas equipar tres o cuatro habitaciones",
+        "Algunas métricas históricas detalladas están ligadas al plan Sensibo Plus"
+      ],
+      "analysis": "El Sensibo Air PRO da un paso más allá del clásico puente infrarrojo al incorporar sensores químicos de calidad del aire interior dentro del mismo módulo HomeKit. Al configurarlo en Apple Casa, no solo dispones del control del aire acondicionado para encender, apagar o ajustar la temperatura con Siri, sino que también recibes alertas y puedes crear automatizaciones basadas en niveles de humedad o compuestos orgánicos volátiles (TVOC). Su proceso de detección automática identifica en segundos el protocolo exacto de marcas como Fujitsu, Gree, Carrier o Samsung simplemente apuntando el mando original hacia el receptor frontal durante la configuración inicial. Es una alternativa muy sólida en dormitorios donde interesa vigilar el confort térmico nocturno sin instalar múltiples aparatos.",
+      "queryES": "Sensibo Air PRO HomeKit",
+      "queryUS": "Sensibo Air PRO HomeKit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-todos-funcionan-homekit",
+      "heading": "Por qué los hubs IR baratos no funcionan con Apple HomeKit",
+      "level": 2,
+      "paragraphs": [
+        "Quienes buscan un mando universal Wi-Fi suelen comprar modelos económicos como el BroadLink RM4 Mini y descubren después que no pueden añadirlo a la app Casa de Apple. Esto ocurre porque Apple exige certificación MFi (Made for iPhone) o compatibilidad oficial con el estándar Matter para aceptar accesorios en su ecosistema.",
+        "Los emisores genéricos solo ofrecen integración mediante Atajos de Siri en el iPhone, lo que obliga a ejecutar comandos locales desde el teléfono y falla si intentas controlar el aire acondicionado desde un Apple Watch, un HomePod o de forma remota cuando estás fuera de casa."
+      ],
+      "bullets": [
+        "HomeKit nativo y Matter ejecutan las órdenes en red local sin depender de servidores externos lentos.",
+        "Necesitas un Apple TV, HomePod o HomePod mini en casa para usar automatizaciones y control fuera de tu Wi-Fi.",
+        "Los atajos de Siri no muestran el estado encendido/apagado ni la temperatura en el panel de Casa."
+      ]
+    },
+    {
+      "id": "homekit-nativo-vs-matter",
+      "heading": "HomeKit nativo frente a Matter: diferencias reales en la app Casa",
+      "level": 2,
+      "paragraphs": [
+        "Matter es el estándar unificado impulsado por Apple, Google y Amazon que permite a un mismo hub infrarrojo presentarse ante la app Casa sin pasar por el antiguo proceso de certificación exclusivo de HomeKit. Sin embargo, la forma en que se muestran los dispositivos varía según el estándar utilizado.",
+        "Con HomeKit nativo (como en Aqara M2 o Tado V3+), un aire acondicionado aparece con la interfaz completa de termostato circular, modos de frío/calor y lecturas ambientales integradas. Bajo Matter (como en SwitchBot Hub 2), los aires acondicionados también se muestran como termostatos, mientras que televisores o ventiladores aprendidos manualmente suelen aparecer como enchufes o interruptores simples para encender y apagar."
+      ],
+      "table": {
+        "caption": "Qué puedes controlar en Apple Casa según el tipo de equipo IR",
+        "headers": [
+          "Equipo controlado",
+          "En HomeKit nativo",
+          "Vía puente Matter"
+        ],
+        "rows": [
+          [
+            "Aire acondicionado split",
+            "Termostato completo (grados y modo)",
+            "Termostato (encendido, modo y temperatura)"
+          ],
+          [
+            "Televisor / Proyector IR",
+            "Escenas Siri o interruptores virtuales",
+            "Interruptor On/Off básico (Matter 1.2+)"
+          ],
+          [
+            "Ventilador o tira LED IR",
+            "Interruptor On/Off o escena",
+            "Interruptor On/Off"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-linea-vision-infrarrojos",
+      "heading": "Cómo colocar el hub para evitar fallos de señal infrarroja",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Wi-Fi o Bluetooth, la luz infrarroja de 38 kHz no atraviesa paredes, cortinas gruesas ni puertas de madera. Si colocas el hub dentro de un mueble cerrado o detrás del televisor, el receptor del aire acondicionado nunca recibirá la trama de encendido.",
+        "Lo ideal es situar el emisor sobre una estantería o mesa despejada con línea de visión directa hacia el aparato que deseas controlar, aprovechando el rebote en paredes blancas únicamente como último recurso en habitaciones pequeñas."
+      ],
+      "callout": {
+        "label": "Consejo de instalación",
+        "text": "Si quieres controlar dos habitaciones distintas con el mismo ecosistema Apple HomeKit, necesitas un hub en cada estancia; la señal IR no cruza pasillos ni puertas cerradas."
+      }
+    },
+    {
+      "id": "alternativa-avanzada-homebridge",
+      "heading": "Qué hacer si ya tienes un BroadLink RM4 y usas Apple",
+      "level": 2,
+      "paragraphs": [
+        "Si ya compraste un emisor económico sin soporte Apple como el BroadLink RM4 Mini o Pro, no hace falta desecharlo si tienes conocimientos técnicos básicos. Instalando el software gratuito Homebridge en una Raspberry Pi, un NAS o un ordenador siempre encendido, puedes crear un puente virtual que traduzca los códigos IR a HomeKit.",
+        "No obstante, para la mayoría de usuarios domésticos que buscan enchufar, escanear el código QR y olvidarse de mantenimientos o actualizaciones de plugins, invertir directamente en un SwitchBot Hub 2 o un Aqara M2 ahorra horas de configuración y evita desconexiones inesperadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el hub IR adecuado para tu ecosistema Apple",
+    "paragraphs": [
+      "El punto de partida es definir qué aparatos quieres controlar con Siri. Si tu prioridad es exclusivamente la climatización de un dormitorio o salón y valoras tener botones físicos en la pared, el Tado Smart AC Control V3+ o el Sensibo Air PRO ofrecen la experiencia más pulida porque nacieron específicamente para gestionar aires acondicionados.",
+      "En cambio, si necesitas encender el televisor antiguo, una barra de sonido óptica y el split desde un único punto, el SwitchBot Hub 2 te ofrece la mayor flexibilidad gracias a Matter sobre Wi-Fi y su sensor externo en el cable. Por último, verifica siempre que cuentas con un HomePod, HomePod mini o Apple TV en casa actuando como central de accesorios para poder lanzar automatizaciones por horario o ubicación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un HomePod o Apple TV para usar estos hubs con HomeKit?",
+      "answer": "Para controlar los equipos dentro de casa desde tu iPhone no es obligatorio en HomeKit clásico, pero sí es imprescindible tener un HomePod, HomePod mini o Apple TV si usas Matter (SwitchBot Hub 2), si quieres automatizaciones por horario o si deseas encender el aire desde fuera de casa."
+    },
+    {
+      "question": "¿Puedo usar estos hubs con redes Wi-Fi de 5 GHz?",
+      "answer": "No. Prácticamente todos los hubs infrarrojos y dispositivos domóticos utilizan chips Wi-Fi de 2,4 GHz por su mayor alcance y menor consumo. Si tu router unifica ambas bandas bajo un mismo nombre, asegúrate de que permite el emparejamiento en 2,4 GHz."
+    },
+    {
+      "question": "¿Si enciendo el aire acondicionado con el mando físico original se actualiza en Apple Casa?",
+      "answer": "Solo si usas el propio hub como mando o si el mando físico apunta hacia hubs con receptor IR activo como Sensibo o Tado en la misma línea de visión. Al ser una comunicación unidireccional, el aire acondicionado no envía confirmación de estado."
+    },
+    {
+      "question": "¿El SwitchBot Hub 2 sirve para abrir puertas de garaje RF?",
+      "answer": "No. El SwitchBot Hub 2 emite únicamente señales infrarrojas (IR) y Bluetooth para sus propios accesorios; no dispone de radiofrecuencia de 433 MHz para persianas o portones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

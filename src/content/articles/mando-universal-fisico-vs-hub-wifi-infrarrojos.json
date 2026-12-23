@@ -1,0 +1,269 @@
+{
+  "id": 220,
+  "slug": "mando-universal-fisico-vs-hub-wifi-infrarrojos",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Mando Universal Físico vs Hub Wi-Fi Infrarrojos: ¿Cuál Conviene?",
+  "metaDescription": "Te ayudamos a decidir entre botones físicos rápidos (One For All / SofaBaton) y el control por móvil y voz (BroadLink / SwitchBot) según tu uso diario.",
+  "primaryKeyword": "mando universal fisico vs hub wifi infrarrojos",
+  "secondaryKeywords": [
+    "sofabaton o broadlink",
+    "one for all o movil con hub ir"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: mando universal fisico vs hub wifi infrarrojos",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "BroadLink RM4 Pro",
+    "One For All Evolve 4 URC7145",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR + Bluetooth (Mandos) vs Wi-Fi + IR 360° + RF 433 MHz (Hubs)",
+    "compatibility": "TV, barras de sonido, decodificadores, aire acondicionado, ventiladores",
+    "programming": "Códigos / App móvil + Alexa y Google Home"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1876,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando universal físico (One For All Evolve 4 o SofaBaton U2) es muy superior para ver televisión, subir volumen a ciegas y compartir en familia gracias a la memoria muscular de sus botones. El Hub Wi-Fi infrarrojos (BroadLink RM4 Pro o SwitchBot Hub 2) gana cuando quieres controlar aire acondicionado desde fuera de casa, crear rutinas automáticas o manejar todo con Alexa y Google Home.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica: Mandos universales físicos vs Hubs Wi-Fi IR",
+    "headers": [
+      "Modelo",
+      "Tipo de control",
+      "Protocolos",
+      "Control por voz / fuera de casa",
+      "Rapidez en uso diario (TV)",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "SofaBaton U2",
+        "Mando físico con pantalla OLED",
+        "IR + Bluetooth",
+        "No (solo local)",
+        "Muy alta (botones dedicados)",
+        "Sustituir mandos de TV, audio y streaming"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "Mando físico tradicional",
+        "IR + Aprendizaje",
+        "No (solo local)",
+        "Inmediata (sin pantalla ni app)",
+        "TV, TDT y barra de sonido sin complicaciones"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "Hub Wi-Fi con app móvil",
+        "IR 360° + RF 433 MHz",
+        "Sí (Alexa, Google, Siri Shortcuts)",
+        "Media (requiere desbloquear móvil)",
+        "Aire acondicionado, persianas RF y domótica"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "Hub Wi-Fi + Termohigrómetro",
+        "IR 360° + Matter / Wi-Fi",
+        "Sí (Alexa, Google, Apple Home)",
+        "Media (2 botones táctiles en el hub)",
+        "Climatización automática por temperatura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "Mejor mando físico moderno",
+      "bestFor": "Unificar televisor, barra de sonido, Apple TV y consolas en un mando",
+      "signalType": "Infrarrojo (IR) + Bluetooth",
+      "compatibilityScope": "Hasta 15 dispositivos IR y Bluetooth",
+      "powerOrBattery": "2× AA (no incluidas)",
+      "priceRange": "55 € – 69 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda lateral para cambiar de aparato",
+        "Configuración rápida desde app móvil por Bluetooth",
+        "Base de datos en la nube con más de 500.000 modelos",
+        "Botones retroiluminados y creación de macros sencillas"
+      ],
+      "pros": [
+        "Controla equipos Bluetooth como Fire TV, Apple TV o Nvidia Shield",
+        "Botones físicos cómodos para operar sin mirar la mano",
+        "No depende de servidores en la nube tras configurarlo"
+      ],
+      "cons": [
+        "No tiene integración con Alexa, Google Home ni control remoto fuera de casa",
+        "No maneja enchufes o ventiladores por radiofrecuencia 433 MHz"
+      ],
+      "analysis": "El SofaBaton U2 ocupa el espacio que dejaron los Logitech Harmony básicos. Su gran acierto es combinar una ergonomía de mando clásico —donde tu pulgar encuentra al instante el volumen, la cruceta y el Play/Pausa sin encender ninguna pantalla— con una configuración moderna mediante app móvil. En lugar de teclear códigos de cuatro cifras a ciegas, eliges la marca y el modelo en el teléfono y el mando descarga los comandos. Al incluir Bluetooth además de infrarrojos, cubre tanto televisores y receptores AV antiguos como cajas de streaming actuales. Es la respuesta física ideal cuando la prioridad es la comodidad frente al televisor.",
+      "queryES": "SofaBaton U2 mando universal bluetooth",
+      "queryUS": "SofaBaton U2 universal remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Mejor mando físico económico",
+      "bestFor": "Salones con TV, decodificador, barra de sonido y Blu-ray por IR",
+      "signalType": "Infrarrojo (IR) + Aprendizaje",
+      "compatibilityScope": "Hasta 4 dispositivos infrarrojos",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "22 € – 29 € / $25 – $32",
+      "keySpecs": [
+        "4 botones de actividad rápida y tecla Watch TV combinada",
+        "Modo CombiControl para manejar TV y barra de sonido a la vez",
+        "Ángulo de emisión IR ultra amplio de 160 grados",
+        "Aprendizaje directo de teclas desde cualquier mando viejo"
+      ],
+      "pros": [
+        "Cero dependencia de apps, Wi-Fi o cuentas en la nube",
+        "Precio muy ajustado y altísima fiabilidad de señal",
+        "Ideal para invitados o personas mayores por su sencillez"
+      ],
+      "cons": [
+        "No controla dispositivos Bluetooth ni radiofrecuencia",
+        "Requiere introducir códigos manualmente en la puesta en marcha"
+      ],
+      "analysis": "Si no quieres saber nada de aplicaciones móviles ni baterías que se agotan cada semana, el One For All Evolve 4 URC7145 sigue siendo imbatible en simplicidad. Su función de volumen bloqueado permite que, aunque tengas seleccionado el decodificador de televisión para cambiar de canal, las teclas de volumen actúen siempre sobre la barra de sonido o el receptor AV. Además, su potente LED infrarrojo de gran angular perdona bastante si no apuntas milimétricamente hacia el mueble. Es la prueba de que un mando físico bien resuelto tarda medio segundo en hacer algo que en un móvil requiere desbloquear la pantalla, abrir una app y pulsar un icono.",
+      "queryES": "One For All Evolve 4 URC7145 mando universal",
+      "queryUS": "One For All Evolve 4 universal remote"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Mejor Hub Wi-Fi + RF",
+      "bestFor": "Controlar aire acondicionado, TV y persianas por móvil o voz",
+      "signalType": "Wi-Fi 2.4 GHz -> IR 360° + RF 433 MHz",
+      "compatibilityScope": "Cientos de aparatos IR y RF de código fijo",
+      "powerOrBattery": "Cable USB 5V (adaptador de pared no siempre incluido)",
+      "priceRange": "39 € – 49 € / $39 – $46",
+      "keySpecs": [
+        "Emisor infrarrojo omnidireccional de 360° con alcance de 8 metros",
+        "Radio de 433 MHz para cortinas motorizadas, ventiladores y enchufes RF",
+        "Compatible con Alexa, Google Assistant y Home Assistant",
+        "Soporta cable sensor externo HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "Permite encender el aire acondicionado desde la oficina antes de llegar",
+        "Controla equipos por radiofrecuencia que ningún mando IR normal maneja",
+        "Muy popular en automatización doméstica y rutinas de voz"
+      ],
+      "cons": [
+        "Desbloquear el móvil para bajar el volumen de la tele resulta incómodo",
+        "No clona mandos de garaje con código variable (rolling code)"
+      ],
+      "analysis": "El BroadLink RM4 Pro cambia por completo la lógica del control remoto: en lugar de llevar un mando en la mano, colocas un pequeño disco negro en una estantería con visión directa hacia los aparatos del salón. Desde ese momento puedes manejar el aire acondicionado split o minisplit, el proyector y el televisor desde el móvil estando fuera de casa o pedirle a Alexa que apague todo al irte a dormir. Su radiofrecuencia de 433 MHz añade un extra muy valorado para ventiladores de techo y persianas motorizadas. Eso sí, para hacer zapping o pausar rápido una película, depender de la pantalla táctil del teléfono sigue siendo mucho menos ágil que tocar un botón físico.",
+      "queryES": "BroadLink RM4 Pro mando universal WiFi",
+      "queryUS": "BroadLink RM4 Pro IR RF smart remote"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor para climatización y Matter",
+      "bestFor": "Automatizar minisplits por temperatura e integrar con Apple Home",
+      "signalType": "Wi-Fi 2.4 GHz -> IR 360° + Matter / BLE",
+      "compatibilityScope": "Aires acondicionados, TV, ventiladores y ecosistema SwitchBot",
+      "powerOrBattery": "Cable USB-C 5V con sensor integrado + adaptador",
+      "priceRange": "69 € – 79 € / $69 – $75",
+      "keySpecs": [
+        "Pantalla frontal con lectura real de temperatura y humedad",
+        "Compatible con estándar Matter para Apple Home, Alexa y Google",
+        "Dos botones táctiles programables en el propio marco del hub",
+        "Alcance IR reforzado de hasta 30 metros en línea de visión"
+      ],
+      "pros": [
+        "Reglas automáticas reales: enciende el aire si la sala supera los 26 °C",
+        "Integración nativa en Apple Home sin servidores intermedios complejos",
+        "Acabado muy cuidado para dejar a la vista en una mesa"
+      ],
+      "cons": [
+        "No incluye radiofrecuencia de 433 MHz como el BroadLink RM4 Pro",
+        "Precio más elevado que un hub IR básico"
+      ],
+      "analysis": "El SwitchBot Hub 2 destaca frente a otros hubs Wi-Fi porque incorpora un sensor de temperatura y humedad de buena precisión en el propio cable de alimentación, lejos del calor interno del circuito, junto con una pantalla limpia que muestra los datos en la pared o mesa. Esto permite crear automatizaciones de clima muy útiles: por ejemplo, apagar el aire acondicionado cuando la habitación baja de 22 grados o encenderlo a distancia antes de volver a casa. Gracias al soporte de Matter, los aparatos infrarrojos añadidos pueden exponerse directamente en la app Casa de iPhone. Como ocurre con el BroadLink, es un complemento fantástico para voz y clima, pero no sustituye la rapidez de un mando físico frente a la tele.",
+      "queryES": "SwitchBot Hub 2 infrarrojos Matter",
+      "queryUS": "SwitchBot Hub 2 smart IR remote Matter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "memoria-muscular-vs-pantalla-tactil",
+      "heading": "Memoria muscular vs pantalla táctil: la prueba del sofá",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estás viendo una película a oscuras y suena una escena demasiado fuerte, con un mando físico como el SofaBaton U2 o el One For All Evolve 4 bajas el volumen en menos de un segundo sin apartar la vista del televisor. Tu pulgar reconoce el relieve de las teclas sin pensar.",
+        "Con un Hub Wi-Fi infrarrojos, esa misma acción exige buscar el teléfono, desbloquearlo, esperar a que cargue la app y acertar en un botón plano de la pantalla táctil. Incluso usando comandos de voz con Alexa, interrumpir el diálogo de la serie para hablarle al altavoz inteligente resulta molesto si hay más gente en la sala."
+      ],
+      "bullets": [
+        "Para uso audiovisual continuo (subir volumen, pausar, cambiar canales): gana el mando físico por goleada.",
+        "Para órdenes puntuales de todo o nada (encender el aire acondicionado, apagar toda la sala al salir): gana el Hub Wi-Fi."
+      ]
+    },
+    {
+      "id": "aire-acondicionado-y-domotica-terreno-del-hub",
+      "heading": "Aire acondicionado y domótica: donde el Hub Wi-Fi es imbatible",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos universales físicos convencionales de salón no están pensados para manejar aires acondicionados split o minisplit porque estos equipos envían tramas infrarrojas largas con el estado completo (temperatura, modo, velocidad y oscilación). Un Hub como el BroadLink RM4 Pro o el SwitchBot Hub 2 sí entiende esas tramas y las sincroniza con la nube.",
+        "Además, los hubs permiten programar horarios reales: encender la climatización media hora antes de llegar del trabajo, apagar el televisor automáticamente a las dos de la madrugada o integrar un ventilador de pie viejo en una rutina de buenas noches."
+      ],
+      "callout": {
+        "label": "Dato importante sobre Wi-Fi",
+        "text": "Tanto el BroadLink RM4 Pro como el SwitchBot Hub 2 requieren obligatoriamente una red Wi-Fi de 2,4 GHz para funcionar. Si tu router unifica 2,4 y 5 GHz bajo el mismo nombre, puede que debas separarlos temporalmente durante el enlace inicial."
+      }
+    },
+    {
+      "id": "que-pasa-con-invitados-y-cortes-de-internet",
+      "heading": "Invitados en casa, familiares y cortes de Internet",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que mucha gente pasa por alto es quién más usa la sala. Si vienen visitas, cuidadores o familiares mayores, dejarles un mando físico etiquetado sobre la mesa garantiza que puedan encender el televisor sin pedirte la clave del Wi-Fi ni instalar aplicaciones en sus teléfonos.",
+        "También está la fiabilidad ante fallos de red: un mando infrarrojo o Bluetooth local sigue funcionando aunque se caiga tu fibra óptica o el servidor del fabricante esté en mantenimiento. Un Hub Wi-Fi, salvo integraciones locales avanzadas como Home Assistant, suele perder el control remoto desde el móvil si se corta Internet."
+      ]
+    },
+    {
+      "id": "estrategia-hibrida-mando-y-hub",
+      "heading": "¿Se pueden combinar ambos en el mismo salón?",
+      "level": 2,
+      "paragraphs": [
+        "De hecho, la combinación de un mando físico sencillo junto a un Hub Wi-Fi económico es la configuración más práctica en muchos hogares. Dejas un One For All Evolve 4 en la mesita para el día a día de televisión y sonido, y colocas un BroadLink o SwitchBot en la estantería para controlar el aire acondicionado, el encendido por voz con Alexa y los automatismos al salir de casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir tu compra en dos minutos",
+    "paragraphs": [
+      "Compra un mando universal físico si tu problema principal es tener tres o cuatro mandos repartidos por el sofá (tele, barra de sonido, decodificador, Fire TV) y quieres comodidad inmediata al tacto. Elige el One For All Evolve 4 si todo va por infrarrojos y buscas gastar poco; sube al SofaBaton U2 si necesitas Bluetooth para cajas de streaming.",
+      "Compra un Hub Wi-Fi infrarrojos si quieres controlar el aire acondicionado desde el móvil, automatizar rutinas por voz con Alexa o Google Home o manejar ventiladores y persianas por radiofrecuencia 433 MHz. En ese caso, el BroadLink RM4 Pro ofrece mayor versatilidad por precio y el SwitchBot Hub 2 destaca si buscas sensor de temperatura y compatibilidad con Matter."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar BroadLink RM4 Pro como único mando para ver la televisión?",
+      "answer": "Técnicamente sí, puedes crear un mando virtual en la app del móvil con botones de canales y volumen. Sin embargo, en la práctica resulta lento tener que mirar el teléfono cada vez que quieres cambiar de canal o pausar."
+    },
+    {
+      "question": "¿Un mando físico como el SofaBaton U2 puede controlar mi aire acondicionado?",
+      "answer": "No es recomendable ni compatible de forma estándar. Los aires acondicionados usan códigos IR complejos con pantalla de estado bidireccional que los mandos universales de TV no gestionan bien; para climatización necesitas un Hub Wi-Fi IR."
+    },
+    {
+      "question": "¿El Hub Wi-Fi tiene que estar apuntando directamente al televisor?",
+      "answer": "Los hubs modernos como BroadLink RM4 Pro y SwitchBot Hub 2 emiten luz infrarroja en 360 grados con gran potencia, por lo que basta con colocarlos en la misma habitación con línea de visión despejada hacia los equipos (no dentro de un cajón cerrado)."
+    },
+    {
+      "question": "¿Qué ocurre si se va Internet en casa con un Hub Wi-Fi?",
+      "answer": "La mayoría de apps oficiales y asistentes de voz dejan de responder cuando no hay conexión a Internet. Por eso siempre conviene conservar al menos un mando físico operativo en el salón como respaldo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

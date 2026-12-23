@@ -1,0 +1,236 @@
+{
+  "id": 217,
+  "slug": "flipper-big-button-vs-seki-grande-mayores",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-universales",
+  "title": "Flipper Big Button vs SeKi Grande: ¿Cuál Es Mejor para Mayores?",
+  "metaDescription": "Comparativa honesta entre el Flipper Big Button con tapa bloqueable y el SeKi Grande de aprendizaje directo: cuál conviene según el grado de autonomía del usuario.",
+  "primaryKeyword": "flipper big button vs seki grande",
+  "secondaryKeywords": [
+    "mejor mando para ancianos comparativa",
+    "flipper o seki slim botones grandes"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: flipper big button vs seki grande",
+  "amazonBrandsModels": [
+    "Flipper Big Button Remote",
+    "SeKi Grande",
+    "SeKi Slim"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz)",
+    "compatibility": "Televisores, decodificadores TDT y cajas de cable",
+    "programming": "Código / Aprendizaje IR directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1815,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Flipper Big Button es la opción superior para personas con demencia, deterioro cognitivo o problemas graves de visión porque incluye una tapa deslizante que oculta el teclado numérico y bloquea cambios accidentales de fuente. El SeKi Grande gana si el usuario mantiene buena autonomía, busca un control remoto económico y prefiere botones de goma muy blandos con aprendizaje directo desde el mando original.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Flipper Big Button vs SeKi Grande vs SeKi Slim",
+    "headers": [
+      "Modelo",
+      "Botones visibles",
+      "Método de programación",
+      "Bloqueo de configuración",
+      "Equipos simultáneos",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Flipper Big Button Remote",
+        "6 principales (tapa cerrada) / 21 (abierta)",
+        "Base de códigos IR + Aprendizaje",
+        "Sí, tapa física deslizante + bloqueo",
+        "2 (TV + Decodificador)",
+        "Deterioro cognitivo o baja visión"
+      ],
+      [
+        "SeKi Grande",
+        "18 botones grandes",
+        "Aprendizaje IR cara a cara 100%",
+        "Bloqueo por combinación de teclas",
+        "1 o 2 (mezcla libre de teclas)",
+        "Mayores autónomos que quieren sencillez"
+      ],
+      [
+        "SeKi Slim",
+        "7 botones esenciales",
+        "Aprendizaje IR cara a cara 100%",
+        "Sin botones extra que desconfiguren",
+        "1 (TV o decodificador)",
+        "Uso mínimo: encender, volumen y canal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flipper Big Button Remote",
+      "badge": "Mejor contra desconfiguraciones",
+      "bestFor": "Personas mayores con pérdida de memoria o baja visión severa",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Televisores y decodificadores TDT/Cable",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "34 € – 42 € / $32 – $39",
+      "keySpecs": [
+        "Tapa deslizante inferior que oculta teclado numérico y ajustes",
+        "6 botones táctiles extragrandes en contraste blanco/naranja/verde",
+        "Soporte dual: base de datos de códigos + aprendizaje IR",
+        "Lista de hasta 30 canales favoritos programables"
+      ],
+      "pros": [
+        "Impide por completo cambiar de entrada HDMI por error",
+        "Un solo botón ON/OFF puede encender TV y decodificador a la vez",
+        "Botones cóncavos con relieve muy marcado para manos con temblor"
+      ],
+      "cons": [
+        "Precio notablemente más alto que los mandos SeKi",
+        "Requiere leer bien el manual la primera vez para activar el modo Dual"
+      ],
+      "analysis": "El Flipper Big Button Remote está diseñado específicamente pensando en qué falla cuando un adulto mayor usa un mando convencional: pulsar sin querer el botón Input, Source o Menú y quedarse con la pantalla en negro. Su tapa deslizante física cubre toda la mitad inferior del chasis, dejando al descubierto únicamente el encendido, subir/bajar volumen, cambiar de canal y silencio. Además, permite almacenar hasta 30 canales favoritos en memoria para que al pulsar Canal+ solo recorra las cadenas que la persona realmente ve. Su emisor IR tiene un alcance sólido de unos 8 metros con buen ángulo de dispersión, aunque su carcasa plástica algo voluminosa pesa más que un mando estándar. Es la inversión más segura cuando el cuidador necesita tranquilidad y cero llamadas telefónicas por televisores desconfigurados.",
+      "queryES": "Flipper Big Button mando personas mayores",
+      "queryUS": "Flipper Big Button remote for seniors"
+    },
+    {
+      "name": "SeKi Grande",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Adultos mayores autónomos que aún usan teclado numérico",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Cualquier equipo con mando IR (TV, TDT, audio)",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "13 € – 17 € / $15 – $19",
+      "keySpecs": [
+        "18 teclas de silicona blanda de gran tamaño y alto contraste",
+        "Clonación directa tecla por tecla mediante sensor IR frontal",
+        "Botones dedicados A y B programables para funciones extra",
+        "Memoria EEPROM no volátil que no se borra al cambiar pilas"
+      ],
+      "pros": [
+        "Compatible con cualquier aparato IR sin depender de códigos",
+        "Tacto suave y silencioso, muy cómodo para dedos con artritis",
+        "Cuesta menos de la mitad que el Flipper"
+      ],
+      "cons": [
+        "Sin tapa protectora física sobre los números",
+        "Exige tener el mando original funcionando para copiar cada tecla"
+      ],
+      "analysis": "El SeKi Grande es un clásico en residencias y hogares porque elimina la frustración de buscar códigos en tablas interminables. Al ser un mando exclusivamente de aprendizaje infrarrojo, basta con enfrentarlo cabeza con cabeza a 3 centímetros del control remoto original del televisor o decodificador y copiar cada botón uno a uno. Eso permite mezclar funciones libremente: por ejemplo, asignar el volumen a la barra de sonido, el encendido al televisor y los canales al decodificador de cable. Sus teclas numéricas del 0 al 9 son grandes, con tipografía gruesa y buen espaciado entre ellas, lo que ayuda mucho a quienes están acostumbrados a marcar el número de canal directamente. Si el usuario todavía se desenvuelve bien con los números y no suele pulsar teclas al azar, el SeKi Grande ofrece una experiencia directa y muy económica.",
+      "queryES": "SeKi Grande mando universal botones grandes",
+      "queryUS": "SeKi Grande big button learning remote"
+    },
+    {
+      "name": "SeKi Slim",
+      "badge": "Alternativa minimalista",
+      "bestFor": "Usuarios que solo necesitan volumen, canal y encendido",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Televisores o receptores TDT/Cable por IR",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "10 € – 14 € / $12 – $16",
+      "keySpecs": [
+        "Solo 7 botones físicos de gran formato sin teclado numérico",
+        "Cuerpo ligero y estrecho fácil de sujetar con una mano",
+        "Aprendizaje IR directo de cada tecla desde el mando original",
+        "Retención permanente de códigos al reemplazar baterías"
+      ],
+      "pros": [
+        "Cero distracciones visuales: imposible equivocarse de botón",
+        "Muy ligero y económico para tener una unidad de repuesto",
+        "Configurable en menos de tres minutos"
+      ],
+      "cons": [
+        "No permite marcar canales por número ni abrir guías",
+        "Requiere mando original operativo para la copia inicial"
+      ],
+      "analysis": "Cuando incluso los 18 botones del SeKi Grande resultan excesivos, el SeKi Slim recorta el diseño a lo estrictamente indispensable: encendido, silencio, subir/bajar volumen, subir/bajar canal y un botón adicional AV/Input que incluso puedes dejar sin programar para evitar accidentes. A diferencia del Flipper, no oculta botones bajo una tapa sino que directamente prescinde de ellos. Es ideal para habitaciones de hospital, residencias o para personas que solo hacen zapping secuencial. Su punto débil es idéntico al del SeKi Grande: si perdiste o se rompió el mando original del televisor antes de copiarlo, no podrás programarlo porque carece de base de datos interna.",
+      "queryES": "SeKi Slim mando botones grandes mayores",
+      "queryUS": "SeKi Slim senior learning remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tapa-bloqueable-vs-aprendizaje",
+      "heading": "Tapa bloqueable vs diseño abierto: dónde está la diferencia real",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre el Flipper Big Button y el SeKi Grande rara vez se reduce al tamaño de las teclas, ya que ambos cuentan con botones sobredimensionados y leyendas de alto contraste. La verdadera línea divisoria está en cómo protegen el televisor frente a pulsaciones involuntarias.",
+        "El Flipper incorpora una compuerta física deslizante que cubre el teclado numérico, el botón de entrada de vídeo y los controles de configuración. Una vez que el familiar o cuidador programa el televisor y el decodificador, cierra la tapa y el mando pasa a mostrar únicamente seis botones gigantes. Además, incluye un interruptor interno de bloqueo que evita que alguien entre en modo de programación manteniendo pulsado un botón por accidente.",
+        "El SeKi Grande, por el contrario, deja todos sus 18 botones expuestos en todo momento. Aunque incorpora un bloqueo de programación mediante combinación simultánea de teclas para que no se borren los códigos aprendidos, no impide físicamente que el usuario pulse una tecla numérica o un botón auxiliar."
+      ],
+      "bullets": [
+        "El Flipper combina encendido/apagado de TV y decodificador en un solo botón rojo cuando se configura en modo Dual.",
+        "El SeKi Grande permite mapear botones individuales de distintos aparatos sin depender de listas de marcas.",
+        "Ninguno de los dos funciona de fábrica con televisores que solo usan Bluetooth (como ciertos Fire TV o mandos modernos sin receptor IR)."
+      ]
+    },
+    {
+      "id": "programacion-y-necesidad-mando-original",
+      "heading": "Programación inicial: ¿qué pasa si no tienes el mando original?",
+      "level": 2,
+      "paragraphs": [
+        "Aquí aparece una ventaja técnica importante del Flipper Big Button frente a toda la gama SeKi. El Flipper integra en su memoria interna una base de datos de códigos infrarrojos para cientos de marcas de televisores y cajas de cable o TDT. Si el control remoto original se perdió, se cayó al agua o dejó de funcionar, puedes configurar el Flipper mediante búsqueda automática o introduciendo el código de cuatro dígitos de la marca.",
+        "Tanto el SeKi Grande como el SeKi Slim dependen al 100 % del aprendizaje infrarrojo cara a cara. Para grabarlos necesitas obligatoriamente un mando original que siga emitiendo señal IR, o bien un móvil antiguo con emisor IR y una aplicación universal temporal para clonar cada tecla."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Antes de comprar un SeKi Grande, apunta la cámara de tu teléfono hacia el LED delantero del mando original y pulsa cualquier tecla: si ves un destello violeta en la pantalla del móvil, el mando original aún sirve para clonar."
+      }
+    },
+    {
+      "id": "ergonomia-vision-y-artritis",
+      "heading": "Ergonomía, contraste visual y respuesta táctil",
+      "level": 2,
+      "paragraphs": [
+        "El tacto de los botones cambia mucho entre ambos modelos. El Flipper utiliza teclas de goma firme con un clic marcado y formas diferenciadas: el volumen y el canal tienen relieve en flecha y colores vivos (azul y verde) sobre carcasa blanca, lo que ayuda a personas con degeneración macular o cataratas a distinguir la función por color y tacto sin leer letras.",
+        "El SeKi Grande apuesta por silicona más blanda y un recorrido corto, disponible en carcasa negra o plateada. Requiere menos fuerza en el pulgar, algo que agradecen usuarios con artritis severa o debilidad en los dedos, aunque su diseño rectangular con todos los botones alineados ofrece menos diferenciación táctil a ciegas que el Flipper."
+      ]
+    },
+    {
+      "id": "compatibilidad-televisores-modernos-y-tdt",
+      "heading": "Compatibilidad con Smart TV, TDT y decodificadores actuales",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los televisores Samsung, LG, Sony, Philips, Hisense o TCL siguen incluyendo un receptor infrarrojo en el marco inferior, incluso cuando vienen de serie con un mando Bluetooth o de voz. Eso significa que tanto el Flipper como el SeKi Grande pueden encenderlos, subir el volumen y cambiar de canal sin problemas.",
+        "Sin embargo, si la persona mayor ve la televisión a través de un dongle HDMI como Amazon Fire TV Stick o Chromecast con Google TV, ninguno de estos mandos podrá navegar por esas interfaces porque esos reproductores no tienen receptor IR integrado. En esos casos conviene configurar primero el televisor para que se encienda directamente en la entrada de TDT o cable tradicional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Flipper Big Button y SeKi Grande según el usuario",
+    "paragraphs": [
+      "Evalúa primero el nivel de autonomía real de quien va a usar el control remoto cada día. Si la persona suele perderse en los menús del televisor, cambia de entrada HDMI sin darse cuenta o tiene deterioro cognitivo, el sobrecoste del Flipper Big Button se amortiza en la primera semana al evitar visitas de soporte y frustraciones.",
+      "Si el usuario maneja con soltura los números de canal, recuerda qué botón sirve para qué función y simplemente necesita teclas mucho más grandes y legibles, el SeKi Grande cumple exactamente ese papel por menos de la mitad de precio. Solo asegúrate de conservar el mando original funcionando para realizar el clonado inicial de sus 18 teclas y guardar una copia de pilas alcalinas AAA de buena calidad para mantener un alcance infrarrojo estable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Flipper Big Button sirve para Smart TV Samsung o LG modernas?",
+      "answer": "Sí, mientras el televisor tenga receptor infrarrojo (prácticamente todos los Samsung y LG lo conservan en la parte inferior de la pantalla). Podrás encender, apagar, cambiar canales y ajustar volumen, aunque no tendrás funciones de voz ni puntero."
+    },
+    {
+      "question": "¿Se borran los botones del SeKi Grande si se queda sin pilas?",
+      "answer": "No. Tanto el SeKi Grande como el SeKi Slim guardan la programación aprendida en memoria permanente no volátil, por lo que al cambiar las pilas AAA mantienen exactamente la configuración previa."
+    },
+    {
+      "question": "¿Cuál de los dos es más fácil de configurar si no tengo el mando viejo?",
+      "answer": "El Flipper Big Button, porque incluye biblioteca de códigos pregrabados y búsqueda automática por marca. El SeKi Grande no trae códigos de fábrica y necesita copiar la señal desde un mando original operativo."
+    },
+    {
+      "question": "¿Puedo controlar televisor y decodificador a la vez con el SeKi Grande?",
+      "answer": "Sí. Como cada botón aprende por separado, puedes programar la tecla de encendido y volumen con el mando de la tele, y las teclas de canales y números con el mando del decodificador."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

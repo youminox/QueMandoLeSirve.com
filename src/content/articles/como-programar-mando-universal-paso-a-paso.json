@@ -1,0 +1,210 @@
+{
+  "id": 34,
+  "slug": "como-programar-mando-universal-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Mando Universal Paso a Paso (Con y Sin Código)",
+  "metaDescription": "Los 3 métodos universales para configurar cualquier control remoto en tu televisor o decodificador: código directo, búsqueda automática y aprendizaje IR.",
+  "primaryKeyword": "como programar un mando universal paso a paso",
+  "secondaryKeywords": [
+    "configurar control remoto universal sin codigo",
+    "busqueda automatica mando tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar un mando universal paso a paso",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz multiprotocolo (NEC, RC5, RC6, SIRC)",
+    "compatibility": "Televisores, barras de sonido, decodificadores TDT y Blu-ray",
+    "programming": "Código directo, búsqueda automática o aprendizaje IR"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen tres formas de programar un mando universal en tu televisor o decodificador: introducir el código de 4 o 5 dígitos de la marca tras mantener pulsado SETUP (o MAGIC), ejecutar la búsqueda automática apuntando al equipo hasta que se apague, o copiar botón por botón mediante aprendizaje IR si conservas el control original.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Sencillo para 1 TV",
+      "bestFor": "Sustituir un mando de televisor perdido sin complicaciones",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Compatible con prácticamente todas las marcas de TV (LG, Samsung, Sony, Philips, TCL, Hisense)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 17 € / $14 – $19",
+      "keySpecs": [
+        "Configuración rápida en menos de 30 segundos",
+        "Función de aprendizaje IR para copiar teclas sueltas",
+        "Teclas de acceso directo a menú y guía",
+        "Base de datos actualizada para Smart TV"
+      ],
+      "pros": [
+        "Manual en español claro con códigos bien organizados",
+        "Permite clonar botones específicos de un mando antiguo",
+        "Muy resistente a caídas cotidianas"
+      ],
+      "cons": [
+        "Solo controla un dispositivo (televisor)",
+        "No incluye botón físico de micrófono ni puntero"
+      ],
+      "analysis": "El One For All Contour TV URC1210 demuestra por qué los mandos universales de marca reconocida superan a las copias genéricas sin instrucciones. Además de incluir una tabla de códigos precisa, integra la función SimpleSet para las marcas principales y un receptor IR frontal capaz de aprender órdenes de cualquier otro control remoto infrarrojo que aún funcione parcialmente.",
+      "queryES": "one for all contour tv urc1210",
+      "queryUS": "one for all contour tv urc1210 remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Multidispositivo 4 en 1",
+      "bestFor": "Unificar televisor, barra de sonido, decodificador TDT y reproductor",
+      "signalType": "Infrarrojo (IR) gran angular",
+      "compatibilityScope": "Controla hasta 4 equipos simultáneos con macros y volumen combinado",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 30 € / $25 – $33",
+      "keySpecs": [
+        "Control independiente para 4 dispositivos (TV, STB, Audio, Blu-ray)",
+        "Modo Watch TV para encender varios equipos con un toque",
+        "Ángulo de emisión amplio de hasta 160 grados",
+        "Aprendizaje IR en cualquier tecla"
+      ],
+      "pros": [
+        "Permite controlar el volumen de la barra de sonido estando en modo TV",
+        "Emisor infrarrojo potente que no exige apuntar con precisión milimétrica",
+        "Construcción ergonómica con botones bien diferenciados"
+      ],
+      "cons": [
+        "Requiere leer la guía inicial si quieres programar macros",
+        "No controla dispositivos que funcionen solo por Bluetooth"
+      ],
+      "analysis": "Cuando en el salón conviven una pantalla, un decodificador de operador o TDT y una barra de sonido, el One For All Evolve 4 URC7145 elimina el exceso de controles sobre la mesa. Su función de bloqueo de volumen permite que las teclas de subir y bajar sonido actúen siempre sobre la barra de audio mientras las crucetas navegan por el televisor.",
+      "queryES": "one for all evolve 4 urc7145",
+      "queryUS": "one for all evolve 4 urc7145 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-compatibilidad",
+      "heading": "Antes de empezar: verifica si tu equipo usa infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "El 99 % de los mandos universales económicos emiten señales mediante luz infrarroja (IR) modulada a 38 kHz. Antes de intentar programarlo, confirma que tu televisor, proyector o decodificador dispone de ventana receptora IR. La práctica totalidad de televisores modernos (Samsung, LG, Sony, Philips, Xiaomi, TCL) mantienen el receptor infrarrojo activo para encendido y funciones básicas, incluso cuando el mando original de fábrica usa Bluetooth.",
+        "En cambio, dispositivos como el Amazon Fire TV Stick, el Google Chromecast con Google TV o el Apple TV 4K (en ciertos comandos) dependen exclusivamente de Bluetooth o HDMI-CEC. En esos casos, un mando universal IR tradicional no podrá emparejarse directamente con el dongle, aunque sí podrá controlar el televisor y pasar órdenes básicas si activas HDMI-CEC en los ajustes de la pantalla."
+      ]
+    },
+    {
+      "id": "metodo-1-codigo-directo",
+      "heading": "Método 1: Programación con código numérico directo",
+      "level": 2,
+      "paragraphs": [
+        "Es el método más rápido y fiable cuando tienes el listado de códigos del fabricante del mando universal. Cada marca de televisor utiliza un protocolo infrarrojo concreto (como NEC en LG, RC5/RC6 en Philips o SIRC en Sony) y el código numérico le indica al chip del mando qué protocolo cargar.",
+        "El procedimiento estándar en la mayoría de mandos universales (One For All, Philips, RCA, Thomson o Meliconi) sigue esta lógica:"
+      ],
+      "bullets": [
+        "1. Enciende manualmente el televisor o decodificador usando su botón físico.",
+        "2. Si es un mando multidispositivo, pulsa brevemente la tecla del equipo que vas a configurar (TV, STB, DVD o AUX).",
+        "3. Mantén pulsada la tecla SETUP (o MAGIC / SET / CODE SEARCH según la marca) durante 3 segundos hasta que el LED rojo parpadee dos veces o quede fijo.",
+        "4. Introduce el código de 4 o 5 dígitos de tu marca con el teclado numérico.",
+        "5. El LED parpadeará dos veces confirmando que el código se ha guardado. Apunta al televisor y pulsa POWER o VOL+ para comprobar si responde."
+      ],
+      "table": {
+        "caption": "Equivalencia de teclas de programación según marca de mando universal",
+        "headers": [
+          "Marca del Mando Universal",
+          "Tecla de entrada a programación",
+          "Cómo confirmar o guardar",
+          "Protocolo de confirmación LED"
+        ],
+        "rows": [
+          [
+            "One For All",
+            "MAGIC (3 seg)",
+            "Automático al marcar el último dígito",
+            "2 parpadeos rápidos"
+          ],
+          [
+            "Philips Universal",
+            "SETUP (5 seg)",
+            "Automático al marcar el código",
+            "El LED se apaga al aceptar"
+          ],
+          [
+            "RCA / GE",
+            "CODE SEARCH (3 seg)",
+            "Pulsar POWER o ENTER tras el código",
+            "El LED parpadea y se apaga"
+          ],
+          [
+            "Thomson / Hama",
+            "SET / CODE (3 seg)",
+            "Pulsar OK o esperar 2 segundos",
+            "LED fijo se apaga al validar"
+          ],
+          [
+            "Mandos genéricos TV-139F",
+            "SET + POWER a la vez",
+            "Pulsar SET tras respuesta del TV",
+            "LED parpadea durante el envío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-busqueda-automatica",
+      "heading": "Método 2: Configurar un mando universal sin código (búsqueda automática)",
+      "level": 2,
+      "paragraphs": [
+        "Si perdiste el folleto de códigos o tu televisor es de una marca poco común (como TD Systems, Engel, Schneider, Cecotec o pantallas ensambladas por terceros), la búsqueda automática fuerza al mando a probar todos sus códigos internos uno tras otro.",
+        "Enciende el televisor manualmente, mantén pulsado SETUP o MAGIC hasta que el LED quede encendido y pulsa una vez el botón de encendido (POWER) del mando universal. A partir de ese momento, pulsa repetidamente POWER (cada 1 o 2 segundos) o CH+ (según indique tu modelo) apuntando siempre a la pantalla. En el instante en que el televisor se apague, deja de pulsar y presiona OK o SETUP para fijar el código encontrado."
+      ],
+      "callout": {
+        "label": "Paciencia en el escaneo automático",
+        "text": "Un mando universal moderno puede almacenar entre 200 y 600 códigos de televisor. Si el primer barrido tarda, es normal pulsar el botón de prueba entre 30 y 80 veces antes de dar con el protocolo exacto de tu placa."
+      }
+    },
+    {
+      "id": "metodo-3-aprendizaje-ir",
+      "heading": "Método 3: Copiar botones por aprendizaje IR (Learning)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el mando original del televisor o decodificador todavía funciona —aunque le fallen algunas teclas o tenga la carcasa rota— puedes usar la función de aprendizaje IR si tu mando universal la incluye. Este sistema clona la frecuencia exacta del botón original sin depender de códigos de fábrica.",
+        "Coloca ambos mandos sobre una mesa, frente a frente, con sus diodos emisores separados unos 3 centímetros. Activa el modo aprendizaje en el mando universal (habitualmente manteniendo MAGIC y pulsando 9-7-5 en modelos One For All), selecciona la tecla vacía donde quieres grabar la orden y pulsa durante 2 segundos el botón equivalente del mando original hasta que el LED parpadee dos veces."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar errores al elegir un mando universal",
+    "paragraphs": [
+      "El error más habitual al comprar un control remoto universal de reemplazo es adquirir un modelo básico de televisor esperando que maneje un decodificador de fibra óptica, un proyector o un aire acondicionado. Cada categoría de aparato utiliza frecuencias y estructuras de comando distintas, por lo que debes comprobar siempre el número de dispositivos admitidos en la etiqueta.",
+      "Si solo necesitas sustituir el mando de un televisor en una segunda residencia o habitación, un modelo dedicado de un solo equipo como el One For All Contour TV resulta más cómodo y económico. Si buscas limpiar la mesa del salón y controlar televisor más equipo de sonido, apuesta por un modelo 4 en 1 con función de aprendizaje IR para no perder botones específicos como Input o Netflix."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el LED parpadea 4 veces o hace un parpadeo largo al meter el código?",
+      "answer": "Un parpadeo largo o cuatro destellos rápidos indican que el código introducido no existe en la memoria del mando o que tardaste demasiado tiempo entre dígito y dígito. Repite el proceso desde la tecla SETUP."
+    },
+    {
+      "question": "¿Puedo programar un mando universal en una Smart TV sin el botón de Netflix?",
+      "answer": "Sí. Aunque el mando universal no traiga botones dedicados de streaming, podrás abrir la pantalla de inicio con la tecla HOME o MENU y moverte por las aplicaciones usando las flechas de dirección y el botón OK."
+    },
+    {
+      "question": "¿Qué hago si el mando enciende la tele pero el botón de volumen cambia de canal?",
+      "answer": "Significa que el código cargado pertenece a un chasis similar pero no al exacto de tu televisor. Vuelve a ejecutar la búsqueda de códigos para encontrar la siguiente variante compatible de tu marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

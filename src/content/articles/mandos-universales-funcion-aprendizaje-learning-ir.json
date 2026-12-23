@@ -1,0 +1,253 @@
+{
+  "id": 131,
+  "slug": "mandos-universales-funcion-aprendizaje-learning-ir",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-universales",
+  "title": "Mejores Mandos Universales con Aprendizaje IR (Botón a Botón)",
+  "metaDescription": "Comparamos los mandos universales con modo Learning IR más fiables para copiar cualquier tecla de un mando antiguo, descatalogado o de marca desconocida.",
+  "primaryKeyword": "mandos universales funcion aprendizaje learning ir",
+  "secondaryKeywords": [
+    "mando copiador infrarrojos boton a boton",
+    "clonar mando viejo roto"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos universales funcion aprendizaje learning ir",
+  "amazonBrandsModels": [
+    "One For All Evolve 4 URC7145",
+    "SofaBaton U2",
+    "SeKi Grande",
+    "One For All URC4910"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz Learning + Bluetooth (según modelo)",
+    "compatibility": "Televisores, decodificadores TDT, barras de sonido y equipos antiguos",
+    "programming": "Copia directa cara a cara botón a botón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1783,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor mando universal con aprendizaje IR depende de cuántos equipos quieras unificar: el One For All Evolve 4 URC7145 ofrece el clonado botón a botón más rápido y fiable para cuatro dispositivos, mientras que el SofaBaton U2 añade control Bluetooth y configuración desde app para hasta quince aparatos. Si buscas sencillez extrema con teclas grandes, el SeKi Grande es la alternativa más práctica.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos universales con función Learning IR",
+    "headers": [
+      "Modelo",
+      "Equipos",
+      "Protocolos",
+      "Método de aprendizaje",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "One For All Evolve 4 URC7145",
+        "4 dispositivos",
+        "IR",
+        "Cara a cara en cualquier tecla",
+        "2× AAA"
+      ],
+      [
+        "SofaBaton U2",
+        "15 dispositivos",
+        "IR + Bluetooth",
+        "Cara a cara + base de datos por app",
+        "2× AA"
+      ],
+      [
+        "SeKi Grande",
+        "1 dispositivo (ampliable)",
+        "IR Learning puro",
+        "100% copia botón a botón",
+        "2× AAA"
+      ],
+      [
+        "One For All URC4910",
+        "1 TV (Samsung)",
+        "IR",
+        "Sin código + Learning para barra de sonido",
+        "2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Mejor equilibrio calidad-precio",
+      "bestFor": "Salones con TV, barra de sonido, decodificador y reproductor Blu-ray",
+      "signalType": "IR 38 kHz gran angular",
+      "compatibilityScope": "Hasta 4 equipos de cualquier marca vía código o aprendizaje IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Función Learning en prácticamente todas las teclas excepto modo",
+        "Doble LED emisor IR de amplio ángulo (hasta 160 grados)",
+        "Botón Combi Control para manejar volumen de barra sin cambiar de modo",
+        "Tecla Watch TV para encender varios equipos con una pulsación"
+      ],
+      "pros": [
+        "Clonado muy rápido: basta enfrentar ambos mandos a 3 cm",
+        "Memoria no volátil que conserva los códigos al cambiar las pilas",
+        "Ergonomía cómoda y botones de goma de buena respuesta táctil"
+      ],
+      "cons": [
+        "No controla dispositivos que solo funcionan por Bluetooth o RF",
+        "Sin pantalla LCD para identificar qué botón ha aprendido cada orden"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 destaca por combinar una base de datos europea y americana muy extensa con un receptor de aprendizaje infrarrojo sumamente tolerante. Cuando tienes un decodificador TDT regional o un amplificador antiguo que no aparece en ningún listado de códigos de 4 dígitos, solo tienes que entrar en el modo Copy, elegir la tecla destino y pulsar el botón del mando original frente a su cabeza infrarroja. Su emisor dual de gran angular evita tener que apuntar milimétricamente hacia el televisor, y el bloqueo de volumen permite que las teclas de subir y bajar sonido actúen siempre sobre la barra aunque estés manejando el reproductor.",
+      "queryES": "one for all evolve 4 urc7145 mando universal",
+      "queryUS": "one for all evolve 4 universal remote urc7145"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Más completo (IR + Bluetooth)",
+      "bestFor": "Usuarios avanzados con Smart TV, Apple TV, Fire TV y equipos raros",
+      "signalType": "IR + Bluetooth BLE",
+      "compatibilityScope": "Hasta 15 dispositivos combinados por nube y aprendizaje IR",
+      "powerOrBattery": "2× AA",
+      "priceRange": "45 € – 59 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda de desplazamiento",
+        "Aprendizaje IR botón a botón editable desde aplicación móvil",
+        "Emisores infrarrojos reforzados de largo alcance",
+        "Soporte nativo para macros y reasignación libre de teclas"
+      ],
+      "pros": [
+        "Permite renombrar cada tecla aprendida en la pantalla OLED",
+        "Combina dispositivos Bluetooth de streaming con aparatos IR clásicos",
+        "Base de datos en la nube con más de 500,000 modelos actualizados"
+      ],
+      "cons": [
+        "Requiere smartphone y app inicial para configurar y remapear",
+        "El aprendizaje no funciona para clonar señales Bluetooth, solo IR"
+      ],
+      "analysis": "El SofaBaton U2 resuelve el mayor punto débil de los mandos copiadores tradicionales: olvidar qué función guardaste en un botón de color o en una tecla auxiliar. Gracias a su pantalla OLED integrada y la app complementaria, puedes capturar comandos IR de un proyector, un ventilador de torre o un equipo Hi-Fi descatalogado y asignarles una etiqueta legible en el display. Además de la función Learning cara a cara, la app permite ajustar la duración de la pulsación y crear macros sencillas. Con dos pilas AA ofrece una autonomía notable superior al año de uso cotidiano.",
+      "queryES": "sofabaton u2 mando universal bluetooth infrarrojos",
+      "queryUS": "sofabaton u2 universal remote"
+    },
+    {
+      "name": "SeKi Grande",
+      "badge": "Mejor para mayores y uso simple",
+      "bestFor": "Personas mayores o quienes solo quieren botones grandes esenciales",
+      "signalType": "IR Learning puro",
+      "compatibilityScope": "Cualquier aparato con mando infrarrojo operativo",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 18 € / $15 – $20",
+      "keySpecs": [
+        "Solo 16 botones de gran tamaño y alto contraste",
+        "Sin códigos preprogramados: aprende 100% del mando original",
+        "Botones A/B superiores para alternar entre dos fuentes o equipos",
+        "Memoria permanente sin pérdida al retirar baterías"
+      ],
+      "pros": [
+        "Imposible desconfigurar el televisor por pulsar teclas equivocadas",
+        "Lectura inmediata incluso con baja visión",
+        "Copia comandos de TV, TDT o barra de sonido en menos de dos minutos"
+      ],
+      "cons": [
+        "Necesitas que el mando original funcione al menos en las teclas a copiar",
+        "No sirve para navegar por menús complejos de Smart TV o escribir texto"
+      ],
+      "analysis": "El SeKi Grande no trae códigos de fábrica porque está diseñado bajo una filosofía distinta: clonar únicamente las funciones que alguien realmente usa a diario (encendido, volumen, cambio de canal, silencio y entrada AV). Su proceso de aprendizaje es directo: mantienes pulsadas dos teclas para entrar en programación, apuntas el mando original a unos 3 centímetros y transfieres cada orden una por una. Al eliminar botones de Netflix, ajustes de imagen o teletexto, evita que personas mayores o huéspedes de un alojamiento turístico desprogramen la pantalla por accidente.",
+      "queryES": "mando universal seki grande botones grandes",
+      "queryUS": "seki grande learning remote control large buttons"
+    },
+    {
+      "name": "One For All URC4910",
+      "badge": "Reemplazo directo con Learning",
+      "bestFor": "Televisores Samsung con barra de sonido externa",
+      "signalType": "IR",
+      "compatibilityScope": "Todos los TV Samsung + aprendizaje IR para otro equipo",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "16 € – 22 € / $18 – $24",
+      "keySpecs": [
+        "Funciona al instante en televisores Samsung sin meter códigos",
+        "Tecla de aprendizaje para copiar volumen de barras de sonido",
+        "Botones dedicados de acceso rápido a plataformas de streaming",
+        "Construcción ligera con distribución familiar"
+      ],
+      "pros": [
+        "Cero curva de aprendizaje si vienes de un mando Samsung clásico",
+        "Permite clonar teclas concretas de un mando original viejo",
+        "Precio ajustado y disponible con envío rápido"
+      ],
+      "cons": [
+        "Orientado exclusivamente a televisores Samsung como equipo principal",
+        "No controla dispositivos por Bluetooth ni comandos de voz"
+      ],
+      "analysis": "Aunque el One For All URC4910 nace como reemplazo dedicado para televisores Samsung, incluye una función Learning muy útil que suele pasar desapercibida. Si tu televisor está conectado a un amplificador estéreo o una barra de sonido mediante cable óptico —donde el HDMI-CEC no transmite el control de volumen—, puedes enseñar a las teclas de volumen y silencio del URC4910 la señal infrarroja de la barra. Así mantienes la comodidad de un mando prácticamente idéntico al original sin depender de dos controles distintos sobre la mesa.",
+      "queryES": "one for all urc4910 mando samsung learning",
+      "queryUS": "one for all urc4910 replacement remote samsung"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-aprendizaje-ir",
+      "heading": "Cómo funciona exactamente el modo Learning IR botón a botón",
+      "level": 2,
+      "paragraphs": [
+        "Un mando universal convencional busca en su memoria interna un código de 3 a 5 dígitos que corresponde a un fabricante. El problema aparece cuando tienes un proyector poco común, un decodificador de operador local o un equipo Hi-Fi antiguo cuyo código no existe en esa tabla. Ahí es donde entra en juego el modo Learning (aprendizaje).",
+        "Los mandos con esta capacidad integran, además del LED emisor frontal, un pequeño fotodiodo receptor capaz de leer la frecuencia portadora (habitualmente 38 kHz) y la secuencia binaria exacta de pulsos que envía otro mando. Al enfrentar ambos controles cara a cara, el mando copiador graba esa trama en su memoria EEPROM no volátil y la asigna al botón que tú elijas."
+      ],
+      "bullets": [
+        "Coloca ambos mandos sobre una mesa plana, alineados frente a frente a una distancia de 2 a 5 centímetros.",
+        "Evita hacer la copia bajo luz solar directa o lámparas halógenas intensas, ya que saturan el receptor infrarrojo.",
+        "Mantén pulsada la tecla del mando original durante un segundo completo hasta que el LED del mando copiador parpadee confirmando la captura."
+      ],
+      "callout": {
+        "label": "Nota técnica",
+        "text": "El aprendizaje IR solo puede clonar señales de infrarrojos. Si tu mando original funciona únicamente por radiofrecuencia (RF 433 MHz) o Bluetooth sin emisor IR, ningún mando Learning infrarrojo podrá captar la señal."
+      }
+    },
+    {
+      "id": "cuando-necesitas-mando-copiador",
+      "heading": "Cuándo te conviene un mando con aprendizaje frente a uno de códigos",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta gastar tiempo copiando treinta botones uno a uno. La gran ventaja de modelos híbridos como el One For All Evolve 4 o el SofaBaton U2 es que puedes cargar el 90% de las funciones mediante código de marca o app en treinta segundos, y reservar el aprendizaje IR únicamente para esas dos o tres teclas rebeldes que faltan (como el cambio de formato de pantalla, el botón de subtítulos o el volumen de un amplificador antiguo).",
+        "Por el contrario, si el mando original ya está completamente muerto o lo perdiste, un mando Learning puro como el SeKi Grande no te servirá porque no tiene de dónde copiar la señal. En ese escenario necesitas obligatoriamente un mando con base de datos preprogramada o un reemplazo específico por modelo de televisor."
+      ]
+    },
+    {
+      "id": "limites-tecnicos-clonado-ir",
+      "heading": "Limitaciones reales del clonado infrarrojo (aires acondicionados y Bluetooth)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la función Learning resulta infalible con televisores, barras de sonido, proyectores y decodificadores, conviene conocer dos barreras técnicas importantes antes de comprar:",
+        "En primer lugar, los mandos de aire acondicionado split no envían una orden simple por tecla, sino una trama larga completa con temperatura, modo, velocidad y posición de lamas en cada pulsación. Un mando universal de TV con aprendizaje suele quedarse sin memoria tras copiar cuatro o cinco combinaciones de un split. En segundo lugar, los streamers modernos como Fire TV Stick o Chromecast con Google TV utilizan Bluetooth para navegar, por lo que requieren un mando híbrido como el SofaBaton U2 en lugar de un copiador IR simple."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un mando universal con aprendizaje IR",
+    "paragraphs": [
+      "Lo primero es comprobar si tu mando original todavía emite señal en las teclas que necesitas rescatar. Un truco rápido consiste en abrir la cámara trasera de tu smartphone, apuntar el frontal del mando hacia la lente y pulsar los botones dañados: si ves un destello violeta o blanco en la pantalla del teléfono, el diodo funciona y podrás clonar esas órdenes antes de que las pistas de goma dejen de hacer contacto por completo.",
+      "El segundo factor es la capacidad de memoria y la disposición física de las teclas. Si solo quieres simplificar la vida a una persona mayor eliminando botones sobrantes, elige un modelo minimalista como el SeKi Grande. Si buscas sustituir tres o cuatro mandos del salón en uno solo, prioriza un diseño con teclas de color, guía de programación y botón dedicado para fijar el volumen en el equipo de audio, como el One For All Evolve 4 URC7145. Y si en tu mueble conviven aparatos infrarrojos clásicos con un Apple TV o Fire TV por Bluetooth, da el salto al SofaBaton U2 para gestionarlo todo desde una sola pantalla OLED."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borran las teclas aprendidas cuando se acaban las pilas?",
+      "answer": "No en los modelos actuales como One For All Evolve 4, SofaBaton U2 o SeKi Grande. Todos utilizan memoria flash o EEPROM no volátil que conserva los códigos aprendidos durante semanas o meses mientras cambias las baterías."
+    },
+    {
+      "question": "¿Puedo copiar un botón de un mando diferente en cada tecla del mando universal?",
+      "answer": "Sí. Esa es una de las mayores ventajas del modo Learning: puedes asignar el encendido de la TV en el botón Power, el volumen de la barra de sonido en las teclas de volumen y el cambio de entrada de un conmutador HDMI en una tecla auxiliar, todo dentro del mismo perfil."
+    },
+    {
+      "question": "¿Sirve un mando con aprendizaje IR para copiar el mando de un aire acondicionado?",
+      "answer": "No es recomendable. Los mandos de climatización transmiten paquetes de datos extensos en cada pulsación y la memoria de los mandos universales de TV no está diseñada para almacenar estados completos de temperatura y modo. Para climatización conviene usar un mando específico de aire acondicionado."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 35,
+  "slug": "como-registrar-recalibrar-puntero-lg-magic-remote",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Registrar, Desvincular y Recalibrar el LG Magic Remote",
+  "metaDescription": "Soluciona problemas del puntero y registro Bluetooth de tu LG Magic Remote con la combinación exacta de botones (Home + Back) y calibración del giroscopio.",
+  "primaryKeyword": "como registrar recalibrar lg magic remote",
+  "secondaryKeywords": [
+    "desvincular mando magico lg",
+    "puntero lg no aparece solucion"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como registrar recalibrar lg magic remote",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR (encendido)",
+    "compatibility": "Televisores LG webOS (series 2018 a 2025)",
+    "programming": "Registro automático con rueda OK / Desvincular Home + Back"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1252,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para registrar el LG Magic Remote, apunta al televisor y pulsa la rueda central (OK) durante 2 segundos hasta ver el aviso de vinculación en pantalla. Si el puntero falla o no aparece, desvincúlalo manteniendo pulsados HOME y BACK a la vez durante 5 segundos hasta que el LED de encendido parpadee tres veces, y vuelve a pulsar OK para registrarlo y calibrar el giroscopio.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Original Bluetooth + Puntero",
+      "bestFor": "Televisores LG webOS recientes que requieren puntero, rueda y micrófono",
+      "signalType": "Bluetooth + Infrarrojo (IR)",
+      "compatibilityScope": "Gamas LG OLED, QNED, NanoCell y UHD 2021–2024 (compatible retroactivamente con webOS 2018–2020 en la mayoría de modelos)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "32 € – 45 € / $35 – $49",
+      "keySpecs": [
+        "Giroscopio integrado para puntero en pantalla",
+        "Rueda de desplazamiento central clicable",
+        "Micrófono para comandos de voz ThinQ y Alexa",
+        "Emparejamiento NFC Tap-to-Connect en modelos compatibles"
+      ],
+      "pros": [
+        "Experiencia idéntica al mando original de fábrica",
+        "Permite controlar decodificadores externos vía IR universal",
+        "Muy fluido para escribir contraseñas y navegar en webOS"
+      ],
+      "cons": [
+        "Precio elevado frente a mandos infrarrojos simples",
+        "No es compatible con televisores LG antiguos sin receptor Bluetooth integrado"
+      ],
+      "analysis": "El LG Magic Remote MR24GA combina un diodo infrarrojo (encargado de encender y apagar el televisor) con un enlace Bluetooth bidireccional que transmite los datos del giroscopio y el audio del micrófono. Si compras un reemplazo genérico sin Bluetooth, perderás tanto el puntero aéreo como los comandos por voz, por lo que conviene verificar siempre la referencia oficial MR21GA, MR22GA, MR23GA o MR24GA.",
+      "queryES": "lg magic remote mr24ga original",
+      "queryUS": "lg magic remote mr24ga original"
+    },
+    {
+      "name": "LG AKB75095308 (Infrarrojo estándar)",
+      "badge": "Alternativa económica sin puntero",
+      "bestFor": "Usuarios que prefieren cruceta tradicional o televisores sin Bluetooth",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Casi todos los televisores LG LED, LCD y Smart TV webOS",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Funcionamiento directo sin emparejamiento",
+        "Teclado numérico completo para TDT",
+        "Botones físicos dedicados de Netflix y Prime Video",
+        "Consumo de pilas mínimo"
+      ],
+      "pros": [
+        "Funciona al instante al poner las pilas",
+        "Ideal para personas mayores que se marean con el puntero flotante",
+        "Muy económico como mando secundario"
+      ],
+      "cons": [
+        "No tiene puntero aéreo ni búsqueda por voz",
+        "Obliga a apuntar directamente hacia el sensor del televisor"
+      ],
+      "analysis": "Aunque no ofrece la agilidad del Magic Remote, el LG AKB75095308 es la solución más práctica cuando el puntero aéreo resulta incómodo o cuando necesitas un mando resistente para uso diario en TDT y aplicaciones básicas. Al operar exclusivamente por infrarrojos, nunca sufre desvinculaciones Bluetooth.",
+      "queryES": "mando lg akb75095308 original",
+      "queryUS": "lg akb75095308 remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-registro-bluetooth",
+      "heading": "Por qué se desvincula el LG Magic Remote y cómo funciona su doble señal",
+      "level": 2,
+      "paragraphs": [
+        "Una confusión muy frecuente con el LG Magic Remote es pensar que el mando está estropeado porque el botón de encendido funciona, pero el puntero no aparece en pantalla ni responde la voz. Esto ocurre porque el mando mágico trabaja con dos tecnologías distintas: el botón rojo de encendido envía una orden por infrarrojos (IR), mientras que el puntero, la rueda y el micrófono viajan por Bluetooth.",
+        "Tras un corte eléctrico, una actualización de firmware de webOS o cuando las pilas bajan de 2,4 voltios en conjunto, el módulo Bluetooth del televisor puede perder la sesión activa. El resultado es un mando que solo obedece como un control infrarrojo básico hasta que se vuelve a registrar."
+      ]
+    },
+    {
+      "id": "pasos-desvincular-y-registrar",
+      "heading": "Cómo desvincular y volver a registrar el Magic Remote paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando no responde al agitarlo o aparece el mensaje de error indicando que el Magic Remote no está compatible o se ha desconectado, debes forzar un borrado de caché Bluetooth antes de volver a emparejarlo."
+      ],
+      "bullets": [
+        "1. Enciende el televisor LG y espera 20 segundos a que cargue completamente el sistema webOS.",
+        "2. Apunta al televisor y mantén pulsados simultáneamente los botones HOME (icono de la casita) y BACK (flecha de retroceso) durante 5 segundos.",
+        "3. Observa el botón rojo de encendido del mando: parpadeará tres veces seguidas indicando que se ha borrado el registro Bluetooth anterior.",
+        "4. Pulsa una vez la rueda central (OK) apuntando a la pantalla. Tras un par de segundos aparecerá la notificación 'El mando Magic Remote se ha registrado correctamente'."
+      ],
+      "table": {
+        "caption": "Combinaciones oficiales de botones en LG Magic Remote",
+        "headers": [
+          "Acción técnica",
+          "Combinación de botones",
+          "Tiempo de pulsación",
+          "Señal de confirmación"
+        ],
+        "rows": [
+          [
+            "Registrar mando nuevo",
+            "Rueda central (OK)",
+            "1–2 segundos",
+            "Banner de registro en pantalla webOS"
+          ],
+          [
+            "Desvincular / Resetear BT",
+            "HOME + BACK (simultáneos)",
+            "5 segundos",
+            "3 parpadeos en el LED del botón Power"
+          ],
+          [
+            "Desvincular y registrar directo",
+            "HOME + BACK, luego OK",
+            "5 seg + 1 seg",
+            "3 parpadeos seguidos de registro nuevo"
+          ],
+          [
+            "Comprobar estado IR",
+            "POWER o VOL+",
+            "Pulsación corta",
+            "El televisor responde aunque no haya puntero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recalibrar-puntero-giroscopio",
+      "heading": "Cómo recalibrar el puntero si tiembla o se desvía hacia un lado",
+      "level": 2,
+      "paragraphs": [
+        "El cursor del Magic Remote utiliza un sensor giroscópico interno de tres ejes. Con el uso diario o tras apoyar el mando de lado mientras se despierta del reposo, el punto cero del giroscopio puede quedar desfasado, provocando que tengas que torcer la muñeca para llegar a la esquina opuesta del televisor.",
+        "Para recalibrar el puntero al instante, apoya el mando completamente quieto sobre una mesa plana durante 3 segundos sin tocar ningún botón. Después, levántalo y agítalo suavemente de izquierda a derecha mientras apuntas al centro de la pantalla. Si el desvío persiste, entra en Ajustes > General > Sistema > Ajustes adicionales > Opciones de puntero, donde puedes ajustar la velocidad de seguimiento y el tamaño del cursor."
+      ],
+      "callout": {
+        "label": "Fallo típico de pilas AA",
+        "text": "El giroscopio del Magic Remote consume bastante más energía que un mando tradicional. Cuando las pilas AA están al 20 %, el televisor suele cortar primero el puntero y el micrófono para ahorrar batería, dejando activas solo las teclas infrarrojas. Prueba siempre con pilas alcalinas nuevas antes de tramitar una garantía."
+      }
+    },
+    {
+      "id": "compatibilidad-entre-generaciones",
+      "heading": "Qué hacer si el televisor dice 'Este Magic Remote no es compatible'",
+      "level": 2,
+      "paragraphs": [
+        "LG cambia la referencia de su Magic Remote cada año (MR20GA, MR21GA, MR22GA, MR23GA, MR24GA). Aunque físicamente parecen casi iguales, la compatibilidad retroactiva no es universal. Por ejemplo, un MR24GA suele funcionar en televisores de 2021 a 2024, pero no siempre enlaza en gamas antiguas de 2017 o 2018 (como las series UJ o SK).",
+        "Si ves el aviso de incompatibilidad al pulsar la rueda OK, comprueba en la etiqueta trasera de tu televisor el año exacto de fabricación y verifica que el módulo Bluetooth interno del televisor esté encendido desde una app móvil como LG ThinQ."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Original vs compatible: qué revisar antes de comprar un repuesto LG",
+    "paragraphs": [
+      "En el mercado abundan imitaciones de Magic Remote por debajo de 15 euros que copian la forma curva del mando original, pero carecen de chip Bluetooth y giroscopio. Si necesitas el puntero aéreo y la búsqueda por voz, desconfía de los anuncios que omiten la palabra Bluetooth o que indican que no necesitan emparejamiento.",
+      "Si tu televisor LG es un modelo básico de entrada (series LQ o LM sin Bluetooth integrado), comprar un Magic Remote original tampoco activará el puntero porque la placa base del televisor no dispone de antena receptora. En ese escenario, un mando infrarrojo oficial como el AKB75095308 te dará el 100 % de las funciones disponibles gastando la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo activo el puntero si desapareció mientras veía una película?",
+      "answer": "El puntero se oculta automáticamente tras unos segundos de inactividad para no molestar en pantalla. Basta con agitar ligeramente el mando hacia los lados o girar la rueda central arriba y abajo para que vuelva a aparecer."
+    },
+    {
+      "question": "¿Puedo usar dos Magic Remote a la vez en el mismo televisor LG?",
+      "answer": "No. El protocolo Bluetooth de webOS solo permite mantener registrado un Magic Remote activo por televisor. Al registrar un segundo mando, el primero queda automáticamente desvinculado."
+    },
+    {
+      "question": "¿Sirven las pilas recargables en el LG Magic Remote?",
+      "answer": "Pueden funcionar, pero las pilas recargables NiMH entregan 1,2 V por celda (2,4 V en total) frente a los 1,5 V de las alcalinas (3,0 V). Ese voltaje más bajo hace que el mando muestre aviso de batería baja antes de tiempo o pierda alcance Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

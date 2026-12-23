@@ -1,0 +1,236 @@
+{
+  "id": 45,
+  "slug": "samsung-mando-universal-ir-aa59-00741a",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Samsung AA59-00741A y BN59-01199F: Mando Directo IR Económico",
+  "metaDescription": "Ponemos a prueba el mando infrarrojo clásico AA59-00741A / BN59-01199F para televisores Samsung LED, LCD y Smart TV sin necesidad de programación.",
+  "primaryKeyword": "samsung aa59-00741a bn59-01199f",
+  "secondaryKeywords": [
+    "mando directo samsung sin programar",
+    "control remoto samsung led lcd barato",
+    "repuesto infrarrojo samsung"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Samsung AA59-00741A",
+  "amazonBrandsModels": [
+    "Samsung AA59-00741A",
+    "Samsung BN59-01199F",
+    "One For All URC4910",
+    "Samsung BN59-01312A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz)",
+    "compatibility": "TV Samsung LED, LCD, Plasma, QLED y Crystal UHD",
+    "programming": "Sin códigos ni emparejamiento (Plug & Play)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1639,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung AA59-00741A (y su variante casi idéntica BN59-01199F) es el repuesto infrarrojo más práctico y económico para prácticamente cualquier televisor Samsung fabricado entre 2008 y la actualidad. Funciona al instante al ponerle dos pilas AAA, sin códigos ni emparejamiento Bluetooth, cubriendo encendido, volumen, canales TDT, entradas HDMI y menú Smart Hub, aunque prescinde de micrófono de voz.",
+  "comparisonTable": {
+    "caption": "Samsung AA59-00741A frente a sus principales alternativas para TV Samsung",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Botones de streaming",
+      "Control por voz",
+      "Aprendizaje barra sonido",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Samsung AA59-00741A / BN59-01199F",
+        "IR 38 kHz",
+        "Smart Hub (sin logos)",
+        "No",
+        "No",
+        "8 € – 12 € / $9 – $14"
+      ],
+      [
+        "One For All URC4910",
+        "IR con aprendizaje",
+        "4 teclas configurables",
+        "No",
+        "Sí (función Learning)",
+        "18 € – 24 € / $20 – $26"
+      ],
+      [
+        "Samsung BN59-01312A (Smart Remote)",
+        "Bluetooth + IR",
+        "Netflix, Prime Video, Rakuten",
+        "Sí (Bixby / Alexa)",
+        "Vía HDMI-CEC / IR",
+        "28 € – 42 € / $30 – $45"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung AA59-00741A / BN59-01199F",
+      "badge": "Compra directa más económica",
+      "bestFor": "Reemplazar mandos rotos o como segundo mando para personas mayores",
+      "signalType": "IR 38 kHz (código NEC Samsung)",
+      "compatibilityScope": "Televisores Samsung LCD, LED, Plasma, Crystal UHD, QLED y Neo QLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Teclado numérico completo 0–9 para acceso directo a canales TDT",
+        "Botón dedicado Smart Hub y teclas multimedia (Play, Pause, Stop)",
+        "Funcionamiento inmediato sin programación ni códigos",
+        "Alcance infrarrojo estable de 7 a 9 metros"
+      ],
+      "pros": [
+        "Precio imbatible y cero configuración inicial",
+        "Incluye números físicos ausentes en los Smart Remote modernos",
+        "Compatible incluso con televisores Samsung QLED recientes por IR"
+      ],
+      "cons": [
+        "Sin micrófono para comandos de voz ni puntero",
+        "Plástico ligero y botones de goma algo blandos en copias genéricas"
+      ],
+      "analysis": "El Samsung AA59-00741A —junto con su hermano gemelo BN59-01199F que añade botones de función ligera más modernos— sigue siendo el estándar de batalla para cualquier televisor Samsung. La marca coreana mantiene intacto su juego principal de códigos infrarrojos desde hace más de quince años, por lo que basta insertar dos pilas AAA para encender desde un LCD de 32 pulgadas de 2010 hasta una pantalla Crystal UHD o QLED actual. Su gran ventaja frente al mando minimalista de serie es la presencia del teclado numérico completo del 0 al 9, algo muy agradecido en hogares donde se ve la TDT o televisión por cable tradicional. También conserva botones físicos de teletexto, cambio de fuente (Source), menú de ajustes (Tools/Settings) y acceso al menú Smart Hub. Eso sí, al ser puramente infrarrojo requiere apuntar hacia el sensor del televisor y no sustituye las búsquedas por voz de Bixby o Alexa.",
+      "queryES": "mando samsung AA59-00741A BN59-01199F original",
+      "queryUS": "Samsung AA59-00741A BN59-01199F replacement remote"
+    },
+    {
+      "name": "One For All URC4910",
+      "badge": "Mejor acabado y aprendizaje",
+      "bestFor": "Quienes usan barra de sonido externa y quieren mejor tacto de teclas",
+      "signalType": "IR 38 kHz con aprendizaje",
+      "compatibilityScope": "Todos los televisores Samsung + aprendizaje IR de barras de sonido",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Base de datos preprogramada específica para Samsung sin códigos",
+        "Función Learning para copiar volumen y encendido de barra de sonido",
+        "3 teclas de acceso rápido personalizables para apps",
+        "Construcción ergonómica superior con acabado mate"
+      ],
+      "pros": [
+        "Tacto de pulsación firme y chasis mucho más robusto",
+        "Permite controlar el volumen de una barra de sonido sin cambiar de mando",
+        "Garantía de compatibilidad directa del fabricante europeo"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que un AA59-00741A",
+        "Tampoco incorpora micrófono Bluetooth para voz"
+      ],
+      "analysis": "El One For All URC4910 está diseñado específicamente para ocupar el lugar de un mando Samsung clásico pero corrigiendo sus dos puntos débiles: la fragilidad del plástico en los repuestos baratos y la incapacidad de manejar equipos de audio externos. Gracias a su modo de aprendizaje infrarrojo, puedes clonar las teclas de volumen y silencio de una barra de sonido Bose, Sonos o JBL directamente en el mando del televisor. Para usuarios que ven mucho contenido en streaming, sus teclas de acceso rápido también agilizan la apertura de aplicaciones sin perder el teclado numérico.",
+      "queryES": "One For All URC4910 mando Samsung",
+      "queryUS": "One For All URC4910 Samsung replacement remote"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Experiencia Smart TV original",
+      "bestFor": "Televisores Samsung 4K/8K recientes con Tizen OS que usan voz",
+      "signalType": "Bluetooth LE + IR",
+      "compatibilityScope": "Smart TV Samsung desde serie RU/TU/AU/BU/CU/QLED en adelante",
+      "powerOrBattery": "2× AA / AAA según versión",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "Emparejamiento Bluetooth para controlar el TV sin apuntar",
+        "Micrófono integrado para asistentes de voz",
+        "Botones directos para Netflix, Prime Video y Rakuten TV",
+        "Diseño minimalista con balancines metálicos de volumen y canal"
+      ],
+      "pros": [
+        "Control omnidireccional por radiofrecuencia sin línea de visión",
+        "Calidad de construcción original y respuesta inmediata en Tizen",
+        "Búsqueda por voz funcional en YouTube y navegador"
+      ],
+      "cons": [
+        "Precio notablemente más alto y sin teclado numérico físico",
+        "Requiere emparejamiento inicial (Return + Play/Pause 3 segundos)"
+      ],
+      "analysis": "Si tu televisor Samsung venía de fábrica con un Smart Remote minimalista y echas de menos hablarle al micrófono o cambiar de volumen con el mando apuntando al techo, el BN59-01312A es la alternativa que mantiene intacta la experiencia original de Tizen. A diferencia del AA59-00741A, utiliza Bluetooth de bajo consumo para casi todas las órdenes excepto el encendido por infrarrojos. Su contrapartida es el coste y la ausencia de números físicos, lo que obliga a abrir un teclado en pantalla si sintonizas canales de TDT con frecuencia.",
+      "queryES": "mando Samsung BN59-01312A original",
+      "queryUS": "Samsung BN59-01312A original smart remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-aa59-00741a-vs-bn59-01199f",
+      "heading": "Diferencias reales entre el AA59-00741A y el BN59-01199F",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas online como Amazon es habitual encontrar ambos códigos juntos o ver que uno sustituye al otro. Técnicamente comparten exactamente la misma placa base, la misma frecuencia portadora infrarroja de 38 kHz y la misma matriz de comandos para televisores Samsung.",
+        "La diferencia es puramente estética y de distribución de teclas secundarias: el AA59-00741A clásico incluye botones dedicados como Search o E-Manual heredados de las series F y H de 2013–2014, mientras que el BN59-01199F actualiza esa zona con accesos más limpios para Smart Hub, Extra y Guía de programación en televisores de las series J, K, M y posteriores."
+      ],
+      "bullets": [
+        "Ambos mandos son 100 % intercambiables en cualquier televisor Samsung que tenga receptor IR.",
+        "Las teclas principales (Power, Source, 0–9, Volumen, Canales, Cruceta, Return y Exit) envían exactamente el mismo código hexadecimal."
+      ]
+    },
+    {
+      "id": "compatibilidad-televisores-samsung-actuales",
+      "heading": "¿Funciona en televisores Samsung QLED, Crystal UHD y Smart TV nuevos?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. Aunque los modelos de gama media y alta de Samsung incluyen de serie un Smart Remote Bluetooth sin números (incluso con carga solar), todos los televisores de la marca siguen integrando el diodo receptor infrarrojo en el marco inferior, habitualmente junto al LED rojo de standby.",
+        "Esto convierte al AA59-00741A en una herramienta muy útil como segundo mando para personas mayores que se lían con el control minimalista, o como solución de emergencia cuando el mando Bluetooth se desvincula o se queda sin batería. Al pulsar el botón de encendido o el botón Smart Hub, el televisor responde al instante sin necesidad de configurar nada en Tizen."
+      ],
+      "callout": {
+        "label": "Ojo con los Samsung The Frame y módulos One Connect",
+        "text": "En modelos con caja externa One Connect (como The Frame o QLED tope de gama), el receptor infrarrojo puede estar alojado en el módulo de sensores del marco inferior o en la propia caja según el año; asegúrate de no tapar el sensor con una barra de sonido."
+      }
+    },
+    {
+      "id": "calidad-construccion-alcance-ir",
+      "heading": "Ergonomía, alcance infrarrojo y cómo distinguir una buena copia",
+      "level": 2,
+      "paragraphs": [
+        "El formato alargado y ligeramente curvado en la parte trasera del AA59-00741A resulta cómodo en la mano y reparte bien el peso de las dos pilas AAA. Su LED infrarrojo frontal ofrece un ángulo de apertura generoso de unos 35 a 40 grados y alcanza sin problemas los 8 metros en un salón estándar.",
+        "Dado que Samsung ya no fabrica masivamente esta referencia concreta para modelos antiguos, la mayoría de unidades disponibles por debajo de 10 euros son compatibles de terceros. En los reemplazos económicos de buena calidad la serigrafía aguanta años, pero conviene evitar las unidades ultraligeras sin marca donde los contactos de las pilas suelen perder presión o los botones direccionales hacen doble pulsación tras pocos meses."
+      ]
+    },
+    {
+      "id": "cuando-no-conviene-este-mando",
+      "heading": "Limitaciones frente a un Smart Remote Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener claras dos ausencias antes de comprarlo. La primera es la falta de micrófono: si estás acostumbrado a dictar títulos en YouTube o pedirle a Bixby que cambie de entrada HDMI, este mando infrarrojo no tiene esa capacidad.",
+        "La segunda limitación es la línea de visión directa. Si tienes el televisor colgado muy alto o una barra de sonido ancha justo delante del borde inferior de la pantalla, la señal infrarroja puede rebotar mal y obligarte a levantar el brazo para apuntar al receptor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el AA59-00741A",
+    "paragraphs": [
+      "Comprueba primero que el problema está en tu mando viejo y no en el receptor del televisor. Apunta el emisor frontal de tu mando antiguo hacia la cámara trasera de tu móvil y pulsa cualquier tecla: si no ves una luz morada parpadeando en la pantalla del teléfono, el mando está muerto y un AA59-00741A lo sustituirá al instante.",
+      "Elige el Samsung AA59-00741A o BN59-01199F si buscas gastar lo mínimo posible, necesitas botones numéricos reales del 0 al 9 para ver la TDT o quieres un mando secundario indestructible en casa. En cambio, si usas barra de sonido conectada por cable óptico sin HDMI-CEC y odias manejar dos mandos, te compensará pagar un poco más por el One For All URC4910 con función de aprendizaje. Y si tu prioridad absoluta es el control por voz sin apuntar a la tele, ve directamente a por el Samsung BN59-01312A."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Tengo que programar o meter códigos en el Samsung AA59-00741A?",
+      "answer": "No. Solo debes colocar dos pilas AAA nuevas respetando la polaridad y apuntar al televisor Samsung. Viene grabado de fábrica con los códigos infrarrojos estándar de la marca."
+    },
+    {
+      "question": "¿Sirve el AA59-00741A para entrar al menú de servicio de Samsung?",
+      "answer": "Sí, es precisamente uno de los mandos favoritos de los técnicos para acceder al menú oculto de servicio en televisores Samsung pulsando en secuencia rápida con la tele en standby: Info, Menu, Mute y Power."
+    },
+    {
+      "question": "¿Puedo usar este mando y el Smart Remote Bluetooth a la vez en la misma tele?",
+      "answer": "Sí, son totalmente compatibles de forma simultánea. Puedes tener el Smart Remote sobre la mesa para búsquedas por voz y el AA59-00741A al lado para cambiar canales numéricos de TDT sin conflictos."
+    },
+    {
+      "question": "¿Qué hago si el botón Smart Hub no abre las aplicaciones?",
+      "answer": "En modelos Samsung muy antiguos (anteriores a 2012) o en televisores sin Smart TV, ese botón puede no tener función asignada o abrir únicamente el menú multimedia básico. En cualquier Smart TV con Tizen abre la barra inferior de apps sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

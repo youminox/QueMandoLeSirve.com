@@ -1,0 +1,200 @@
+{
+  "id": 88,
+  "slug": "como-usar-funcion-aprendizaje-ir-learning-copiar-mando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Usar la Función Aprendizaje (IR Learning) para Clonar Teclas",
+  "metaDescription": "Guía técnica para enfrentar dos mandos a 3 cm y copiar exactamente las funciones que faltan (Netflix, Source, Ambilight o volumen de barra) en tu universal.",
+  "primaryKeyword": "como usar funcion aprendizaje ir learning mando",
+  "secondaryKeywords": [
+    "clonar botones de un mando a otro",
+    "copiar mando original a universal"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar funcion aprendizaje ir learning mando",
+  "amazonBrandsModels": [
+    "One For All Evolve 4 URC7145",
+    "SeKi Grande"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Captura y reproducción de tramas Infrarrojas (IR 36–56 kHz)",
+    "compatibility": "Televisores, barras de sonido, decodificadores TDT, receptores AV y proyectores IR",
+    "programming": "Enfrentado cabeza con cabeza a 2–5 cm en modo Learning"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1482,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función aprendizaje (IR Learning) permite que un mando universal grabe en su memoria interna el código infrarrojo exacto de cualquier tecla de un mando original. Para usarla, coloca ambos mandos sobre una mesa enfrentados punta contra punta a una distancia de 2 a 5 cm, activa el modo Learning en el mando receptor, pulsa la tecla de destino y después presiona la tecla que quieres copiar en el mando original hasta que el LED confirme la grabación.",
+  "products": [
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "El mejor universal con Learning",
+      "bestFor": "Unificar hasta 4 equipos y copiar teclas raras como Ambilight, HDMI o barras de sonido",
+      "signalType": "IR 38 kHz + Aprendizaje avanzado",
+      "compatibilityScope": "TV, decodificador, barra de sonido/amplificador y reproductores IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "20 € – 28 € / $22 – $30",
+      "keySpecs": [
+        "Memoria EEPROM capaz de aprender funciones en prácticamente cualquier tecla",
+        "Combinación rápida Magic + 975 para entrar en modo aprendizaje",
+        "Actividades Watch TV y Watch Movie para controlar TV y barra de sonido a la vez",
+        "Ángulo de emisión amplio para no tener que apuntar con precisión milimétrica"
+      ],
+      "pros": [
+        "Gran capacidad de memoria para clonar decenas de botones sin saturarse",
+        "Permite reasignar el volumen de la barra de sonido dentro del modo TV"
+      ],
+      "cons": [
+        "No clona mandos que transmitan exclusivamente por Bluetooth o radiofrecuencia (RF)",
+        "Requiere seguir el manual la primera vez para memorizar la secuencia Magic + 975"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 es uno de los mandos universales más equilibrados del mercado cuando la base de datos automática se queda corta en botones específicos. Si al configurar tu televisor Philips, Sony o Samsung notas que falta el botón de Ambilight, el cambio directo de entrada HDMI 2 o el control de graves de tu barra de sonido, su sistema Learning resuelve el problema en un minuto. Basta pulsar Magic durante 3 segundos, marcar 975 y enfrentar el mando original a unos 3 centímetros para copiar la señal IR exacta en la tecla que prefieras.",
+      "queryES": "one for all evolve 4 urc7145",
+      "queryUS": "one for all urc7145 universal remote"
+    },
+    {
+      "name": "SeKi Grande",
+      "badge": "Clonación total para mayores",
+      "bestFor": "Personas mayores que solo necesitan 6 u 8 botones grandes copiados de su TV y TDT",
+      "signalType": "IR Learning puro (100 % clonable)",
+      "compatibilityScope": "Cualquier dispositivo infrarrojo (TV, decodificador TDT, equipo de música)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Botones extragrandes de alto contraste con funciones básicas (Power, Vol, Ch, Mute)",
+        "No usa códigos de marcas: se programa copiando directamente del mando original",
+        "Mantiene la memoria almacenada incluso cuando se agotan o cambian las pilas",
+        "Carcasa ergonómica muy ligera y fácil de sujetar"
+      ],
+      "pros": [
+        "Imposible desconfigurarlo por error en el uso diario: no tiene menús ni teclas sobrantes",
+        "Puedes mezclar el encendido del TV con el cambio de canal del decodificador en un solo mando"
+      ],
+      "cons": [
+        "Exige tener el mando original funcionando para poder copiar sus botones",
+        "No sirve para navegar por aplicaciones complejas de Smart TV"
+      ],
+      "analysis": "A diferencia de los universales tradicionales, el SeKi Grande prescinde de bases de datos de códigos y basa todo su funcionamiento en el aprendizaje IR. Esto lo convierte en una herramienta ideal para personas mayores o entornos de hostelería: en cinco minutos copias el encendido y volumen del televisor junto con los canales del decodificador de TDT o cable, y el usuario obtiene un mando simplificado sin riesgo de pulsar entradas equivocadas.",
+      "queryES": "mando seki grande botones grandes",
+      "queryUS": "seki grande learning remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-aprendizaje-ir",
+      "heading": "Qué es exactamente el modo IR Learning y qué limitaciones tiene",
+      "level": 2,
+      "paragraphs": [
+        "Un mando con función de aprendizaje incorpora un pequeño fotodiodo receptor en su extremo frontal, además del clásico diodo emisor. Cuando activas el modo Learning, el microcontrolador del mando universal queda a la escucha, mide la duración de los pulsos de luz infrarroja que envía tu mando original y guarda esa secuencia binaria en una memoria no volátil asociada a la tecla elegida.",
+        "Esta técnica es infalible para recuperar botones que los códigos universales estándar suelen omitir: Source/Input, Ambilight, Sleep, Picture Mode, Subtitle, Netflix o el control de volumen de una barra de sonido antigua. Sin embargo, tiene una regla física inquebrantable: solo funciona con señales infrarrojas. Si el mando que quieres copiar transmite por Bluetooth (como muchos botones de voz de Samsung, LG Magic Remote o Fire TV) o por radiofrecuencia RF (portones de garaje, ventiladores de techo), el sensor IR no detectará ninguna señal."
+      ],
+      "callout": {
+        "label": "Cómo saber si el botón original es IR",
+        "text": "Apunta el mando original hacia la cámara trasera de tu teléfono móvil y pulsa el botón que deseas copiar. Si ves un destello violeta o blanco en la pantalla del móvil, es infrarrojo y se puede clonar sin problemas."
+      }
+    },
+    {
+      "id": "paso-a-paso-enfrentar-mandos",
+      "heading": "Procedimiento paso a paso para clonar teclas sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante usa una combinación inicial distinta para abrir la memoria de grabación, la mecánica física es idéntica en todos los mandos universales con aprendizaje (One For All, SeKi, Chunghop, Philips o Meliconi). Sigue este orden sobre una superficie plana y con buena estabilidad:"
+      ],
+      "bullets": [
+        "1. Pon pilas nuevas en ambos mandos: una batería débil en el mando emisor produce tramas incompletas que luego fallan a más de dos metros del televisor.",
+        "2. Coloca los dos mandos sobre una mesa, perfectamente alineados cabeza con cabeza (LED frente a LED), dejando una separación de entre 2 y 5 centímetros.",
+        "3. Evita la luz solar directa o lámparas halógenas justo encima, ya que el ruido infrarrojo ambiental puede corromper la lectura.",
+        "4. Activa el modo aprendizaje en el mando receptor (por ejemplo, manteniendo Magic + 975 en One For All, o Power + Vol+ en modelos SeKi).",
+        "5. Pulsa una vez la tecla de destino en el mando universal (el LED parpadeará rápido esperando señal).",
+        "6. Mantén pulsada la tecla original durante 1 segundo hasta que el LED del mando universal parpadee dos veces confirmando el guardado."
+      ]
+    },
+    {
+      "id": "combinaciones-learning-marcas-comunes",
+      "heading": "Combinaciones de acceso al modo aprendizaje según marca",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante protege el modo de grabación bajo una combinación de teclas para evitar que se borren funciones accidentalmente durante el uso cotidiano. En la siguiente tabla tienes las secuencias más habituales en España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Secuencias de entrada y guardado en los principales mandos con IR Learning",
+        "headers": [
+          "Marca / Modelo",
+          "Entrar en modo Learning",
+          "Confirmación de tecla grabada",
+          "Salir y guardar memoria"
+        ],
+        "rows": [
+          [
+            "One For All (Evolve, Contour, Smart)",
+            "Mantener Magic (3 s) > marcar 9 7 5",
+            "2 parpadeos del LED azul/rojo",
+            "Mantener Magic (3 s)"
+          ],
+          [
+            "SeKi (Grande, Slim, Medium)",
+            "Mantener Power + Vol+ (5 s) hasta LED fijo",
+            "LED parpadea 2 veces y vuelve a fijo",
+            "Esperar 10 s sin pulsar nada"
+          ],
+          [
+            "Meliconi (Gumbody / Fully 8)",
+            "Mantener tecla equipo + OK o seguir guía LEARN",
+            "3 parpadeos rápidos del LED",
+            "Pulsar tecla de modo o esperar 15 s"
+          ],
+          [
+            "BroadLink RM4 Mini (App)",
+            "Elegir dispositivo > Aprender botón en app",
+            "Aviso en pantalla del móvil",
+            "Guardado automático en la nube"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-tipicos-al-clonar",
+      "heading": "Por qué falla la clonación y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al usar IR Learning es pulsar el botón del mando original de forma demasiado breve (un toque nervioso de décimas de segundo) o demasiado pegado al sensor receptor, saturando el fotodiodo. Mantener una distancia de 3 cm y presionar la tecla origen de forma continua durante un segundo completo suele resolver el 90 % de los errores de lectura.",
+        "Otro caso particular ocurre con los mandos de aire acondicionado split. A diferencia de un televisor, cada vez que pulsas 'Subir temperatura' en el mando de un aire acondicionado, este envía una trama larguísima con todo el estado completo (modo, temperatura, ventilador, lamas y reloj). Muchos mandos universales de TV no tienen suficiente búfer para tramas tan largas, por lo que para climatización siempre conviene usar un universal específico de aire acondicionado o un controlador como BroadLink."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene comprar un mando con función Learning",
+    "paragraphs": [
+      "Si en tu salón conviven varios aparatos —por ejemplo, un televisor conectado a un decodificador de operador y a una barra de sonido— es casi seguro que ningún código pregrabado cubrirá el 100 % de las teclas especiales. Elegir un universal con función Learning como el One For All Evolve 4 URC7145 te da la tranquilidad de poder rellenar cualquier hueco copiando el botón exacto del mando de fábrica antes de guardarlo en un cajón.",
+      "Por el contrario, si buscas un control simplificado para una persona mayor que se confunde con los menús de Smart TV, un modelo de aprendizaje puro con pocos botones grandes como el SeKi Grande evita frustraciones diarias, siempre que todavía conserves operativos los mandos originales para realizar la copia inicial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borran los botones clonados cuando cambio las pilas?",
+      "answer": "En mandos modernos de marcas reconocidas (One For All, SeKi, Meliconi) los códigos aprendidos se almacenan en memoria EEPROM no volátil y permanecen guardados aunque retires las pilas durante horas o días."
+    },
+    {
+      "question": "¿Puedo copiar un botón de Netflix o Prime Video de mi mando original?",
+      "answer": "Sí, siempre que ese botón transmita por infrarrojos y no por Bluetooth. Muchos televisores LG, Samsung o Hisense envían códigos IR estándar en sus teclas de streaming que puedes copiar a cualquier botón libre de tu universal."
+    },
+    {
+      "question": "¿Puedo clonar el mando de un garaje o ventilador RF con IR Learning?",
+      "answer": "No. Los mandos de portones, persianas motorizadas y la mayoría de ventiladores de techo operan por radiofrecuencia (habitualmente 433 MHz o 868 MHz) y no emiten luz infrarroja, por lo que un mando universal IR no puede capturarlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 58,
+  "slug": "codigos-mando-universal-tv-lg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV LG (Todas las Series)",
+  "metaDescription": "Tabla actualizada de códigos de 3, 4 y 5 dígitos para enlazar cualquier mando universal con televisores LG OLED, NanoCell, webOS y LCD antiguos.",
+  "primaryKeyword": "codigos mando universal tv lg",
+  "secondaryKeywords": [
+    "codigo control remoto universal pantalla lg",
+    "programar mando universal lg"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv lg",
+  "amazonBrandsModels": [
+    "One For All URC4911",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz Protocolo NEC (LG estándar)",
+    "compatibility": "LG OLED, QNED, NanoCell, UHD webOS, LED y LCD/Plasma antiguos",
+    "programming": "Código 3, 4 o 5 dígitos / Búsqueda automática / Repuesto directo sin código"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1385,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de mando universal más efectivos para televisores LG son 1840, 2182 y 1423 en mandos de 4 dígitos (como One For All, Steren o Philips), 10178 y 11423 en formatos de 5 dígitos, y 004, 012 o 106 en controles de 3 dígitos. Además, la mayoría de televisores LG fabricados desde 2012 comparten el mismo protocolo infrarrojo NEC, por lo que un repuesto dedicado LG funciona sin programar nada.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All URC4911",
+      "badge": "Repuesto dedicado LG sin códigos",
+      "bestFor": "Sustituir el mando de cualquier LG webOS, OLED, NanoCell o LED sin introducir códigos",
+      "signalType": "Infrarrojo (IR) nativo LG",
+      "compatibilityScope": "100 % de televisores LG LCD, LED, Plasma, NanoCell, QNED y OLED",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Funciona nada más insertar las pilas sin buscar códigos",
+        "Incluye teclas dedicadas para Netflix, Prime Video y YouTube",
+        "Función de aprendizaje IR para copiar botones de una barra de sonido",
+        "Distribución idéntica a los mandos clásicos de LG con acceso rápido a Ajustes"
+      ],
+      "pros": [
+        "Cero configuración inicial en pantallas LG",
+        "Teclas de volumen y canal de gran tamaño y tacto suave",
+        "Permite controlar también el volumen de una barra de sonido mediante aprendizaje"
+      ],
+      "cons": [
+        "No incluye puntero aéreo ni micrófono como el Magic Remote original",
+        "No sirve para otras marcas de televisor"
+      ],
+      "analysis": "Si estás buscando códigos porque has perdido el mando original de tu televisor LG, el One For All URC4911 te ahorra por completo el proceso de prueba y error. Viene preprogramado de fábrica con el mapa completo de comandos NEC que utilizan los televisores LG desde hace más de quince años, incluyendo accesos directos a Smart TV, entradas HDMI y menús de imagen. Además, incorpora función de aprendizaje para que puedas asignarle el volumen de tu barra de sonido y manejarlo todo con un solo mando económico.",
+      "queryES": "One For All URC4911 mando LG",
+      "queryUS": "One For All URC4911 LG replacement remote"
+    },
+    {
+      "name": "LG AKB75095308",
+      "badge": "Formato clásico LG Plug & Play",
+      "bestFor": "Quienes prefieren la disposición tradicional de LG con botones directos de Smart TV",
+      "signalType": "Infrarrojo (IR) 38 kHz",
+      "compatibilityScope": "Televisores LG LED, UHD 4K, webOS y modelos clásicos",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "8 € – 14 € / $9 – $15",
+      "keySpecs": [
+        "Replica exacta del mando estándar incluido en gamas UHD de LG",
+        "Botones físicos dedicados para Netflix y Amazon Prime Video",
+        "No requiere emparejamiento ni códigos de 4 o 5 dígitos",
+        "Teclado numérico completo y cruceta con acceso a Q.Menu y Settings"
+      ],
+      "pros": [
+        "Precio muy bajo y compatibilidad inmediata al poner las pilas",
+        "Muy intuitivo para personas mayores frente a los mandos minimalistas",
+        "Incluye teclas de teletexto, subtítulos y guía EPG"
+      ],
+      "cons": [
+        "Sin control por voz ni cursor en pantalla",
+        "Plástico más ligero que el One For All URC4911"
+      ],
+      "analysis": "El LG AKB75095308 es el estándar clásico de infrarrojos para televisores LG y resulta compatible prácticamente con toda la historia reciente de la marca, incluyendo series OLED y NanoCell que originalmente traían Magic Remote. Es la alternativa más económica cuando necesitas recuperar el control total de los canales TDT, el teclado numérico y los menús de configuración sin pelearte con listas interminables de códigos universales.",
+      "queryES": "mando LG AKB75095308",
+      "queryUS": "LG AKB75095308 replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-codigos-lg-3-4-5-digitos",
+      "heading": "Tabla de códigos de mando universal para TV LG (3, 4 y 5 dígitos)",
+      "level": 2,
+      "paragraphs": [
+        "La longitud del código que debes introducir depende exclusivamente de la marca de tu mando universal, no del televisor LG. Los controles económicos de bazar o supermercado suelen trabajar con códigos de 3 dígitos; marcas como One For All, Philips, Thomson o Steren utilizan 4 dígitos; y los mandos de operadores de cable o modelos GE/RCA en América emplean códigos de 5 dígitos.",
+        "Prueba los códigos en el orden en que aparecen en la siguiente tabla, empezando por los más recientes para Smart TV webOS y dejando los últimos para pantallas LCD o de tubo antiguas."
+      ],
+      "table": {
+        "caption": "Códigos verificados para televisores y pantallas LG según longitud",
+        "headers": [
+          "Formato / Marca del mando",
+          "Códigos principales (Smart TV / OLED / webOS)",
+          "Códigos secundarios (LCD / Plasma / Antiguos)"
+        ],
+        "rows": [
+          [
+            "4 dígitos (One For All, Philips, Vivanco, Thomson)",
+            "1840, 2182, 1423, 2731, 3106",
+            "0178, 0037, 0714, 0856, 1178, 1265"
+          ],
+          [
+            "5 dígitos (GE, RCA, DirectTV, Totalplay, Izzi)",
+            "11423, 12731, 13397, 12424",
+            "10178, 10037, 10700, 10856, 11265"
+          ],
+          [
+            "3 dígitos (Universales genéricos / Chunghop)",
+            "004, 012, 106, 148, 215",
+            "001, 009, 030, 043, 056, 112"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-introducir-codigo-tv-lg",
+      "heading": "Cómo introducir el código paso a paso en tu mando universal",
+      "level": 2,
+      "paragraphs": [
+        "Para que el televisor LG reconozca la programación, enciéndelo manualmente usando el botón físico situado debajo del logotipo central de la pantalla (o en la parte trasera inferior) antes de empezar. Apunta el mando universal directamente al sensor infrarrojo del televisor, que suele estar junto al LED rojo de espera.",
+        "Aunque cada fabricante cambia ligeramente el nombre de la tecla de configuración (Setup, Magic, Code Search o Set), el procedimiento sigue casi siempre la misma secuencia lógica."
+      ],
+      "bullets": [
+        "Mantén pulsada la tecla TV o Setup durante 3 segundos hasta que el LED rojo del mando quede encendido fijo o parpadee dos veces.",
+        "Introduce el código de 3, 4 o 5 dígitos de la tabla superior (por ejemplo, 1840 o 11423).",
+        "Pulsa el botón Power del mando apuntando al televisor LG; si la pantalla se apaga, el código es correcto.",
+        "Vuelve a encender el televisor y comprueba volumen, cambio de canal y botón Home/Smart antes de confirmar con OK o Setup."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si el botón Power apaga el televisor pero las teclas de volumen o menú no responden bien, prueba el siguiente código de la tabla: LG mantuvo el encendido común pero cambió algunos comandos de Smart TV en la transición a webOS."
+      }
+    },
+    {
+      "id": "busqueda-automatica-sin-codigo",
+      "heading": "Qué hacer si ningún código de la lista funciona (Búsqueda automática)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un mando universal genérico tiene una base de datos desactualizada o tu pantalla es un modelo comercial o monitor-TV híbrido de LG, la introducción manual puede fallar. En ese caso, activa el modo de búsqueda automática de códigos.",
+        "Con el televisor LG encendido, mantén pulsado Setup + TV hasta que el LED parpadee, y ve pulsando el botón Power (o Canal +) cada segundo apuntando a la pantalla. El mando irá recorriendo toda su memoria interna enviando señales de apagado. En el instante exacto en que el televisor se apague, deja de pulsar y presiona OK o Setup para guardar ese código en la memoria."
+      ]
+    },
+    {
+      "id": "magic-remote-vs-infrarrojos",
+      "heading": "Por qué un mando universal no tiene puntero ni voz en LG",
+      "level": 2,
+      "paragraphs": [
+        "Todos los códigos de esta guía utilizan el protocolo infrarrojo estándar de LG (NEC a 38 kHz). Esto permite encender el televisor, subir el volumen, cambiar de canal, abrir el menú Home de webOS y navegar con las flechas por Netflix o YouTube sin ningún problema.",
+        "Sin embargo, ningún mando universal infrarrojo de 3, 4 o 5 dígitos puede replicar el puntero aéreo tipo ratón ni el micrófono del LG Magic Remote original, ya que esas dos funciones viajan por radiofrecuencia Bluetooth bidireccional. Si necesitas el puntero y los comandos por voz, necesitarás un Magic Remote original de la serie correspondiente al año de tu televisor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo dejar los códigos y comprar un mando dedicado para LG",
+    "paragraphs": [
+      "Programar un mando universal que ya tienes por casa es la solución más rápida y gratuita para salir del paso. No obstante, los mandos universales genéricos suelen sacrificar teclas muy útiles en televisores LG, como el acceso rápido a Settings (el icono de engranaje), la lista rápida de entradas HDMI o los accesos directos a plataformas de streaming.",
+      "Si el mando universal que estás intentando configurar no logra abrir el menú inteligente o tiene botones demasiado pequeños, compensa invertir entre 10 y 18 euros en un mando dedicado como el One For All URC4911 o el repuesto clásico LG AKB75095308. Ambos funcionan al instante sin introducir códigos y conservan intacta la ergonomía pensada para webOS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estos códigos para un televisor LG OLED o NanoCell reciente?",
+      "answer": "Sí. Aunque las gamas OLED, QNED y NanoCell incluyen Magic Remote Bluetooth, todas conservan el receptor infrarrojo en el marco inferior y responden a códigos como 1840, 2182, 1423 o 11423."
+    },
+    {
+      "question": "¿Cómo enciendo mi televisor LG si no tengo mando para empezar a programarlo?",
+      "answer": "Busca el pequeño botón o joystick físico justo debajo del LED rojo central del televisor (en modelos antiguos puede estar en el lateral derecho trasero) y púlsalo una vez."
+    },
+    {
+      "question": "¿Puedo usar el mando de un decodificador de operador para controlar mi TV LG?",
+      "answer": "Sí. La mayoría de mandos de Movistar, Orange, Totalplay o Izzi permiten programar el botón TV con códigos LG de 4 o 5 dígitos como 1840, 1423 o 11423 para controlar encendido y volumen."
+    },
+    {
+      "question": "¿Por qué el botón Home o Smart no funciona tras poner el código?",
+      "answer": "Los códigos antiguos como 0178 o 004 corresponden a televisores LG previos a Smart TV. Cambia a un código moderno como 1840, 2182 o 11423 para recuperar los botones de aplicaciones y menú."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

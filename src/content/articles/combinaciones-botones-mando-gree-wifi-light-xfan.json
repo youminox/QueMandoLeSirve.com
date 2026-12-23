@@ -1,0 +1,207 @@
+{
+  "id": 178,
+  "slug": "combinaciones-botones-mando-gree-wifi-light-xfan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Combinaciones Secretas del Mando Gree y Daitsu: Wi-Fi, X-Fan y Light",
+  "metaDescription": "Domina la función X-Fan anti-moho, el emparejamiento Wi-Fi (Mode + WiFi) y los atajos de bloqueo y luz de pantalla en mandos Gree, Daitsu y Vaillant.",
+  "primaryKeyword": "combinaciones botones mando gree x-fan wifi",
+  "secondaryKeywords": [
+    "activar modo wifi aire acondicionado gree daitsu",
+    "que es x-fan salud en gree"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre combinaciones botones mando gree x-fan wifi",
+  "amazonBrandsModels": [
+    "Gree YAN1F1",
+    "Gree YBOF2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario (trama completa Gree)",
+    "compatibility": "Splits Gree, Daitsu, Mundoclima, Vaillant, Sinclair y Ferroli OEM",
+    "programming": "Directo sin códigos en modelos originales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los mandos de aire acondicionado Gree, Daitsu y modelos fabricados bajo plataforma Gree (series YAN1F1, YBOF2 y YAP1F), mantener pulsados + y - bloquea el teclado para niños, pulsar Mode + WiFi (o Turbo + Mode según versión) inicia el reset del módulo Wi-Fi, y activar X-Fan hace girar el ventilador interior unos minutos tras apagar el split para secar la batería y evitar malos olores y moho.",
+  "comparisonTable": {
+    "caption": "Combinaciones de botones y funciones clave en mandos Gree / Daitsu",
+    "headers": [
+      "Combinación o tecla",
+      "Tiempo de pulsación",
+      "Icono en pantalla",
+      "Efecto real en el split"
+    ],
+    "rows": [
+      [
+        "Botón + y Botón - a la vez",
+        "2 segundos (mando encendido o apagado)",
+        "Candado cerrado",
+        "Activa o desactiva el bloqueo infantil de teclas"
+      ],
+      [
+        "Mode + Botón - a la vez",
+        "2 segundos (mando apagado)",
+        "Cambia °C / °F",
+        "Alterna grados Celsius y Fahrenheit en la pantalla"
+      ],
+      [
+        "Mode + WiFi (o Turbo + Mode)",
+        "3–5 segundos con el split encendido o recién enchufado",
+        "Parpadeo Wi-Fi / Pitido",
+        "Resetea el módulo Wi-Fi y entra en modo emparejamiento (Gree+ / Ewpe Smart)"
+      ],
+      [
+        "Tecla X-Fan (o Fan + Mode en mandos antiguos)",
+        "1 pulsación en modo Frío o Dry",
+        "Aspa / X-FAN",
+        "Mantiene el ventilador interior girando 2–10 min al apagar para secar humedad"
+      ],
+      [
+        "Tecla Light",
+        "1 pulsación (o mantener 3 s según modelo)",
+        "Bombilla",
+        "Apaga el display LED de temperatura de la unidad interior por la noche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Repuesto estándar Gree / Daitsu",
+      "bestFor": "Sustituir mandos perdidos de splits Gree, Daitsu, Mundoclima o Sinclair",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Gamas domésticas Gree, Daitsu ASD/APD, Mundoclima y clones OEM",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $13 – $19",
+      "keySpecs": [
+        "Teclas directas X-Fan, Light, Temp, Clock, Sleep y Turbo",
+        "Pantalla LCD amplia con lectura clara de modos e iconos",
+        "Función I Feel (sensor de temperatura integrado en el mando)",
+        "Sin necesidad de configuración en unidades Gree compatibles"
+      ],
+      "pros": [
+        "Incluye los botones dedicados originales sin menús ocultos",
+        "Precio muy económico como mando de sustitución directo",
+        "Conserva la función I Feel y el apagado de display LED"
+      ],
+      "cons": [
+        "Los modelos más antiguos de YAN1F1 no traen tecla física Wi-Fi dedicada",
+        "Carcasa sin retroiluminación en la pantalla"
+      ],
+      "analysis": "Muchos usuarios que pierden el mando de un aire acondicionado Daitsu, Vaillant o Mundoclima desconocen que el fabricante real de la electrónica es Gree. El mando Gree YAN1F1 (y su variante actualizada YBOF2/YAP1F) funciona de inmediato al colocarle las pilas y te devuelve acceso directo a funciones que los mandos universales genéricos suelen omitir, como X-Fan, el sensor ambiente I Feel o el apagado nocturno del panel LED de la máquina interior.",
+      "queryES": "mando Gree YAN1F1 aire acondicionado",
+      "queryUS": "Gree YAN1F1 AC remote"
+    },
+    {
+      "name": "Gree YBOF2",
+      "badge": "Con botón Wi-Fi dedicado",
+      "bestFor": "Aires acondicionados Gree y Daitsu modernos con conectividad Wi-Fi",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits Gree Fairy, Bora, Lomo, Pular y Daitsu con módulo Wi-Fi",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Botón físico WiFi independiente en la parte inferior",
+        "Compatible con combinaciones de reset para app Gree+ y Ewpe Smart",
+        "Teclas I Feel, X-Fan, Health y Light integradas",
+        "Pantalla LCD de alto contraste con indicador de flujo de aire"
+      ],
+      "pros": [
+        "Facilita enormemente el emparejamiento tras cambiar de router",
+        "Botones bien espaciados y serigrafía duradera",
+        "Totalmente retrocompatible con splits Gree sin Wi-Fi"
+      ],
+      "cons": [
+        "No aporta Wi-Fi si la unidad interior no lleva el módulo instalado",
+        "Requiere pilas alcalinas o litio de 1.5V para mantener buen alcance"
+      ],
+      "analysis": "Si has cambiado de router o contraseña en casa y tu mando antiguo carece de botón Wi-Fi físico, el Gree YBOF2 (o la serie YAP1F) facilita reiniciar el punto de acceso del split en segundos mediante la combinación Mode + WiFi. Además, mantiene todas las funciones avanzadas de confort térmico de la plataforma Gree.",
+      "queryES": "mando Gree YBOF2 wifi",
+      "queryUS": "Gree YBOF2 remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "activar-modo-wifi-emparejamiento",
+      "heading": "Cómo activar el modo Wi-Fi y resetear la red en Gree y Daitsu",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias de compañía de internet o el aire acondicionado aparece desconectado en la app Gree+ o Ewpe Smart, necesitas borrar las credenciales antiguas de la unidad interior. El procedimiento depende de si tu mando incluye tecla física WiFi o no.",
+        "En mandos con botón WiFi (como YBOF2 o YAP1F): con el mando apagado o recién encendido el split en los primeros dos minutos tras darle corriente, pulsa simultáneamente Mode + WiFi durante 3 a 5 segundos (en algunas versiones basta mantener solo WiFi 3 segundos) hasta escuchar un pitido doble en la máquina interior y ver parpadear el icono Wi-Fi."
+      ],
+      "bullets": [
+        "Si tu mando NO tiene botón WiFi: prueba mantener pulsados Mode + Turbo durante 5 segundos apuntando al split.",
+        "Conecta tu móvil a la red Wi-Fi de 2.4 GHz (estas placas no admiten 5 GHz) antes de abrir la aplicación.",
+        "Si no pita al primer intento, corta la corriente del diferencial del aire durante 30 segundos, vuelve a subirlo y repite la combinación antes de que pasen 2 minutos."
+      ]
+    },
+    {
+      "id": "que-es-xfan-y-salud-en-gree",
+      "heading": "Qué es X-Fan y por qué evita el olor a humedad en el split",
+      "level": 2,
+      "paragraphs": [
+        "Al usar el aire acondicionado en modo Frío (Cool) o Deshumidificación (Dry), el intercambiador interior acumula condensación de agua. Si apagas el equipo de golpe y cierras las lamas con la batería mojada, el polvo atrapado junto con la humedad genera moho y olor a trapo húmedo al encenderlo al día siguiente.",
+        "La función X-Fan (que aparece en pantalla como un icono de aspas o el texto X-FAN) resuelve este problema de forma automática: cuando pulsas el botón de apagado en el mando, el compresor exterior se detiene, pero el ventilador interior sigue girando a baja velocidad durante unos 2 a 10 minutos para secar por completo las aletas de aluminio antes de detenerse."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "Mucha gente cree que el split está estropeado porque sigue echando aire tras apagarlo con el mando; si ves el icono de ventilador o X-FAN en el display, simplemente está completando el ciclo de secado anti-moho."
+      }
+    },
+    {
+      "id": "apagar-luz-display-y-desbloquear-mando",
+      "heading": "Cómo apagar la luz del split por la noche y quitar el candado del mando",
+      "level": 2,
+      "paragraphs": [
+        "Si el brillo blanco o azul de los números de temperatura en la pared te molesta para dormir, pulsa una vez el botón Light en tu mando Gree o Daitsu. Esto apaga la retroiluminación LED de la unidad interior manteniendo el equipo funcionando en silencio. Para volver a ver la temperatura, pulsa Light de nuevo.",
+        "Si de repente el mando muestra un pequeño candado en la pantalla LCD y no obedece ninguna tecla (ni siquiera encendido ni temperatura), se ha activado el bloqueo infantil. Mantén presionados al mismo tiempo los botones + y - durante dos segundos hasta que desaparezca el icono del candado."
+      ]
+    },
+    {
+      "id": "funcion-ifeel-y-salud-plasma",
+      "heading": "Para qué sirven I Feel y Health (icono de árbol o casa)",
+      "level": 2,
+      "paragraphs": [
+        "Al pulsar I Feel, el aire acondicionado deja de guiarse por la sonda de temperatura del techo (que suele leer aire más caliente) y utiliza el termómetro integrado dentro del propio mando a distancia, enviando una lectura cada pocos minutos por infrarrojos. Para que funcione bien, deja el mando en la mesa mirando hacia el split sin cubrirlo con cojines.",
+        "Por su parte, la tecla Health (o el icono de pino/casa) activa el generador de iones negativos o plasma frío en los splits que equipan ese módulo opcional, ayudando a precipitar polvo fino en suspensión sin afectar al consumo eléctrico apreciable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si necesitas reemplazar un mando Gree o Daitsu",
+    "paragraphs": [
+      "Antes de pedir un mando nuevo, busca el código impreso en la parte trasera del mando viejo (suele empezar por YAN, YBO, YAP o YB1FA) o en la etiqueta lateral de la unidad interior. Los mandos universales multiprotocolo de 1.000 códigos como el Chunghop K-1028E permiten encender y cambiar temperatura en splits Gree, pero casi nunca incluyen los botones dedicados de Wi-Fi, X-Fan o I Feel.",
+      "Por esa razón, si tu equipo es Gree, Daitsu, Mundoclima o Ferroli fabricado por Gree, elegir un repuesto específico como el YAN1F1 o el YBOF2 garantiza acceso completo a todas las combinaciones sin perder funciones de ahorro y mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el botón Wi-Fi de mi mando nuevo en el aire acondicionado?",
+      "answer": "Tener el botón WiFi en el mando no significa que la unidad interior tenga instalado el módulo Wi-Fi físico. Si tu split no trajo conectividad Wi-Fi de fábrica o como accesorio USB interno, la máquina ignorará esa señal."
+    },
+    {
+      "question": "¿Puedo dejar X-Fan activado todo el verano?",
+      "answer": "Sí, es lo más recomendable. Una vez activado, queda guardado en la configuración del mando para los modos Cool y Dry y solo consume unos pocos vatios del ventilador durante el secado final."
+    },
+    {
+      "question": "¿Cómo cambio de grados Fahrenheit (°F) a Celsius (°C) en el mando Gree?",
+      "answer": "Apaga el mando con el botón Power y mantén pulsados simultáneamente el botón Mode y el botón - (bajar temperatura) durante dos segundos hasta que la pantalla vuelva a mostrar °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

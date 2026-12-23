@@ -1,0 +1,244 @@
+{
+  "id": 63,
+  "slug": "one-for-all-urc1035-aire-acondicionado",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "One For All URC1035 para Aire Acondicionado: Análisis y Calidad",
+  "metaDescription": "Reseña del One For All URC1035 con pantalla retroiluminada y diseño ergonómico: la alternativa europea de mayor calidad frente a mandos universales genéricos.",
+  "primaryKeyword": "one for all urc1035 aire acondicionado",
+  "secondaryKeywords": [
+    "mando universal aire acondicionado pantalla retroiluminada",
+    "one for all climatizacion"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de One For All URC1035",
+  "amazonBrandsModels": [
+    "One For All URC1035",
+    "Chunghop KT-9018E",
+    "Chunghop K-1028E",
+    "BroadLink RM4 Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR Climatización (38 kHz multiprotocolo)",
+    "compatibility": "Daikin, Mitsubishi, Fujitsu, LG, Samsung, Haier y +250 marcas",
+    "programming": "Código por marca / Búsqueda automática sin códigos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1651,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El One For All URC1035 es el mando universal para aire acondicionado mejor construido de su categoría. Destaca frente a los genéricos baratos por su pantalla LCD retroiluminada en azul de gran contraste, botones de goma firmes y configuración simplificada por código de marca o búsqueda automática, siendo compatible con más de 250 marcas de splits y minisplits.",
+  "comparisonTable": {
+    "caption": "One For All URC1035 frente a mandos universales genéricos y control Wi-Fi",
+    "headers": [
+      "Modelo",
+      "Pantalla retroiluminada",
+      "Calidad constructiva",
+      "Base de datos / Compatibilidad",
+      "Funciones extra",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "One For All URC1035",
+        "Sí (LCD azul de alto contraste)",
+        "Alta (plástico rígido, diseño ergonómico)",
+        "Más de 250 marcas (splits europeos y americanos)",
+        "Botones I.Cool / I.Heat 1 toque, soporte de pared",
+        "19 € – 26 € / $22 – $29"
+      ],
+      [
+        "Chunghop KT-9018E",
+        "Sí (LCD estándar)",
+        "Media-baja (plástico ligero)",
+        "4,000 códigos (cubre marcas chinas y antiguas)",
+        "Reloj y temporizador encendido/apagado",
+        "9 € – 13 € / $10 – $14"
+      ],
+      [
+        "Chunghop K-1028E",
+        "No (LCD sin luz)",
+        "Básica",
+        "1,000 códigos clásicos",
+        "Linterna LED integrada",
+        "7 € – 11 € / $8 – $12"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "No (control desde el móvil)",
+        "Hub compacto USB",
+        "Base cloud IR + aprendizaje manual",
+        "Control fuera de casa, Alexa y Google",
+        "22 € – 29 € / $25 – $32"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC1035 (Mando Universal Aire Acondicionado)",
+      "badge": "Mejor calidad",
+      "bestFor": "Dormitorios y salones donde buscas un mando duradero, legible de noche y fácil de usar",
+      "signalType": "IR (38 kHz multiprotocolo AC)",
+      "compatibilityScope": "Daikin, Mitsubishi Electric, Fujitsu, LG, Samsung, Panasonic, Carrier, Midea, Haier, Gree",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "19 € – 26 € / $22 – $29",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada en azul al pulsar cualquier tecla",
+        "Accesos directos inteligentes I.Cool (24 °C) e I.Heat (20 °C)",
+        "Configuración rápida por marca o búsqueda automática",
+        "Incluye soporte de pared en la caja"
+      ],
+      "pros": [
+        "Legibilidad excelente en la oscuridad sin encender la luz del dormitorio",
+        "Tacto de botones muy superior al de los mandos genéricos chinos",
+        "Garantía y manual claro en español con códigos ordenados por marca"
+      ],
+      "cons": [
+        "No incluye termómetro ambiental en el propio mando (función I Feel)",
+        "Cuesta aproximadamente el doble que un Chunghop básico"
+      ],
+      "analysis": "Quien ha sufrido un mando universal barato sabe que sus botones suelen perder sensibilidad tras un par de veranos y que las pantallas sin luz obligan a usar el móvil para ver la temperatura de madrugada. El One For All URC1035 resuelve ambos problemas con una carcasa robusta, teclado limpio sin botones diminutos y una retroiluminación azul nítida que se activa con cada pulsación. Su base de datos prioriza las marcas de splits y minisplits más vendidas en Europa y Latinoamérica (Mitsubishi, Daikin, Fujitsu, Carrier, Midea, LG y Samsung), e incorpora las prácticas teclas I.Cool e I.Heat para fijar una temperatura confortable al instante. Además, viene con soporte de pared para dejarlo fijo junto a la puerta.",
+      "queryES": "One For All URC1035 aire acondicionado",
+      "queryUS": "One For All URC1035 air conditioner remote"
+    },
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Más códigos raros",
+      "bestFor": "Aires acondicionados de marcas blancas, antiguos o de importación económica",
+      "signalType": "IR (4,000 códigos AC)",
+      "compatibilityScope": "Más de 1,000 modelos y marcas blancas (Mundoclima, Johnson, Hisense, Mirage)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 13 € / $10 – $14",
+      "keySpecs": [
+        "Memoria ampliada de 4,000 códigos",
+        "Pantalla retroiluminada básica",
+        "Botones dedicados Fast Cool y Fast Heat",
+        "Reloj y temporizador programable"
+      ],
+      "pros": [
+        "Precio muy económico",
+        "Mayor probabilidad de encontrar códigos en marcas blancas muy raras",
+        "Muestra la temperatura seleccionada en números grandes"
+      ],
+      "cons": [
+        "Plásticos más finos y botones menos firmes que One For All",
+        "El escaneo automático completo puede llevar varios minutos"
+      ],
+      "analysis": "El Chunghop KT-9018E es el principal rival económico del One For All URC1035. Aunque su calidad de materiales es claramente inferior y la serigrafía tiende a borrarse antes con el uso intensivo, su enorme biblioteca de 4,000 códigos lo convierte en el plan B ideal cuando tienes un equipo de marca blanca o un aparato antiguo de hace más de quince años.",
+      "queryES": "Chunghop KT-9018E mando aire acondicionado",
+      "queryUS": "Universal AC remote KT-9018E"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Opción Wi-Fi / App",
+      "bestFor": "Encender el aire acondicionado desde el móvil antes de llegar a casa",
+      "signalType": "IR 360° + Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Miles de splits y minisplits mediante base cloud y clonado IR",
+      "powerOrBattery": "Cable USB 5V (siempre enchufado)",
+      "priceRange": "22 € – 29 € / $25 – $32",
+      "keySpecs": [
+        "Control remoto desde cualquier lugar vía app BroadLink",
+        "Compatible con Alexa y Google Assistant por voz",
+        "Capacidad de clonar tramas IR del mando original",
+        "Compatible con cable sensor externo HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "Permite climatizar la habitación antes de entrar en casa",
+        "Integración con rutinas de voz y horarios semanales",
+        "Emisión IR de 360 grados sin necesidad de apuntar"
+      ],
+      "cons": [
+        "No tiene botones físicos ni pantalla; dependes siempre del smartphone",
+        "Requiere un enchufe libre con visión directa hacia el split"
+      ],
+      "analysis": "Por un precio muy similar al del One For All URC1035, el BroadLink RM4 Mini propone un enfoque distinto: convertir tu aire acondicionado tradicional en un equipo inteligente controlado por Wi-Fi. Es ideal para segundas residencias o para programar encendidos antes de regresar del trabajo, aunque para el uso rápido en la mesilla de noche sigue siendo más cómodo tener un mando físico con botones como el URC1035.",
+      "queryES": "BroadLink RM4 Mini aire acondicionado",
+      "queryUS": "BroadLink RM4 Mini universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-constructiva-y-pantalla-nocturna",
+      "heading": "Calidad constructiva y pantalla retroiluminada para uso nocturno",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de mandos universales para climatización se fabrican con moldes genéricos muy delgados y tapas de pilas que ceden tras unas pocas caídas. En el One For All URC1035 se nota el estándar de diseño europeo: el chasis tiene buena rigidez torsional, un acabado ligeramente curvado que se adapta a la palma y teclas de goma con recorrido definido.",
+        "Su punto fuerte en el día a día es la retroiluminación azul de la pantalla LCD. Cuando duermes con el aire acondicionado encendido y necesitas subir un grado la temperatura o bajar la velocidad del ventilador a medianoche, basta con pulsar cualquier tecla para iluminar todos los iconos (modo frío, calor, deshumidificador, ventilación, oscilación de lamas y temperatura)."
+      ],
+      "bullets": [
+        "Dígitos centrales de gran tamaño fáciles de leer sin gafas.",
+        "Iconos estándar universales (copo de nieve, sol, gota, ventilador) muy claros.",
+        "Incluye soporte de pared con tornillos y tacos para fijarlo junto al interruptor de la luz."
+      ]
+    },
+    {
+      "id": "como-se-programa-one-for-all-urc1035",
+      "heading": "Cómo programar el One For All URC1035 en dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los mandos de televisión donde cada botón envía un comando aislado, un mando de aire acondicionado transmite en cada pulsación una trama infrarroja larga con el estado completo: modo, temperatura, velocidad del ventilador y posición de las lamas. Por ello es vital que el código coincida con la familia de tu split.",
+        "El One For All URC1035 ofrece dos vías de configuración. La primera consiste en buscar tu marca en el folleto incluido, mantener pulsada la tecla SET hasta que parpadee el código en pantalla, introducir el número con las flechas de temperatura y confirmar con OK. Si tu marca no figura o tiene varios códigos posibles, la búsqueda automática recorre los perfiles mientras apuntas al split hasta que este emite el pitido de recepción."
+      ],
+      "callout": {
+        "label": "Botones inteligentes I.Cool e I.Heat",
+        "text": "Una vez programado, el URC1035 incorpora dos accesos rápidos exclusivos: I.Cool fija el equipo automáticamente en modo frío a 24 °C con ventilación automática, mientras que I.Heat lo ajusta en modo bomba de calor a 20 °C, evitando que nadie deje el compresor forzado a 16 °C por error."
+      }
+    },
+    {
+      "id": "compatibilidad-marcas-splits-minisplits",
+      "heading": "Compatibilidad real con marcas de splits y minisplits",
+      "level": 2,
+      "paragraphs": [
+        "One For All declara compatibilidad con más de 250 marcas, cubriendo prácticamente todo el parque instalado en España y América Latina: Daikin, Mitsubishi Electric, Mitsubishi Heavy Industries, Fujitsu, General, LG, Samsung, Panasonic, Toshiba, Haier, Hisense, Midea, Gree, Carrier, York, Whirlpool y Trane.",
+        "Ten en cuenta que muchos aires acondicionados de marcas blancas o de grandes superficies (como modelos antiguos de Carrefour, Leroy Merlin o marcas locales latinoamericanas como Mirage) utilizan electrónica interna fabricada por Midea, Gree o AUX. Si no encuentras el nombre comercial de tu equipo en la lista de One For All, prueba los códigos de Midea o Gree o utiliza la búsqueda automática."
+      ]
+    },
+    {
+      "id": "limitaciones-frente-al-mando-original",
+      "heading": "Qué funciones avanzadas se pierden frente al mando original",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre con cualquier mando universal de climatización, el One For All URC1035 cubre al 100 % las funciones esenciales: encendido, apagado, selector de modo (Auto, Frío, Seco, Ventilador, Calor), ajuste de temperatura grado a grado, velocidad del ventilador y oscilación vertical de lamas (Swing), además del temporizador de encendido y apagado.",
+        "Sin embargo, no esperes controlar funciones propietarias muy específicas de gamas altas, como la limpieza automática del evaporador (Self-Clean), el sensor de presencia humana (3D i-See Sensor de Mitsubishi) o el ajuste independiente de lamas horizontales izquierda/derecha. Tampoco dispone de sensor de temperatura integrado en el mando (modo I Feel)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el One For All URC1035 frente a opciones más baratas",
+    "paragraphs": [
+      "Si buscas el mando universal más barato posible para salir del paso en un apartamento de alquiler o una habitación de invitados, un Chunghop KT-9018E de 10 euros cumplirá la función básica. Pero si el aire acondicionado está en tu dormitorio principal o en el salón y lo utilizas durante meses cada año, la diferencia de precio de unos 10 euros del One For All URC1035 se amortiza rápidamente en comodidad.",
+      "La combinación de pantalla retroiluminada legible de noche, botones que no se hunden tras una temporada, soporte de pared incluido y garantía europea hace que el URC1035 sea la compra más equilibrada. Solo deberías descartarlo en favor de un controlador Wi-Fi como el BroadLink RM4 Mini si tu prioridad absoluta es encender el split desde el teléfono antes de llegar a casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El One For All URC1035 sirve para aires acondicionados portátiles?",
+      "answer": "Sí, siempre que tu aire acondicionado portátil funcione mediante mando a distancia por infrarrojos (la inmensa mayoría) y pertenezca a fabricantes estándar como Delonghi, Midea, Olimpia Splendid, Cecotec o Haier."
+    },
+    {
+      "question": "¿Qué hago si mi marca de aire acondicionado no aparece en el manual del URC1035?",
+      "answer": "Utiliza la búsqueda automática manteniendo pulsado el botón SET y dejando que el mando pruebe códigos frente al split hasta que escuches el pitido de encendido. Muchos equipos de marca blanca usan placas base de Midea o Gree."
+    },
+    {
+      "question": "¿La pantalla del URC1035 permanece encendida todo el tiempo?",
+      "answer": "La información en pantalla (hora, modo y temperatura) permanece visible continuamente como en cualquier mando de climatización, mientras que la luz azul de retroiluminación se enciende unos segundos al pulsar cualquier tecla para ahorrar pilas."
+    },
+    {
+      "question": "¿Funciona con sistemas de aire acondicionado por conductos?",
+      "answer": "Los sistemas por conductos suelen controlarse desde un termostato cableado en la pared sin receptor infrarrojo. El One For All URC1035 solo funciona si tu máquina por conductos o cassette tiene un receptor IR visible en la unidad o en el propio termostato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

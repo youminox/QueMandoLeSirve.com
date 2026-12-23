@@ -1,0 +1,266 @@
+{
+  "id": 18,
+  "slug": "sony-bravia-rmf-tx800u-rmf-tx520e",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Sony RMF-TX800U y RMF-TX520E: Análisis Mando Voz Bravia",
+  "metaDescription": "Análisis técnico de los mandos Bluetooth con micrófono Sony RMF-TX800U y RMF-TX520E para Bravia Google TV y Android TV: compatibilidad, tacto y repuestos.",
+  "primaryKeyword": "sony rmf-tx800u rmf-tx520e",
+  "secondaryKeywords": [
+    "mando voz sony bravia google tv",
+    "control remoto bluetooth sony xr",
+    "repuesto sony rmf-tx"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Sony RMF-TX800U",
+  "amazonBrandsModels": [
+    "Sony RMF-TX800U",
+    "Sony RMF-TX520E",
+    "Sony RMT-TX300E",
+    "One For All URC4912"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (encendido/básico) + Bluetooth Voz",
+    "compatibility": "Sony Bravia XR / X80K / X90K / A80K / X90J (Google TV y Android TV)",
+    "programming": "IR directo sin código; emparejamiento Bluetooth desde Ajustes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1816,
+  "requiresImage": true,
+  "image": "/images/articles/sony-bravia-rmf-tx800u-rmf-tx520e.webp",
+  "imageAlt": "Mando a distancia Sony Bravia de acabado oscuro cepillado junto a una taza de espresso sobre un mueble de salón moderno",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Sony RMF-TX800U (formato minimalista sin teclado numérico) y el RMF-TX520E (formato clásico con números) son los dos mandos oficiales híbridos IR + Bluetooth con micrófono para televisores Bravia con Google TV y Android TV. El TX800U destaca por su tamaño compacto y acceso rápido a streaming, mientras el TX520E sigue siendo imprescindible si ves mucha TDT o televisión por cable.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre Sony RMF-TX800U, RMF-TX520E y alternativas de repuesto",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Teclado numérico",
+      "Micrófono voz",
+      "Retroiluminación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Sony RMF-TX800U",
+        "IR + Bluetooth",
+        "No (25 teclas)",
+        "Sí (Google Assistant)",
+        "No (solo RMF-TX900U)",
+        "32 € – 48 € / $34 – $49"
+      ],
+      [
+        "Sony RMF-TX520E",
+        "IR + Bluetooth",
+        "Sí (completo 0-9)",
+        "Sí (Google Assistant)",
+        "No",
+        "28 € – 42 € / $30 – $45"
+      ],
+      [
+        "Sony RMT-TX300E",
+        "Solo IR 38 kHz",
+        "Sí (completo 0-9)",
+        "No",
+        "No",
+        "12 € – 18 € / $14 – $20"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony RMF-TX800U / RMF-TX810U",
+      "badge": "Protagonista",
+      "bestFor": "Usuarios de Sony Bravia XR y Google TV centrados en apps de streaming",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Gamas Sony Bravia K/L/J/H con Google TV o Android TV (2020–2025)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "32 € – 48 € / $34 – $49",
+      "keySpecs": [
+        "Diseño compacto con 25 botones esenciales y superficie fácil de limpiar",
+        "Micrófono integrado para Google Assistant con tecla dedicada",
+        "Botones directos para Netflix, Prime Video, Disney+ y YouTube",
+        "Revestimiento de poliuretano resistente a huellas y polvo"
+      ],
+      "pros": [
+        "Mucho más ergonómico y manejable con una sola mano que los mandos largos tradicionales",
+        "Navegación instantánea por Bluetooth sin tener que apuntar al televisor",
+        "Compatible de forma cruzada con modelos Bravia de años anteriores (series H y J)"
+      ],
+      "cons": [
+        "Sin teclado numérico físico para cambiar rápido de canal en TDT o cable",
+        "No incluye retroiluminación de teclas (reservada al RMF-TX900U de gama OLED/MiniLED)"
+      ],
+      "analysis": "El Sony RMF-TX800U marcó el cambio de rumbo en los televisores Bravia a partir de la serie K (2022), reduciendo el mando en casi un 35 % respecto a generaciones previas. Al eliminar las teclas numéricas y duplicidades de teletexto, Sony logró un controlador ágil de plástico texturizado con recubrimiento de poliuretano que no acumula suciedad entre las rendijas. Funciona de manera híbrida: el botón de encendido emite por infrarrojos para despertar el televisor desde el reposo profundo, mientras que la cruceta, el volumen y el micrófono operan por Bluetooth con respuesta inmediata incluso tapando el sensor frontal de la pantalla. Incluye cuatro accesos directos a plataformas de streaming y un botón de engranaje que abre los ajustes rápidos de imagen y sonido sin tapar todo el contenido. Si tu televisor es un Bravia X80J, X90J, A80J o posterior y buscas un repuesto más cómodo que el mando largo original, el TX800U (o su revisión TX810U) se empareja en treinta segundos desde el menú de Mandos y accesorios.",
+      "queryES": "mando sony rmf-tx800u original",
+      "queryUS": "sony rmf-tx800u voice remote"
+    },
+    {
+      "name": "Sony RMF-TX520E",
+      "badge": "Con teclado numérico",
+      "bestFor": "Quienes ven canales de TDT, satélite o televisión por cable a diario",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Sony Bravia Android TV y Google TV (series G, H, J y K europeas)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "Teclado numérico completo 0–9 con botones amplios de goma",
+        "Micrófono Bluetooth integrado para búsqueda por voz",
+        "Teclas de colores (rojo, verde, amarillo, azul) para HbbTV y LovesTV",
+        "Botones físicos dedicados para guía TV y lista de entradas"
+      ],
+      "pros": [
+        "Imprescindible si cambias de canal tecleando el número directamente",
+        "Mantiene el micrófono Bluetooth y los botones de Google Play/Netflix",
+        "Excelente visibilidad de etiquetas y tacto blando tradicional"
+      ],
+      "cons": [
+        "Cuerpo bastante largo y algo cabezón al sujetarlo con una mano",
+        "La carcasa frontal cepillada tiende a marcar arañazos si cae al suelo"
+      ],
+      "analysis": "El Sony RMF-TX520E (equivalente al TX500E/TX520U según región) es la referencia clásica que venía de serie con modelos muy populares como los Bravia XH90, XH95, X85J y X90J. Aunque resulta menos estilizado que el TX800U, conserva elementos que muchos hogares siguen necesitando: teclado numérico completo del 0 al 9, botones de colores para servicios interactivos HbbTV de la TDT española y teclas dedicadas de reproducción multimedia (avance rápido, pausa, stop). Comparte la misma arquitectura híbrida IR + Bluetooth, por lo que permite dictar búsquedas en YouTube o abrir aplicaciones con la voz sin apuntar al televisor.",
+      "queryES": "mando sony rmf-tx520e original",
+      "queryUS": "sony rmf-tx520u voice remote"
+    },
+    {
+      "name": "Sony RMT-TX300E (y clones compatibles)",
+      "badge": "Repuesto barato",
+      "bestFor": "Presupuesto ajustado, segundos televisores o usuarios que no usan la voz",
+      "signalType": "Solo IR 38 kHz",
+      "compatibilityScope": "Prácticamente todos los televisores Sony Bravia desde 2014 hasta 2025",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Funcionamiento inmediato por infrarrojos sin emparejamiento",
+        "Teclado numérico completo y botones de acceso rápido",
+        "Compatible con Bravia antiguos sin Android TV ni Bluetooth",
+        "Consumo de pilas muy reducido al no usar radio Bluetooth"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un RMF-TX800U o TX520E",
+        "Funciona nada más ponerle las pilas sin configurar nada",
+        "Ideal como segundo mando o para habitaciones de invitados"
+      ],
+      "cons": [
+        "No tiene micrófono ni control por voz",
+        "Exige apuntar directamente al sensor infrarrojo del televisor"
+      ],
+      "analysis": "Si se ha roto el mando original y no necesitas dictar búsquedas por voz, el Sony RMT-TX300E (o un reemplazo específico como el One For All URC4912 para Sony) cumple con todas las funciones esenciales a un precio mínimo. Al operar exclusivamente por infrarrojos de 38 kHz, utiliza códigos históricos que Sony mantiene intactos en toda la familia Bravia, incluidos los modelos más recientes con Google TV. Solo pierdes el micrófono y la libertad de usarlo sin apuntar hacia la pantalla.",
+      "queryES": "mando sony rmt-tx300e bravia",
+      "queryUS": "sony rmt-tx300u replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-rmf-tx800u-vs-tx520e",
+      "heading": "RMF-TX800U frente a RMF-TX520E: qué cambia en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos mandos comparten compatibilidad con la plataforma Google TV y Android TV de Sony, la experiencia física cambia por completo. El RMF-TX800U apuesta por la simplicidad de los televisores modernos orientados a plataformas de vídeo bajo demanda: 25 botones bien espaciados, sin teclado numérico y con una tecla '123' que despliega un pad numérico virtual en pantalla cuando lo necesitas de forma puntual.",
+        "El RMF-TX520E, en cambio, está pensado para un uso mixto entre televisión lineal (TDT en España o cable/antena en Latinoamérica) y aplicaciones. Tener los números del 0 al 9 en goma física ahorra varios segundos cada vez que saltas del canal 1 al 24, y contar con botones dedicados de pausa y rebobinado facilita controlar memorias USB o discos duros conectados al televisor."
+      ],
+      "bullets": [
+        "Si el 80 % de tu tiempo ves Netflix, YouTube, Disney+ o Prime Video, el TX800U es más cómodo.",
+        "Si en casa hay personas mayores o ves canales de TDT/cable a diario, el TX520E evita frustraciones."
+      ]
+    },
+    {
+      "id": "como-emparejar-mando-bluetooth-sony",
+      "heading": "Cómo emparejar un mando Sony RMF-TX nuevo por Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar un mando RMF-TX800U o RMF-TX520E de la caja y colocarle las pilas, los botones básicos de encendido, volumen y cruceta ya responderán por infrarrojos para que puedas moverte por los menús. Sin embargo, el botón del micrófono no funcionará hasta que completes el enlace Bluetooth con el televisor.",
+        "Para enlazarlo, abre Ajustes en tu Sony Bravia, entra en 'Mandos y accesorios' y selecciona 'Mando a distancia' > 'Conectar mediante Bluetooth'. A continuación, mantén pulsados simultáneamente el botón de bajar volumen (VOL -) y el botón del micrófono durante tres a cinco segundos hasta que el LED superior parpadee y aparezca en pantalla el mensaje de vinculación completada."
+      ],
+      "callout": {
+        "label": "Solución rápida si no vincula",
+        "text": "Si compras un mando Sony de repuesto y el botón de voz falla al emparejar, entra en Ajustes > Mandos y accesorios, borra el mando antiguo roto de la lista de dispositivos Bluetooth y reinicia el televisor manteniendo pulsado el botón Power 5 segundos."
+      }
+    },
+    {
+      "id": "cuidado-original-vs-clon-sin-voz",
+      "heading": "Cómo distinguir un mando Sony original de una copia sin Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "En marketplaces abundan réplicas económicas con la carcasa idéntica al RMF-TX800U o al RMF-TX520E por apenas 10 o 12 euros. El problema es que la mayoría de esas copias eliminan el chip Bluetooth y el micrófono interno, dejando el botón de voz como un plástico decorativo inoperativo.",
+        "Antes de comprar, verifica que el anuncio indique explícitamente 'Bluetooth con función de voz / Voice Control' y comprueba la referencia exacta en la etiqueta interior del compartimento de pilas o en la parte trasera. Un repuesto original Sony suele incluir la serigrafía del modelo (RMF-TX800U, RMF-TX810U, RMF-TX520E o TX900U) y pesa ligeramente más que los clones vacíos de solo infrarrojos."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad por serie de Sony Bravia",
+        "headers": [
+          "Año y serie Bravia",
+          "Mando incluido de serie",
+          "¿Acepta el RMF-TX800U?"
+        ],
+        "rows": [
+          [
+            "2023–2025 (Series L, XR80/90)",
+            "RMF-TX810U / TX820U / TX910U",
+            "Sí, 100 % compatible"
+          ],
+          [
+            "2022 (Serie K: X80K, X90K, A80K)",
+            "RMF-TX800U / TX900U",
+            "Sí, es su mando nativo"
+          ],
+          [
+            "2020–2021 (Series H y J)",
+            "RMF-TX500E / TX520E / TX600E",
+            "Sí, mediante emparejamiento BT"
+          ],
+          [
+            "2015–2019 (Android TV antiguo)",
+            "RMF-TX200E / TX300E",
+            "Parcial (IR sí; voz no siempre)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "durabilidad-pilas-mantenimiento",
+      "heading": "Autonomía de pilas y mantenimiento de la carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el RMF-TX800U como el RMF-TX520E utilizan dos pilas AAA estándar. Al mantener una conexión Bluetooth Low Energy permanente para la voz, el consumo es algo mayor que en un mando puramente infrarrojo, situándose entre cuatro y seis meses con pilas alcalinas de calidad. Si el mando empieza a desconectarse o el micrófono tarda en reaccionar, suele ser el primer síntoma de batería baja aunque el infrarrojo siga encendiendo el televisor.",
+        "En modelos Sony con varios años de uso, el fallo más frecuente se produce por caídas o por líquidos que se filtran bajo la membrana de goma de la cruceta. El acabado sellado del TX800U resiste bastante mejor las salpicaduras y permite pasar un paño ligeramente húmedo sin que entre humedad en los contactos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando Sony Bravia",
+    "paragraphs": [
+      "Lo primero que debes comprobar es el año y el sistema operativo de tu televisor Sony. Si la etiqueta trasera muestra una serie G, H, J, K, L o superior con Android TV o Google TV, tanto el RMF-TX800U como el RMF-TX520E se vincularán por Bluetooth sin problemas. En cambio, si tienes un Bravia anterior a 2016 con sistema operativo Linux propietario, no podrás aprovechar el micrófono Bluetooth y te conviene ahorrar dinero optando por un RMT-TX300E.",
+      "El segundo factor es tu hábito de consumo. Mucha gente compra el TX800U por estética minimalista y luego echa de menos los botones numéricos al hacer zapping en la TDT, o viceversa, compra el TX520E y le resulta demasiado largo en la mano. Revisa también si necesitas retroiluminación: si ves cine completamente a oscuras, el hermano mayor RMF-TX900U añade teclas iluminadas y chasis metálico, aunque a un precio sensiblemente superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sony RMF-TX800U funciona en un Bravia de 2020 o 2021 (serie H o J)?",
+      "answer": "Sí. Aunque salió con los modelos de 2022, funciona perfectamente por infrarrojos y se empareja por Bluetooth con los Bravia Android TV y Google TV de 2020 y 2021, manteniendo el control por voz."
+    },
+    {
+      "question": "¿Puedo controlar mi barra de sonido o receptor AV con el mando Sony?",
+      "answer": "Sí, siempre que conectes la barra de sonido o el amplificador al puerto HDMI eARC/ARC del televisor y actives Control por HDMI (Bravia Sync / HDMI-CEC) en los ajustes del Bravia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el RMF-TX800U y el RMF-TX800P o TX810U?",
+      "answer": "La letra final suele indicar la región de distribución (U para Europa/EE. UU., P para Asia-Pacífico) o una ligera actualización de accesos directos de streaming en el TX810U, pero la compatibilidad técnica con Bravia es equivalente."
+    },
+    {
+      "question": "¿Por qué parpadea una luz naranja o roja en el mando y no responde el micrófono?",
+      "answer": "Indica que el mando perdió la vinculación Bluetooth o que las pilas están por debajo del voltaje mínimo. Cambia las pilas y repite el emparejamiento manteniendo pulsados VOL- y el botón del micrófono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

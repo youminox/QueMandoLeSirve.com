@@ -1,0 +1,201 @@
+{
+  "id": 66,
+  "slug": "codigos-mando-universal-tv-tcl-thomson",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV TCL y Thomson",
+  "metaDescription": "Todos los códigos de programación para televisores TCL (Google TV, Android TV y Roku) y Thomson, más pasos de sincronización si ningún código directo responde.",
+  "primaryKeyword": "codigos mando universal tv tcl thomson",
+  "secondaryKeywords": [
+    "codigo control universal pantalla tcl",
+    "codigos tcl google tv roku"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv tcl thomson",
+  "amazonBrandsModels": [
+    "TCL RC902V FMR1",
+    "One For All Contour TV URC1210"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) 38 kHz + Bluetooth (modelos con voz)",
+    "compatibility": "Televisores TCL Google TV, Android TV, Roku TV y Thomson",
+    "programming": "Código de 3, 4 o 5 dígitos / Búsqueda automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1268,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos universales más efectivos para televisores TCL y Thomson son 2434, 3183 y 1916 en mandos de 4 dígitos (como One For All o Philips), y 11756, 12434 o 10030 en mandos de 5 dígitos (como RCA o GE). Si tu pantalla TCL usa sistema Roku TV, prueba primero con los códigos específicos de Roku o del fabricante Hisense/TCL.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "TCL RC902V FMR1 (Mando de repuesto con voz)",
+      "badge": "Repuesto oficial recomendado",
+      "bestFor": "Televisores TCL Google TV y Android TV de las series C, P y Q",
+      "signalType": "Infrarrojos (IR) + Bluetooth (para micrófono)",
+      "compatibilityScope": "Gama TCL Smart TV Android/Google TV (2020–2026) y modelos Thomson equivalentes",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "14 € – 22 € / $15 – $23",
+      "keySpecs": [
+        "Encendido y volumen por infrarrojos sin necesidad de emparejar",
+        "Emparejamiento Bluetooth pulsando Home + OK para activar Google Assistant",
+        "Accesos directos a Netflix, Prime Video, YouTube y TCL Channel",
+        "Diseño original ergonómico con respuesta táctil precisa"
+      ],
+      "pros": [
+        "No requiere introducir códigos ni configuraciones complejas",
+        "Conserva las teclas de menú rápido y micrófono por voz"
+      ],
+      "cons": [
+        "No es compatible con televisores TCL Roku TV que usan protocolo distinto"
+      ],
+      "analysis": "Cuando un mando universal genérico solo logra encender y subir el volumen pero falla en la tecla de inicio o en las flechas de navegación de Google TV, la solución más limpia es recurrir al repuesto dedicado TCL RC902V FMR1. Funciona de inmediato por infrarrojos nada más colocar las pilas, y tras mantener pulsados los botones Home y OK durante cinco segundos enlaza el Bluetooth para habilitar el micrófono de búsqueda por voz.",
+      "queryES": "mando tcl rc902v",
+      "queryUS": "tcl rc902v remote replacement"
+    },
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Universal fiable 4 dígitos",
+      "bestFor": "Televisores TCL básicos, Thomson antiguos y pantallas secundarias sin Bluetooth",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Compatible con la mayoría de marcas de TV incluyendo TCL, Thomson, Samsung y LG",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "10 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Programación rápida en menos de 30 segundos con código de 4 dígitos",
+        "Incluye función de aprendizaje IR para copiar teclas sueltas",
+        "Teclas grandes de fácil lectura con teclado numérico completo"
+      ],
+      "pros": [
+        "Base de datos muy sólida para modelos europeos de Thomson y TCL",
+        "Precio económico y alta resistencia a caídas"
+      ],
+      "cons": [
+        "Carece de micrófono y funciones Bluetooth"
+      ],
+      "analysis": "El One For All URC1210 destaca por mantener una librería actualizada para marcas del grupo TTE/TCL y Thomson, que comparten arquitectura de infrarrojos en Europa y Latinoamérica. Usando los códigos 2434 o 3183 suele cubrir desde el encendido hasta el selector de fuentes HDMI y la guía de programación.",
+      "queryES": "one for all urc1210 mando tv",
+      "queryUS": "one for all universal tv remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tcl-y-thomson-comparten-codigos",
+      "heading": "Por qué los televisores TCL y Thomson comparten códigos infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "TCL y la división de televisores de Thomson en Europa pertenecen al mismo grupo industrial desde hace más de una década. Debido a ello, una gran parte de las placas base y receptores infrarrojos instalados en pantallas Thomson responden exactamente a los mismos paquetes de señal NEC de 38 kHz que los televisores TCL.",
+        "Sin embargo, existen diferencias importantes según el sistema operativo del televisor. Un televisor TCL con Google TV o Android TV utiliza una tabla de códigos distinta a la de un modelo TCL Roku TV comercializado principalmente en América, y también difiere de los modelos Thomson más antiguos fabricados antes de la transición a Smart TV."
+      ]
+    },
+    {
+      "id": "tabla-codigos-tcl-thomson",
+      "heading": "Tabla de códigos universales para TV TCL y Thomson",
+      "level": 2,
+      "paragraphs": [
+        "Prueba los códigos siguiendo el orden de la tabla según el número de dígitos que admita tu mando universal. Comienza siempre por el primero de la fila, ya que agrupa los modelos fabricados en los últimos años."
+      ],
+      "table": {
+        "caption": "Códigos de programación por longitud y marca del mando universal",
+        "headers": [
+          "Marca / Sistema TV",
+          "Códigos de 3 dígitos",
+          "Códigos de 4 dígitos (One For All / Philips / Steren)",
+          "Códigos de 5 dígitos (RCA / GE / DirecTV)"
+        ],
+        "rows": [
+          [
+            "TCL (Google TV / Android TV)",
+            "706, 556, 381",
+            "2434, 3183, 1916, 4215, 2901",
+            "11756, 12434, 13183, 10030"
+          ],
+          [
+            "TCL Roku TV (América)",
+            "439, 556",
+            "1756, 2434, 3061, 4186",
+            "11756, 12434, 13061"
+          ],
+          [
+            "Thomson (Smart TV y LED)",
+            "109, 287, 343, 625",
+            "0625, 0560, 0109, 1982, 2434",
+            "10625, 10560, 11982"
+          ],
+          [
+            "Thomson (LCD / Plasma antiguos)",
+            "012, 037, 196",
+            "0037, 0196, 0335, 0343",
+            "10037, 10196"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-programar-mando-universal",
+      "heading": "Cómo introducir el código paso a paso en tu mando",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante de controles remotos cambia ligeramente la tecla de configuración, el procedimiento estándar funciona en casi todos los modelos del mercado (One For All, Philips, RCA, Steren, GE o Chunghop)."
+      ],
+      "bullets": [
+        "Enciende el televisor TCL o Thomson manualmente desde el botón físico ubicado bajo el marco inferior o en la parte trasera.",
+        "Apunta el mando universal hacia el receptor infrarrojo de la pantalla y mantén pulsada la tecla SETUP, CODE SEARCH o MAGIC durante 3 a 5 segundos hasta que el LED rojo quede encendido fijo.",
+        "Pulsa la tecla TV si tu mando es multi-dispositivo (en mandos exclusivos de TV este paso se omite).",
+        "Introduce el primer código de la tabla (por ejemplo, 2434) con el teclado numérico; el LED parpadeará dos veces y se apagará.",
+        "Prueba a pulsar POWER, VOL+ y MENU. Si el televisor responde bien, la programación ha terminado; si falla alguna tecla clave como OK o flechas, repite el proceso con el siguiente código de la lista."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ningun-codigo-funciona",
+      "heading": "Qué hacer si ningún código responde o fallan las teclas de Smart TV",
+      "level": 2,
+      "paragraphs": [
+        "Si tras probar toda la tabla tu televisor sigue sin responder, activa el modo de búsqueda automática del mando universal. Para ello, entra en modo configuración (manteniendo SETUP), pulsa una vez el botón POWER y ve pulsando CH+ o POWER cada dos segundos hasta que el televisor se apague solo; en ese instante, pulsa OK o ENTER para guardar el código detectado.",
+        "Ten en cuenta una limitación técnica habitual: los mandos universales económicos solo transmiten señales infrarrojas, pero muchos televisores TCL recientes utilizan Bluetooth para el micrófono y para algunas funciones rápidas de Google TV. En esos casos, el encendido, el volumen y las entradas HDMI funcionarán por infrarrojos, pero para usar comandos de voz necesitarás un repuesto específico compatible."
+      ],
+      "callout": {
+        "label": "Verificación rápida de emisor",
+        "text": "Si el LED del mando parpadea al pulsar botones pero la TV ni siquiera enciende con búsqueda automática, apunta la punta del mando hacia la cámara de tu móvil y pulsa un botón: deberías ver un destello violeta o blanco confirmando que el diodo IR emite señal."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre código universal y repuesto dedicado para TCL",
+    "paragraphs": [
+      "Si solo utilizas el televisor como monitor para una consola, un Fire TV Stick o un decodificador de televisión por cable, un mando universal económico programado con el código 2434 o 0625 cumple perfectamente con encendido, volumen y cambio de entrada HDMI.",
+      "En cambio, si navegas a diario por las aplicaciones de Google TV o Roku TV directamente en la pantalla y usas las teclas de colores o el micrófono, te conviene adquirir un mando específico como el TCL RC902V FMR1 para evitar mapas de botones incompletos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código más común para un televisor TCL moderno?",
+      "answer": "En mandos de 4 dígitos, el código 2434 es el que ofrece mayor tasa de éxito en pantallas TCL LED, QLED y Google TV. En mandos americanos de 5 dígitos suele ser el 11756 o el 12434."
+    },
+    {
+      "question": "¿Sirven los códigos de TCL para una TV Thomson?",
+      "answer": "En los modelos Smart TV recientes de Thomson sí suelen funcionar códigos como 2434 y 1916. Si tu Thomson es un televisor LCD antiguo, prueba primero con los códigos clásicos 0625, 0560 o 0109."
+    },
+    {
+      "question": "¿Por qué mi mando universal sube el volumen de la TV TCL pero no abre el menú?",
+      "answer": "Eso ocurre cuando el código introducido corresponde a una serie antigua de TCL que comparte las señales básicas de volumen y encendido, pero usa códigos distintos para Home y navegación. Prueba el siguiente código de la tabla hasta encontrar el que mapee las flechas y OK."
+    },
+    {
+      "question": "¿Puedo usar un mando universal en una TV TCL Roku?",
+      "answer": "Sí, pero debes asegurarte de usar los códigos específicos de TCL Roku TV (como 1756 o 11756), ya que los códigos estándar de Android TV no siempre son reconocidos por el receptor IR de los modelos Roku."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 203,
+  "slug": "usar-mando-bluetooth-teclado-usb-sensor-ir-tv-roto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Se Rompió el Sensor IR de tu Televisor: Cómo Manejarlo sin Abrirla",
+  "metaDescription": "Alternativas inmediatas y baratas cuando falla la placa receptora infrarroja de la TV: receptor USB 2.4 GHz, mando Bluetooth directo y control por HDMI-CEC.",
+  "primaryKeyword": "controlar tv si se rompio el sensor infrarrojo",
+  "secondaryKeywords": [
+    "televisor sensor ir quemado solucion",
+    "mando usb 2.4 ghz smart tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre controlar tv si se rompio el sensor infrarrojo",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "Rii i4 Mini Bluetooth"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth / RF 2.4 GHz USB / HDMI-CEC",
+    "compatibility": "Smart TV Android, Google TV, webOS, Tizen y TV antiguas con HDMI",
+    "programming": "Conectar dongle USB o activar HDMI-CEC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1453,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el sensor infrarrojo de tu televisor ha dejado de recibir señales, puedes controlarlo sin abrir el chasis conectando un mando con receptor USB 2.4 GHz (Air Mouse), emparejando un mando Bluetooth desde los ajustes de la Smart TV o conectando un dongle HDMI como Fire TV o Chromecast para encender y manejar el volumen por HDMI-CEC.",
+  "comparisonTable": {
+    "caption": "Soluciones sin reparación interna cuando falla el receptor IR del televisor",
+    "headers": [
+      "Método alternativo",
+      "Qué televisores lo admiten",
+      "¿Enciende la TV desde apagado?",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Mando Air Mouse USB 2.4 GHz",
+        "Android TV, Google TV, muchos webOS/Tizen",
+        "No siempre (depende si el USB queda con corriente)",
+        "14 € – 22 € / $15 – $24"
+      ],
+      [
+        "Mando Bluetooth directo",
+        "Smart TV con chip Bluetooth integrado",
+        "Sí en modelos recientes (Wake on BT)",
+        "15 € – 35 € / $16 – $38"
+      ],
+      [
+        "Stick HDMI + HDMI-CEC",
+        "Cualquier TV con puerto HDMI (desde 2008)",
+        "Sí, al encender el stick por HDMI-CEC",
+        "29 € – 45 € / $30 – $49"
+      ],
+      [
+        "App oficial Wi-Fi en el móvil",
+        "Smart TV conectada al mismo router",
+        "Solo si Wake-on-LAN está activado",
+        "Gratis"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Doble modo BT + USB",
+      "bestFor": "Televisores Android TV, Google TV y TV Box cuyo sensor infrarrojo frontal ha fallado",
+      "signalType": "Bluetooth 5.0 + RF 2.4 GHz (dongle USB) + IR",
+      "compatibilityScope": "Android TV, Google TV, Windows, Nvidia Shield y Smart TV con soporte HID",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "15 € – 22 € / $16 – $23",
+      "keySpecs": [
+        "Giroscopio integrado de 6 ejes para mover puntero Air Mouse",
+        "Retroiluminación LED blanca en todas las teclas",
+        "Incluye receptor nano USB 2.4 GHz Plug & Play",
+        "Micrófono para búsqueda por voz en sistemas compatibles"
+      ],
+      "pros": [
+        "Funciona al instante por USB sin depender del receptor infrarrojo de la tele",
+        "Teclas retroiluminadas y tacto firme",
+        "Si el televisor admite Bluetooth, deja libre el puerto USB"
+      ],
+      "cons": [
+        "El botón de encendido por USB no siempre despierta TV en reposo profundo",
+        "En televisores Samsung o LG antiguos las teclas de voz pueden no mapearse"
+      ],
+      "analysis": "El WeChip G20S Pro BT es una de las salidas más rápidas cuando la plaquita receptora IR del televisor se ha quemado o desoldado tras un golpe. Al incorporar tanto conexión Bluetooth como un pequeño receptor USB de 2,4 GHz, el televisor lo reconoce como un teclado y ratón estándar (perfil HID). En Android TV y Google TV permite moverse por todos los menús, subir el volumen y abrir aplicaciones sin apuntar a la pantalla. Si el puerto USB del televisor corta la alimentación al apagarse, solo tendrás que usar el joystick físico trasero de la tele para encenderla y el G20S hará el resto.",
+      "queryES": "WeChip G20S Pro BT mando air mouse",
+      "queryUS": "WeChip G20S Pro BT Air Mouse Remote"
+    },
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Teclado completo + touchpad",
+      "bestFor": "Navegar, escribir contraseñas Wi-Fi y controlar Smart TV sin receptor IR",
+      "signalType": "Bluetooth + RF 2.4 GHz (dongle USB incluido)",
+      "compatibilityScope": "Smart TV Samsung, LG, Sony, Philips, Fire TV y HTPC",
+      "powerOrBattery": "Batería recargable integrada (carga USB)",
+      "priceRange": "20 € – 28 € / $22 – $29",
+      "keySpecs": [
+        "Teclado QWERTY completo retroiluminado",
+        "Panel táctil multitáctil con botones izquierdo y derecho",
+        "Conmutador físico entre modo Bluetooth y modo 2.4 GHz",
+        "Rueda de desplazamiento superior"
+      ],
+      "pros": [
+        "Agiliza muchísimo búsquedas en YouTube y claves de streaming",
+        "Compatible con casi cualquier puerto USB de televisor",
+        "No gasta pilas desechables"
+      ],
+      "cons": [
+        "Menos intuitivo para hacer zapping rápido en TDT con una sola mano",
+        "Requiere recarga periódica por cable"
+      ],
+      "analysis": "Si tu televisor no tiene Android TV sino un sistema cerrado como Samsung Tizen o LG webOS, un mando Air Mouse genérico a veces tiene problemas con los botones de menú. En esos casos, el Rii i4 Mini ofrece un enfoque infalible gracias a su perfil estándar de teclado y ratón por USB 2,4 GHz o Bluetooth. Las flechas de dirección, la tecla Enter, Escape (que actúa como Atrás) y las teclas multimedia de volumen funcionan de serie en la mayoría de navegadores y aplicaciones de Smart TV, salvando el uso diario sin abrir la carcasa del televisor.",
+      "queryES": "Rii i4 Mini teclado Bluetooth USB Smart TV",
+      "queryUS": "Rii i4 Mini Bluetooth Keyboard Touchpad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "confirmar-que-fallo-sensor-tv-y-no-mando",
+      "heading": "Primero: confirma que el fallo está en el televisor y no en el mando",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerto el receptor infrarrojo de la pantalla, haz dos comprobaciones rápidas. Apunta tu mando hacia la cámara de fotos del teléfono móvil y pulsa varios botones: si ves parpadear una luz blanca o violeta en el LED frontal del mando, el mando emite señal correctamente. Si no ves nada, el problema es del mando o sus pilas, no del televisor.",
+        "También conviene descartar obstrucciones físicas: una barra de sonido colocada justo delante del marco inferior de la tele suele tapar el receptor IR, y algunas pantallas LED con retroiluminación envejecida o lámparas fluorescentes cercanas generan interferencias infrarrojas que ciegan el sensor. Prueba apagando las luces de la sala y acercando el mando a diez centímetros del logotipo inferior de la marca."
+      ]
+    },
+    {
+      "id": "solucion-1-dongle-usb-24ghz",
+      "heading": "Solución 1: conectar un mando o teclado con receptor USB 2.4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las Smart TV fabricadas en los últimos diez años incorporan controladores USB HID básicos para teclados y ratones. Si enchufas el pequeño receptor USB de un mando RF 2,4 GHz (como el WeChip G20S Pro o un teclado inalámbrico de PC) en cualquiera de los puertos USB traseros del televisor, podrás moverte por los menús usando las flechas, Intro y Escape.",
+        "El único punto débil de este método es el encendido en frío. Muchos televisores cortan la corriente de los puertos USB cuando entran en reposo para cumplir normativas de consumo en standby. En ese escenario, encenderás la pantalla pulsando el pequeño botón físico o joystick que todas las teles esconden debajo del marco o en la parte trasera derecha, y después manejarás todo con el mando USB."
+      ]
+    },
+    {
+      "id": "solucion-2-mando-bluetooth-y-app-movil",
+      "heading": "Solución 2: usar un mando Bluetooth o la app Wi-Fi del fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Si tu televisor es una Smart TV relativamente moderna (Samsung desde 2016, LG webOS, Sony/Philips/TCL con Android TV o Google TV), integra un chip Bluetooth interno. Puedes usar la aplicación móvil oficial de la marca (SmartThings en Samsung, LG ThinQ, Google TV / Home en Android TV) conectada al mismo Wi-Fi para entrar en Ajustes > Mandos y accesorios y emparejar un mando Bluetooth nuevo.",
+        "La ventaja del Bluetooth frente al receptor USB 2,4 GHz es que en muchos modelos el chip Bluetooth permanece alimentado en standby, permitiendo encender el televisor con el botón Power del mando sin tener que levantarte hasta el botón físico de la pantalla."
+      ]
+    },
+    {
+      "id": "solucion-3-stick-hdmi-cec-televisores-antiguos",
+      "heading": "Solución 3: HDMI-CEC con un Fire TV o Chromecast en teles sin Smart TV",
+      "level": 2,
+      "paragraphs": [
+        "¿Qué ocurre si el sensor IR se ha estropeado en un televisor antiguo sin Wi-Fi, sin Bluetooth y cuyos puertos USB solo leen fotos? La solución más limpia y barata sigue siendo evitar el servicio técnico conectando un reproductor HDMI económico (como un Amazon Fire TV Stick o un Chromecast con Google TV) y activando la función HDMI-CEC en los ajustes de la pantalla.",
+        "Cada marca llama al protocolo HDMI-CEC de una forma distinta (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony, Viera Link en Panasonic). Una vez activado desde el menú usando los botones laterales del televisor, el mando Bluetooth del stick HDMI enviará las órdenes de encendido y volumen por el propio cable HDMI directamente a la placa base del televisor, saltándose por completo el receptor infrarrojo averiado."
+      ],
+      "callout": {
+        "label": "Tip para entrar en el menú sin mando",
+        "text": "Si tu televisor solo tiene un botón físico en la parte trasera, una pulsación corta suele cambiar de entrada o abrir un menú flotante, y una pulsación larga confirma la opción elegida."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué opción elegir según el tipo de televisor",
+    "paragraphs": [
+      "Si tu televisor tiene Android TV o Google TV, un mando dual Bluetooth/USB como el WeChip G20S Pro BT te devuelve el manejo cómodo con una sola mano y teclas dedicadas por unos 18 euros. Si prefieres escribir búsquedas rápido o tienes una tele Samsung o LG sin compatibilidad con punteros USB estándar, el teclado Rii i4 Mini es más versátil.",
+      "Por último, si la pantalla es antigua o el sistema Smart TV va muy lento, invertir unos 30 euros en un Fire TV Stick o reproductor HDMI similar mata dos pájaros de un tiro: actualizas la tele con apps modernas y recuperas el encendido y el volumen mediante HDMI-CEC sin abrir la carcasa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede encender el televisor con un mando USB si está totalmente apagado?",
+      "answer": "En la mayoría de televisores no, porque los puertos USB se quedan sin voltaje en standby. Tendrás que pulsar el botón físico del propio televisor para encenderlo y luego usar el mando USB, salvo que uses un mando Bluetooth nativo o un stick por HDMI-CEC."
+    },
+    {
+      "question": "¿Cuánto cuesta reparar el sensor infrarrojo de un televisor en un taller?",
+      "answer": "La pieza (el diodo receptor TSOP de 38 kHz) cuesta menos de 3 euros, pero la mano de obra por desmontar el panel trasero y revisar la placa suele oscilar entre 50 y 90 euros. Por eso suele compensar más una solución Bluetooth o HDMI-CEC."
+    },
+    {
+      "question": "¿Puedo usar un ratón inalámbrico normal de ordenador en mi Smart TV?",
+      "answer": "Sí. Casi todas las Smart TV muestran un puntero en pantalla al enchufar el receptor USB de un ratón de PC, lo que te sirve perfectamente para navegar por los ajustes y emparejar un mando Bluetooth definitivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

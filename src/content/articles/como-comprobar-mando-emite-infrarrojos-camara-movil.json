@@ -1,0 +1,241 @@
+{
+  "id": 100,
+  "slug": "como-comprobar-mando-emite-infrarrojos-camara-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Comprobar si un Mando Emite Señal Infrarroja con tu Móvil",
+  "metaDescription": "Truco diagnóstico infalible en 10 segundos: usa la cámara del móvil (Android o cámara frontal iPhone) para saber si el fallo está en el mando o en tu televisor.",
+  "primaryKeyword": "como comprobar si un mando emite infrarrojos camara movil",
+  "secondaryKeywords": [
+    "probar control remoto con celular",
+    "luz violeta diodo ir mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como comprobar si un mando emite infrarrojos camara movil",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Samsung AA59-00741A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 940 nm / Modulación 38 kHz",
+    "compatibility": "Mandos IR de TV, TDT, aire acondicionado y audio",
+    "programming": "Diagnóstico óptico sin apps ni herramientas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1623,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Abre la aplicación de cámara de tu teléfono y apunta el diodo emisor del mando a distancia hacia la lente mientras mantienes pulsado un botón. Si el control remoto funciona, verás un destello violeta o blanco parpadeante en la pantalla. En iPhone debes usar obligatoriamente la cámara frontal para selfies, ya que la cámara trasera bloquea los infrarrojos con un filtro físico.",
+  "comparisonTable": {
+    "caption": "Comportamiento de las cámaras móviles frente al haz infrarrojo de 940 nm",
+    "headers": [
+      "Dispositivo / Lente",
+      "Filtro IR integrado",
+      "¿Sirve para probar el mando?",
+      "Color visible en pantalla"
+    ],
+    "rows": [
+      [
+        "Android (cámara trasera principal)",
+        "Filtro parcial",
+        "Sí, en la mayoría de modelos",
+        "Violeta tenue o rosado"
+      ],
+      [
+        "Android (cámara frontal / gran angular)",
+        "Sin filtro estricto",
+        "Sí, máxima sensibilidad",
+        "Blanco brillante o lila intenso"
+      ],
+      [
+        "iPhone (cámara trasera)",
+        "Filtro IR de alta densidad",
+        "No (bloquea los 940 nm)",
+        "Sin señal visible aunque funcione"
+      ],
+      [
+        "iPhone (cámara frontal TrueDepth)",
+        "Sensible al espectro cercano",
+        "Sí, 100 % fiable",
+        "Destello blanco-violeta claro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Repuesto universal fiable",
+      "bestFor": "Sustituir mandos IR dañados de cualquier televisor",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores Samsung, LG, Sony, Philips, Panasonic y TCL",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Base de códigos preprogramada para TV",
+        "Función de aprendizaje tecla a tecla",
+        "LED indicador de emisión verde",
+        "Alcance efectivo de hasta 15 metros"
+      ],
+      "pros": [
+        "Configuración en menos de 30 segundos",
+        "Botones de goma grandes y tacto firme",
+        "Incluye tecla de aprendizaje para funciones sueltas"
+      ],
+      "cons": [
+        "No controla dispositivos por Bluetooth",
+        "Sin micrófono para comandos de voz"
+      ],
+      "analysis": "Cuando la prueba con la cámara del móvil confirma que el diodo infrarrojo ha muerto o que la placa interna está sulfatada, el One For All Contour TV URC1210 resuelve el problema sin gastar de más. Trabaja con portadora estándar de 38 kHz y ofrece un ángulo de emisión amplio que perdona apuntar ligeramente desviado respecto al televisor. Su punto fuerte frente a los reemplazos genéricos baratos es el modo aprendizaje: si conservas alguna tecla funcional del mando antiguo o quieres copiar un botón específico de entrada HDMI, puedes clonarlo frente a frente. Funciona con dos pilas AAA y soporta golpes cotidianos gracias a su carcasa de ABS texturizado.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All Contour TV remote URC1210"
+    },
+    {
+      "name": "Samsung AA59-00741A",
+      "badge": "Clásico IR directo",
+      "bestFor": "Televisores Samsung LED, LCD y Smart TV con receptor IR",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Prácticamente todos los TV Samsung desde 2012",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $13",
+      "keySpecs": [
+        "Sin emparejamiento ni códigos",
+        "Botones numéricos completos y Smart Hub",
+        "Diodo IR de alta potencia en el frontal",
+        "Respuesta inmediata sin retardo"
+      ],
+      "pros": [
+        "Funciona nada más insertar las pilas",
+        "Muy económico y fácil de encontrar",
+        "Ideal para comprobar si el receptor del TV sigue vivo"
+      ],
+      "cons": [
+        "Sin puntero ni control por voz",
+        "Plástico ligero sensible a caídas fuertes"
+      ],
+      "analysis": "El Samsung AA59-00741A es el estándar de batalla para cualquier televisor Samsung que mantenga el receptor infrarrojo activo en el marco inferior. Muchos usuarios con Smart Remote Bluetooth que deja de responder descubren con la cámara del móvil que el mando original solo falla en Bluetooth mientras el botón de encendido sigue emitiendo IR. Tener un AA59-00741A a mano permite entrar al menú de servicio, reajustar la conexión o sustituir definitivamente un control remoto averiado sin depender de configuraciones complejas.",
+      "queryES": "mando Samsung AA59-00741A",
+      "queryUS": "Samsung AA59-00741A remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-camara-ve-el-infrarrojo",
+      "heading": "Por qué el ojo humano no ve el haz y el sensor del móvil sí",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos a distancia tradicionales transmiten órdenes mediante pulsos de luz infrarroja en una longitud de onda cercana a los 940 nanómetros, modulada normalmente a 38 kHz. El ojo humano solo percibe el espectro entre 380 y 750 nanómetros, por lo que mirar directamente la punta del control remoto no sirve para saber si está enviando datos.",
+        "Los sensores CMOS presentes en las cámaras de los teléfonos móviles son naturalmente sensibles hasta unos 1.000 nanómetros. Aunque los fabricantes colocan un filtro de corte infrarrojo (IR-Cut) sobre la lente para que las fotos diurnas no salgan rojizas, ese filtro suele dejar pasar parte de la radiación cercana cuando el diodo está a pocos centímetros, traduciendo los pulsos invisibles en un parpadeo violeta o blanco en la pantalla."
+      ],
+      "bullets": [
+        "Longitud de onda estándar de diodos IR de consumo: 940 nm.",
+        "Frecuencia de modulación habitual en TV y TDT: 36 a 40 kHz.",
+        "Distancia óptima para la prueba: entre 5 y 15 centímetros de la lente."
+      ]
+    },
+    {
+      "id": "pasos-prueba-android-iphone",
+      "heading": "Protocolo paso a paso en Android y en iPhone",
+      "level": 2,
+      "paragraphs": [
+        "Realizar la comprobación lleva menos de diez segundos, pero conviene seguir un orden concreto para evitar falsos negativos. Si pruebas en una habitación con luz solar directa, el brillo ambiente puede ocultar el destello tenue del LED emisor; busca una zona con sombra o iluminación interior normal.",
+        "En teléfonos iPhone modernos (desde el iPhone 7 en adelante), Apple instala un filtro IR muy restrictivo en las cámaras traseras. Por eso muchos usuarios creen erróneamente que su mando ha muerto cuando apuntan a la lente principal. Al cambiar a la cámara frontal para selfies, el sensor capta el pulso de 940 nm con total nitidez."
+      ],
+      "bullets": [
+        "Paso 1: Abre la app nativa de Cámara (en modo foto normal, sin zoom ni modo retrato).",
+        "Paso 2: Si usas iPhone, toca el icono para cambiar a la cámara frontal.",
+        "Paso 3: Apunta la punta frontal del mando (donde está el LED oscuro o transparente) directamente hacia la lente.",
+        "Paso 4: Mantén pulsado el botón de Encendido, Subir Volumen y al menos dos teclas numéricas."
+      ],
+      "callout": {
+        "label": "Ojo con los mandos Bluetooth y RF",
+        "text": "Los mandos modernos de Samsung SolarCell, LG Magic Remote, Fire TV o Apple TV envían casi todas las teclas por Bluetooth o radiofrecuencia. En esos modelos, solo la tecla de encendido (y a veces volumen/silencio) emite destello infrarrojo. Si el botón Power parpadea pero las flechas no, el diodo IR está sano y el fallo está en el emparejamiento Bluetooth."
+      }
+    },
+    {
+      "id": "interpretacion-de-resultados",
+      "heading": "Cómo interpretar lo que ves en la pantalla del teléfono",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que pulsas las teclas frente a la cámara, puedes encontrarte con tres escenarios distintos. Cada uno apunta a una avería específica y evita que compres un repuesto equivocado si el problema real está en el televisor o en el aire acondicionado.",
+        "Si ves una luz fija que nunca parpadea ni se apaga al soltar los botones, significa que una tecla de goma se ha quedado atascada o hay humedad conductora cortocircuitando la matriz de la placa. Esa emisión continua bloquea al resto de botones y agota las pilas en cuestión de horas."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la respuesta del diodo IR en cámara",
+        "headers": [
+          "Resultado en pantalla",
+          "Significado técnico",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Parpadeo violeta rápido en todas las teclas",
+            "El mando transmite trenes de pulsos correctamente",
+            "El fallo está en el receptor IR del televisor, decodificador o minisplit"
+          ],
+          [
+            "Parpadeo en unas teclas sí y en otras no",
+            "Suciedad o desgaste de grafito en la membrana de goma",
+            "Abrir el mando y limpiar contactos con alcohol isopropílico"
+          ],
+          [
+            "Ninguna luz en ninguna tecla (con pilas nuevas)",
+            "Diodo IR desoldado, resonador cerámico roto o pista cortada",
+            "Reemplazar el mando o repasar soldaduras del LED emisor"
+          ],
+          [
+            "Luz fija continua sin pulsar nada",
+            "Tecla pegada por derrame de líquido o sulfatación",
+            "Desmontar carcasa, limpiar placa y secar membrana"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-el-mando-emite-pero-tv-no-responde",
+      "heading": "Si el mando emite señal pero el televisor no responde",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la cámara confirma que el control remoto parpadea con fuerza, el sospechoso pasa a ser el equipo receptor. En los televisores y pantallas planas, un fallo habitual es el bloqueo de software del procesador de espera o una interferencia óptica causada por lámparas LED de bajo coste o luz solar directa sobre el sensor frontal del TV.",
+        "Desenchufa el televisor de la corriente eléctrica durante 60 segundos completos para descargar los condensadores y reiniciar el microcontrolador que escucha el receptor IR. Aprovecha también para retirar barras de sonido, marcos de fotos o adornos que tapen la esquina inferior del televisor donde suele alojarse la ventana oscura del sensor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un mando nuevo",
+    "paragraphs": [
+      "Antes de encargar un reemplazo, confirma con la prueba de la cámara si el problema afecta solo a dos o tres teclas gastadas o a toda la placa. Si únicamente fallan el botón de encendido y subir volumen, limpiar las almohadillas de goma con alcohol isopropílico o pegar cinta conductora devuelve la vida al mando original en diez minutos.",
+      "Si el diodo infrarrojo no emite ni un destello tras cambiar las pilas alcalinas y limpiar los muelles del portapilas, conviene reemplazar la unidad. Asegúrate de verificar si tu equipo requiere un mando puramente infrarrojo (IR 38 kHz) o un modelo híbrido Bluetooth/Voz antes de hacer el pedido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando emite luz violeta pero muy débil en la cámara?",
+      "answer": "Un destello apenas perceptible suele indicar pilas alcalinas agotadas o contactos del portapilas oxidados que limitan la corriente que llega al LED infrarrojo. Cambia las pilas por unas nuevas no recargables (1,5 V reales frente a los 1,2 V de muchas recargables NiMH) y repite la prueba."
+    },
+    {
+      "question": "¿Sirve este truco para mandos de aire acondicionado split?",
+      "answer": "Sí. Todos los controles remotos de aire acondicionado split o minisplit utilizan diodos infrarrojos de 940 nm, aunque muchos incorporan una pantalla LCD propia. Al pulsar subir o bajar temperatura frente a la cámara frontal verás una ráfaga de destellos algo más larga porque envían la trama completa de temperatura, modo y ventilador en cada pulsación."
+    },
+    {
+      "question": "¿Puedo usar una app de linterna o lupa en lugar de la cámara?",
+      "answer": "No. Necesitas el sensor de imagen de la cámara para convertir los 940 nm en señal visible en pantalla. Cualquier app de cámara básica o incluso la cámara dentro de WhatsApp funciona igual de bien que la aplicación nativa."
+    },
+    {
+      "question": "¿Qué hago si mi mando de Smart TV es Bluetooth y no tiene diodo IR?",
+      "answer": "Si al pulsar todas las teclas no aparece ningún LED en la punta ni destello alguno, verifica en el manual si el modelo es 100 % Bluetooth o RF (como algunos mandos de Chromecast o Fire TV básicos sin control de TV). En esos casos, comprueba el estado de enlace en los ajustes del dispositivo usando la app móvil oficial del fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

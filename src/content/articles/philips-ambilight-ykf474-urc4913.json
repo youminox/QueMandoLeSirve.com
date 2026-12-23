@@ -1,0 +1,297 @@
+{
+  "id": 89,
+  "slug": "philips-ambilight-ykf474-urc4913",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Mando Philips Ambilight YKF474 y One For All URC4913: Análisis",
+  "metaDescription": "Analizamos las dos mejores opciones para reemplazar el mando de tu televisor Philips Ambilight: repuesto serie YKF474 con botón Ambilight y One For All URC4913.",
+  "primaryKeyword": "philips ykf474 one for all urc4913",
+  "secondaryKeywords": [
+    "mando tv philips ambilight teclado",
+    "repuesto mando philips 398gr10bephn0041bc"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Philips YKF474-B001",
+  "amazonBrandsModels": [
+    "Philips YKF474-B001",
+    "One For All URC4913",
+    "Philips 398GR10BEPHN0041BC",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz Philips RC6 (YKF474 añade RF/BT en modelos con teclado/voz)",
+    "compatibility": "Televisores Philips Ambilight LED, OLED, The One (PUS7xxx, PUS8xxx, OLED706/807)",
+    "programming": "Sin código en YKF474 y URC4913; aprendizaje IR opcional en URC4913"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1938,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres conservar exactamente la distribución de fábrica de tu televisor Philips —incluido el botón físico de Ambilight y el teclado QWERTY trasero en versiones compatibles—, el repuesto Philips YKF474-B001 es la opción más fiel. En cambio, si buscas un mando más resistente a caídas, con botones firmes y función de aprendizaje para controlar también una barra de sonido, el One For All URC4913 ofrece mejor durabilidad por un precio similar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de mandos compatibles con Philips Ambilight",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Botón Ambilight",
+      "Teclado QWERTY / Voz",
+      "Aprendizaje IR",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Philips YKF474-B001",
+        "IR RC6 (o IR+BT según variante)",
+        "Sí (dedicado)",
+        "Depende de variante (B001 sin teclado / con voz según lote)",
+        "No",
+        "2× AAA"
+      ],
+      [
+        "One For All URC4913",
+        "IR 38 kHz Philips RC6",
+        "Sí (mapeado + aprendizaje)",
+        "No",
+        "Sí (cualquier tecla)",
+        "2× AAA"
+      ],
+      [
+        "Philips 398GR10BEPHN0041BC",
+        "IR RC6 + Bluetooth Voz",
+        "Sí (dedicado)",
+        "Sí (micrófono Google Assistant)",
+        "No",
+        "2× AAA"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "IR + Aprendizaje multi-equipo",
+        "Configurable por aprendizaje",
+        "No",
+        "Sí (4 dispositivos)",
+        "2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips YKF474-B001",
+      "badge": "Repuesto fiel Ambilight",
+      "bestFor": "Televisores Philips Ambilight series PUS6xxx, PUS7xxx, PUS8xxx y OLED",
+      "signalType": "IR 38 kHz (RC6)",
+      "compatibilityScope": "Gama Philips Ambilight Saphi, Android TV y Google TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $14 – $21",
+      "keySpecs": [
+        "Protocolo nativo Philips RC6: funciona nada más colocar las pilas",
+        "Botón físico dedicado de Ambilight para alternar modos de iluminación trasera",
+        "Accesos directos a Netflix, Rakuten TV / Prime Video y menú Smart TV",
+        "Teclado numérico completo y botones de teletexto/subtítulos"
+      ],
+      "pros": [
+        "Incluye la tecla exacta de Ambilight sin tener que bucear en los menús del televisor",
+        "Cero configuración previa en la inmensa mayoría de televisores Philips",
+        "Diseño ligero y familiar para usuarios acostumbrados al mando de serie"
+      ],
+      "cons": [
+        "Las versiones económicas no incluyen teclado QWERTY trasero ni micrófono Bluetooth",
+        "La serigrafía de las teclas centrales puede desgastarse con el uso intensivo tras un par de años"
+      ],
+      "analysis": "El Philips YKF474-B001 (y sus variantes de la familia YKF474 / YKF463) resuelve el mayor quebradero de cabeza al reemplazar el mando de un televisor Philips: no perder el control directo de los LED traseros Ambilight. Muchos mandos universales genéricos manejan el volumen y los canales, pero dejan sin respuesta la tecla Ambilight, obligando a entrar en tres submenús de imagen solo para apagar o cambiar el estilo de las luces. Con el YKF474-B001, la respuesta es idéntica al original mediante protocolo infrarrojo RC6, incluyendo las teclas de fuente (Sources), guía de TV, ajustes rápidos y reproducción multimedia. Conviene revisar en la ficha del vendedor si necesitas específicamente la versión con teclado trasero o si te basta el formato estándar de una cara, mucho más económico y ligero.",
+      "queryES": "mando philips ykf474 ambilight",
+      "queryUS": "philips ykf474 remote control"
+    },
+    {
+      "name": "One For All URC4913",
+      "badge": "El más duradero",
+      "bestFor": "Quienes buscan un mando robusto para Philips con soporte para barra de sonido",
+      "signalType": "IR 38 kHz + Aprendizaje",
+      "compatibilityScope": "Todos los televisores Philips LED, OLED, LCD y Ambilight",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $18 – $25",
+      "keySpecs": [
+        "Preprogramado de fábrica para televisores Philips (sin códigos en el 95 % de casos)",
+        "Incluye tecla dedicada para la función Ambilight",
+        "Función Learning para copiar teclas de otro mando o controlar una barra de sonido",
+        "3 botones de acceso directo configurables para aplicaciones de streaming"
+      ],
+      "pros": [
+        "Construcción notablemente más sólida que las réplicas chinas del mando Philips",
+        "Teclas con tacto firme, bien separadas y resistentes a caídas cotidianas",
+        "Permite unificar el volumen de tu barra de sonido si aún tienes su mando"
+      ],
+      "cons": [
+        "No incorpora micrófono para Google Assistant ni teclado QWERTY trasero",
+        "Algo más grueso y pesado que el YKF474"
+      ],
+      "analysis": "El One For All URC4913 está diseñado específicamente como sustituto oficial de mandos Philips. Su gran acierto es combinar compatibilidad directa desde el primer segundo con la ingeniería de durabilidad de One For All. A diferencia de los universales genéricos, incorpora el botón específico para Ambilight y mantiene una distribución lógica de teclas de navegación, volumen y canales. Su ventaja añadida es la función de aprendizaje infrarrojo: si tienes una barra de sonido o un decodificador TDT conectado al televisor, puedes programar los botones de volumen del URC4913 para controlar directamente el equipo de audio.",
+      "queryES": "one for all urc4913 mando philips",
+      "queryUS": "one for all urc4913 philips replacement remote"
+    },
+    {
+      "name": "Philips 398GR10BEPHN0041BC",
+      "badge": "Original con voz Android TV",
+      "bestFor": "Televisores Philips Android TV / Google TV recientes (PUS8506, PUS8807, OLED807)",
+      "signalType": "IR RC6 + Bluetooth Voz",
+      "compatibilityScope": "Philips Android TV 9/10/11 y Google TV con soporte de voz",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "24 € – 38 € / $26 – $40",
+      "keySpecs": [
+        "Mando original Philips con micrófono integrado para Google Assistant",
+        "Botones directos para Ambilight, Netflix, Prime Video, Rakuten TV y YouTube",
+        "Acabado premium en tono plata/negro según revisión",
+        "Emparejamiento Bluetooth sencillo desde el menú de ajustes de Philips"
+      ],
+      "pros": [
+        "Recupera el control por voz oficial en televisores The One y gamas OLED",
+        "Calidad de materiales superior a cualquier reemplazo económico"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el YKF474-B001 o el URC4913",
+        "No incluye teclado QWERTY trasero en las generaciones más nuevas"
+      ],
+      "analysis": "Si tu televisor pertenece a la gama 'The One' (PUS85xx / PUS88xx) o a la serie OLED de Philips y utilizabas habitualmente el micrófono de Google Assistant, el Philips 398GR10BEPHN0041BC es el repuesto original exacto. Aunque su precio duplica al del YKF474, garantiza compatibilidad total con la interfaz Bluetooth de Android TV y Google TV, evitando tener que escribir contraseñas o búsquedas letra a letra en YouTube.",
+      "queryES": "mando philips 398gr10bephn0041bc original",
+      "queryUS": "philips 398gr10bephn0041bc remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Multi-dispositivo (4 en 1)",
+      "bestFor": "Salones donde además del televisor Philips usas decodificador, reproductor Blu-ray o AVR",
+      "signalType": "IR 38 kHz + Aprendizaje",
+      "compatibilityScope": "Hasta 4 dispositivos IR de cualquier marca (TV, STB, Audio, DVD/Blu-ray)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "20 € – 28 € / $22 – $30",
+      "keySpecs": [
+        "Controla hasta 4 equipos distintos desde un único mando",
+        "Actividades combinadas para encender TV Philips y receptor AV con un toque",
+        "Aprendizaje IR para copiar la tecla Ambilight si no aparece por defecto"
+      ],
+      "pros": [
+        "Elimina tres o cuatro mandos de la mesa del salón",
+        "Excelente alcance y ángulo de emisión infrarroja"
+      ],
+      "cons": [
+        "No trae botón Ambilight serigrafiado de fábrica (hay que asignarlo o aprenderlo)",
+        "Requiere introducir código de 4 dígitos para Philips en la primera puesta en marcha"
+      ],
+      "analysis": "Cuando el objetivo no es solo sustituir el mando del televisor Philips, sino simplificar un salón lleno de controles remotos (decodificador de fibra, barra de sonido y reproductor), el One For All Evolve 4 URC7145 es la alternativa más versátil. No viene preconfigurado solo para Philips como el URC4913, pero tras introducir el código Philips (habitualmente 1887 o 0556) en menos de un minuto tendrás el televisor operativo y podrás copiar la tecla Ambilight mediante aprendizaje IR si conservas el mando antiguo.",
+      "queryES": "one for all evolve 4 urc7145",
+      "queryUS": "one for all urc7145 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-ykf474-y-urc4913",
+      "heading": "Philips YKF474 frente a One For All URC4913: diferencias prácticas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos mandos cubren el mismo objetivo —manejar cualquier televisor Philips con Ambilight sin complicaciones—, responden a filosofías distintas. El Philips YKF474-B001 replica la estética, la serigrafía exacta y la disposición de botones que Philips ha mantenido durante años en sus gamas LED y Smart TV. Si en casa hay personas acostumbradas a encontrar el botón de 'Sources' o 'Ambilight' en una esquina concreta, la transición es transparente.",
+        "Por su parte, el One For All URC4913 sacrifica el diseño idéntico de fábrica a cambio de una carcasa más gruesa y resistente, gomas de mayor vida útil y la valiosa función de aprendizaje infrarrojo. Si tu mando original murió porque se cayó varias veces al suelo o porque la goma del botón de encendido dejó de hacer contacto, el URC4913 suele aguantar mejor el paso de los años."
+      ],
+      "bullets": [
+        "Protocolo RC6: Philips utiliza la modulación RC6 de 38 kHz, caracterizada por alternar un bit de paridad en cada pulsación; tanto el YKF474 como el URC4913 lo gestionan de forma nativa.",
+        "Teclado QWERTY trasero: algunas variantes antiguas del YKF474 llevaban teclado completo en la parte posterior por radiofrecuencia (RF); los repuestos económicos actuales suelen prescindir de él y operar solo por IR."
+      ]
+    },
+    {
+      "id": "compatibilidad-modelos-philips-ambilight",
+      "heading": "Compatibilidad con series PUS, OLED y sistemas Saphi / Google TV",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de Philips frente a otros fabricantes es la estabilidad de sus códigos infrarrojos básicos. Tanto si tu televisor ejecuta el sistema propietario Saphi (habitual en series PUS6500, PUS6700, PUS7500) como si lleva Android TV o Google TV (series PUS7304, PUS8505, PUS8506, PUS8807, OLED706, OLED807), las órdenes de encendido, volumen, canales, cruceta y botón Ambilight son compatibles entre sí.",
+        "El único punto donde debes prestar atención es si tu televisor actual traía micrófono de voz o teclado trasero por Bluetooth/RF. En ese caso, si compras el YKF474-B001 o el URC4913 podrás manejar el 100 % del televisor, pero perderás el dictado por voz (tendrás que escribir con el teclado en pantalla). Para conservar el micrófono, el modelo indicado es el original 398GR10BEPHN0041BC."
+      ],
+      "table": {
+        "caption": "Qué mando elegir según tu serie de televisor Philips",
+        "headers": [
+          "Serie Philips",
+          "Sistema habitual",
+          "Mejor opción relación precio",
+          "Opción con voz / original"
+        ],
+        "rows": [
+          [
+            "PUS6xxx / PUS75xx",
+            "Saphi / Titan OS",
+            "Philips YKF474-B001 o URC4913",
+            "No requiere voz"
+          ],
+          [
+            "PUS73xx / PUS85xx (The One)",
+            "Android TV / Google TV",
+            "One For All URC4913",
+            "Philips 398GR10BEPHN0041BC"
+          ],
+          [
+            "OLED706 / OLED807 / OLED9xx",
+            "Android TV / Google TV",
+            "One For All URC4913",
+            "Philips 398GR10BEPHN0041BC"
+          ],
+          [
+            "Philips + Barra de sonido",
+            "Cualquiera",
+            "One For All URC4913 (Learning)",
+            "One For All Evolve 4 URC7145"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-emparejar-o-configurar-philips",
+      "heading": "Puesta en marcha y trucos si el botón Ambilight no responde",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el YKF474-B001 como el One For All URC4913 están listos para funcionar en cuanto colocas dos pilas alcalinas AAA. En el caso muy poco frecuente de que algún submodelo de televisor Philips no responda al URC4913 de fábrica, el manual incluye un modo de selección rápida manteniendo pulsados los botones Rojo y Azul a la vez hasta que el LED parpadee, seleccionando el perfil alternativo de Philips.",
+        "Si adquieres el original con voz 398GR10BEPHN0041BC, recuerda que tras encender el televisor por IR debes vincular el Bluetooth manteniendo pulsado el botón PAIR (o el botón de Fuentes / Micrófono durante 3 segundos, según revisión) a menos de un metro del televisor hasta que aparezca la confirmación en pantalla."
+      ],
+      "callout": {
+        "label": "Si las teclas de volumen van lento",
+        "text": "Evita pilas recargables NiMH de 1.2 V si notas que el mando Philips pierde sensibilidad: usa pilas alcalinas de 1.5 V para que el diodo IR alcance los 7–8 metros sin retardo."
+      }
+    },
+    {
+      "id": "control-barra-sonido-con-urc4913",
+      "heading": "Cómo controlar una barra de sonido desde el One For All URC4913",
+      "level": 2,
+      "paragraphs": [
+        "Si conectas una barra de sonido al televisor Philips por cable óptico o prefieres no depender del HDMI-CEC, puedes usar la función de aprendizaje del URC4913 para copiar el volumen de la barra. Enfrenta ambos mandos a 3 cm sobre una mesa, activa el modo Learning según la guía de One For All y graba las teclas Volume+ y Volume- directamente sobre el URC4913 para manejar televisor y audio con un solo control."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando Philips Ambilight",
+    "paragraphs": [
+      "Lo primero es comprobar la referencia impresa en la parte inferior frontal o dentro del compartimento de las pilas de tu mando averiado. Si utilizabas el teclado QWERTY trasero o el micrófono todos los días, no compres un repuesto económico solo infrarrojo pensando que mantendrá esas funciones: asegúrate de adquirir el 398GR10BEPHN0041BC o la versión Bluetooth equivalente.",
+      "Si en cambio usabas el mando de forma tradicional —para encender la tele, cambiar canales de TDT, abrir Netflix y encender o apagar el Ambilight—, el duelo queda entre el YKF474-B001 y el One For All URC4913. Elige el YKF474 si prefieres exactamente la forma y serigrafía de Philips por unos euros menos; quédate con el One For All URC4913 si priorizas resistencia a golpes y la posibilidad de integrar el volumen de una barra de sonido mediante aprendizaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El One For All URC4913 sirve para encender y cambiar los modos del Ambilight?",
+      "answer": "Sí. A diferencia de los mandos universales genéricos, el URC4913 está diseñado específicamente para televisores Philips e incluye una tecla dedicada para la función Ambilight compatible con la gran mayoría de modelos."
+    },
+    {
+      "question": "¿El Philips YKF474-B001 tiene teclado QWERTY en la parte trasera?",
+      "answer": "No en la versión estándar económica B001. Esa variante es un mando infrarrojo de una sola cara. Si necesitas teclado trasero o micrófono Bluetooth, debes buscar el modelo original específico de tu serie como el 398GR10BEPHN0041BC."
+    },
+    {
+      "question": "¿Por qué mi televisor Philips no responde si el mando antiguo tenía Bluetooth?",
+      "answer": "Todos los televisores Philips mantienen activo el receptor infrarrojo RC6 aunque utilicen un mando Bluetooth de fábrica. Por eso tanto el YKF474 como el URC4913 pueden encender y manejar el televisor por infrarrojos sin necesidad de emparejamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

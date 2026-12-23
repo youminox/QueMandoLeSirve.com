@@ -1,0 +1,272 @@
+{
+  "id": 5,
+  "slug": "mando-barra-sonido-bose-universal",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mando Barra de Sonido Bose (Universal 700/900 y Solo 5): Análisis",
+  "metaDescription": "Análisis de los mandos originales y repuestos para barras Bose Smart Soundbar 700/900/600, Bose Solo 5 y Bose TV Speaker: programación IR y compatibilidad.",
+  "primaryKeyword": "mando barra sonido bose universal",
+  "secondaryKeywords": [
+    "bose soundbar universal remote 700 900",
+    "repuesto mando bose solo 5 tv speaker"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Bose Soundbar Universal Remote",
+  "amazonBrandsModels": [
+    "Bose Soundbar Universal Remote",
+    "Repuesto Bose Solo 5 / TV Speaker",
+    "One For All Streamer URC7935",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE + IR programable (según modelo)",
+    "compatibility": "Bose Smart Soundbar 700/900/Ultra/600/300 y Solo 5/TV Speaker",
+    "programming": "App Bose Music (700/900) o IR directo sin código (Solo 5)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "requiresImage": true,
+  "image": "/images/articles/mando-barra-sonido-bose-universal.webp",
+  "imageAlt": "Mando Bose Soundbar Universal Remote negro mate sobre un mueble de nogal oscuro frente a una barra de sonido minimalista",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El mando adecuado para tu barra de sonido Bose depende de la gama exacta: el Bose Soundbar Universal Remote (con retroiluminación selectiva por actividad) es el modelo oficial para las Bose Soundbar 500, 700, 900 y Smart Ultra Soundbar, mientras que las Bose Solo 5 y Bose TV Speaker usan un mando compacto exclusivamente infrarrojo incompatible con el anterior.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos originales y universales para barras de sonido Bose",
+    "headers": [
+      "Mando",
+      "Barras Bose compatibles",
+      "Controla TV/Deco",
+      "Retroiluminación",
+      "Protocolo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Bose Soundbar Universal Remote",
+        "Soundbar 500, 700, 900, Ultra (y 300/600 vía IR)",
+        "Sí (mediante app Bose)",
+        "Sí (botones contextuales)",
+        "Bluetooth + IR",
+        "55 € – 75 €"
+      ],
+      [
+        "Repuesto Bose Solo 5 / TV Speaker",
+        "Bose Solo 5, Solo 10/15 II, TV Speaker",
+        "Sí (Solo 5 por códigos)",
+        "No",
+        "Solo IR 38 kHz",
+        "12 € – 22 €"
+      ],
+      [
+        "One For All Streamer URC7935",
+        "Todas las Bose con receptor IR",
+        "Sí (TV + Streamer)",
+        "No",
+        "IR aprendizaje",
+        "25 € – 32 €"
+      ],
+      [
+        "SofaBaton U2",
+        "Todas las Bose (IR y BT)",
+        "Sí (hasta 15 equipos)",
+        "Sí (pantalla OLED)",
+        "Bluetooth + IR",
+        "55 € – 65 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bose Soundbar Universal Remote",
+      "badge": "Análisis protagonista",
+      "bestFor": "Propietarios de Bose Soundbar 700, 900 o Smart Ultra que perdieron el mando",
+      "signalType": "Bluetooth LE + Infrarrojos",
+      "compatibilityScope": "Bose Soundbar 500, 700, 900, Smart Ultra, 300 y 600",
+      "powerOrBattery": "4× AA (según revisión) / 2× AA",
+      "priceRange": "55 € – 75 € / $59 – $79",
+      "keySpecs": [
+        "Retroiluminación contextual que solo enciende los botones del equipo activo",
+        "Acabado superior en aluminio anodizado y base engomada antideslizante",
+        "6 botones de preselección (presets) para emisoras o listas Spotify",
+        "Programación completa de TV, Apple TV y decodificadores desde la app Bose"
+      ],
+      "pros": [
+        "Construcción premium muy superior a cualquier mando de plástico convencional",
+        "No necesitas apuntar hacia la barra Bose gracias al enlace Bluetooth",
+        "Iluminación inteligente que simplifica el frontal según estés en TV o Música"
+      ],
+      "cons": [
+        "Precio elevado y difícil de encontrar en stock fuera de canales oficiales",
+        "Incompatible con las gamas económicas Bose Solo 5 y Bose TV Speaker"
+      ],
+      "analysis": "El Bose Soundbar Universal Remote de las gamas 500, 700, 900 y Smart Ultra destaca por su diseño metálico minimalista y su retroiluminación selectiva: solo ilumina las teclas útiles para la fuente activa (TV o seis presets de música). Se enlaza por Bluetooth con la barra y gobierna el televisor o decodificador por IR desde la app Bose Music. Su acabado es excelente, aunque su precio cercano a 65 euros resulta alto.",
+      "queryES": "Bose Soundbar Universal Remote",
+      "queryUS": "Bose Soundbar Universal Remote"
+    },
+    {
+      "name": "Mando Repuesto Bose Solo 5 / Bose TV Speaker",
+      "badge": "Repuesto gama Solo / TV Speaker",
+      "bestFor": "Sustituir el mando perdido de Bose Solo 5, Solo 10/15 o TV Speaker",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Bose Solo 5, Bose Solo Soundbar Series II y Bose TV Speaker",
+      "powerOrBattery": "1× pila botón CR2032 o 2× AAA según versión",
+      "priceRange": "12 € – 22 € / $12 – $24",
+      "keySpecs": [
+        "Botones dedicados de modo Diálogo (voz clara) y ajuste de graves (Bass)",
+        "Botón rápido de emparejamiento Bluetooth para el móvil",
+        "En la versión Solo 5 incluye cruceta y números universales para el TV",
+        "Funciona directamente sin configuración previa en la barra"
+      ],
+      "pros": [
+        "Incluye los ajustes exclusivos de diálogo y graves de Bose",
+        "Precio muy asequible frente al mando de la gama Smart Soundbar"
+      ],
+      "cons": [
+        "Exclusivamente infrarrojo: requiere apuntar sin obstáculos a la barra",
+        "No sirve para barras Smart Soundbar 300, 600, 700 ni 900"
+      ],
+      "analysis": "Los mandos de Bose Solo 5 y Bose TV Speaker no son intercambiables con el de la Soundbar 700. Operan exclusivamente por infrarrojos, sin app Bose Music. Comprar el repuesto específico de esta serie permite conservar las teclas dedicadas de Modo Diálogo para realzar voces y el ajuste directo de graves (Bass) por menos de 20 euros.",
+      "queryES": "Mando repuesto Bose Solo 5 TV Speaker",
+      "queryUS": "Bose Solo 5 TV Speaker replacement remote"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Alternativa universal avanzada",
+      "bestFor": "Unificar una barra Bose, el televisor, el Apple TV y un proyector en un mando",
+      "signalType": "Bluetooth + Infrarrojos",
+      "compatibilityScope": "Base de datos con más de 500.000 dispositivos (todas las Bose incluidas)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "55 € – 65 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda lateral para cambiar de equipo",
+        "Soporta perfiles infrarrojos completos de todas las barras Bose",
+        "Teclas programables mediante aprendizaje IR y macros simples",
+        "Configuración desde app móvil iOS/Android"
+      ],
+      "pros": [
+        "Sustituye al mando Bose original y al del televisor a la vez",
+        "Permite reasignar el volumen para controlar siempre la barra Bose aunque estés en el menú del TV"
+      ],
+      "cons": [
+        "No integra micrófono para comandos de voz",
+        "Requiere dedicar diez minutos a la configuración inicial desde el móvil"
+      ],
+      "analysis": "Si el Bose Soundbar Universal Remote te resulta difícil de conseguir o quieres un mando que también gobierne por Bluetooth un Fire TV, un Nvidia Shield o una consola sin depender de HDMI-CEC, el SofaBaton U2 es la alternativa universal más completa en su rango de precio. Su rueda lateral cambia en un segundo entre el perfil del televisor, el del reproductor y el de la barra de sonido Bose, permitiendo además asignar macros de encendido y fijar los botones de volumen para que actúen siempre sobre la barra de sonido.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-gamas-bose",
+      "heading": "Por qué no todos los mandos Bose sirven para todas las barras",
+      "level": 2,
+      "paragraphs": [
+        "Bose divide sus barras de sonido en dos familias técnicas muy distintas, y confundirlas es la causa número uno de devoluciones al comprar un mando de repuesto. Por un lado están las barras inteligentes conectadas por Wi-Fi y app Bose Music (Soundbar 300, 500, 600, 700, 900 y Smart Ultra); por otro, las barras compactas autónomas sin Wi-Fi (Solo 5, Solo Series II y Bose TV Speaker).",
+        "El Bose Soundbar Universal Remote utiliza Bluetooth Low Energy para enlazarse directamente desde la app Bose Music con las barras de la gama Smart (especialmente 500, 700, 900 y Ultra). En cambio, las gamas Solo y TV Speaker carecen de ese módulo de control Bluetooth para mandos y solo escuchan órdenes infrarrojas a 38 kHz."
+      ]
+    },
+    {
+      "id": "retroiluminacion-contextual-y-hdmi-cec",
+      "heading": "Retroiluminación selectiva y el papel del HDMI-CEC (ARC/eARC)",
+      "level": 2,
+      "paragraphs": [
+        "En el Bose Soundbar Universal Remote solo se iluminan los botones útiles de la fuente activa (TV, Música, Streaming) para evitar distracciones visuales.",
+        "Antes de comprar un repuesto, verifica si tu barra está conectada por HDMI ARC/eARC: activando HDMI-CEC (Anynet+, Simplink o Bravia Sync), el mando de tu televisor regulará el volumen automáticamente."
+      ],
+      "callout": {
+        "label": "Cuándo sí necesitas el mando Bose",
+        "text": "Si conectas la barra por cable óptico digital (Toslink) en lugar de HDMI ARC, el mando del televisor no podrá subir ni bajar el volumen de la barra salvo que uses un mando universal o configures el mando Bose."
+      }
+    },
+    {
+      "id": "como-emparejar-y-programar",
+      "heading": "Cómo emparejar el mando Bose Universal o configurar el Solo 5",
+      "level": 2,
+      "paragraphs": [
+        "El proceso de configuración cambia radicalmente según la gama que tengas en el salón:",
+        "En las Soundbar 500, 700, 900 y Smart Ultra, abre la app Bose Music, entra en Ajustes > «Control remoto universal» y pulsa Volumen - e Izquierda durante 5 segundos para enlazar el mando y configurar el televisor.",
+        "En la Bose Solo 5, mantén pulsado Fuente TV hasta que parpadeen los seis botones superiores, introduce el código de 4 dígitos de tu televisor y pulsa Volumen + para probar."
+      ],
+      "bullets": [
+        "Bose Smart Soundbar 600 y 300: incluyen un mando pequeño IR en la caja, pero también aceptan el Soundbar Universal Remote.",
+        "Bose TV Speaker: su mando original es solo IR básico; no tiene teclas numéricas para gobernar televisores externos.",
+        "Si el mando Bluetooth de la 700/900 deja de responder, retira una pila 30 segundos y vuelve a enlazarlo desde la app Bose Music."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-bose",
+      "heading": "Mapa rápido de compatibilidad por modelo de barra Bose",
+      "level": 2,
+      "paragraphs": [
+        "Consulta el nombre exacto impreso en la etiqueta inferior de tu barra de sonido Bose para acertar a la primera con el repuesto."
+      ],
+      "table": {
+        "caption": "Qué mando comprar según tu barra de sonido Bose",
+        "headers": [
+          "Modelo de barra Bose",
+          "Mando original correspondiente",
+          "¿Acepta universales IR (One For All / SofaBaton)?"
+        ],
+        "rows": [
+          [
+            "Smart Ultra / Soundbar 900 / 700",
+            "Bose Soundbar Universal Remote",
+            "Sí (para volumen y encendido básicos)"
+          ],
+          [
+            "Smart Soundbar 600 / 300 / 500",
+            "Mando compacto IR o Soundbar Universal",
+            "Sí"
+          ],
+          [
+            "Bose TV Speaker",
+            "Mando compacto Bose TV Speaker (IR)",
+            "Sí (incluyendo botón Diálogo por aprendizaje)"
+          ],
+          [
+            "Bose Solo 5 / Solo 10 / Solo 15",
+            "Mando universal Bose Solo 5 (IR)",
+            "Sí"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando para barra Bose",
+    "paragraphs": [
+      "El primer paso es confirmar si realmente necesitas un mando nuevo o si puedes resolverlo con HDMI-CEC. Si tienes tu barra Bose conectada por cable HDMI al puerto ARC/eARC de un Smart TV moderno y solo quieres subir y bajar el volumen al ver series, activa el control HDMI-CEC en los ajustes del televisor: tu mando habitual de la tele hará el trabajo gratis.",
+      "Si usas conexión por cable óptico o necesitas acceder a los presets de música, el Modo Diálogo o el nivel de graves, elige el mando específico de tu familia Bose. Para las gamas Smart Soundbar 700, 900 y Ultra, el Bose Soundbar Universal Remote ofrece una construcción metálica y una retroiluminación selectiva insuperables; mientras que para una Bose Solo 5 o TV Speaker basta con su repuesto IR dedicado de menos de 20 euros. Si además quieres retirar de la mesa el mando del proyector o del Apple TV, un universal híbrido como el SofaBaton U2 centralizará toda tu instalación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando de la Bose Soundbar 700 sirve para la Bose Solo 5?",
+      "answer": "No. El Bose Soundbar Universal Remote de la 700/900 se comunica por Bluetooth y se configura mediante la app Bose Music, con la cual la Bose Solo 5 no es compatible."
+    },
+    {
+      "question": "¿Puedo controlar el volumen de mi barra Bose con el mando de mi televisor Samsung o LG?",
+      "answer": "Sí, si conectas ambos mediante HDMI ARC/eARC y activas Anynet+ (Samsung) o Simplink (LG). Si usas cable óptico, algunos mandos Magic Remote de LG o Smart Remote de Samsung también permiten configurar la barra por infrarrojos."
+    },
+    {
+      "question": "¿Por qué no se iluminan todos los botones de mi Bose Soundbar Universal Remote?",
+      "answer": "Es su funcionamiento normal. La retroiluminación es contextual y solo enciende los botones activos para el dispositivo seleccionado en la fila superior (TV, música, etc.)."
+    },
+    {
+      "question": "¿Qué pila lleva el mando de la Bose TV Speaker y Solo 5?",
+      "answer": "El mando compacto de la Bose TV Speaker utiliza una pila de botón CR2032, mientras que el mando alargado de la Bose Solo 5 funciona con dos pilas AA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

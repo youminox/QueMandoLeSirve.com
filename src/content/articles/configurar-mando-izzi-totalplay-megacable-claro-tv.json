@@ -1,0 +1,199 @@
+{
+  "id": 157,
+  "slug": "configurar-mando-izzi-totalplay-megacable-claro-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Programar Controles de Izzi, Totalplay, Megacable y Claro TV",
+  "metaDescription": "Guía práctica para México, Colombia, Perú y Latinoamérica: enlaza el control de tu decodificador de cable con tu televisor para usar un solo control.",
+  "primaryKeyword": "configurar mando izzi totalplay megacable claro tv",
+  "secondaryKeywords": [
+    "programar control cable latinoamerica con pantalla",
+    "codigos tv izzi totalplay"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar mando izzi totalplay megacable claro tv",
+  "amazonBrandsModels": [
+    "GE 33709 Backlit 4-Device",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth (decodificadores Android TV)",
+    "compatibility": "Decodificadores Izzi, Totalplay, Megacable, Claro TV y pantallas TV",
+    "programming": "Código 4-5 dígitos / Búsqueda automática / CEC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar el encendido y el volumen de tu pantalla desde el control remoto de Izzi, Totalplay, Megacable o Claro TV, debes poner el control en modo programación (manteniendo Setup/OK+TV según el operador) e ingresar el código infrarrojo de la marca de tu televisor o ejecutar el escaneo automático. Si tu decodificador es reciente con Android TV y Bluetooth, también puedes activar HDMI-CEC en los ajustes del sistema para controlar la pantalla sin códigos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "GE 33709 Backlit 4-Device",
+      "badge": "Alternativa retroiluminada",
+      "bestFor": "Sustituir controles desgastados de TV + decodificador en América",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Pantallas Samsung, LG, Sony, Hisense, TCL y decodificadores por IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 18 € / $11 – $16",
+      "keySpecs": [
+        "Teclado completo retroiluminado en azul suave",
+        "Controla hasta 4 equipos (TV, CBL, DVD, AUX)",
+        "Bloqueo de volumen maestro hacia la pantalla o barra",
+        "Búsqueda automática de códigos de 4 dígitos"
+      ],
+      "pros": [
+        "Muy fácil de usar de noche gracias a sus teclas iluminadas",
+        "Base de datos amplia para marcas populares en Latinoamérica como Hisense, TCL, RCA y Sansui"
+      ],
+      "cons": [
+        "No incluye micrófono de voz para decodificadores Android TV de Totalplay o Claro"
+      ],
+      "analysis": "Cuando el control original de la operadora falla o necesitas un mando de repuesto resistente para controlar la pantalla y un decodificador tradicional por infrarrojos, el GE 33709 destaca por su ergonomía y su retroiluminación azul. Permite asignar el control de volumen de forma permanente al televisor mientras navegas por los canales del decodificador, evitando tener que pulsar el botón de cambio de dispositivo cada vez.",
+      "queryES": "GE 33709 mando universal",
+      "queryUS": "GE 33709 Backlit 4-Device Universal Remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Con aprendizaje IR directo",
+      "bestFor": "Decodificadores con teclas especiales o marcas de TV menos comunes",
+      "signalType": "Infrarrojo (IR) + Aprendizaje",
+      "compatibilityScope": "TV, cable/satélite, audio y reproductores IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "20 € – 27 € / $22 – $29",
+      "keySpecs": [
+        "Función de aprendizaje tecla a tecla desde el control del operador",
+        "Botón Watch TV para encender decodificador y pantalla a la vez",
+        "Ángulo de emisión infrarroja de hasta 160 grados"
+      ],
+      "pros": [
+        "Copia botones específicos como Guía, Info o VOD si el código base no los trae",
+        "Construcción sólida resistente al uso diario"
+      ],
+      "cons": [
+        "Precio más elevado que un control universal básico"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 es la solución más versátil si tu decodificador utiliza señales infrarrojas propietarias que no aparecen en los mandos universales genéricos. Al disponer de aprendizaje IR directo, puedes clonar exactamente los botones del mando de Izzi, Megacable o Claro TV y unirlos en un solo mando junto con tu televisor y barra de sonido.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All Evolve 4 URC7145"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodos-programacion-por-operador",
+      "heading": "Métodos de programación según tu operador de cable",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada compañía de telecomunicaciones entrega modelos distintos de decodificadores (Arris, Technicolor, Kaon, Huawei o ZTE), casi todos los controles remotos siguen una de dos lógicas de enlace: modo de código directo mediante tecla Setup/OK o configuración integrada en pantalla en decodificadores Android TV.",
+        "Antes de iniciar cualquier secuencia, enciende manualmente tu televisor y apunta el control remoto directamente hacia el sensor inferior de la pantalla a menos de un metro de distancia."
+      ],
+      "table": {
+        "caption": "Secuencias de enlace habituales para controles de Izzi, Totalplay, Megacable y Claro TV",
+        "headers": [
+          "Operador",
+          "Combinación para entrar en modo programación",
+          "Cómo completar el enlace",
+          "Notas clave"
+        ],
+        "rows": [
+          [
+            "Izzi (control negro o gris clásico)",
+            "Mantener TV + OK o Setup 3 seg hasta que parpadee el LED",
+            "Ingresar código de 4 dígitos o pulsar CH+ repetidamente hasta apagar la TV",
+            "Confirmar pulsando OK o Setup para guardar"
+          ],
+          [
+            "Totalplay (control IR / Android TV)",
+            "Menú Ajustes > Control Remoto > Configurar TV (en decodificadores nuevos) o Setup + TV",
+            "Seleccionar la marca de la pantalla en pantalla o probar código automático",
+            "Los modelos con voz usan Bluetooth para la caja e IR para la TV"
+          ],
+          [
+            "Megacable (Xview / estándar)",
+            "Mantener Setup hasta 2 parpadeos del LED > pulsar tecla TV",
+            "Escribir código de 4-5 dígitos o mantener OK para búsqueda automática",
+            "Soltar OK justo cuando la pantalla se apague"
+          ],
+          [
+            "Claro TV (decodificadores IR / Android)",
+            "Mantener TV + OK 3 segundos (o Setup en modelos antiguos)",
+            "Introducir código de marca o usar asistente HDMI-CEC en ajustes",
+            "Verificar si el botón Input cambia la fuente HDMI"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "codigos-tv-mas-usados-latinoamerica",
+      "heading": "Códigos más frecuentes para pantallas en México y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si tu control utiliza códigos numéricos de 4 o 5 dígitos (habituales en mandos universales UEI fabricados para Izzi, Megacable y Claro), las marcas principales comparten grupos de códigos muy estables. Prueba el primer código de la lista y, si la pantalla no se apaga al pulsar Power, repite el proceso con el siguiente."
+      ],
+      "bullets": [
+        "Samsung: 12051, 10812, 10702, 0060, 0812",
+        "LG: 11423, 12731, 10178, 0178, 1423",
+        "Sony: 10000, 10810, 11685, 0000, 0810",
+        "Hisense: 13519, 12183, 14398, 2183, 3519",
+        "TCL / RCA: 12434, 11756, 12746, 2434, 1047",
+        "Philips: 11867, 11454, 12372, 1454, 0054"
+      ],
+      "callout": {
+        "label": "Nota práctica",
+        "text": "Si tu código tiene 4 dígitos y el control pide 5, o viceversa, utiliza el método de búsqueda automática (escaneo con CH+ o botón Power) para que el mando pruebe toda la memoria interna sin que debas teclear números."
+      }
+    },
+    {
+      "id": "decodificadores-android-tv-y-hdmi-cec",
+      "heading": "Configuración en decodificadores Android TV y uso de HDMI-CEC",
+      "level": 2,
+      "paragraphs": [
+        "Las cajas más recientes de Totalplay, Izzi Android TV y Claro Box TV ya no dependen únicamente de códigos grabados en el control. Incorporan un asistente dentro del menú de configuración del propio decodificador que envía la base de datos infrarroja por Bluetooth directamente al mando.",
+        "Además, puedes activar HDMI-CEC dentro del menú de Ajustes de la pantalla (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony) y en las preferencias de pantalla del decodificador. Con CEC activo, al encender el decodificador se encenderá la pantalla automáticamente y cambiará al puerto HDMI correcto."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-volumen-no-responde",
+      "heading": "Qué hacer si el encendido funciona pero el volumen no",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común lograr que el botón Power apague el televisor pero comprobar que las teclas de volumen siguen bajando el audio interno del decodificador en lugar del de la pantalla. Esto sucede porque el control tiene el volumen bloqueado en el modo CBL/STB.",
+        "Para corregirlo, busca la secuencia de desbloqueo de volumen de tu mando (habitualmente mantener Setup hasta dos parpadeos, pulsar 9-9-3 y luego pulsar la tecla TV). De ese modo obligas al mando a enviar siempre el comando de volumen por infrarrojos hacia la pantalla sin importar qué modo esté activo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de reemplazar el control de tu operador",
+    "paragraphs": [
+      "Antes de comprar un mando universal por tu cuenta pensando que sustituirá al de tu compañía de cable, comprueba cómo se comunica tu decodificador. Si tu caja es antigua y necesita apuntar con el mando hacia ella para cambiar de canal, funciona por infrarrojos estándar y un mando como el GE 33709 o el One For All Evolve 4 podrá copiarla sin problemas.",
+      "En cambio, si tu decodificador de Totalplay, Izzi o Claro TV es un modelo compacto con Android TV y búsqueda por voz, el control original se comunica por Bluetooth. En ese caso, un mando universal infrarrojo solo servirá para controlar tu televisor o los canales básicos si la caja conserva sensor IR oculto, por lo que te convendrá solicitar el reemplazo oficial del operador para conservar el micrófono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo reinicio el control de Izzi o Megacable si quedó mal programado?",
+      "answer": "Mantén pulsado Setup hasta que el LED parpadee dos veces, introduce el código 9-7-7 o 9-8-1 (según el modelo) y espera a que la luz parpadee cuatro veces para borrar la memoria previa."
+    },
+    {
+      "question": "¿Puedo usar un solo control si conecto el decodificador a una barra de sonido?",
+      "answer": "Sí. Si tu barra de sonido está conectada por HDMI ARC al televisor y tienes HDMI-CEC activo, al programar el control del cable con el código de tu televisor el volumen se transmitirá automáticamente hacia la barra."
+    },
+    {
+      "question": "¿Por qué la búsqueda automática apaga la TV pero luego no responde?",
+      "answer": "Porque al detectar que la pantalla se apagó hay que soltar o confirmar inmediatamente con OK/Setup. Si tardas dos segundos más, el mando avanza al siguiente código de la lista y guarda el equivocado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

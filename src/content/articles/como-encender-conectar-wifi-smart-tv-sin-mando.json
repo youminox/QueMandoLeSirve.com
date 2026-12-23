@@ -1,0 +1,203 @@
+{
+  "id": 116,
+  "slug": "como-encender-conectar-wifi-smart-tv-sin-mando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Encender y Conectar al Wi-Fi una Smart TV sin Mando",
+  "metaDescription": "Soluciones inmediatas si perdiste el mando de tu Smart TV: dónde está el botón joystick oculto, usar un ratón USB para poner la clave Wi-Fi y apps oficiales.",
+  "primaryKeyword": "como encender conectar wifi smart tv sin mando",
+  "secondaryKeywords": [
+    "manejar televisor sin control remoto",
+    "boton fisico joystick tv raton usb"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como encender conectar wifi smart tv sin mando",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Rii i4 Mini Bluetooth"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Botón físico / USB HID / Red LAN / HDMI-CEC",
+    "compatibility": "Samsung, LG, Sony, Hisense, TCL, Philips",
+    "programming": "Sin mando: ratón USB o cable Ethernet temporal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si perdiste el mando o se agotaron las pilas, puedes encender la Smart TV usando el botón físico o joystick oculto debajo del marco inferior o en la parte trasera. Para navegar por los menús e introducir la contraseña del Wi-Fi sin control remoto, conecta cualquier ratón o teclado USB estándar al puerto USB del televisor, o enchufa un cable de red Ethernet temporal para usar la aplicación oficial desde tu móvil.",
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Repuesto universal inmediato",
+      "bestFor": "Recuperar el control total por infrarrojos sin depender de aplicaciones ni cables",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL y más de 700 marcas",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "10 € – 14 € / $11 – $15",
+      "keySpecs": [
+        "Configuración en 30 segundos mediante código de marca",
+        "Función de aprendizaje para copiar botones sueltos si recuperas otro mando",
+        "Teclas grandes con acceso directo a Guía, Menú y fuente HDMI",
+        "Alcance infrarrojo de hasta 10 metros"
+      ],
+      "pros": [
+        "Funciona sin necesidad de conectar el televisor a Internet previamente",
+        "Muy económico como segundo mando de emergencia en casa"
+      ],
+      "cons": [
+        "Sin micrófono para búsqueda por voz ni puntero aéreo",
+        "No controla televisores que solo usan Bluetooth sin receptor IR (muy raros en TV)"
+      ],
+      "analysis": "Cuando necesitas una solución permanente tras perder el mando original, el One For All Contour TV URC1210 evita cualquier complicación con redes Wi-Fi. Basta con pulsar la tecla Magic y el número correspondiente a tu marca de televisor para empezar a cambiar de canal, ajustar el volumen y abrir el menú de configuración de red. Al funcionar por infrarrojos estándar, sirve incluso para completar la configuración inicial de fábrica de un televisor recién mudado que aún no tiene acceso a Internet.",
+      "queryES": "One For All Contour TV URC1210 mando universal",
+      "queryUS": "One For All Contour TV universal remote"
+    },
+    {
+      "name": "Rii i4 Mini Teclado Bluetooth y 2.4GHz",
+      "badge": "Ideal para escribir contraseñas",
+      "bestFor": "Introducir claves Wi-Fi largas y navegar por aplicaciones en Smart TV",
+      "signalType": "Bluetooth + USB 2.4 GHz",
+      "compatibilityScope": "Smart TV con Android TV, Google TV, webOS, Tizen y TV Box",
+      "powerOrBattery": "Batería recargable USB",
+      "priceRange": "22 € – 28 € / $24 – $29",
+      "keySpecs": [
+        "Teclado QWERTY completo retroiluminado con touchpad integrado",
+        "Doble conectividad: receptor USB 2.4 GHz plug-and-play y Bluetooth",
+        "Rueda de desplazamiento rápida para listas largas",
+        "Teclas multimedia de volumen, silencio y reproducción"
+      ],
+      "pros": [
+        "El receptor USB funciona al instante sin emparejar nada en pantalla",
+        "Acelera muchísimo la escritura de contraseñas y búsquedas en YouTube"
+      ],
+      "cons": [
+        "No enciende el televisor si este se encuentra apagado por completo (requiere HDMI-CEC o botón físico)",
+        "Formato horizontal compacto pensado para usar con ambas manos"
+      ],
+      "analysis": "Un mini teclado con panel táctil como el Rii i4 resuelve el mayor obstáculo al manejar una pantalla sin control remoto: escribir la contraseña del router. Al incluir un pequeño receptor USB de 2,4 GHz en la caja, el televisor lo reconoce como un teclado y ratón estándar en cuanto lo enchufas en uno de los puertos USB laterales, permitiéndote abrir los ajustes de red y teclear con normalidad.",
+      "queryES": "Rii i4 mini teclado bluetooth 2.4ghz smart tv",
+      "queryUS": "Rii i4 mini bluetooth keyboard touchpad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-esta-el-boton-fisico-del-televisor",
+      "heading": "1. Cómo encender la TV: localiza el botón físico o joystick oculto",
+      "level": 2,
+      "paragraphs": [
+        "Todos los televisores planos actuales conservan al menos un botón físico de encendido en el chasis, aunque suele estar disimulado por estética. Pasa la mano por el borde inferior del marco, justo debajo del logotipo de la marca o cerca de la luz piloto roja de espera.",
+        "En muchos modelos de Samsung y LG encontrarás un pequeño joystick direccional (palanca de cuatro direcciones) o un botón único multifunción: una pulsación corta enciende la pantalla; una pulsación breve con la TV encendida abre un menú rápido para cambiar de fuente HDMI, subir volumen o apagar; y una pulsación larga de 3 segundos apaga el equipo."
+      ],
+      "bullets": [
+        "Samsung: suele ubicar un único botón o joystick centrado debajo del logotipo frontal o en la esquina inferior derecha.",
+        "LG: habitualmente esconde un joystick redondo exactamente debajo del LED rojo central.",
+        "Sony Bravia: coloca una fila vertical de botones planos (Power, Vol+, Vol-) en la parte trasera izquierda o derecha.",
+        "Hisense y TCL: suelen situar un pequeño botón único debajo del receptor infrarrojo central."
+      ]
+    },
+    {
+      "id": "usar-raton-o-teclado-usb-para-poner-wifi",
+      "heading": "2. Conecta un ratón o teclado USB para introducir la clave del Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encendida la pantalla, el botón físico del televisor resulta demasiado limitado para navegar por los ajustes de red y escribir una contraseña. La solución más rápida que tienes en casa es desenchufar un ratón o teclado USB de tu ordenador y conectarlo a cualquiera de los puertos USB traseros o laterales de la Smart TV.",
+        "Tanto Tizen (Samsung), como webOS (LG) y Android TV / Google TV detectan dispositivos USB HID (Human Interface Device) de forma nativa sin instalar controladores. En cuanto muevas el ratón aparecerá un puntero en pantalla con el que podrás abrir el icono de Configuración, entrar en Red > Wi-Fi, elegir tu router y hacer clic sobre cada letra del teclado virtual."
+      ],
+      "table": {
+        "caption": "Compatibilidad de periféricos USB por sistema operativo de Smart TV",
+        "headers": [
+          "Sistema de Smart TV",
+          "Soporte ratón USB",
+          "Soporte teclado USB",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "LG webOS",
+            "Total (puntero nativo)",
+            "Total",
+            "El clic izquierdo selecciona y el clic derecho suele actuar como botón Atrás"
+          ],
+          [
+            "Samsung Tizen",
+            "Total (puntero nativo)",
+            "Total",
+            "Las teclas de flecha del teclado mueven el foco en el menú de Inicio"
+          ],
+          [
+            "Android TV / Google TV",
+            "Parcial en menús / Total en apps",
+            "Total (flechas + Enter + Esc)",
+            "Es más cómodo usar las flechas y Enter de un teclado USB que un ratón"
+          ],
+          [
+            "Roku TV / Fire TV Edition",
+            "Muy limitado",
+            "Solo texto (sin navegación)",
+            "Requieren mando IR/Wi-Fi o app móvil mediante cable Ethernet o red previa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cable-ethernet-y-app-movil",
+      "heading": "3. Usa un cable Ethernet temporal para activar la app oficial del móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si tu televisor es un modelo con Roku TV o un sistema donde el ratón USB no responde bien en los menús de sistema, busca un cable de red Ethernet (RJ45). Conecta el televisor directamente a tu router durante unos minutos: al detectar conexión por cable, la pantalla obtendrá dirección IP automática sin pedir contraseñas.",
+        "Con el televisor conectado a la misma red que tu teléfono móvil, descarga la aplicación oficial del fabricante (Samsung SmartThings, LG ThinQ, Google TV o The Roku App). La app detectará el televisor en la red local, te permitirá aceptar el emparejamiento usando el botón físico del televisor o un código en pantalla, y desde ese momento tendrás un mando táctil completo en el smartphone para configurar el Wi-Fi."
+      ],
+      "callout": {
+        "label": "Atajo con punto de acceso móvil",
+        "text": "Si el televisor estuvo conectado antes a tu antiguo router Wi-Fi y cambiaste de compañía, puedes crear temporalmente una zona Wi-Fi en un segundo teléfono usando exactamente el mismo nombre de red (SSID) y contraseña que tenía el router anterior. La TV se conectará sola y podrás manejarla con la app oficial."
+      }
+    },
+    {
+      "id": "control-por-hdmi-cec",
+      "heading": "4. Encender y controlar mediante HDMI-CEC desde otro aparato",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes conectada una consola (PlayStation 4/5, Xbox, Nintendo Switch), un Chromecast con Google TV, un Apple TV o un Fire TV Stick, prueba a encender ese dispositivo externo con su propio mando o controlador. Si la función HDMI-CEC (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony) estaba activada de fábrica, el televisor se encenderá automáticamente y cambiará a esa entrada HDMI."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer después para no quedarte bloqueado otra vez",
+    "paragraphs": [
+      "Usar el botón trasero o un ratón USB te saca del apuro para ver una película o conectar la televisión a Internet, pero resulta incómodo a diario. Si el mando original no aparece o sufrió una avería irreparable, conviene valorar si necesitas un repuesto infrarrojo sencillo o un mando inteligente con micrófono.",
+      "Para televisores convencionales que solo usas con TDT o aplicaciones básicas, un mando universal preprogramado como el One For All Contour TV URC1210 cuesta poco más de diez euros y funciona desde el primer minuto sin depender del Wi-Fi. En cambio, si sueles buscar títulos en YouTube o introducir contraseñas con frecuencia, añadir un mini teclado con receptor USB 2.4 GHz agiliza cualquier menú sin sustituir por completo al botón de encendido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un móvil con infrarrojos para encender la TV sin Wi-Fi?",
+      "answer": "Sí, si tienes un teléfono Android con emisor infrarrojo integrado (como muchos modelos de Xiaomi, Redmi o Poco). Abre la app Mi Remote, selecciona TV, elige la marca de tu televisor y apunta al marco inferior para encenderlo y entrar en los ajustes de Wi-Fi."
+    },
+    {
+      "question": "¿Por qué mi ratón inalámbrico con receptor USB no funciona en la TV?",
+      "answer": "Asegúrate de que el ratón tenga pilas y que el puerto USB del televisor no sea exclusivo para servicio técnico (algunos puertos marcados como 'Service Only' no suministran datos HID). Prueba otro puerto USB lateral marcado como 'USB HDD' o 'USB 5V'."
+    },
+    {
+      "question": "¿La app del móvil funciona si el televisor está completamente apagado?",
+      "answer": "Depende del modelo. La mayoría de Smart TV modernas mantienen el módulo Wi-Fi en espera ('Encendido con dispositivo móvil' o Wake-on-LAN) si están conectadas a la corriente, pero si la TV no tiene Wi-Fi configurado aún, primero debes encenderla con su botón físico."
+    },
+    {
+      "question": "¿Qué tecla del teclado USB equivale al botón Home o Menú del mando?",
+      "answer": "En la mayoría de televisores con Android TV, Google TV o webOS, la tecla Windows (o Inicio) abre la pantalla principal, la tecla Esc actúa como botón Atrás y las teclas de flecha junto con Enter permiten desplazarse y confirmar opciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

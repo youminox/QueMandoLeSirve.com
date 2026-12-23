@@ -1,0 +1,277 @@
+{
+  "id": 129,
+  "slug": "rii-i4-mini-teclado-mando-bluetooth",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Rii i4 Mini y Rii i8+: Análisis de Miniteclados Mando para TV",
+  "metaDescription": "Comparamos los miniteclados con touchpad Rii i4 Mini (Bluetooth + 2.4 GHz) y Rii i8+ para escribir contraseñas y navegar cómodamente en Smart TV y Mini PC.",
+  "primaryKeyword": "rii i4 mini teclado bluetooth",
+  "secondaryKeywords": [
+    "miniteclado inalambrico smart tv",
+    "rii i8+ touchpad retroiluminado",
+    "teclado mando android tv"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Rii i4 Mini Bluetooth",
+  "amazonBrandsModels": [
+    "Rii i4 Mini Bluetooth",
+    "Rii i8+ Wireless",
+    "WeChip G20S Pro BT",
+    "Logitech K400 Plus"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 4.0 + RF 2.4 GHz (Interruptor dual)",
+    "compatibility": "Smart TV, Android TV, Windows, macOS, Linux, Raspberry Pi, Steam Deck",
+    "programming": "Plug & Play USB / Emparejamiento Bluetooth directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1804,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Rii i4 Mini Bluetooth es el miniteclado con touchpad más versátil para controlar una Smart TV, un Mini PC de salón o una Raspberry Pi sin levantarse del sofá. Su mayor ventaja frente al popular Rii i8+ es que incorpora conectividad dual (Bluetooth + receptor USB 2.4 GHz), añade una práctica rueda física de scroll y presenta un diseño ergonómico retroiluminado que facilita escribir contraseñas y navegar a oscuras.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Rii i4 Mini frente a Rii i8+ y Logitech K400 Plus",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Touchpad / Scroll",
+      "Retroiluminación",
+      "Distribución ES (Ñ)",
+      "Batería"
+    ],
+    "rows": [
+      [
+        "Rii i4 Mini Bluetooth",
+        "Bluetooth + USB 2.4 GHz",
+        "Touchpad + Rueda física",
+        "Sí (LED blanco)",
+        "Disponible en versión ES",
+        "Li-ion 700 mAh recargable"
+      ],
+      [
+        "Rii i8+ Wireless",
+        "Solo USB 2.4 GHz",
+        "Touchpad multitáctil",
+        "Sí (RGB o 3 colores)",
+        "Disponible en versión ES",
+        "Li-ion BL-5C recargable"
+      ],
+      [
+        "Logitech K400 Plus",
+        "Solo USB Unifying 2.4 GHz",
+        "Touchpad lateral grande",
+        "No",
+        "Sí (QWERTY español)",
+        "2× AA (hasta 18 meses)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Mejor miniteclado compacto",
+      "bestFor": "Smart TV, Google TV, Mini PC, Raspberry Pi y Steam Deck que necesitan Bluetooth y USB",
+      "signalType": "Bluetooth 4.0 / RF 2.4 GHz",
+      "compatibilityScope": "Android TV, Google TV, Windows 10/11, macOS, Linux, ChromeOS, Samsung Tizen, LG webOS",
+      "powerOrBattery": "Batería recargable 700 mAh (Micro-USB)",
+      "priceRange": "22 € – 29 € / $24 – $31",
+      "keySpecs": [
+        "Selector físico para alternar entre modo Bluetooth y modo 2.4 GHz en un segundo",
+        "Rueda de desplazamiento mecánica dedicada junto a botones izquierdo y derecho",
+        "Teclado QWERTY completo con retroiluminación LED blanca uniforme",
+        "Indicadores luminosos de carga, mayúsculas y modo inalámbrico activo"
+      ],
+      "pros": [
+        "Funciona sin ocupar puertos USB cuando lo emparejas por Bluetooth con el televisor o TV Box",
+        "La rueda física de scroll es mucho más cómoda que deslizar dos dedos en un touchpad diminuto",
+        "Construcción sólida con mejor tacto de teclas que las copias genéricas"
+      ],
+      "cons": [
+        "Sigue utilizando puerto Micro-USB en la mayoría de lotes en lugar de USB-C",
+        "No incluye emisor infrarrojo para encender un televisor apagado"
+      ],
+      "analysis": "El Rii i4 Mini Bluetooth corrige prácticamente todas las limitaciones que arrastraban los miniteclados de salón económicos. Su formato tipo mando de consola cabe cómodamente en ambas manos para escribir con los pulgares, mientras el touchpad superior y la rueda física de desplazamiento permiten manejar navegadores web, listas de Kodi o escritorios de Windows sin esfuerzo. El interruptor lateral que conmuta entre Bluetooth y el receptor nano USB de 2.4 GHz marca la diferencia en el uso real: puedes tener el dongle enchufado en un Mini PC o consola y, con un toque de botón, pasar a controlar el televisor por Bluetooth para introducir una contraseña compleja en Netflix o YouTube. Además, su retroiluminación blanca resulta limpia y legible sin deslumbrar en habitaciones a oscuras, y las teclas multimedia de volumen, silencio y reproducción responden al instante en la mayoría de sistemas.",
+      "queryES": "Rii i4 Mini teclado Bluetooth",
+      "queryUS": "Rii i4 Mini Bluetooth keyboard"
+    },
+    {
+      "name": "Rii i8+ Wireless",
+      "badge": "Superventas económico",
+      "bestFor": "Presupuestos ajustados con un puerto USB libre en Android TV Box o PC",
+      "signalType": "RF 2.4 GHz",
+      "compatibilityScope": "Windows, Linux, Android TV Box, Raspberry Pi, Smart TV compatibles con HID USB",
+      "powerOrBattery": "Batería recargable extraíble tipo BL-5C",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Touchpad central con gestos de dos dedos para scroll",
+        "Retroiluminación LED seleccionable en varios colores (rojo, azul, verde)",
+        "Receptor nano USB almacenado bajo la tapa de la batería",
+        "Teclas rápidas multimedia y cruceta direccional en el lateral derecho"
+      ],
+      "pros": [
+        "Precio muy accesible y disponibilidad habitual con letra Ñ española",
+        "Batería extraíble fácil de sustituir con los años",
+        "Ligero y con buena respuesta en Windows y Android"
+      ],
+      "cons": [
+        "No tiene Bluetooth: exige obligatoriamente un puerto USB libre para el receptor",
+        "Sin rueda física de scroll ni botón de conmutación entre dos dispositivos"
+      ],
+      "analysis": "El Rii i8+ es probablemente el miniteclado de sofá más conocido del mercado gracias a su bajo precio y a que cumple sin complicaciones cuando tienes un puerto USB disponible. Su touchpad acepta toques sencillos como clic izquierdo y desplazamiento con dos dedos, y la retroiluminación multicolor permite elegir el tono más cómodo por la noche. Frente al Rii i4 Mini, se queda un paso por detrás en versatilidad por carecer de Bluetooth y rueda de scroll dedicada, además de contar con plásticos algo más sencillos, pero sigue siendo una compra muy acertada para un TV Box secundario o una Raspberry Pi.",
+      "queryES": "Rii i8+ miniteclado inalambrico",
+      "queryUS": "Rii i8+ mini wireless keyboard"
+    },
+    {
+      "name": "Logitech K400 Plus",
+      "badge": "Tamaño completo para escritorio/sofá",
+      "bestFor": "Quienes escriben mucho y prefieren teclas de tamaño portátil sobre el regazo",
+      "signalType": "RF 2.4 GHz (Receptor Logitech Unifying)",
+      "compatibilityScope": "Windows, Android, ChromeOS, Linux, Smart TV compatibles con teclado USB",
+      "powerOrBattery": "2× AA (autonomía de hasta 18 meses)",
+      "priceRange": "29 € – 39 € / $27 – $35",
+      "keySpecs": [
+        "Teclado de tamaño compacto tipo portátil con teclas silenciosas",
+        "Touchpad integrado de 3,5 pulgadas en el lateral derecho",
+        "Botón dedicado de clic izquierdo en la esquina superior izquierda",
+        "Alcance inalámbrico de hasta 10 metros con receptor Unifying"
+      ],
+      "pros": [
+        "Mecanografía muchísimo más rápida y cómoda que en cualquier miniteclado de pulgares",
+        "Autonomía sobresaliente de más de un año con dos pilas AA",
+        "Fiabilidad contrastada y soporte oficial Logitech"
+      ],
+      "cons": [
+        "Carece de retroiluminación, lo que dificulta usarlo con la luz apagada",
+        "Ocupa más espacio sobre la mesa del salón y no tiene Bluetooth"
+      ],
+      "analysis": "Aunque no es un miniteclado de bolsillo, el Logitech K400 Plus es la referencia obligada si vas a escribir textos largos frente al televisor. Apoyado sobre las rodillas permite teclear con todos los dedos a velocidad normal y su touchpad lateral es amplio y preciso. Sin embargo, para pausar una película rápidamente, subir el volumen o buscar un título puntual en el sofá a oscuras, resulta más aparatoso que el Rii i4 Mini y tampoco ofrece retroiluminación ni conectividad Bluetooth directa.",
+      "queryES": "Logitech K400 Plus teclado Smart TV",
+      "queryUS": "Logitech K400 Plus wireless touch keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-rii-i4-mini-y-rii-i8-plus",
+      "heading": "Diferencias reales entre el Rii i4 Mini y el Rii i8+",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista ambos modelos comparten dimensiones compactas y distribución QWERTY para usar con los pulgares, pero en el uso diario el Rii i4 Mini pertenece a una generación superior. El cambio más evidente está en la parte superior derecha: el i4 Mini añade una rueda mecánica de desplazamiento que hace muchísimo más cómodo bajar por páginas web, comentarios o catálogos de películas sin pelearse con gestos de dos dedos.",
+        "La segunda gran diferencia es la conectividad híbrida. Mientras el Rii i8+ depende exclusivamente de su receptor USB 2.4 GHz, el Rii i4 Mini permite alternar mediante un interruptor físico entre ese dongle USB y una conexión Bluetooth 4.0 directa. Esto lo hace compatible con dispositivos sin puertos USB libres, como Chromecast con Google TV, Amazon Fire TV Stick o tabletas."
+      ],
+      "bullets": [
+        "El Rii i4 Mini incluye retroiluminación blanca limpia; el i8+ suele montar LEDs RGB de colores más llamativos.",
+        "Ambos integran botones dedicados de clic izquierdo y derecho en las esquinas superiores para manejarlos como un mando.",
+        "En ambos casos conviene revisar al comprar que la distribución elegida sea QWERTY español (con tecla Ñ) si escribes habitualmente en castellano."
+      ]
+    },
+    {
+      "id": "como-emparejar-rii-i4-mini-bluetooth-y-usb",
+      "heading": "Cómo emparejar el Rii i4 Mini por Bluetooth y 2.4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Configurar el modo 2.4 GHz es inmediato: abre la tapa trasera, extrae el receptor nano USB, conéctalo al puerto del televisor o Mini PC y desliza el selector lateral del teclado a la posición 2.4G. El sistema lo reconocerá al instante como teclado y ratón estándar HID.",
+        "Para usar el modo Bluetooth, desliza el interruptor lateral a BT, mantén pulsado el botón de emparejamiento situado junto al LED (o la combinación Fn + tecla Bluetooth según revisión) hasta que la luz azul parpadee rápido, y selecciona 'Rii i4' en el menú Bluetooth de tu Smart TV, Fire TV o portátil."
+      ],
+      "callout": {
+        "label": "Atajos imprescindibles en Smart TV",
+        "text": "Pulsa Fn + Bombilla para encender o apagar la retroiluminación. Si el cursor se mueve demasiado rápido o lento en Android TV, ajusta la sensibilidad del puntero en Ajustes -> Sistema -> Teclado y ratón o usa el atajo de velocidad DPI del propio touchpad."
+      }
+    },
+    {
+      "id": "compatibilidad-smart-tv-y-limitaciones",
+      "heading": "Qué funciona y qué no en Smart TV Samsung, LG y Android TV",
+      "level": 2,
+      "paragraphs": [
+        "La compatibilidad de los miniteclados USB/Bluetooth en televisores modernos es alta, pero no todas las aplicaciones de Smart TV aprovechan el ratón por igual. En navegadores web integrados, YouTube y ajustes del sistema el teclado y el cursor funcionan con total fluidez.",
+        "Sin embargo, algunas aplicaciones cerradas como Netflix o Prime Video en Samsung Tizen y LG webOS restringen la escritura directa desde teclados externos dentro de ciertos cuadros de búsqueda, obligando en ocasiones a confirmar con las flechas direccionales."
+      ],
+      "table": {
+        "caption": "Comportamiento del Rii i4 Mini en distintas plataformas de salón",
+        "headers": [
+          "Plataforma",
+          "Escritura QWERTY",
+          "Touchpad / Rueda",
+          "Encendido del TV",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Android TV / Google TV",
+            "Total",
+            "Total (cursor visible)",
+            "No (sin IR)",
+            "Modo Bluetooth para ahorrar USB"
+          ],
+          [
+            "Windows / Mini PC / Linux",
+            "Total",
+            "Total + Gestos",
+            "Despierta el PC",
+            "Modo 2.4 GHz (funciona en BIOS)"
+          ],
+          [
+            "LG webOS / Samsung Tizen",
+            "Alta (varía por app)",
+            "Compatible en navegador",
+            "No (sin IR)",
+            "Receptor USB 2.4 GHz más estable"
+          ],
+          [
+            "Fire TV Stick",
+            "Total vía Bluetooth",
+            "Compatible",
+            "No (sin IR)",
+            "Ideal para contraseñas y sideloading"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autonomia-y-mantenimiento-bateria",
+      "heading": "Autonomía real, modo reposo y cuidado de la batería",
+      "level": 2,
+      "paragraphs": [
+        "El Rii i4 Mini integra una batería de polímero de litio de 700 mAh. Con la retroiluminación apagada o usándola solo puntualmente, ofrece entre dos y cuatro semanas de uso moderado en el salón; con la luz encendida de forma continua la autonomía baja a varios días.",
+        "Para evitar descargas innecesarias, el teclado entra en suspensión profunda tras tres minutos de inactividad y despierta pulsando cualquier tecla. Recuerda apagar el interruptor general cuando te vayas de viaje para conservar la salud de la batería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir un miniteclado para tu televisor",
+    "paragraphs": [
+      "Antes de decidir entre un miniteclado con touchpad como el Rii i4 Mini y un Air Mouse giroscópico como el WeChip G20S Pro BT, piensa en cómo sostienes el mando el 90 % del tiempo. Si buscas manejar todo con una sola mano mientras estás tumbado y solo escribes de vez en cuando por voz, un Air Mouse resulta mucho más cómodo. Por el contrario, si introduces contraseñas con frecuencia, navegas por webs, usas Kodi o manejas un Mini PC con Windows o Linux, un miniteclado QWERTY con touchpad te ahorrará muchísimo tiempo.",
+      "Dentro de los miniteclados, verifica siempre tres detalles en la ficha del producto: que cuente con distribución española (Ñ) si escribes en español, que incorpore Bluetooth además del receptor 2.4 GHz si tu reproductor carece de puertos USB libres, y que tenga retroiluminación regulable para no forzar la vista durante las sesiones nocturnas de cine."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Rii i4 Mini sirve para encender el televisor cuando está apagado?",
+      "answer": "No. Al no tener emisor infrarrojo (IR), el Rii i4 Mini no puede encender un televisor que esté en reposo completo. Sirve para navegar, escribir y controlar volumen una vez el televisor o Mini PC está encendido."
+    },
+    {
+      "question": "¿Puedo usar el Rii i4 Mini en BIOS o al encender un Mini PC?",
+      "answer": "Sí, siempre que utilices el receptor USB de 2.4 GHz. El modo Bluetooth solo se activa cuando el sistema operativo ya ha cargado sus controladores."
+    },
+    {
+      "question": "¿Tiene tecla Ñ la versión española del Rii i4 Mini?",
+      "answer": "Sí, existe una variante específica con distribución QWERTY ES que incluye la letra Ñ y los acentos en su posición habitual. Asegúrate de seleccionar la versión 'Español / ES' antes de finalizar la compra."
+    },
+    {
+      "question": "¿Qué hago si el touchpad del Rii i4 Mini deja de responder?",
+      "answer": "Comprueba que no hayas desactivado el touchpad accidentalmente con la combinación Fn + barra espaciadora o la tecla de bloqueo de ratón, y verifica el nivel de carga de la batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

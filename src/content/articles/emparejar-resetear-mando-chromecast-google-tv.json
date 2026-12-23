@@ -1,0 +1,207 @@
+{
+  "id": 42,
+  "slug": "emparejar-resetear-mando-chromecast-google-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Resetear y Emparejar el Mando de Chromecast con Google TV",
+  "metaDescription": "Soluciona desconexiones aleatorias, reinicia el mando blanco G9N9N manteniendo Atrás + Inicio y configura los botones de encendido y volumen para tu televisor.",
+  "primaryKeyword": "como emparejar resetear mando chromecast google tv",
+  "secondaryKeywords": [
+    "mando chromecast se desconecta bluetooth",
+    "actualizar firmware mando google tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como emparejar resetear mando chromecast google tv",
+  "amazonBrandsModels": [
+    "Google Chromecast Voice Remote G9N9N",
+    "Repuesto Compatible G9N9N Bluetooth"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE (Google TV) + IR (TV / Barra)",
+    "compatibility": "Chromecast con Google TV HD y 4K (G9N9N)",
+    "programming": "Combinación Atrás + Inicio / Botón en Chromecast"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emparejar el mando del Chromecast con Google TV (modelo G9N9N), pulsa el botón físico trasero del propio Chromecast hasta que la pantalla muestre la búsqueda de accesorios y, a continuación, mantén pulsados los botones Atrás e Inicio del mando durante 5 segundos hasta que el LED blanco parpadee. Para resetearlo de fábrica, retira una pila, mantén pulsado Inicio y vuelve a colocar la pila.",
+  "comparisonTable": {
+    "caption": "Códigos de luces LED y combinaciones clave en el mando Google G9N9N",
+    "headers": [
+      "Estado del LED frontal",
+      "Significado técnico",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Parpadeo rápido continuo",
+        "Modo emparejamiento Bluetooth activo",
+        "Acercar a 30 cm del Chromecast para vincular"
+      ],
+      [
+        "Luz fija 3 segundos y se apaga",
+        "Reseteo de fábrica completado",
+        "Volver a emparejar con Atrás + Inicio"
+      ],
+      [
+        "Parpadeo lento intermitente",
+        "Actualización de firmware en curso",
+        "No quitar las pilas ni apagar la tele durante 2 minutos"
+      ],
+      [
+        "Sin luz al pulsar botones",
+        "Pilas agotadas o sulfatadas",
+        "Sustituir por 2× AAA alcalinas nuevas (evitar recargables de 1,2 V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Google Chromecast Voice Remote G9N9N",
+      "badge": "Mando original Google",
+      "bestFor": "Reemplazar un mando roto o perdido manteniendo micrófono de Google Assistant y actualizaciones de firmware",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Chromecast con Google TV 4K, Chromecast con Google TV HD y Google TV Streamer",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "19 € – 24 € / $19 – $22",
+      "keySpecs": [
+        "Modelo oficial G9N9N con micrófono para Asistente de Google",
+        "Botones dedicados de YouTube y Netflix",
+        "Control infrarrojo integrado para encendido, volumen y entrada de TV",
+        "Recibe actualizaciones de firmware OTA desde Google TV"
+      ],
+      "pros": [
+        "Emparejamiento inmediato y estabilidad total en Google TV",
+        "Permite controlar también barras de sonido por IR o HDMI-CEC",
+        "Ergonomía compacta y tacto mate antideslizante"
+      ],
+      "cons": [
+        "Los botones laterales de volumen son algo pequeños",
+        "No incluye cable ni funda protectora"
+      ],
+      "analysis": "El mando original G9N9N de Google destaca por su sencillez y por integrar en un cuerpo mínimo el control por Bluetooth de Google TV junto con un emisor infrarrojo capaz de gobernar el encendido, el volumen y la selección de entrada HDMI del televisor o la barra de sonido. A diferencia de los clones genéricos, el modelo oficial recibe parches de firmware automáticos desde el sistema operativo para corregir microcortes de Bluetooth y mejorar la gestión de batería.",
+      "queryES": "mando google chromecast tv g9n9n original",
+      "queryUS": "google chromecast voice remote replacement"
+    },
+    {
+      "name": "Repuesto Compatible G9N9N Bluetooth",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados o segundo mando de reserva si el original dejó de responder",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Chromecast con Google TV 4K y HD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 15 € / $11 – $14",
+      "keySpecs": [
+        "Diseño idéntico al mando blanco G9N9N",
+        "Emparejamiento por Atrás + Inicio igual que el original",
+        "Incluye micrófono de voz y teclas YouTube/Netflix",
+        "Control de volumen por IR o CEC"
+      ],
+      "pros": [
+        "Precio notablemente inferior al repuesto oficial",
+        "Funciona sin adaptadores USB adicionales"
+      ],
+      "cons": [
+        "No siempre permite actualizar el firmware desde los ajustes de Google TV",
+        "Menor calidad de plástico y clic algo más ruidoso"
+      ],
+      "analysis": "Si necesitas un reemplazo rápido y económico porque el mando original sufrió una caída o daño por líquido, los repuestos compatibles Bluetooth G9N9N replican la distribución de botones y el proceso de emparejamiento nativo. Conviene verificar en la ficha que incluya tanto Bluetooth como emisor IR si deseas seguir subiendo el volumen de tu televisor sin usar dos mandos.",
+      "queryES": "mando compatible chromecast google tv g9n9n",
+      "queryUS": "replacement remote for chromecast google tv"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-emparejar-mando-chromecast",
+      "heading": "Cómo emparejar el mando paso a paso (incluso sin otro mando)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estrenas un mando nuevo o tras una desconexión repentina no puedes navegar por los menús para entrar en Ajustes. Por suerte, el propio dongle Chromecast con Google TV incorpora un botón físico en la parte trasera que inicia la búsqueda Bluetooth de forma automática.",
+        "Si ya estás dentro del menú principal utilizando la app Google TV desde tu teléfono móvil como mando provisional, también puedes ir a Configuración > Controles remotos y accesorios > Vincular control remoto o accesorio."
+      ],
+      "bullets": [
+        "Pulsa una vez el pequeño botón físico en la parte trasera del Chromecast (junto al cable HDMI) hasta que aparezca en el televisor el mensaje Buscando accesorios.",
+        "Sitúate a menos de un metro del dispositivo y mantén pulsados al mismo tiempo los botones Atrás (flecha izquierda) e Inicio (casa) del mando.",
+        "Suelta ambos botones cuando el LED blanco inferior comience a parpadear rápidamente.",
+        "En unos segundos aparecerá en pantalla el nombre Mando de Chromecast conectado y el LED dejará de parpadear."
+      ]
+    },
+    {
+      "id": "como-hacer-reset-fabrica-mando",
+      "heading": "Cómo resetear el mando de fábrica si se queda bloqueado",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el mando del Chromecast entra en un bucle en el que la luz LED no reacciona, se desconecta cada pocos minutos o los botones de volumen dejan de obedecer. Antes de darlo por averiado, realiza un restablecimiento completo de su memoria interna.",
+        "Este procedimiento borra los perfiles Bluetooth y los códigos infrarrojos almacenados en el chip del mando, devolviéndolo al estado en el que salió de la caja."
+      ],
+      "bullets": [
+        "Retira la tapa trasera y saca ambas pilas AAA.",
+        "Mantén pulsado el botón Inicio (el icono de la casa) sin soltarlo.",
+        "Sin soltar Inicio, vuelve a colocar las pilas en su compartimento.",
+        "Espera unos 3 segundos hasta que el LED blanco se encienda de forma fija; en ese momento suelta el botón Inicio.",
+        "Cuando el LED empiece a parpadear, el mando estará reseteado y listo para emparejarse de nuevo."
+      ],
+      "callout": {
+        "label": "Evita pilas recargables de 1,2 V",
+        "text": "El mando G9N9N es muy sensible a las caídas de voltaje. Las pilas recargables NiMH trabajan a 1,2 V nominales frente a los 1,5 V de una alcalina nueva, lo que provoca desconexiones aleatorias de Bluetooth y fallos en el micrófono."
+      }
+    },
+    {
+      "id": "actualizar-firmware-y-desconexiones",
+      "heading": "Solucionar desconexiones Bluetooth y actualizar el firmware",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios experimentan retardos al pulsar la cruceta o pérdidas de conexión cuando el Chromecast queda encajonado detrás de un televisor colgado en la pared. El chasis metálico trasero de la pantalla y los cables HDMI mal apantallados generan interferencias en la banda de 2,4 GHz que comparte el Bluetooth.",
+        "Además, Google lanza actualizaciones periódicas para corregir errores del mando. Para comprobar si tienes una pendiente, ve a Configuración > Controles remotos y accesorios > Control remoto de Chromecast > Actualización del control remoto. Durante el proceso el LED parpadeará despacio y el mando no responderá durante un par de minutos."
+      ]
+    },
+    {
+      "id": "configurar-volumen-encendido-tv",
+      "heading": "Configurar los botones de volumen, encendido y entrada para tu TV",
+      "level": 2,
+      "paragraphs": [
+        "Una vez emparejado el mando por Bluetooth, los botones laterales de volumen y la tecla de encendido seguirán sin funcionar hasta que los asignes a tu televisor o barra de sonido. Entra en Configuración > Controles remotos y accesorios > Configurar los botones del control remoto.",
+        "El asistente te permitirá añadir dispositivos (TV, Barra de sonido o Receptor AV) y elegir si deseas controlar el volumen mediante códigos infrarrojos (IR) o mediante HDMI-CEC. Si usas una barra de sonido conectada por cable óptico, elige el control por Infrarrojos (IR) y selecciona la marca de tu barra para que el Chromecast envíe la señal correcta directamente desde el mando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo cambiar las pilas, usar la app móvil o sustituir el mando",
+    "paragraphs": [
+      "Si el mando se desconecta justo después de cambiar las pilas o tras hacer el reseteo con el botón Inicio, prueba primero a usar la aplicación gratuita Google TV (disponible en Android e iOS) conectada a la misma red Wi-Fi. Desde el icono de mando virtual en la app podrás navegar, entrar en Ajustes y verificar si el Bluetooth del propio Chromecast funciona o si aparece algún error de actualización en el mando físico.",
+      "Cuando el problema persiste con pilas alcalinas nuevas de 1,5 V o el botón físico de emparejamiento no responde tras una caída o derrame, sustituir el mando por un Google G9N9N original o un repuesto Bluetooth compatible es más rápido y económico que cambiar el reproductor completo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un Chromecast con Google TV si he perdido el mando?",
+      "answer": "Sí. Puedes controlarlo provisionalmente con la app Google TV desde tu teléfono móvil (usando la misma red Wi-Fi) o mediante el mando de tu televisor si ambos tienen activado HDMI-CEC."
+    },
+    {
+      "question": "¿Por qué el mando del Chromecast funciona en los menús pero no sube el volumen de la tele?",
+      "answer": "Porque los menús van por Bluetooth y el volumen por infrarrojos o HDMI-CEC. Debes entrar en Configuración > Controles remotos y accesorios > Configurar botones del control remoto y seleccionar la marca de tu televisor."
+    },
+    {
+      "question": "¿El mando del Chromecast antiguo (2.ª o 3.ª generación) sirve para Google TV?",
+      "answer": "No. Los Chromecast antiguos no tenían mando propio ni interfaz Google TV. El mando blanco G9N9N solo es compatible con Chromecast con Google TV (HD y 4K) y el Google TV Streamer."
+    },
+    {
+      "question": "¿Cuánto duran las pilas en el mando de Google TV?",
+      "answer": "Con pilas alcalinas de calidad suelen durar entre 5 y 7 meses con uso diario. El uso frecuente del micrófono de Google Assistant acelera ligeramente el consumo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "como-resetear-enlazar-mando-fire-tv-stick"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 61,
+  "slug": "codigos-mando-universal-tv-philips",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Philips y Ambilight",
+  "metaDescription": "Códigos de configuración de 3, 4 y 5 dígitos para televisores Philips Smart TV y Ambilight y cómo recuperar funciones avanzadas con aprendizaje IR.",
+  "primaryKeyword": "codigos mando universal tv philips",
+  "secondaryKeywords": [
+    "codigo control universal philips ambilight",
+    "programar mando philips tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv philips",
+  "amazonBrandsModels": [
+    "One For All URC4913",
+    "Philips YKF474-B001"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR Philips RC5 / RC6 (36 kHz)",
+    "compatibility": "Philips Ambilight, Saphi, Titan OS, Android/Google TV",
+    "programming": "Código de 3, 4 o 5 dígitos / Aprendizaje IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos universales principales para televisores Philips y Ambilight son 1506, 0556 y 2800 en mandos de 4 dígitos, 11867, 12800 y 10054 en controles de 5 dígitos, y 008, 012 o 036 en modelos de 3 dígitos. Si tu televisor Philips es de fabricación reciente en Norteamérica (chasis Funai/Roku), prueba también el código 12372.",
+  "comparisonTable": {
+    "caption": "Lista de códigos universales para televisores Philips según protocolo y dígitos",
+    "headers": [
+      "Formato del mando",
+      "Códigos principales (Europa / Latam)",
+      "Códigos alternativos (Ambilight / Norteamérica)",
+      "Protocolo IR asociado"
+    ],
+    "rows": [
+      [
+        "3 dígitos",
+        "008, 012, 036",
+        "051, 081, 102, 117",
+        "Philips RC5 clásico (36 kHz)"
+      ],
+      [
+        "4 dígitos",
+        "1506, 0556, 2800",
+        "1867, 1454, 2372, 3614",
+        "Philips RC6 / Saphi / Google TV"
+      ],
+      [
+        "5 dígitos",
+        "11867, 12800, 10556",
+        "11454, 12372, 13614, 10054",
+        "Mandos RCA, GE, Steren y operadoras"
+      ],
+      [
+        "Reemplazo dedicado",
+        "Sin código (Plug & Play)",
+        "Botón físico Ambilight incluido",
+        "One For All URC4913 / Philips YKF474"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC4913 (Reemplazo Philips TV)",
+      "badge": "Incluye Ambilight",
+      "bestFor": "Televisores Philips con iluminación trasera Ambilight y Saphi/Android TV",
+      "signalType": "IR (Philips RC5 y RC6)",
+      "compatibilityScope": "Philips LED, OLED, Ambilight, Saphi, Titan OS y Android TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Tecla directa para encender y cambiar modos de Ambilight",
+        "Preprogramado de fábrica sin necesidad de códigos",
+        "Función de aprendizaje IR para copiar botones de barra de sonido",
+        "4 teclas de acceso rápido a aplicaciones de streaming"
+      ],
+      "pros": [
+        "Mantiene funciones exclusivas de Philips que los mandos genéricos pierden",
+        "No requiere configuración en el 99 % de los modelos europeos",
+        "Construcción sólida con buen tacto de cruceta direccional"
+      ],
+      "cons": [
+        "No incluye teclado QWERTY trasero presente en gamas altas antiguas",
+        "Sin micrófono integrado para comandos de voz"
+      ],
+      "analysis": "El mayor problema de usar un mando universal corriente en un televisor Philips es perder el acceso rápido al menú de iluminación Ambilight y a los ajustes de formato de imagen. El One For All URC4913 soluciona esta limitación porque incorpora la tabla completa de comandos RC6 de Philips, incluyendo la tecla dedicada de Ambilight y el acceso directo a la lista de canales TDT.",
+      "queryES": "One For All URC4913 mando Philips",
+      "queryUS": "One For All Philips replacement remote"
+    },
+    {
+      "name": "Philips YKF474-B001 (Original / Repuesto OEM)",
+      "badge": "Teclado idéntico",
+      "bestFor": "Quienes buscan el mando exacto de fábrica para series Philips PUS y OLED",
+      "signalType": "IR (RC6 36 kHz)",
+      "compatibilityScope": "Philips Smart TV series 6000, 7000 y 8000",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 24 € / $15 – $25",
+      "keySpecs": [
+        "Distribución oficial de Philips con botón Ambilight y Sources",
+        "Botones directos de Netflix y Rakuten TV",
+        "Funcionamiento inmediato por infrarrojos sin emparejar",
+        "Compatible con televisores Philips de chasis TP Vision"
+      ],
+      "pros": [
+        "Mantiene el acceso a menús de servicio y ajustes avanzados",
+        "Botones de fácil lectura y disposición familiar",
+        "Cero curvas de aprendizaje para personas mayores"
+      ],
+      "cons": [
+        "No controla dispositivos externos como decodificadores",
+        "Dependiente de línea de visión directa hacia el sensor del televisor"
+      ],
+      "analysis": "Si tu televisor Philips pertenece a las series europeas o latinoamericanas fabricadas bajo plataforma TP Vision, el YKF474-B001 ofrece una respuesta inmediata idéntica al mando original de la caja. Es especialmente útil frente a los universales genéricos cuando necesitas acceder al menú rápido de configuración de imagen y sonido durante una película.",
+      "queryES": "Philips YKF474-B001 mando original",
+      "queryUS": "Philips replacement TV remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-chasis-philips-europa-america",
+      "heading": "Por qué los códigos de Philips cambian entre Europa y América",
+      "level": 2,
+      "paragraphs": [
+        "Philips desarrolló históricamente los protocolos infrarrojos RC5 y RC6 a 36 kHz, que hoy siguen vigentes en la mayoría de televisores vendidos en Europa y gran parte de Latinoamérica bajo licencia de TP Vision. Para estos equipos, los códigos universales de 4 dígitos como 1506, 0556 o 2800 suelen activar todas las funciones básicas a la primera.",
+        "Sin embargo, en Estados Unidos, México y otros mercados americanos, muchos televisores con la marca Philips utilizan electrónica fabricada por Funai o placas base de Roku TV. En esos casos, el código europeo 0556 no responde porque el receptor infrarrojo espera la secuencia 12372 o 11867. Identificar el origen del chasis en la etiqueta trasera del televisor te ahorrará varios minutos de pruebas."
+      ],
+      "bullets": [
+        "Series PUS, OLED y PFS (TP Vision): usa primero 1506, 0556 o 2800.",
+        "Series PFL o modelos Roku TV de Norteamérica: prueba 12372, 11867 o 13614.",
+        "Televisores antiguos de tubo o primeros LCD: los códigos 0012 o 0036 son los más estables."
+      ]
+    },
+    {
+      "id": "como-programar-mando-universal-philips",
+      "heading": "Pasos para programar el código en tu mando universal",
+      "level": 2,
+      "paragraphs": [
+        "Enciende el televisor Philips usando el pequeño joystick o botón físico ubicado en la parte trasera inferior de la pantalla. A continuación, pulsa la tecla TV en tu control remoto universal para indicarle en qué banco de memoria vas a guardar la configuración.",
+        "Mantén presionado el botón SETUP o MAGIC hasta que la luz roja parpadee dos veces o quede encendida de forma fija. Introduce los 3, 4 o 5 dígitos del código elegido de la tabla anterior. Si el LED se apaga tras un parpadeo limpio, el código quedó almacenado. Apunta hacia el sensor frontal del televisor y comprueba si responde al botón Power, al volumen y a la cruceta de dirección."
+      ],
+      "callout": {
+        "label": "Bit de alternancia en el protocolo RC5/RC6",
+        "text": "El protocolo Philips utiliza un bit de alternancia (toggle bit) que cambia cada vez que pulsas una tecla. Algunos mandos universales muy económicos no gestionan bien este bit, provocando que tengas que pulsar dos veces el mismo botón (por ejemplo, subir dos canales seguidos) para que el televisor lo reconozca. Si notas ese fallo, cambia al siguiente código de la lista."
+      }
+    },
+    {
+      "id": "como-recuperar-boton-ambilight",
+      "heading": "Cómo recuperar el botón Ambilight con aprendizaje IR",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de mandos universales genéricos no incluyen una tecla serigrafiada para controlar la tira LED Ambilight trasera. Aunque la iluminación suele encenderse automáticamente al arrancar el televisor, cambiar entre modos (Seguir vídeo, Seguir audio o Luz fija) desde un mando estándar obliga a entrar en el menú de Ajustes.",
+        "Si tu mando universal dispone de función Learning (aprendizaje IR) y el mando original de Philips todavía funciona parcialmente en ese botón, puedes copiarlo en diez segundos. Enfrenta ambos mandos cabeza con cabeza a unos 3 centímetros de distancia, activa el modo aprendizaje en el mando universal, selecciona una tecla libre (como un botón de color o teletexto) y pulsa el botón Ambilight en el mando original hasta que el LED confirme la captura."
+      ]
+    },
+    {
+      "id": "busqueda-automatica-sin-manual",
+      "heading": "Búsqueda automática si tu mando no acepta los códigos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ninguno de los códigos listados funciona o desconoces el formato de dígitos de tu mando, utiliza el escaneo automático. Enciende la pantalla Philips, mantén pulsado SETUP hasta que el indicador luminoso quede fijo y presiona el botón Power de forma pausada (una vez cada segundo) mientras apuntas al televisor.",
+        "En cuanto la pantalla se apague, deja de pulsar inmediatamente y presiona OK o SETUP para bloquear la memoria. Este método tarda entre uno y tres minutos dependiendo de la posición de Philips en la base de datos interna del mando, pero suele encontrar variantes menos comunes de televisores antiguos o ediciones especiales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando elegir si quieres conservar todas las funciones Philips",
+    "paragraphs": [
+      "Los códigos universales cumplen muy bien su cometido en televisores secundarios de dormitorio o cocina donde solo necesitas encender, cambiar de entrada HDMI y ajustar el volumen. Pero en el salón principal, especialmente en modelos con Ambilight, Saphi o Google TV, un mando genérico deja inaccesibles botones cotidianos como Sources, Ambilight o el menú rápido de imagen.",
+      "Para evitar limitaciones diarias, la recomendación práctica es optar por un mando específico preprogramado como el One For All URC4913, que ya trae el botón Ambilight mapeado de fábrica y permite aprender comandos de barras de sonido, o bien adquirir un repuesto OEM equivalente como el Philips YKF474-B001 para mantener exactamente la misma distribución de teclas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código universal más común para televisores Philips Smart TV?",
+      "answer": "En mandos de 4 dígitos, los códigos 1506, 0556 y 2800 cubren la inmensa mayoría de Smart TV Philips con sistema Saphi, Titan OS y Android/Google TV. En mandos de 5 dígitos, prueba primero 11867 o 12800."
+    },
+    {
+      "question": "¿Por qué tengo que pulsar dos veces el mismo botón para que mi TV Philips obedezca?",
+      "answer": "Es un síntoma clásico de un código mal ajustado al bit de alternancia del protocolo RC5/RC6 de Philips. El televisor espera que cada pulsación alterne un valor interno; prueba otro código alternativo de la tabla (como pasar de 0556 a 1506) para corregirlo."
+    },
+    {
+      "question": "¿Puedo controlar un televisor Philips Ambilight sin mando original?",
+      "answer": "Sí. Además de programar un mando universal por infrarrojos, puedes usar la aplicación oficial Philips TV Remote (o Google TV en modelos recientes) desde tu móvil siempre que ambos estén en la misma red Wi-Fi, o comprar un reemplazo dedicado con tecla Ambilight como el One For All URC4913."
+    },
+    {
+      "question": "¿Funcionan los códigos de Philips en televisores Philips Roku TV?",
+      "answer": "No siempre con los códigos europeos. Los televisores Philips con Roku TV vendidos en América suelen utilizar códigos específicos de plataforma Roku o Funai, como 12372 o 13614 en mandos universales de 5 dígitos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

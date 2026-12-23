@@ -1,0 +1,271 @@
+{
+  "id": 218,
+  "slug": "extensores-repetidores-infrarrojos-muebles-cerrados",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mejores Repetidores y Extensores Infrarrojos para Muebles Cerrados",
+  "metaDescription": "Comparamos los mejores repetidores IR por cable USB y kits inalámbricos para manejar decodificadores, consolas y receptores AV ocultos detrás de puertas cerradas.",
+  "primaryKeyword": "extensores repetidores infrarrojos muebles cerrados",
+  "secondaryKeywords": [
+    "ir repeater usb receptor av",
+    "controlar decodificador dentro de mueble"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: extensores repetidores infrarrojos muebles cerrados",
+  "amazonBrandsModels": [
+    "Bafx Products IR Repeater Kit",
+    "Cable Matters USB IR Repeater",
+    "Marmitek Invisible Control 6",
+    "SofaBaton X1S"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / 20–60 kHz banda ancha + RF Hub",
+    "compatibility": "Receptores AV, decodificadores TDT/Cable, reproductores Blu-ray",
+    "programming": "Plug & Play sin códigos (excepto hubs programables)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1928,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar decodificadores y receptores AV ocultos en un mueble cerrado, el kit Cable Matters USB IR Repeater ofrece la instalación más limpia y económica alimentándose directamente de un puerto USB del televisor o amplificador. Si manejas entre cuatro y ocho equipos con puertas opacas, el Bafx Products IR Repeater Kit o el Marmitek Invisible Control 6 garantizan mayor estabilidad, mientras que el SofaBaton X1S sustituye todos tus mandos vía radiofrecuencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de extensores y repetidores infrarrojos para muebles cerrados",
+    "headers": [
+      "Modelo",
+      "Equipos soportados",
+      "Alimentación",
+      "Longitud de cable",
+      "Banda de frecuencia",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Cable Matters USB IR Repeater",
+        "1 o 2 (hasta 4 con emisor dual)",
+        "USB 5V (TV o decodificador)",
+        "1,8 m – 3 m",
+        "38 kHz – 56 kHz",
+        "Instalación rápida detrás de TV"
+      ],
+      [
+        "Bafx Products IR Repeater Kit",
+        "Hasta 8 equipos (expandible a 12)",
+        "Adaptador de corriente AC/DC",
+        "3 m receptor + 3 m emisores",
+        "20 kHz – 60 kHz (compatible plasma/LED)",
+        "Muebles con varios aparatos AV"
+      ],
+      [
+        "Marmitek Invisible Control 6",
+        "Hasta 6 equipos ocultos",
+        "USB o adaptador 5V",
+        "3 m receptor + 2 m emisores",
+        "30 kHz – 60 kHz banda ancha",
+        "Salones europeos con alta fiabilidad"
+      ],
+      [
+        "SofaBaton X1S",
+        "Hasta 60 dispositivos (Hub RF+IR)",
+        "Adaptador USB-C 5V",
+        "Hub RF inalámbrico + 2 blasters IR",
+        "IR + Bluetooth + Wi-Fi",
+        "Eliminar mandos y controlar sin apuntar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cable Matters USB IR Repeater",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Ocultar un decodificador, Apple TV o receptor AV en un mueble cercano",
+      "signalType": "Infrarrojo cableado (IR)",
+      "compatibilityScope": "1 a 4 equipos IR según versión de emisores",
+      "powerOrBattery": "USB 5V (puerto del TV o equipo)",
+      "priceRange": "15 € – 22 € / $16 – $21",
+      "keySpecs": [
+        "Receptor IR compacto con adhesivo 3M y LED indicador de señal",
+        "Cable USB integrado para no ocupar un enchufe de pared",
+        "Compatible con señales IR estándar de 38 a 56 kHz",
+        "Instalación directa en menos de cinco minutos sin software"
+      ],
+      "pros": [
+        "Muy económico y discreto para pegar bajo el marco del televisor",
+        "Al apagarse la tele, corta energía si usas el USB del televisor",
+        "Sin latencia perceptible al cambiar de canal o subir volumen"
+      ],
+      "cons": [
+        "Si apagas el televisor y usas su USB, no podrás encender el equipo oculto solo",
+        "Cable algo rígido en esquinas estrechas del mueble"
+      ],
+      "analysis": "El Cable Matters USB IR Repeater resuelve el problema más habitual del salón: tener un decodificador de fibra, un reproductor Blu-ray o un receptor AV escondido tras puertas de madera y no querer llenar el mueble de transformadores de pared. Basta con sacar el pequeño cabezal receptor por una rendija trasera hasta el borde inferior del televisor y pegar el emisor gota frente al sensor IR del aparato oculto. Un detalle técnico clave: si conectas el cable USB a un puerto del televisor que corta la corriente en standby, solo repetirá señal cuando la tele esté encendida; para encender un decodificador de audio de forma independiente conviene enchufarlo a un puerto USB siempre activo o a un cargador de móvil básico.",
+      "queryES": "Cable Matters repetidor infrarrojos USB",
+      "queryUS": "Cable Matters USB IR Repeater"
+    },
+    {
+      "name": "Bafx Products IR Repeater Kit",
+      "badge": "Mejor para múltiples equipos",
+      "bestFor": "Muebles AV complejos con 4 a 8 aparatos ocultos",
+      "signalType": "Infrarrojo cableado (IR)",
+      "compatibilityScope": "4 emisores de serie, ampliable a 8 o 12",
+      "powerOrBattery": "Adaptador de corriente 12V incluido",
+      "priceRange": "32 € – 45 € / $28 – $38",
+      "keySpecs": [
+        "Caja distribuidora metálica con entrada de receptor y 4 salidas duales",
+        "Rango de frecuencia amplio de 20 kHz a 60 kHz",
+        "Filtro anti-interferencias contra iluminación LED y televisores plasma",
+        "Receptor IR en caja metálica con cable de 3 metros"
+      ],
+      "pros": [
+        "Funciona con decodificadores difíciles de frecuencia alta (56 kHz)",
+        "Cables largos que facilitan rodear estantes cerrados",
+        "Fuente dedicada siempre activa para encender equipos en cualquier momento"
+      ],
+      "cons": [
+        "Requiere espacio en la regleta de enchufes para el transformador",
+        "Mayor cantidad de cables dentro del mueble que organizar"
+      ],
+      "analysis": "El kit de Bafx Products es el estándar de referencia cuando en el mismo mueble cerrado conviven un amplificador Denon o Yamaha, un decodificador de TV de pago, un reproductor UHD y un switch HDMI. Su bloque distribuidor incorpora amplificación activa y filtrado de banda ancha entre 20 y 60 kHz, evitando los clásicos parpadeos falsos que provocan las tiras LED ambientales o la luz solar directa sobre sensores baratos. Cada cable emisor termina en un pequeño LED infrarrojo translúcido que se pega directamente sobre la ventana receptora de cada equipo sin bloquear por completo la visión manual si algún día abres la puerta del mueble.",
+      "queryES": "Bafx Products repetidor IR kit",
+      "queryUS": "Bafx Products IR Repeater Kit"
+    },
+    {
+      "name": "Marmitek Invisible Control 6",
+      "badge": "Mejor acabado europeo",
+      "bestFor": "Muebles de salón minimalistas con hasta 6 aparatos ocultos",
+      "signalType": "Infrarrojo cableado (IR)",
+      "compatibilityScope": "Hasta 6 equipos mediante 3 cables emisores dobles",
+      "powerOrBattery": "USB o adaptador de red 5V incluido",
+      "priceRange": "38 € – 49 € / $42 – $52",
+      "keySpecs": [
+        "Módulo receptor ultraplano de apenas 14 mm de altura",
+        "Soporte para 6 dispositivos con 3 emisores duales de serie",
+        "Filtro contra luz fluorescente y televisores de alto brillo",
+        "Posibilidad de alimentación por USB o enchufe europeo"
+      ],
+      "pros": [
+        "Cabezal receptor muy discreto fácil de disimular sobre la mesa",
+        "Excelente estabilidad con decodificadores Movistar, Vodafone y cable",
+        "Construcción sólida y manuales claros en español"
+      ],
+      "cons": [
+        "Precio superior al de los kits USB sencillos",
+        "Los emisores adhesivos pierden agarre si el frontal del equipo está sucio"
+      ],
+      "analysis": "Marmitek lleva años fabricando extensores infrarrojos pensados para muebles cerrados y el Invisible Control 6 destaca por su fiabilidad en instalaciones limpias. A diferencia de modelos genéricos que saturan la señal cuando acercas mucho el mando, su módulo receptor regula la ganancia de forma automática para trabajar bien tanto a medio metro como a seis metros de distancia en el sofá. Permite alimentar el hub mediante el adaptador de corriente incluido o por USB, adaptándose a cualquier mueble de salón moderno. Es una compra muy segura si quieres olvidarte de retrasos al pulsar rápido las flechas del menú en un decodificador oculto.",
+      "queryES": "Marmitek Invisible Control 6 repetidor infrarrojos",
+      "queryUS": "Marmitek Invisible Control 6 IR extender"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Solución sin apuntar al mueble",
+      "bestFor": "Controlar equipos ocultos por radiofrecuencia sin receptor visible",
+      "signalType": "RF (Hub) + IR + Bluetooth + Wi-Fi",
+      "compatibilityScope": "Hasta 60 dispositivos desde un solo mando + app",
+      "powerOrBattery": "Mando recargable USB-C + Hub 5V",
+      "priceRange": "175 € – 210 € / $180 – $199",
+      "keySpecs": [
+        "El mando comunica con el Hub por radiofrecuencia atravesando puertas",
+        "Incluye 2 emisores IR cableados para colocar dentro del mueble",
+        "Controla además equipos Bluetooth (Apple TV, Fire TV, consolas)",
+        "Actividades programables de un botón para encender toda la sala"
+      ],
+      "pros": [
+        "No requiere sacar ningún sensor receptor fuera del mueble",
+        "Sustituye todos tus mandos originales en un solo control remoto",
+        "Permite apuntar el mando hacia el techo o desde debajo de la manta"
+      ],
+      "cons": [
+        "Inversión muy superior a un repetidor IR pasivo",
+        "Requiere configuración inicial mediante aplicación móvil"
+      ],
+      "analysis": "Si no quieres ver ni un solo cable ni una pequeña pastilla receptora pegada al marco del televisor, el enfoque correcto no es un repetidor tradicional sino un mando con Hub de radiofrecuencia como el SofaBaton X1S. En este sistema, el mando de mano no envía infrarrojos hacia el mueble, sino radiofrecuencia hacia el Hub que escondes directamente dentro del armario junto al receptor AV y el decodificador. El Hub traduce la orden y la dispara por infrarrojos de alta potencia o mediante los dos blasters cableados incluidos. Además de resolver el problema del mueble cerrado, unifica dispositivos Bluetooth y permite crear rutinas como Ver Cine con un solo clic.",
+      "queryES": "SofaBaton X1S mando universal hub",
+      "queryUS": "SofaBaton X1S universal remote hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-repetidor-ir",
+      "heading": "Cómo funciona un repetidor IR dentro de un mueble cerrado",
+      "level": 2,
+      "paragraphs": [
+        "La luz infrarroja de 940 nanómetros que emiten casi todos los mandos a distancia no atraviesa madera, melamina, metal ni cristales oscurecidos con filtro UV. Cuando guardas el decodificador o el receptor AV dentro de un mueble con puerta cerrada, la señal rebota en el exterior y nunca alcanza el fotodiodo del equipo.",
+        "Un repetidor o extensor IR divide el proceso en tres piezas: un pequeño receptor externo que colocas a la vista (bajo la tele o en el borde del mueble), una caja amplificadora oculta que procesa los pulsos a 38 kHz, y unos pequeños emisores adhesivos llamados blasters que pegas dentro del mueble frente a cada aparato."
+      ],
+      "bullets": [
+        "El receptor externo capta la orden de tu mando original sin importar la marca.",
+        "La señal viaja en forma eléctrica por un cable fino que pasa por la trasera del mueble.",
+        "Los LED emisores internos reproducen exactamente el mismo código infrarrojo a pocos milímetros del equipo oculto."
+      ]
+    },
+    {
+      "id": "alimentacion-usb-vs-enchufe-pared",
+      "heading": "Repetidores por USB vs adaptador de corriente: qué debes vigilar",
+      "level": 2,
+      "paragraphs": [
+        "Los kits alimentados por USB como el Cable Matters son muy prácticos porque aprovechan un puerto libre de la parte trasera del televisor. Sin embargo, muchos televisores modernos cortan la corriente de sus puertos USB al pasar a modo espera, o la reactivan de forma intermitente.",
+        "Si necesitas encender un receptor de música o un decodificador mientras el televisor sigue apagado, un repetidor USB conectado a la tele no funcionará hasta que enciendas la pantalla. En ese escenario conviene usar un adaptador de pared USB de 5V o elegir un kit con fuente propia como el Bafx Products o el Marmitek Invisible Control 6."
+      ],
+      "callout": {
+        "label": "Truco de instalación",
+        "text": "Antes de retirar el protector adhesivo 3M de los emisores internos, sujétalos con cinta de carrocero y prueba todos los botones del mando con la puerta cerrada. Algunos equipos tienen el sensor IR desplazado respecto al logotipo frontal."
+      }
+    },
+    {
+      "id": "frecuencias-especiales-y-ventilacion",
+      "heading": "Frecuencias IR de 56 kHz, interferencias y calor en el mueble",
+      "level": 2,
+      "paragraphs": [
+        "No todos los mandos trabajan a la frecuencia estándar de 38 kHz. Ciertos decodificadores antiguos de cable, proyectores y equipos Bang & Olufsen o Cisco emplean portadoras de 56 kHz o superiores. Un repetidor de banda estrecha muy barato puede ignorar esas órdenes o responder con retraso. Verifica siempre que el kit cubra al menos el rango de 30 a 60 kHz.",
+        "Por último, recuerda que ocultar receptores AV, amplificadores o consolas detrás de puertas cerradas dispara la temperatura interna. Aunque el repetidor IR te permita no abrir jamás la puerta, asegúrate de dejar aberturas traseras generosas o instalar un ventilador silencioso USB de extracción si notas el interior caliente."
+      ]
+    },
+    {
+      "id": "alternativa-hdmi-cec-sin-cables",
+      "heading": "¿Cuándo puedes ahorrar el repetidor usando HDMI-CEC o apps Wi-Fi?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu único objetivo es subir y bajar el volumen de una barra de sonido o un receptor AV oculto cuando ves la tele, es posible que ni siquiera necesites comprar un repetidor IR. Activando HDMI-CEC (Anynet+, Simplink, Bravia Sync) entre el televisor y el equipo de sonido conectado por HDMI ARC/eARC, el mando de la tele enviará la orden por el propio cable HDMI.",
+        "Del mismo modo, si el dispositivo escondido es un Apple TV, un Chromecast con Google TV o un Amazon Fire TV Stick, todos ellos reciben órdenes por Bluetooth o Wi-Fi Direct, por lo que atraviesan puertas de madera sin ningún accesorio extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un extensor infrarrojo",
+    "paragraphs": [
+      "Cuenta primero cuántos equipos infrarrojos vas a esconder dentro del mueble y mide la distancia desde el punto donde quedará el receptor visible hasta el estante más lejano. Un kit económico de uno o dos emisores como el Cable Matters basta para un decodificador y un Blu-ray, pero si planeas ampliar el equipo en el futuro te conviene un distribuidor de 4 a 6 salidas.",
+      "Comprueba también si hay luz solar directa o tiras LED detrás del televisor apuntando hacia la zona donde pegarás el receptor externo. Los receptores con carcasa apantallada y filtro anti-interferencias como los de Bafx Products o Marmitek evitan bloqueos molestos cuando enciendes la iluminación del salón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito programar códigos en un repetidor infrarrojo?",
+      "answer": "No. Un repetidor IR actúa como un puente transparente: capta la señal exacta de tu mando original en el exterior y la repite idéntica en el interior sin necesidad de configuraciones ni códigos."
+    },
+    {
+      "question": "¿Puedo usar un solo emisor gota para varios aparatos en el mismo estante?",
+      "answer": "Sí, si colocas un emisor de alta potencia (blaster) en la puerta interior apuntando hacia los frontales de dos o tres aparatos cercanos, la señal rebotará dentro del estante. No obstante, pegar un microemisor directo sobre cada equipo ofrece mayor fiabilidad."
+    },
+    {
+      "question": "¿Funcionan estos extensores con mandos de Fire TV o Chromecast?",
+      "answer": "No. Los mandos de Fire TV, Chromecast con Google TV y Apple TV (Siri Remote) funcionan por Bluetooth para controlar el reproductor, señal que ya atraviesa muebles cerrados sin necesidad de repetidor IR."
+    },
+    {
+      "question": "¿Qué hago si mi mueble tiene puertas de cristal ahumado?",
+      "answer": "Muchos cristales oscuros bloquean parte del espectro infrarrojo y reducen el alcance del mando a menos de dos metros. Instalar un repetidor IR colocando el receptor externo justo debajo del marco del televisor soluciona el problema por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

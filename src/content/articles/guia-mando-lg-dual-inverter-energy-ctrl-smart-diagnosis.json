@@ -1,0 +1,202 @@
+{
+  "id": 190,
+  "slug": "guia-mando-lg-dual-inverter-energy-ctrl-smart-diagnosis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando LG Dual Inverter: Cómo Usar Energy Ctrl (80/60/40%) y Reset",
+  "metaDescription": "Reduce el consumo pico de tu aire LG con el botón Energy Ctrl, activa Comfort Air para que no te dé el chorro directo y reinicia el módulo Wi-Fi ThinQ.",
+  "primaryKeyword": "como usar mando lg dual inverter energy ctrl",
+  "secondaryKeywords": [
+    "modo ahorro 80 60 40 aire lg",
+    "activar wifi smart diagnosis mando lg"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar mando lg dual inverter energy ctrl",
+  "amazonBrandsModels": [
+    "LG AKB74955603",
+    "LG 6711A20010B"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz)",
+    "compatibility": "Split y minisplit LG Dual Inverter (series S, W, P y Artcool)",
+    "programming": "Directo sin código (equipos LG originales)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El botón Energy Ctrl del mando LG Dual Inverter limita la frecuencia máxima del compresor al 80%, 60% o 40% de su potencia nominal para reducir el consumo eléctrico y evitar que salte el térmico. Pulsa la tecla repetidamente en modo Frío hasta ver el porcentaje deseado en el display de la unidad interior. Si necesitas reiniciar el módulo Wi-Fi ThinQ, mantén pulsados Jet Mode y Room Temp durante 3 segundos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "LG AKB74955603",
+      "badge": "Repuesto oficial Dual Inverter",
+      "bestFor": "Sustituir mandos LG modernos con Energy Ctrl, Comfort Air y Wi-Fi",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados LG Dual Inverter y Artcool (AKB74955602 / AKB74955604)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Tecla dedicada Energy Ctrl (80/60/40%)",
+        "Botón Comfort Air para deflexión de lama",
+        "Combinación nativa para reset Wi-Fi ThinQ",
+        "Pantalla LCD monocroma con lectura en °C/°F"
+      ],
+      "pros": [
+        "Incluye todas las funciones avanzadas del compresor Inverter",
+        "Funciona sin programación previa al instante",
+        "Serigrafía resistente y tacto firme"
+      ],
+      "cons": [
+        "No incluye retroiluminación en la mayoría de lotes",
+        "Sin soporte para equipos LG antiguos de velocidad fija"
+      ],
+      "analysis": "El mando LG AKB74955603 es el controlador de referencia para la gama Dual Inverter vendida en España y Latinoamérica. Su principal ventaja frente a un mando universal genérico es la presencia de las teclas Energy Ctrl, Comfort Air y Jet Mode, cuyas tramas infrarrojas específicas rara vez vienen mapeadas en controles universales económicos. Si perdiste el original o la pantalla dejó de responder, este repuesto conserva el acceso completo al limitador de amperaje y al diagnóstico acústico.",
+      "queryES": "mando aire acondicionado lg AKB74955603 original",
+      "queryUS": "LG AKB74955603 air conditioner remote control"
+    },
+    {
+      "name": "LG 6711A20010B",
+      "badge": "Alternativa clásica",
+      "bestFor": "Equipos LG Inverter de generaciones anteriores sin módulo ThinQ",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits LG convencionales y primeros Inverter (6711A20010A / 6711A90032L)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 15 € / $10 – $16",
+      "keySpecs": [
+        "Control básico de modos Frío, Calor, Seco y Auto",
+        "Tecla Jet Cool de enfriamiento rápido",
+        "Temporizador de encendido y apagado",
+        "Formato compacto con tapa o botonera descubierta"
+      ],
+      "pros": [
+        "Económico y fácil de encontrar en stock",
+        "Compatible con decenas de splits LG antiguos"
+      ],
+      "cons": [
+        "Carece de botón Energy Ctrl y Comfort Air",
+        "No sirve para emparejar equipos con Wi-Fi ThinQ"
+      ],
+      "analysis": "El LG 6711A20010B cubre las funciones esenciales de climatización en unidades LG fabricadas antes de la llegada de la serie Dual Inverter con ThinQ. Aunque logra encender y cambiar la temperatura de modelos más recientes gracias a la base de códigos IR compartida de LG, no permite activar la limitación porcentual de potencia ni configurar la orientación indirecta de la lama.",
+      "queryES": "mando lg 6711A20010B aire acondicionado",
+      "queryUS": "LG 6711A20010B AC remote replacement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-energy-ctrl",
+      "heading": "Cómo funciona Energy Ctrl y cuándo usar 80%, 60% o 40%",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del modo Eco convencional, que suele elevar la temperatura consigna automáticamente, Energy Ctrl actúa directamente sobre las revoluciones por minuto del compresor rotativo doble de LG. Al limitar la capacidad máxima de entrada eléctrica, el split o minisplit mantiene la temperatura sin picos de consumo elevados.",
+        "Esta función solo está disponible en modo Refrigeración (Cool). Cada pulsación en el botón Energy Ctrl del mando envía una trama infrarroja distinta que cambia el tope energético de forma escalonada y se refleja durante unos segundos en el panel frontal de la unidad interior."
+      ],
+      "table": {
+        "caption": "Niveles de Energy Ctrl en mandos LG Dual Inverter",
+        "headers": [
+          "Pulsación",
+          "Límite de potencia",
+          "Comportamiento del compresor",
+          "Escenario recomendado"
+        ],
+        "rows": [
+          [
+            "1.ª pulsación",
+            "80 %",
+            "Reduce un 20 % la potencia pico manteniendo buen caudal",
+            "Tardes calurosas con 2 o 3 personas en la estancia"
+          ],
+          [
+            "2.ª pulsación",
+            "60 %",
+            "Limita el compresor a carga media y baja el ruido exterior",
+            "Uso prolongado por la tarde o habitaciones medianas"
+          ],
+          [
+            "3.ª pulsación",
+            "40 %",
+            "Consumo mínimo de mantenimiento con mínima vibración",
+            "Noche cerrada o cuando hay 1 persona descansando"
+          ],
+          [
+            "4.ª pulsación",
+            "100 % (Normal)",
+            "Desactiva la restricción y libera toda la capacidad",
+            "Enfriamiento inicial rápido al llegar a casa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comfort-air-y-jet-mode",
+      "heading": "Comfort Air y Jet Mode: confort térmico sin corrientes directas",
+      "level": 2,
+      "paragraphs": [
+        "El botón Comfort Air coloca el deflector horizontal en un ángulo fijo precalculado para dirigir el flujo de aire hacia el techo en modo Frío o hacia el suelo en modo Calor. Así evitas que el chorro helado incida directamente sobre la cama o el escritorio sin tener que ajustar la oscilación manualmente cada vez.",
+        "Por su parte, Jet Mode (o Jet Cool) fuerza el ventilador interior al máximo y baja la consigna a 18 °C durante 30 minutos para abatir la carga térmica inicial. Conviene desactivarlo o pasar a Energy Ctrl al 80% una vez que la habitación alcanza el confort, ya que mantener Jet Mode encendido dispara el consumo eléctrico."
+      ],
+      "callout": {
+        "label": "Nota técnica",
+        "text": "Si activas Energy Ctrl mientras Jet Mode está en marcha, el equipo cancelará automáticamente el modo turbo porque ambas funciones son incompatibles en la lógica de la placa inverter."
+      }
+    },
+    {
+      "id": "activar-wifi-y-reset-thinq",
+      "heading": "Activar el Wi-Fi ThinQ y hacer reset desde el mando",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios no encuentran el botón de emparejamiento en la carcasa del aire acondicionado porque LG lo integra mediante combinaciones de teclas en el propio control remoto. Antes de iniciar el proceso en la app LG ThinQ, asegúrate de estar conectado a una red Wi-Fi de 2.4 GHz, ya que las placas de comunicación de estos splits no soportan 5 GHz.",
+        "Si cambiaste de router o el aire aparece desconectado, debes reiniciar primero el módulo Wi-Fi para borrar las credenciales anteriores."
+      ],
+      "bullets": [
+        "Encender o reiniciar Wi-Fi (mandos con icono Wi-Fi): mantén pulsado el botón Energy Ctrl o Wi-Fi durante 3 segundos hasta oír un pitido y ver parpadear el LED de Wi-Fi en el split.",
+        "Mandos sin tecla Wi-Fi dedicada (como AKB74955603): mantén presionados simultáneamente Jet Mode y Room Temp (o Energy Ctrl + Temp abajo según versión) durante 3 segundos.",
+        "Bloqueo infantil (Child Lock): si el mando no responde a las pulsaciones y muestra un candado, mantén pulsados Timer y Set/Cancel 3 segundos para desbloquearlo.",
+        "Cambio de °F a °C: mantén pulsado el botón Temp abajo o Swing durante 5 segundos si la pantalla pasó accidentalmente a grados Fahrenheit."
+      ]
+    },
+    {
+      "id": "smart-diagnosis-pitidos",
+      "heading": "Cómo usar Smart Diagnosis cuando el aire da error",
+      "level": 2,
+      "paragraphs": [
+        "Smart Diagnosis permite que la unidad interior emita una secuencia de tonos codificados hacia el micrófono de tu teléfono móvil para identificar fallos de sensores, baja carga de refrigerante o errores de comunicación entre placas (por ejemplo, códigos CH05 o CH38).",
+        "Para lanzarlo, abre la app LG ThinQ, selecciona tu equipo, entra en Smart Diagnosis y mantén pulsado el botón Diag (o la tecla Power/Room Temp durante 5 segundos si tu mando lo indica en la serigrafía inferior) apuntando hacia la unidad interior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si necesitas reemplazar tu mando LG",
+    "paragraphs": [
+      "Antes de comprar un repuesto, verifica la referencia exacta impresa en la parte trasera o dentro del compartimento de las pilas (suele empezar por AKB749 o AKB752). Aunque casi cualquier mando LG enciende el equipo, solo los modelos compatibles con Dual Inverter envían los códigos hexadecimales de Energy Ctrl al 80/60/40% y permiten el reset de Wi-Fi.",
+      "Evita mandos universales genéricos de 1000 códigos si valoras el ahorro energético: en la práctica suelen limitar el control a temperatura, velocidad del ventilador y encendido básico, dejando inutilizadas las funciones avanzadas del compresor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el botón Energy Ctrl en modo Calor o Auto?",
+      "answer": "El algoritmo de Energy Ctrl está programado por LG únicamente para el modo Refrigeración (Cool). En modo Calor, Deshumidificación o Automático, el compresor gestiona su propia curva de potencia y la tecla queda inhabilitada."
+    },
+    {
+      "question": "¿Cuánta electricidad ahorra realmente el modo al 40%?",
+      "answer": "Al limitar el compresor al 40%, la potencia absorbida máxima cae a menos de la mitad respecto al arranque nominal, lo que evita picos de consumo y permite mantener el split encendido toda la noche con un gasto muy contenido."
+    },
+    {
+      "question": "¿Sirve un mando LG antiguo para reiniciar el Wi-Fi de un Dual Inverter nuevo?",
+      "answer": "No siempre. Los mandos antiguos como el 6711A20010B carecen de la combinación de teclas que dispara la trama de emparejamiento ThinQ, por lo que necesitarás un mando serie AKB749/AKB752."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

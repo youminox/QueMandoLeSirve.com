@@ -1,0 +1,194 @@
+{
+  "id": 55,
+  "slug": "codigos-mando-universal-tv-samsung",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Samsung (3, 4 y 5 Dígitos)",
+  "metaDescription": "Lista verificada de códigos universales para televisores Samsung LED, QLED y Smart TV junto con el método de búsqueda automática si tu mando no trae manual.",
+  "primaryKeyword": "codigos mando universal tv samsung",
+  "secondaryKeywords": [
+    "codigo 3 4 5 digitos samsung",
+    "programar control universal televisor samsung"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv samsung",
+  "amazonBrandsModels": [
+    "One For All URC4910",
+    "Samsung AA59-00741A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz)",
+    "compatibility": "Samsung LED, LCD, Plasma, Crystal UHD y QLED",
+    "programming": "Códigos 3, 4 y 5 dígitos / Búsqueda auto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos universales más efectivos para televisores Samsung modernos y antiguos son 2051 y 0618 (4 dígitos en mandos One For All), 10812 y 12051 (5 dígitos en mandos GE, RCA y DirecTV), y 009 o 004 (3 dígitos en mandos genéricos chinos). Si ninguno responde al primer intento, activa la búsqueda automática manteniendo pulsada la tecla SET o SETUP hasta que la pantalla se apague.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All URC4910 Samsung Replacement",
+      "badge": "Sin códigos necesarios",
+      "bestFor": "Usuarios cansados de probar códigos en mandos genéricos con televisores Samsung",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "100 % televisores Samsung (LCD, LED, Plasma, QLED, OLED)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $16 – $21",
+      "keySpecs": [
+        "Preprogramado de fábrica para Samsung: insertar pilas y usar",
+        "Incluye teclas directas para Smart Hub y aplicaciones",
+        "Función de aprendizaje para copiar comandos de una barra de sonido",
+        "Cuerpo ergonómico con botones de goma duraderos"
+      ],
+      "pros": [
+        "Cero programación en el 99 % de los televisores Samsung",
+        "Mapeo exacto de botones como Source, Guide, Info y Smart Hub",
+        "Permite controlar el volumen de una barra de sonido mediante aprendizaje"
+      ],
+      "cons": [
+        "No incluye micrófono para búsquedas por voz",
+        "Solo funciona en televisores Samsung"
+      ],
+      "analysis": "Si tu mando universal genérico no acierta con las teclas de Menú, Smart Hub o relación de aspecto en tu televisor Samsung, el One For All URC4910 elimina el problema de raíz. Está diseñado exclusivamente para televisores Samsung, por lo que viene preprogramado de fábrica y reproduce funciones específicas de Tizen OS que muchos códigos universales de 3 dígitos dejan sin respuesta.",
+      "queryES": "One For All URC4910 Samsung",
+      "queryUS": "One For All Samsung replacement remote"
+    },
+    {
+      "name": "Samsung AA59-00741A Infrarrojo Original",
+      "badge": "Repuesto oficial clásico",
+      "bestFor": "Televisores Samsung de cualquier año con receptor infrarrojo",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Series Samsung LED, Crystal UHD y QLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "7 € – 12 € / $8 – $12",
+      "keySpecs": [
+        "Teclado numérico completo y botones de colores",
+        "Sin necesidad de introducir códigos ni emparejar",
+        "Respuesta rápida en menús y TDT"
+      ],
+      "pros": [
+        "Precio muy económico",
+        "Botones físicos dedicados a cada función de Samsung"
+      ],
+      "cons": [
+        "Sin Bluetooth ni control por voz"
+      ],
+      "analysis": "Cuando un código universal solo consigue encender la tele y subir el volumen pero desordena las flechas o el botón Exit, comprar directamente el mando infrarrojo clásico AA59-00741A suele resultar más rápido y económico que seguir probando combinaciones.",
+      "queryES": "Samsung AA59-00741A mando",
+      "queryUS": "Samsung AA59-00741A remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lista-codigos-samsung-3-4-5-digitos",
+      "heading": "Tabla de códigos universales para televisores Samsung",
+      "level": 2,
+      "paragraphs": [
+        "Los códigos universales no son universales en sí mismos: cada fabricante de mandos (One For All, GE, RCA, Philips, Chunghop o mandos de operadoras) utiliza su propia numeración interna. Sin embargo, Samsung emplea el mismo protocolo infrarrojo desde hace más de quince años, por lo que unos pocos códigos principales cubren casi toda la gama LED, Crystal UHD y QLED.",
+        "Empieza siempre probando el primer código de la fila que coincida con la longitud que pide tu mando (3, 4 o 5 dígitos). Si enciende y apaga el televisor, comprueba enseguida que también funcionen Volumen, Canal y Menú antes de darlo por válido."
+      ],
+      "table": {
+        "caption": "Códigos verificados por marca de mando universal y número de dígitos",
+        "headers": [
+          "Longitud / Marca de mando",
+          "Códigos principales Samsung (probar en orden)",
+          "Modelos cubiertos"
+        ],
+        "rows": [
+          [
+            "4 dígitos (One For All / Europa)",
+            "2051, 0618, 0587, 0060, 0812, 0644, 0037",
+            "Smart TV Tizen, QLED, Crystal UHD, LED"
+          ],
+          [
+            "4 dígitos (Philips / Vivanco / Hama)",
+            "0060, 0037, 0556, 0618, 0812, 1249, 2679",
+            "LED, LCD, Plasma y Smart TV"
+          ],
+          [
+            "5 dígitos (GE / Jasco / DirecTV / RCA)",
+            "10812, 12051, 10060, 10702, 11060, 10650",
+            "Samsung EE. UU., Latinoamérica y globales"
+          ],
+          [
+            "3 dígitos (Genéricos Chunghop / RM-L / Steren)",
+            "009, 004, 005, 006, 010, 015, 019, 106",
+            "TV Samsung convencionales y LCD antiguos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-introducir-el-codigo",
+      "heading": "Cómo introducir el código paso a paso en la mayoría de mandos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada mando tiene su propia combinación de arranque, el 90 % de los controles universales siguen una secuencia casi idéntica. Asegúrate primero de tener el televisor encendido y de que las pilas del mando universal estén en buen estado."
+      ],
+      "bullets": [
+        "Paso 1: Pulsa la tecla TV (si tu mando es multidispositivo) para seleccionar el modo televisor.",
+        "Paso 2: Mantén pulsada la tecla SETUP, SET o MAGIC (aprox. 3 segundos) hasta que el LED rojo quede fijo o parpadee dos veces.",
+        "Paso 3: Introduce el código de 3, 4 o 5 dígitos usando el teclado numérico. El LED parpadeará y se apagará al aceptar el código.",
+        "Paso 4: Apunta al televisor y pulsa Encendido/Apagado o Volumen+. Si responde, la programación ha terminado."
+      ],
+      "callout": {
+        "label": "Si el volumen funciona pero el menú no",
+        "text": "Algunos códigos antiguos de Samsung controlan encendido y volumen pero dejan sin respuesta las teclas Smart Hub o Exit. Prueba el siguiente código de la tabla (por ejemplo pasa de 0060 a 2051) para obtener compatibilidad completa con menús."
+      }
+    },
+    {
+      "id": "busqueda-automatica-sin-manual",
+      "heading": "Método de búsqueda automática si ningún código funciona",
+      "level": 2,
+      "paragraphs": [
+        "Si perdiste el manual de tu mando universal y no sabes cuántos dígitos acepta o ninguno de los códigos de la tabla responde, utiliza la búsqueda automática de frecuencias. En este modo, el mando recorre su memoria interna enviando señales de apagado de Samsung y otras marcas una por una.",
+        "Con el televisor encendido, mantén pulsado SETUP hasta que la luz quede fija, pulsa una vez la tecla TV y luego ve pulsando repetidamente el botón de Encendido (Power) cada 1,5 segundos apuntando a la pantalla —o mantén pulsada la tecla Power en mandos genéricos—. En el instante en que el televisor Samsung se apague, deja de pulsar inmediatamente y presiona OK (o SETUP) para guardar ese código en memoria."
+      ]
+    },
+    {
+      "id": "por-que-samsung-no-responde-al-mando-universal",
+      "heading": "Qué hacer si el televisor Samsung sigue sin responder",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando parpadea al pulsar las teclas pero la pantalla no reacciona con ningún código, comprueba que no haya una barra de sonido o un marco decorativo tapando el receptor infrarrojo situado normalmente en la esquina inferior derecha del televisor (justo debajo del indicador LED rojo).",
+        "También puedes verificar si el mando universal emite señal mirando su LED frontal a través de la cámara trasera de tu teléfono móvil mientras pulsas un botón: la luz infrarroja invisible para el ojo humano se verá como un destello violeta en la pantalla del teléfono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar a un mando específico de Samsung",
+    "paragraphs": [
+      "Los mandos universales económicos cumplen muy bien para encender el televisor, ajustar el volumen y cambiar de canal en la TDT o televisión por cable. Sin embargo, si notas que faltan botones esenciales como Smart Hub, Source o las flechas de navegación fallan en Netflix y YouTube, seguir probando códigos rara vez añade teclas que el firmware del mando genérico no mapeó.",
+      "En ese escenario, dar el salto a un repuesto dedicado como el One For All URC4910 o el Samsung AA59-00741A te ahorra tiempo y devuelve el comportamiento original de cada botón sin tener que memorizar atajos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código universal más común para televisores Samsung Smart TV?",
+      "answer": "En mandos europeos de 4 dígitos (como One For All) el código más efectivo para Smart TV y QLED es el 2051. En mandos americanos de 5 dígitos (GE, RCA) suele ser el 10812 o el 12051."
+    },
+    {
+      "question": "¿Funcionan los códigos infrarrojos en un Samsung QLED que traía mando SolarCell?",
+      "answer": "Sí. Aunque el mando original utilice Bluetooth para la voz, los televisores Samsung QLED y Crystal UHD mantienen el receptor infrarrojo activo para mandos universales."
+    },
+    {
+      "question": "¿Por qué mi mando universal enciende el televisor pero no abre Netflix ni el menú?",
+      "answer": "Porque estás usando un código antiguo de Samsung anterior a la era Smart TV (como 0060 o 004). Cambia a un código específico para modelos recientes como 2051 o 12051."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

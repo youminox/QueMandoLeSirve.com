@@ -1,0 +1,196 @@
+{
+  "id": 134,
+  "slug": "donde-colocar-emisor-infrarrojo-wifi-alcance-rebotes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Dónde Colocar un Hub IR Wi-Fi para Alcanzar TV y Aire sin Fallos",
+  "metaDescription": "Reglas ópticas de línea de visión y rebote en paredes claras para ubicar tu BroadLink o SwitchBot en un único punto que controle todos los equipos de la sala.",
+  "primaryKeyword": "donde colocar emisor infrarrojo wifi broadlink switchbot",
+  "secondaryKeywords": [
+    "alcance hub ir en salon",
+    "senales ir atraviesan paredes cristales"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre donde colocar emisor infrarrojo wifi broadlink switchbot",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz a IR 38 kHz (360°)",
+    "compatibility": "Televisores, aires acondicionados split, barras de sonido y ventiladores",
+    "programming": "Ubicación con línea de visión o rebote óptico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1252,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor lugar para colocar un hub IR Wi-Fi como BroadLink RM4 Mini o SwitchBot Hub 2 es sobre una mesa baja o estantería despejada frente al televisor y en ángulo abierto hacia el aire acondicionado, a menos de 8 metros de ambos. La luz infrarroja de 38 kHz no atraviesa paredes ni muebles cerrados, pero sí rebota eficazmente en paredes claras y techos blancos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Emisor cilíndrico 360°",
+      "bestFor": "Salones donde el televisor y el split están en paredes distintas",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360°",
+      "compatibilityScope": "Más de 50,000 dispositivos IR y modo aprendizaje",
+      "powerOrBattery": "USB 5V (Micro-USB)",
+      "priceRange": "22 € – 29 € / $24 – $30",
+      "keySpecs": [
+        "Corona circular de 7 LEDs emisores IR a 360 grados",
+        "Alcance efectivo de 8 a 10 metros en interiores despejados",
+        "Compatible con cable sensor HTS2 de temperatura y humedad",
+        "Integración con Alexa, Google Home y Home Assistant"
+      ],
+      "pros": [
+        "Emisión horizontal completa en 360° más emisión superior hacia el techo",
+        "Tamaño muy discreto que pasa desapercibido en cualquier estantería",
+        "Excelente potencia de rebote en habitaciones de pintura clara"
+      ],
+      "cons": [
+        "No atraviesa puertas de madera ni muebles cerrados",
+        "Requiere fuente de alimentación USB 5V continua (no usa pilas)"
+      ],
+      "analysis": "El BroadLink RM4 Mini está diseñado precisamente para resolver el problema de tener equipos en lados opuestos de la habitación. Su carcasa de plástico translúcido oscuro es permeable a la longitud de onda infrarroja (940 nm) en todo su perímetro, alojando un anillo de diodos que disparan tanto en horizontal hacia el televisor como en diagonal ascendente hacia el split del aire acondicionado. Si lo colocas en una repisa a media altura sin objetos delante, cubrirá un salón estándar de 25 a 30 metros cuadrados sin zonas muertas.",
+      "queryES": "broadlink rm4 mini emisor ir wifi",
+      "queryUS": "broadlink rm4 mini smart ir remote"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Hub IR + Matter + Termostato",
+      "bestFor": "Controlar climatización por temperatura real y ecosistemas Apple Home",
+      "signalType": "Wi-Fi 2.4 GHz + IR + BLE + Matter",
+      "compatibilityScope": "TV, aire acondicionado y dispositivos SwitchBot",
+      "powerOrBattery": "USB-C 5V (sensor en el cable)",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Emisores infrarrojos frontales y superiores de largo alcance",
+        "Pantalla LED frontal con temperatura y humedad ambiente",
+        "Soporte Matter sobre Wi-Fi para Apple HomeKit y Alexa",
+        "Dos botones táctiles programables en el frontal"
+      ],
+      "pros": [
+        "Sensor de temperatura separado en el cable para evitar lecturas falsas por calor del chip",
+        "Potencia IR notable superior a la generación anterior Hub Mini",
+        "Se puede colgar en la pared o apoyar en sobremesa con pie integrado"
+      ],
+      "cons": [
+        "Su emisión principal es frontal y superior (no 360° trasera si está pegado a la pared)",
+        "Precio más elevado que un emisor IR básico"
+      ],
+      "analysis": "El SwitchBot Hub 2 combina un emisor infrarrojo de alta potencia con un termohigrómetro integrado en el cable USB-C. Por su diseño plano pensado para apoyarse en un mueble o fijarse a la pared, proyecta el haz infrarrojo hacia delante y hacia arriba, lo que exige orientar su cara frontal hacia la zona donde se encuentran el televisor y la unidad interior del aire acondicionado, evitando esconderlo detrás de la tele.",
+      "queryES": "switchbot hub 2 matter mando ir wifi",
+      "queryUS": "switchbot hub 2 smart wifi ir remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-viaja-luz-infrarroja-salon",
+      "heading": "Cómo viaja la señal infrarroja: línea de visión y rebotes reales",
+      "level": 2,
+      "paragraphs": [
+        "Un emisor infrarrojo Wi-Fi como el BroadLink RM4 Mini o el SwitchBot Hub 2 no envía ondas de radio capaces de cruzar tabiques: emite pulsos de luz invisible en torno a los 940 nanómetros, exactamente igual que un mando convencional pero con mayor potencia y múltiples LEDs apuntando en varias direcciones.",
+        "Eso significa que debes aplicar la misma lógica que con una linterna. Todo lo que bloquee un haz de luz (una pared, la puerta de madera de un mueble o un jarrón justo delante del hub) impedirá que la orden llegue al televisor o al aire acondicionado. Sin embargo, igual que la luz de una linterna ilumina una habitación al apuntar al techo, la señal IR rebota sorprendentemente bien en paredes blancas, techos lisos y superficies brillantes."
+      ]
+    },
+    {
+      "id": "reglas-ubicacion-perfecta-tv-y-aire",
+      "heading": "Dónde colocarlo para controlar TV y aire acondicionado a la vez",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es esconder el hub justo detrás del televisor o dentro del cajón del mueble para que no se vea el cable USB. Si lo pones detrás de la pantalla, el chasis metálico del televisor bloqueará el haz hacia el aire acondicionado y hacia el propio receptor frontal de la TV.",
+        "Para lograr una cobertura del 100% sin fallos con un solo emisor, sigue estas pautas:"
+      ],
+      "bullets": [
+        "Colócalo en la pared opuesta o lateral respecto a los equipos, por ejemplo en la mesita auxiliar junto al sofá o en una estantería abierta.",
+        "Sitúalo a una altura media (entre 50 cm y 1,20 m del suelo) y separado al menos 15 cm del borde del estante para que la sombra del mueble no tape el ángulo inferior.",
+        "Mantén una distancia máxima recomendada de 7 a 8 metros hasta el receptor del equipo más lejano.",
+        "Si necesitas ponerlo bajo el televisor, adelántalo hasta el borde frontal de la consola para que su haz superior alcance el split situado arriba o en la pared lateral mediante rebote en el techo."
+      ],
+      "callout": {
+        "label": "Prueba rápida de ubicación",
+        "text": "Antes de fijar cables con bridas o cinta de doble cara, prueba el encendido del aire acondicionado y el cambio de volumen de la TV desde la app móvil a distintas horas del día, ya que la luz solar directa de la tarde puede reducir temporalmente la sensibilidad del receptor del split."
+      }
+    },
+    {
+      "id": "tabla-superficies-obstaculos-ir",
+      "heading": "Qué atraviesa y qué bloquea la señal infrarroja",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes muebles con vitrina de cristal o cortinas cerca de los aparatos, esta tabla resume cómo se comporta el haz de un emisor IR Wi-Fi frente a los materiales habituales del hogar:"
+      ],
+      "table": {
+        "caption": "Comportamiento de la señal IR de 38 kHz según el material",
+        "headers": [
+          "Material u obstáculo",
+          "¿Pasa la señal IR?",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Pared de ladrillo / pladur",
+            "No (0%)",
+            "Necesitas un hub independiente en cada habitación"
+          ],
+          [
+            "Puerta de mueble de madera",
+            "No (0%)",
+            "Usar un extensor IR con cable hasta el exterior"
+          ],
+          [
+            "Cristal transparente limpio",
+            "Sí (80–90%)",
+            "Válido en vitrinas, salvo vidrios con filtro solar oscuro"
+          ],
+          [
+            "Pared blanca o techo liso",
+            "Rebota (60–75%)",
+            "Útil para alcanzar equipos situados en ángulo lateral"
+          ],
+          [
+            "Cortina gruesa o estor opaco",
+            "No (0%)",
+            "Vigilar que la cortina no tape el sensor del split"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-si-tienes-equipos-en-mueble-cerrado",
+      "heading": "Qué hacer si tu decodificador o amplificador está dentro de un armario",
+      "level": 2,
+      "paragraphs": [
+        "Si guardas el receptor AV, la consola o el decodificador de fibra dentro de un mueble con puertas opacas para mantener el salón minimalista, ningún hub IR Wi-Fi colocado fuera podrá encenderlos. Tampoco funcionará meter el hub dentro del armario si también pretendes controlar el televisor y el aire acondicionado exteriores.",
+        "En ese caso existen dos soluciones limpias: colocar un segundo emisor económico dentro del mueble (como un BroadLink RM4 Mini adicional vinculado a la misma cuenta) o utilizar un modelo superior con puerto para cables extensores IR (como el BroadLink RM4 Pro con cable emisor adhesivo, o un repetidor IR USB alimentado desde el propio decodificador) sacando únicamente la pequeña cápsula emisora por una rendija."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo controlar el televisor del dormitorio desde un BroadLink puesto en el salón?",
+      "answer": "No. Las señales infrarrojas no atraviesan paredes ni puertas cerradas. Necesitarás un hub IR Wi-Fi en cada estancia donde haya dispositivos que quieras automatizar."
+    },
+    {
+      "question": "¿El sol directo afecta al alcance del emisor infrarrojo?",
+      "answer": "Sí. La luz solar intensa contiene un alto porcentaje de radiación infrarroja que satura el fotodiodo receptor de los televisores y aires acondicionados. Si el sensor del split recibe sol directo por la ventana, el hub necesitará estar más cerca o apuntando con mayor ángulo directo."
+    },
+    {
+      "question": "¿Es mejor el BroadLink RM4 Mini o el SwitchBot Hub 2 si tengo equipos en paredes opuestas?",
+      "answer": "Para cubrir equipos situados en paredes enfrentadas o laterales desde el centro de la sala, el BroadLink RM4 Mini tiene ventaja gracias a su corona emisora circular de 360 grados. El SwitchBot Hub 2 conviene más si puedes ubicarlo frente a los equipos y valoras tener pantalla de temperatura y compatibilidad Matter."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

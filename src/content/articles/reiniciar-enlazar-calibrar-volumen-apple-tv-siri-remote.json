@@ -1,0 +1,206 @@
+{
+  "id": 102,
+  "slug": "reiniciar-enlazar-calibrar-volumen-apple-tv-siri-remote",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Reiniciar el Apple TV Siri Remote y Arreglar el Volumen IR",
+  "metaDescription": "Si el Siri Remote controla los menús pero deja de subir o bajar el volumen de tu televisor o barra de sonido, aplica este reinicio rápido de 5 segundos.",
+  "primaryKeyword": "reiniciar enlazar volumen apple tv siri remote",
+  "secondaryKeywords": [
+    "siri remote no sube volumen tv",
+    "resetear mando apple tv 4k"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre reiniciar enlazar volumen apple tv siri remote",
+  "amazonBrandsModels": [
+    "Apple TV Siri Remote 3rd Gen USB-C",
+    "Sideclick Universal Remote Apple TV"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 5.0 (menús) + IR / HDMI-CEC (volumen)",
+    "compatibility": "Apple TV 4K (1.ª, 2.ª, 3.ª gen) y Apple TV HD",
+    "programming": "Combinación de teclas 5 segundos / Aprendizaje IR en tvOS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el Siri Remote navega por tvOS pero deja de subir o bajar el volumen, el microcontrolador infrarrojo interno suele haberse bloqueado. Para reiniciarlo, mantén pulsados a la vez el botón TV/Centro de Control y el botón de Bajar Volumen durante 5 segundos hasta que el LED del Apple TV parpadee y aparezca en pantalla el aviso de mando desconectado y reconectado.",
+  "comparisonTable": {
+    "caption": "Combinaciones de botones oficiales en Siri Remote (2.ª y 3.ª generación aluminio)",
+    "headers": [
+      "Acción técnica",
+      "Combinación exacta de teclas",
+      "Tiempo de pulsación",
+      "Cuándo aplicarla"
+    ],
+    "rows": [
+      [
+        "Reiniciar el Siri Remote",
+        "Botón TV/Pantalla + Bajar Volumen (-)",
+        "5 segundos",
+        "El volumen IR no responde o el puntero se congela"
+      ],
+      [
+        "Volver a enlazar (Pairing)",
+        "Botón Atrás (<) + Subir Volumen (+)",
+        "5 segundos (a 8 cm del Apple TV)",
+        "El mando no mueve los menús de tvOS"
+      ],
+      [
+        "Forzar reinicio del Apple TV",
+        "Botón Atrás (<) + Botón TV/Pantalla",
+        "6 segundos",
+        "tvOS bloqueado o sin audio HDMI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apple TV Siri Remote 3rd Gen USB-C",
+      "badge": "Original actualizado",
+      "bestFor": "Sustituir mandos perdidos o modelos táctiles de cristal rotos",
+      "signalType": "Bluetooth 5.0 + IR",
+      "compatibilityScope": "Apple TV 4K (todas las generaciones) y Apple TV HD",
+      "powerOrBattery": "Batería interna recargable USB-C",
+      "priceRange": "65 € – 69 € / $59 – $65",
+      "keySpecs": [
+        "Cuerpo unibody de aluminio resistente",
+        "Cruceta circular táctil y clic físico",
+        "Puerto de carga USB-C universal",
+        "Emisor IR integrado para TV y barras de sonido"
+      ],
+      "pros": [
+        "Compatible hacia atrás con cualquier Apple TV HD o 4K",
+        "Botón de silencio (Mute) y encendido físico para el TV",
+        "Autonomía de varios meses por cada carga USB-C"
+      ],
+      "cons": [
+        "Precio elevado frente a mandos alternativos",
+        "No incluye cable USB-C en la caja"
+      ],
+      "analysis": "El Siri Remote de tercera generación con USB-C corrige los puntos débiles de los modelos anteriores de cristal negro. Su cruceta circular permite usar clics direccionales clásicos o deslizar el dedo para avanzar rápido en la línea de tiempo, mientras que el emisor infrarrojo frontal gestiona el volumen de casi cualquier televisor o barra de sonido incluso cuando el equipo de audio no soporta HDMI-CEC. Si tu mando antiguo sufrió una caída o su batería ya no retiene carga tras el reinicio, este modelo original se enlaza en segundos con cualquier Apple TV 4K o HD.",
+      "queryES": "Apple TV Siri Remote USB-C",
+      "queryUS": "Apple TV Siri Remote 3rd Generation USB-C"
+    },
+    {
+      "name": "Sideclick Universal Remote Apple TV",
+      "badge": "Accesorio IR ampliado",
+      "bestFor": "Controlar proyectores, receptores AV y barras sin HDMI-CEC",
+      "signalType": "IR programable",
+      "compatibilityScope": "Se acopla al Siri Remote y aprende cualquier mando IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "29 € – 35 € / $29 – $34",
+      "keySpecs": [
+        "Funda lateral con 8 botones IR programables",
+        "Aprendizaje directo tecla a tecla",
+        "Permite cambiar entradas HDMI del televisor",
+        "Mantiene acceso libre al puerto de carga"
+      ],
+      "pros": [
+        "Añade cambio de entrada (Input) que falta en el Siri Remote",
+        "Muy útil en barras de sonido antiguas o receptores AV",
+        "Protege el mando original de golpes"
+      ],
+      "cons": [
+        "Aumenta el grosor y peso del conjunto",
+        "Solo aporta botones IR adicionales, no controla tvOS por sí solo"
+      ],
+      "analysis": "Aunque el Siri Remote aprende volumen mediante tvOS, no permite cambiar de fuente HDMI ni controlar el menú de imagen de un proyector. El accesorio Sideclick se encaja alrededor del mando de Apple y añade ocho botones infrarrojos programables frente a frente. Resulta práctico en salones donde conviven un Apple TV, una barra de sonido óptica antigua y una consola.",
+      "queryES": "Sideclick Apple TV mando universal",
+      "queryUS": "Sideclick Universal Remote Apple TV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-volumen-del-siri-remote",
+      "heading": "Por qué los menús funcionan por Bluetooth pero el volumen deja de ir",
+      "level": 2,
+      "paragraphs": [
+        "El Siri Remote utiliza dos tecnologías distintas al mismo tiempo. La navegación por los menús de tvOS, Siri y la reproducción viajan por Bluetooth Low Energy hacia la caja del Apple TV, mientras que las teclas de Volumen (+, -) y Silencio suelen enviarse por infrarrojos (IR) directamente hacia el televisor o la barra de sonido, o bien a través del cable HDMI mediante protocolo CEC.",
+        "Tras ciertas actualizaciones de tvOS o cuando el mando sufre una descarga electrostática, el módulo encargado de disparar los pulsos infrarrojos o de negociar el canal CEC se queda congelado. Como el enlace Bluetooth sigue vivo, el usuario puede moverse por Netflix o YouTube con normalidad pero no consigue subir ni bajar el audio."
+      ]
+    },
+    {
+      "id": "reinicio-5-segundos-siri-remote",
+      "heading": "Cómo reiniciar el Siri Remote en 5 segundos sin perder tus ajustes",
+      "level": 2,
+      "paragraphs": [
+        "Apple incluye un reinicio de hardware en el propio mando que resetea su chip de radio y el emisor IR sin borrar cuentas ni aplicaciones del Apple TV. Asegúrate antes de que el mando tenga al menos un 15 % de batería conectándolo cinco minutos por USB-C o Lightning.",
+        "Si tienes el Siri Remote de primera generación (el negro con superficie táctil de vidrio), los botones equivalentes son el botón TV/Pantalla y Bajar Volumen (-). El procedimiento y el tiempo de espera son exactamente los mismos."
+      ],
+      "bullets": [
+        "1. Mantén pulsados simultáneamente el botón TV/Centro de Control (icono de televisor) y el botón Bajar Volumen (-).",
+        "2. Sostén ambos botones durante 5 segundos completos hasta que la luz blanca frontal del Apple TV se apague y vuelva a encenderse.",
+        "3. Suelta los botones y espera entre 5 y 10 segundos a que aparezca en pantalla el mensaje 'Mando desconectado' seguido de 'Mando conectado'.",
+        "4. Prueba de inmediato los botones de subir y bajar volumen."
+      ],
+      "callout": {
+        "label": "Nota sobre carga y baterías bajas",
+        "text": "Cuando la batería del Siri Remote baja del 10 %, tvOS suele desactivar temporalmente la emisión infrarroja para priorizar el enlace Bluetooth. Comprueba el porcentaje exacto en Ajustes > Mandos y dispositivos > Mando."
+      }
+    },
+    {
+      "id": "configurar-control-volumen-ir-en-tvos",
+      "heading": "Cómo recalibrar o enseñar el volumen por IR en los ajustes de tvOS",
+      "level": 2,
+      "paragraphs": [
+        "Si tras el reinicio de 5 segundos el problema persiste, conviene revisar cómo está enviando el volumen tu Apple TV. Entra en Ajustes > Mandos y dispositivos > Control de volumen. Por defecto aparece en Automático, lo que intenta usar HDMI-CEC primero y recurre a infrarrojos si falla.",
+        "En televisores Samsung, LG o barras de sonido conectadas por cable óptico donde HDMI-CEC da conflictos, cambiar esa opción manualmente a 'Televisor por IR' o 'Receptor por IR' elimina los cortes de audio."
+      ],
+      "bullets": [
+        "Ve a Ajustes > Mandos y dispositivos > Control de volumen.",
+        "Selecciona 'Aprender nuevo dispositivo' si tu barra de sonido o proyector no aparece en la lista automática.",
+        "Apunta el mando original de tu televisor o barra de sonido hacia la parte frontal del Apple TV (no hacia el Siri Remote) y mantén pulsado Subir Volumen, luego Bajar Volumen y Silencio cuando tvOS lo pida.",
+        "Guarda el perfil con un nombre claro para poder alternar entre TV y barra de sonido en el futuro."
+      ]
+    },
+    {
+      "id": "volver-a-enlazar-mando-desconectado",
+      "heading": "Cómo volver a enlazar el Siri Remote si dejó de responder por completo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ni siquiera puedes mover el cursor por la pantalla de inicio, el enlace Bluetooth entre el mando y el Apple TV se ha perdido. Acerca el Siri Remote a unos 8 centímetros de la caja del Apple TV y mantén pulsados a la vez el botón Atrás (<) —o Menú en modelos antiguos— y el botón Subir Volumen (+) durante 5 segundos.",
+        "Si el Apple TV solicita acercar más el mando, apóyalo directamente encima de la carcasa negra durante tres segundos hasta que aparezca la confirmación de emparejamiento en el televisor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene reemplazar el mando o cambiar el método de control",
+    "paragraphs": [
+      "Si tras aplicar el reinicio de 5 segundos y probar el aprendizaje IR compruebas con la cámara frontal de tu iPhone que la punta del Siri Remote no emite ningún destello violeta al pulsar volumen, el LED infrarrojo interno o su circuito de alimentación está dañado.",
+      "Antes de comprar un mando nuevo, recuerda que si tu televisor soporta HDMI-CEC (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony), puedes activar esa función en el televisor y cambiar el ajuste de tvOS a 'Automático mediante HDMI'. Así el Siri Remote controlará el volumen a través del cable HDMI sin necesitar el emisor infrarrojo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el Siri Remote cambia el volumen de la TV pero no el de mi barra de sonido?",
+      "answer": "Porque el Apple TV suele aprender por defecto los códigos IR del televisor o enviar la orden por HDMI-CEC hacia la TV. Si tu barra de sonido está conectada por cable óptico, debes entrar en Ajustes > Mandos y dispositivos > Control de volumen > Aprender nuevo dispositivo y grabar los botones del mando de la barra."
+    },
+    {
+      "question": "¿Puedo usar el iPhone como mando mientras reinicio o cargo el Siri Remote?",
+      "answer": "Sí. Desliza el Centro de Control en tu iPhone o iPad y toca el icono de Apple TV Remote. Permite navegar, escribir con el teclado y controlar el volumen si tu equipo soporta HDMI-CEC."
+    },
+    {
+      "question": "¿El Siri Remote nuevo con USB-C sirve para un Apple TV HD antiguo de 2015?",
+      "answer": "Sí, es totalmente compatible con Apple TV HD y con todas las generaciones de Apple TV 4K, siempre que el dispositivo tenga tvOS 15.4 o superior."
+    },
+    {
+      "question": "¿Por qué se desconfigura el volumen cada vez que apago el televisor?",
+      "answer": "Eso ocurre cuando el ajuste 'Control de volumen' en tvOS está en Automático y el televisor tarda más en despertar su puerto HDMI-CEC que el Apple TV. Fija manualmente la opción en 'Televisor por IR' para que envíe siempre la orden infrarroja directa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

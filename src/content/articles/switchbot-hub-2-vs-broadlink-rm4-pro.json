@@ -1,0 +1,250 @@
+{
+  "id": 214,
+  "slug": "switchbot-hub-2-vs-broadlink-rm4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "SwitchBot Hub 2 vs BroadLink RM4 Pro: Duelo de Hubs Smart",
+  "metaDescription": "Comparamos el ecosistema Matter/HomeKit y sensores del SwitchBot Hub 2 frente a la versatilidad RF 433 MHz y menor precio del BroadLink RM4 Pro.",
+  "primaryKeyword": "switchbot hub 2 vs broadlink rm4 pro",
+  "secondaryKeywords": [
+    "comparativa hubs infrarrojos domotica",
+    "matter homekit vs rf 433"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: switchbot hub 2 vs broadlink rm4 pro",
+  "amazonBrandsModels": [
+    "SwitchBot Hub 2",
+    "BroadLink RM4 Pro",
+    "Aqara Hub M2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Wi-Fi 2.4 GHz / Matter / RF 433 MHz",
+    "compatibility": "Aires acondicionados, TV, barras de sonido y motores RF",
+    "programming": "Base de datos nube + aprendizaje IR/RF directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SwitchBot Hub 2 gana si buscas integración nativa con Apple HomeKit vía Matter, pantalla con termohigrómetro y botones táctiles. El BroadLink RM4 Pro es la compra más inteligente si necesitas controlar dispositivos por radiofrecuencia (RF 433/315 MHz) como ventiladores de techo o persianas a mitad de precio.",
+  "comparisonTable": {
+    "caption": "SwitchBot Hub 2 vs BroadLink RM4 Pro vs Aqara Hub M2",
+    "headers": [
+      "Especificación",
+      "SwitchBot Hub 2",
+      "BroadLink RM4 Pro",
+      "Aqara Hub M2"
+    ],
+    "rows": [
+      [
+        "Emisor IR",
+        "Sí, 360° largo alcance",
+        "Sí, 360° omnidireccional",
+        "Sí, 360° + Zigbee 3.0"
+      ],
+      [
+        "Radiofrecuencia RF",
+        "No",
+        "Sí (433 y 315 MHz fijo)",
+        "No"
+      ],
+      [
+        "Matter / HomeKit",
+        "Sí, puente Matter nativo",
+        "No (requiere Homebridge)",
+        "Sí (Matter + HomeKit)"
+      ],
+      [
+        "Sensores clima",
+        "Temperatura, humedad y luz",
+        "Opcional cable HTS2",
+        "Ninguno"
+      ],
+      [
+        "Pantalla / Botones",
+        "Pantalla LED + 2 táctiles",
+        "No",
+        "No"
+      ],
+      [
+        "Red",
+        "Wi-Fi 2.4 GHz + BLE",
+        "Wi-Fi 2.4 GHz",
+        "Ethernet + Wi-Fi + Zigbee"
+      ],
+      [
+        "Precio",
+        "69 € – 79 € / $69 – $79",
+        "39 € – 48 € / $40 – $48",
+        "49 € – 59 € / $55 – $60"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor para Matter y HomeKit",
+      "bestFor": "Usuarios de Apple Home, Matter y climatización automatizada",
+      "signalType": "Wi-Fi 2.4 GHz / IR 38 kHz / BLE / Matter",
+      "compatibilityScope": "Aires acondicionados, TVs, equipos SwitchBot y Matter",
+      "powerOrBattery": "USB 5V 2A con sensor térmico en cable",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Puente Matter oficial para Apple Home, Google y Alexa",
+        "Pantalla frontal con temperatura y humedad reales",
+        "Sensor de luz ambiental automático",
+        "2 botones táctiles para escenas locales"
+      ],
+      "pros": [
+        "Expone tu aire IR directo en la app Casa de Apple",
+        "Sensor térmico en el cable sin lecturas falseadas",
+        "Alcance infrarrojo muy potente en salones grandes"
+      ],
+      "cons": [
+        "Sin radiofrecuencia RF 433 MHz",
+        "Cuesta casi el doble que el BroadLink"
+      ],
+      "analysis": "El SwitchBot Hub 2 destaca como puente Matter oficial: permite clonar tu aire acondicionado split o televisor y añadirlos directamente a Apple HomeKit sin servidores intermedios. Su frontal muestra temperatura y humedad ambiente medidas por un sensor integrado en el propio cable USB para evitar que el calor interno altere la lectura. Además, incorpora dos botones capacitivos configurables para ejecutar escenas sin sacar el móvil. Su única carencia clara frente a BroadLink es la ausencia de chip RF.",
+      "queryES": "SwitchBot Hub 2 Matter IR",
+      "queryUS": "SwitchBot Hub 2 Matter"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Rey de la radiofrecuencia RF",
+      "bestFor": "Hogar con ventiladores, persianas o luces RF 433 MHz además de IR",
+      "signalType": "Wi-Fi 2.4 GHz / IR 38 kHz / RF 433 y 315 MHz",
+      "compatibilityScope": "Equipos IR + dispositivos RF de código fijo",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "39 € – 48 € / $40 – $48",
+      "keySpecs": [
+        "Emisor IR 360° y transceptor RF 433/315 MHz",
+        "Integración nativa con Home Assistant, Alexa y Google",
+        "Base de datos con más de 50,000 dispositivos IR",
+        "Compatible con cable sensor HTS2 opcional"
+      ],
+      "pros": [
+        "Controla ventiladores de techo y persianas RF 433 MHz",
+        "Precio muy ajustado y gran soporte local en Home Assistant",
+        "Aprendizaje manual rápido de botones IR y RF fijos"
+      ],
+      "cons": [
+        "Sin soporte Matter ni Apple HomeKit nativo",
+        "App móvil con interfaz algo anticuada"
+      ],
+      "analysis": "El BroadLink RM4 Pro es imbatible en versatilidad RF por menos de 50 euros. Además de emitir infrarrojos para TVs y splits, integra antenas de 433 MHz y 315 MHz para automatizar ventiladores de techo, pantallas de proyector o enchufes RF de código fijo que atraviesan paredes. No clona mandos de garaje Rolling Code por seguridad. Para climatización, cubre casi cualquier marca, aunque si deseas automatizar por temperatura tendrás que comprar aparte el cable sensor HTS2.",
+      "queryES": "BroadLink RM4 Pro mando universal wifi",
+      "queryUS": "BroadLink RM4 Pro IR RF"
+    },
+    {
+      "name": "Aqara Hub M2",
+      "badge": "Alternativa Zigbee + Ethernet",
+      "bestFor": "Quienes usan sensores Zigbee y buscan estabilidad por cable",
+      "signalType": "Ethernet RJ45 / Wi-Fi / Zigbee 3.0 / IR 360°",
+      "compatibilityScope": "Equipos IR estándar + ecosistema Zigbee Aqara",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "49 € – 59 € / $55 – $60",
+      "keySpecs": [
+        "Puerto Ethernet RJ45 sin cortes Wi-Fi",
+        "Emisor IR 360° compatible con Siri/HomeKit",
+        "Hub Zigbee 3.0 para hasta 128 sensores",
+        "Altavoz integrado para timbre o alarma"
+      ],
+      "pros": [
+        "Conexión Ethernet mucho más estable que Wi-Fi",
+        "Unifica sensores Zigbee y control IR",
+        "Compatible con Apple HomeKit y Matter"
+      ],
+      "cons": [
+        "Sin sensores de temperatura propios ni RF 433 MHz",
+        "Aprendizaje de climatización menos flexible que SwitchBot"
+      ],
+      "analysis": "El Aqara Hub M2 aporta un puerto Ethernet RJ45 trasero para evitar saturaciones Wi-Fi mientras controla equipos IR en 360 grados y decenas de sensores Zigbee 3.0. Carece de pantalla, termohigrómetro y radiofrecuencia de 433 MHz, pero resulta muy fiable en instalaciones domóticas con HomeKit.",
+      "queryES": "Aqara Hub M2 Zigbee IR",
+      "queryUS": "Aqara Smart Hub M2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ir-puro-frente-a-rf-433-mhz",
+      "heading": "Infrarrojos (IR) frente a Radiofrecuencia (RF 433 MHz): diferencia decisiva",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el SwitchBot Hub 2 como el BroadLink RM4 Pro emiten infrarrojos (IR) a 38 kHz en 360 grados, por lo que ambos deben estar en la misma habitación que el televisor o split de aire acondicionado.",
+        "La ventaja clave del BroadLink RM4 Pro aparece si tienes aparatos de radiofrecuencia de 433 o 315 MHz de código fijo (ventiladores de techo, cortinas motorizadas o interruptores RF), capaces de recibir órdenes a través de paredes. El SwitchBot Hub 2 carece de chip RF."
+      ],
+      "bullets": [
+        "Mando con LED en la punta = Infrarrojo (IR): ambos hubs sirven.",
+        "Mando sin LED que funciona desde otra sala = RF o Bluetooth: requiere BroadLink RM4 Pro si es RF fijo.",
+        "Ninguno clona mandos de garaje Rolling Code por cifrado dinámico."
+      ]
+    },
+    {
+      "id": "ecosistema-matter-homekit-y-home-assistant",
+      "heading": "Matter y Apple HomeKit frente a Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "El SwitchBot Hub 2 brilla por integrar Matter de fábrica: tras añadir tu aire acondicionado, puedes controlarlo como termostato nativo desde Apple HomeKit, Google Home o Alexa.",
+        "El BroadLink RM4 Pro carece de Matter y HomeKit nativo, pero es el favorito en Home Assistant gracias a su rápida integración local sin latencia ni dependencia de la nube."
+      ]
+    },
+    {
+      "id": "sensores-de-clima-y-control-fisico",
+      "heading": "Sensores de temperatura integrados y manejo sin móvil",
+      "level": 2,
+      "paragraphs": [
+        "El SwitchBot Hub 2 incluye un chip de temperatura y humedad en el cable USB, evitando lecturas erróneas por calor interno, y los muestra en su pantalla frontal para disparar automatizaciones térmicas.",
+        "El BroadLink RM4 Pro trae un cable estándar; si quieres medir temperatura y humedad debes comprar por separado el accesorio HTS2."
+      ],
+      "callout": {
+        "label": "Nota de configuración Wi-Fi",
+        "text": "Ambos hubs requieren Wi-Fi de 2.4 GHz para emparejarse inicialmente. Si tu router unifica 2.4 y 5 GHz, separa temporalmente las bandas si falla el enlace."
+      }
+    },
+    {
+      "id": "alcance-y-aprendizaje-de-mandos-desconocidos",
+      "heading": "Alcance infrarrojo y clonado de mandos menos comunes",
+      "level": 2,
+      "paragraphs": [
+        "El SwitchBot Hub 2 ofrece mayor potencia de emisión IR en estancias amplias y un reconocimiento rápido de mandos de aire acondicionado. El BroadLink RM4 Pro destaca en el aprendizaje manual botón a botón para equipos antiguos o marcas blancas de TDT."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu hub infrarrojo",
+    "paragraphs": [
+      "Elige el SwitchBot Hub 2 si utilizas Apple HomeKit, buscas compatibilidad Matter o quieres automatizar tu aire acondicionado viendo temperatura y humedad en una pantalla física.",
+      "Elige el BroadLink RM4 Pro si deseas gastar menos, si usas Home Assistant en local o si necesitas controlar ventiladores y persianas por radiofrecuencia RF 433/315 MHz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SwitchBot Hub 2 funciona con Apple HomeKit sin otro puente?",
+      "answer": "Sí, mediante Matter, siempre que tengas un Apple TV 4K o HomePod actuando como central de accesorios en tu red local."
+    },
+    {
+      "question": "¿El BroadLink RM4 Pro puede abrir la puerta de mi garaje?",
+      "answer": "Por lo general no, ya que los garajes modernos usan Rolling Code cifrado. Solo clona señales RF de código fijo a 433 o 315 MHz."
+    },
+    {
+      "question": "¿Funciona el BroadLink RM4 Pro sin internet?",
+      "answer": "Requiere internet para la configuración inicial, pero integrado en Home Assistant permite control local dentro de tu Wi-Fi."
+    },
+    {
+      "question": "¿Cuántos mandos guarda cada hub?",
+      "answer": "Ambos permiten gestionar decenas de mandos virtuales desde la app sin límite práctico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

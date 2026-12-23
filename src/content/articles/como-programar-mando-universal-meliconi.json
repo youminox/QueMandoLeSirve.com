@@ -1,0 +1,211 @@
+{
+  "id": 94,
+  "slug": "como-programar-mando-universal-meliconi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Mando Universal Meliconi (Gumbody y Fully 8)",
+  "metaDescription": "Instrucciones paso a paso para configurar mandos Meliconi por código de 5 dígitos, búsqueda progresiva y asignación de teclas secundarias.",
+  "primaryKeyword": "como programar mando universal meliconi",
+  "secondaryKeywords": [
+    "codigos meliconi gumbody fully 8",
+    "configurar mando meliconi sin codigo"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal meliconi",
+  "amazonBrandsModels": [
+    "Meliconi Gumbody Light Digital",
+    "Meliconi Fully 8"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz) multimarca",
+    "compatibility": "TV, TDT, Satélite, DVD/Blu-ray y barras de sonido",
+    "programming": "Código de 5 dígitos o búsqueda progresiva automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar un mando universal Meliconi (como el Gumbody Light Digital o el Fully 8), enciende el televisor, selecciona la tecla de dispositivo (TV, SAT, TDT o DVD), mantén pulsado el botón de configuración (la tecla del aparato durante 5 segundos hasta que el LED parpadee) e introduce el código de 5 dígitos de tu marca. Si no sabes el código, usa la búsqueda progresiva pulsando Power repetidamente.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Meliconi Fully 8",
+      "badge": "El más versátil de la marca",
+      "bestFor": "Controlar hasta 8 equipos distintos (TV, TDT, decodificador, DVD, audio)",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Más de 1,500 marcas de televisores y receptores europeos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $18 – $25",
+      "keySpecs": [
+        "Control independiente para 8 dispositivos con teclas dedicadas",
+        "Base de datos de códigos de 5 dígitos actualizable por soporte web",
+        "Función de lectura de código memorizado",
+        "Carcasa protectora de goma resistente a golpes"
+      ],
+      "pros": [
+        "Cubre marcas europeas difíciles como Nevir, Engel, Telefunken o Grundig",
+        "Excelente resistencia frente a caídas",
+        "Permite asignar teclas de volumen fijas al televisor (Punch-Through)"
+      ],
+      "cons": [
+        "Sin aprendizaje IR tecla a tecla en las versiones básicas",
+        "Requiere consultar el código de 5 dígitos si el equipo es poco común"
+      ],
+      "analysis": "El Meliconi Fully 8 es uno de los mandos universales más populares en España e Italia porque incluye en memoria prácticamente todos los decodificadores TDT, televisores de marca blanca de hipermercado y aparatos antiguos que otros mandos americanos omiten. Su sistema de código de 5 dígitos es muy preciso y permite leer en cualquier momento qué código está grabado mediante parpadeos del LED.",
+      "queryES": "Meliconi Fully 8 mando universal",
+      "queryUS": "Meliconi Fully 8 universal remote"
+    },
+    {
+      "name": "Meliconi Gumbody Light Digital",
+      "badge": "Ligero con cuerpo antigolpes",
+      "bestFor": "Uso diario sencillo para TV y decodificador TDT/Satélite",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "TV, TDT, Satélite y reproductores multimedia IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 17 € / $15 – $20",
+      "keySpecs": [
+        "Cuerpo recubierto de goma antideslizante",
+        "Programación directa por código de 5 dígitos o búsqueda manual",
+        "Botones amplios de volumen, canal y menú",
+        "Protección frente a pérdida de memoria al cambiar pilas"
+      ],
+      "pros": [
+        "Muy cómodo en la mano y fácil de limpiar",
+        "Ideal para personas que solo manejan 2 o 3 equipos"
+      ],
+      "cons": [
+        "Menor capacidad de dispositivos que el Fully 8",
+        "Sin retroiluminación"
+      ],
+      "analysis": "El Gumbody Light Digital comparte la misma lógica de programación de 5 dígitos que el resto del catálogo Meliconi, pero en un formato más compacto y recubierto de goma suave para evitar daños si resbala de la mesa.",
+      "queryES": "Meliconi Gumbody Light Digital mando",
+      "queryUS": "Meliconi Gumbody universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "programacion-por-codigo-5-digitos",
+      "heading": "Método 1: Programar Meliconi con código de 5 dígitos",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los mandos universales Meliconi modernos utilizan códigos de 5 cifras (los modelos muy antiguos usaban 3 o 4 cifras). Si conoces el código de tu marca, este método tarda menos de veinte segundos y deja todas las teclas secundarias (Guía, Subtítulos, HDMI/Source) asignadas con precisión."
+      ],
+      "bullets": [
+        "Paso 1: Enciende manualmente el televisor o decodificador que quieres controlar.",
+        "Paso 2: Pulsa y mantén pulsada la tecla del dispositivo elegido (por ejemplo, TV) durante unos 5 segundos hasta que el LED rojo empiece a parpadear.",
+        "Paso 3: Suelta la tecla TV e introduce rápidamente los 5 dígitos del código de tu marca.",
+        "Paso 4: Tres parpadeos largos del LED confirman que el código quedó memorizado. Si hace un parpadeo largo único, el código no es válido.",
+        "Paso 5: Prueba las teclas de volumen, menú y cambio de canal; si alguna no responde bien, repite con el siguiente código de tu marca."
+      ]
+    },
+    {
+      "id": "codigos-meliconi-marcas-principales",
+      "heading": "Códigos de 5 dígitos más habituales para TV en Meliconi",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar una búsqueda larga, prueba el código principal de los fabricantes más extendidos. En televisores recientes, el primer código de la lista suele cubrir el 90 % de las funciones."
+      ],
+      "table": {
+        "caption": "Códigos frecuentes de TV para Meliconi Fully 8 y Gumbody (5 dígitos)",
+        "headers": [
+          "Marca de TV",
+          "Código principal",
+          "Códigos alternativos habituales"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "01020",
+            "01021, 01022, 01140"
+          ],
+          [
+            "LG",
+            "01025",
+            "01026, 01027, 01205"
+          ],
+          [
+            "Sony",
+            "01015",
+            "01016, 01017, 01135"
+          ],
+          [
+            "Philips",
+            "01005",
+            "01006, 01007, 01105"
+          ],
+          [
+            "Panasonic",
+            "01030",
+            "01031, 01032, 01150"
+          ],
+          [
+            "Hisense / TCL",
+            "01320",
+            "01321, 01410, 01415"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "busqueda-progresiva-sin-codigo",
+      "heading": "Método 2: Búsqueda progresiva sin código (cuando no sabes la referencia)",
+      "level": 2,
+      "paragraphs": [
+        "Si perdiste el manual de papel o tu televisor es una marca menos común (TD Systems, Engel, OK, Nevir, Saba), utiliza la búsqueda progresiva. Con el televisor encendido y apuntando el mando hacia el sensor frontal del equipo, sigue esta secuencia:"
+      ],
+      "bullets": [
+        "Mantén pulsada la tecla del aparato (TV, TDT o SAT) durante 5 segundos hasta que el LED parpadee.",
+        "Pulsa y suelta la tecla de Encendido (Power roja) de forma pausada —una vez por segundo— manteniendo el mando apuntado al televisor.",
+        "En el instante en que el televisor se apague, detente y pulsa inmediatamente la tecla OK (o la tecla TV en modelos antiguos sin OK) para fijar el código encontrado.",
+        "Vuelve a encender el televisor con Power y comprueba que Volumen y Menú funcionan; si el menú no coincide, repite la búsqueda para avanzar al siguiente código compatible."
+      ],
+      "callout": {
+        "label": "Nota práctica",
+        "text": "Si te pasaste un paso y pulsaste Power una vez más después de apagarse la tele, pulsa la tecla de retroceso de canal (CH- o Program -) para volver al código anterior antes de confirmar con OK."
+      }
+    },
+    {
+      "id": "asignar-volumen-y-comprobar-codigo",
+      "heading": "Cómo leer el código guardado y ajustar teclas secundarias",
+      "level": 2,
+      "paragraphs": [
+        "Si conseguiste programar tu Meliconi mediante búsqueda automática y quieres anotar el código de 5 dígitos para el futuro, mantén pulsada la tecla del dispositivo (TV) 5 segundos y luego pulsa la tecla 'i' (Info) o '0' según la serie: el LED parpadeará contando cada cifra del código (10 parpadeos equivalen al cero).",
+        "Asimismo, en modelos como el Fully 8 puedes activar el volumen global (Punch-Through) para que las teclas de volumen controlen siempre el televisor o la barra de sonido aunque hayas pulsado el modo TDT o DVD, evitando tener que cambiar de dispositivo cada vez que sube el sonido de un anuncio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos si el Meliconi sigue sin responder",
+    "paragraphs": [
+      "El error más frecuente al programar un Meliconi es introducir los 5 dígitos demasiado despacio: si tardas más de 10 segundos entre cifra y cifra, el mando sale del modo de programación por seguridad. Ten los cinco números anotados delante antes de pulsar la tecla TV durante 5 segundos.",
+      "Recuerda también que los mandos universales Meliconi estándar funcionan exclusivamente por infrarrojos. Si intentas controlar un televisor Samsung o un Fire TV Stick que solo acepte órdenes por Bluetooth (por ejemplo, un Stick conectado detrás de la tele sin HDMI-CEC), el Meliconi no podrá manejarlo directamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borra la programación del mando Meliconi al cambiar las pilas?",
+      "answer": "No, si cambias las pilas en menos de un par de minutos. Los modelos Gumbody y Fully 8 incorporan memoria no volátil que conserva los códigos guardados incluso sin pilas."
+    },
+    {
+      "question": "¿Cómo se resetea un mando universal Meliconi a valores de fábrica?",
+      "answer": "Mantén pulsadas simultáneamente las teclas Power y OK (o TV y 0 según la generación) durante 6 segundos hasta que el LED parpadee tres veces. Esto borra memorias previas y deja el mando listo para una programación limpia."
+    },
+    {
+      "question": "¿Puedo usar un Meliconi Fully 8 para controlar una barra de sonido?",
+      "answer": "Sí, asignando la tecla AUX o AUD a la marca de tu barra de sonido mediante su código de 5 dígitos o mediante búsqueda progresiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 108,
+  "slug": "marcas-blancas-aire-acondicionado-fabrican-midea-gree",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Equivalencias OEM: Qué Marcas de Aire Fabrican Midea y Gree",
+  "metaDescription": "Mapa de fabricantes OEM para acertar al 100% con el mando compatible en marcas de distribución (Cecotec, Comfee, Mundoclima, Daitsu, Beko, Kayami, HTW, Giatsu).",
+  "primaryKeyword": "que marcas aire acondicionado fabrica midea y gree",
+  "secondaryKeywords": [
+    "equivalencias oem mandos minisplit",
+    "mando compatible cecotec comfee daitsu mundoclima"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre que marcas aire acondicionado fabrica midea y gree",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Gree YAN1F1"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR protocolo largo OEM (Midea / Gree)",
+    "compatibility": "Minisplits marca blanca y distribución",
+    "programming": "Sin código usando el mando OEM exacto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Más del 60 % de los aires acondicionados split y minisplit vendidos bajo marcas blancas o de distribución en España y Latinoamérica salen de las fábricas chinas de Midea o Gree. Si conoces qué gigante fabricó tu equipo (por ejemplo, Comfee y Mundoclima suelen ser Midea; Daitsu y Kayami suelen ser Gree), puedes usar su mando original OEM sin códigos universales.",
+  "comparisonTable": {
+    "caption": "Mapa de equivalencias OEM habituales en España y Latinoamérica",
+    "headers": [
+      "Marca comercial del equipo",
+      "Fabricante OEM principal",
+      "Mando de referencia habitual",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Comfee / Qilive (Alcampo) / Beko (splits recientes)",
+        "Midea",
+        "Midea RG10A / RG57",
+        "Comparte receptor IR y códigos completos"
+      ],
+      [
+        "Mundoclima / Kosner / Giatsu (series específicas)",
+        "Midea (mayoría) o AUX",
+        "Midea RG10A / RG66",
+        "Revisar pegatina lateral de la unidad interior"
+      ],
+      [
+        "Daitsu / Kayami / HTW (gamas concretas)",
+        "Gree (mayoría)",
+        "Gree YAN1F1 / YAP1F",
+        "Algunos modelos Daitsu recientes usan AUX o Midea"
+      ],
+      [
+        "Cecotec (AirClima) / Johnson / Infiniton",
+        "Midea / AUX / TCL (según lote)",
+        "Depende de la serie",
+        "Verificar referencia en la tapa trasera del mando viejo"
+      ],
+      [
+        "Mirage / York / Carrier (minisplits residenciales)",
+        "Midea o Gree según modelo",
+        "RG10A o YAN1F1 / YBOF",
+        "Muy extendido en México y Latinoamérica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Estándar OEM Midea",
+      "bestFor": "Splits fabricados por Midea (Comfee, Mundoclima, Beko, Carrier/Toshiba de entrada)",
+      "signalType": "IR protocolo Midea",
+      "compatibilityScope": "Gamas modernas Midea y marcas blancas OEM de 2018 en adelante",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Botones directos de Boost, Eco, Follow Me (iFeel) y Swing",
+        "No requiere configuración ni búsqueda de códigos",
+        "Compatible con gamas RG57 y RG66 en funciones básicas"
+      ],
+      "pros": [
+        "Funciona al instante al poner las pilas si el equipo es Midea",
+        "Incluye funciones avanzadas que los mandos universales pierden",
+        "Muy económico como repuesto"
+      ],
+      "cons": [
+        "No sirve si tu lote concreto fue fabricado por AUX o TCL",
+        "Algunas teclas especiales como Breezeless solo actúan si el split tiene esa función"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es el mando más versátil dentro del ecosistema Midea. Mientras que un mando universal genérico como el K-1028E suele perder funciones como el sensor de temperatura en el mando (Follow Me), el modo Eco o la limpieza automática (Self Clean), este repuesto OEM conserva la trama infrarroja exacta que espera la placa electrónica de la unidad interior. Si tu aire acondicionado Comfee, Mundoclima, Qilive o Beko tenía un mando alargado con botón Turbo o Boost arriba, este modelo suele encenderlo y controlarlo al 100 % sin tocar ningún código.",
+      "queryES": "Midea RG10A mando aire acondicionado",
+      "queryUS": "Midea RG10A remote control replacement"
+    },
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Estándar OEM Gree",
+      "bestFor": "Minisplits fabricados por Gree (Daitsu, Kayami, Lennox, Trane, Mirage seleccionados)",
+      "signalType": "IR protocolo Gree",
+      "compatibilityScope": "Equipos Gree y marcas OEM equivalentes (series YAN1F1, YAA1FB, YB1FA)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $17",
+      "keySpecs": [
+        "Teclas I FEEL, X-FAN, Temp y Sleep nativas",
+        "Cambio rápido °C / °F manteniendo pulsados Modo y Bajar Temperatura",
+        "Bloqueo infantil de teclado integrado",
+        "Carcasa compacta con pantalla clara"
+      ],
+      "pros": [
+        "Respuesta inmediata sin emparejamiento",
+        "Permite activar X-FAN (secado de batería interior tras apagar)",
+        "Construcción sólida y botones muy legibles"
+      ],
+      "cons": [
+        "Sin retroiluminación nocturna en la versión estándar",
+        "Incompatible con gamas fabricadas por Midea o AUX"
+      ],
+      "analysis": "El Gree YAN1F1 es el equivalente histórico para la otra mitad del mercado de marca blanca. Al igual que ocurre con Midea, las placas receptoras de Gree comparten el mismo lenguaje infrarrojo entre decenas de distribuidores locales en Europa y América Latina. Contar con este mando en lugar de un genérico asegura funciones críticas para la salud del equipo, como X-FAN, que mantiene el ventilador girando unos minutos tras apagar el frío para evitar moho y malos olores.",
+      "queryES": "Gree YAN1F1 mando aire acondicionado",
+      "queryUS": "Gree YAN1F1 air conditioner remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-marcas-oem",
+      "heading": "Por qué tu marca de aire acondicionado no fabrica realmente el aparato",
+      "level": 2,
+      "paragraphs": [
+        "Diseñar compresores Inverter, placas electrónicas y moldes de unidades interiores exige inversiones industriales enormes. Por eso, cadenas de hipermercados, importadores de climatización y marcas de electrodomésticos recurren a grandes fabricantes OEM (Original Equipment Manufacturer) en China, principalmente Midea, Gree, AUX, TCL y Hisense.",
+        "El distribuidor cambia únicamente el logotipo frontal, la caja de cartón y a veces el color de la carcasa. Por dentro, la placa receptora de infrarrojos y el microcontrolador siguen siendo exactamente los mismos que los de la fábrica original, lo que convierte a los mandos OEM en la mejor vía para encontrar repuesto."
+      ]
+    },
+    {
+      "id": "como-saber-quien-fabrico-tu-split",
+      "heading": "Cómo identificar si tu equipo es Midea, Gree o AUX en dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas blancas cambian de proveedor de un año a otro (por ejemplo, Cecotec o Daitsu han trabajado tanto con Gree como con Midea o AUX según el modelo). No compres a ciegas guiándote solo por el logotipo frontal del split.",
+        "Para acertar a la primera, busca la referencia impresa en la tapa trasera o junto a las pilas del mando viejo, o bien revisa la etiqueta energética y técnica pegada en el lateral derecho o inferior de la unidad interior."
+      ],
+      "bullets": [
+        "Códigos de mando que empiezan por RG (RG10A, RG57, RG66, RG70) o R51M: corresponden casi siempre a Midea.",
+        "Códigos que empiezan por Y (YAN1F1, YAP1F, YB1F2, YBOF): delatan fabricación Gree.",
+        "Códigos tipo YKR-H o YKR-P: identifican equipos fabricados por AUX (muy comunes en splits económicos de grandes superficies).",
+        "Códigos GYKQ o GZ-1002: suelen pertenecer a Chigo o TCL."
+      ]
+    },
+    {
+      "id": "ventaja-frente-a-mandos-universales",
+      "heading": "Por qué un mando OEM supera a un universal de 1.000 códigos",
+      "level": 2,
+      "paragraphs": [
+        "Un mando universal genérico como el Chunghop K-1028E logra encender, cambiar de modo y subir o bajar grados en casi cualquier minisplit, pero recorta funciones específicas del fabricante. Por ejemplo, el modo silencioso nocturno real, la oscilación horizontal de lamas o el sensor de temperatura ambiente en el mando (Follow Me / iFeel) suelen quedar inactivos.",
+        "Si identificas el fabricante OEM y compras el mando Midea RG10A o Gree YAN1F1 correspondiente, recuperas todas las prestaciones de fábrica sin gastar tiempo en búsquedas automáticas de códigos cada vez que cambies las pilas."
+      ],
+      "callout": {
+        "label": "Atención a las pilas en mandos Gree",
+        "text": "Si compras un mando Gree YAN1F1 y la pantalla muestra grados Fahrenheit (°F) en lugar de Celsius (°C), apaga el mando con su botón Power y pulsa a la vez las teclas Modo y Bajar Temperatura (-) para cambiar de escala."
+      }
+    },
+    {
+      "id": "otros-fabricantes-oem-aux-tcl-hisense",
+      "heading": "Otros fabricantes OEM frecuentes: AUX, TCL y Hisense",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Midea y Gree dominan la mayor parte de los splits de distribución, las gamas de entrada de grandes superficies también recurren a AUX, TCL y Hisense. En estos casos, un mando Midea o Gree no conseguirá encender el equipo porque utilizan encabezados de trama infrarroja completamente distintos.",
+        "Si en la etiqueta de la unidad interior aparecen siglas como ASW-H12 (típica de AUX) o TAC-12CHSA (típica de TCL), busca directamente un mando de repuesto específico de ese fabricante en lugar de probar suerte con códigos Midea o Gree."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos rápidos para elegir repuesto sin equivocarte",
+    "paragraphs": [
+      "Si todavía conservas el mando original aunque tenga la pantalla rota, dale la vuelta y busca el código grabado en el plástico. Cualquier coincidencia con RG10/RG57/RG66 te lleva directo a Midea; cualquier YAN/YAP/YB te lleva a Gree.",
+      "Si perdiste el mando por completo y tu equipo pertenece a una marca de distribución que mezcla fabricantes (como Cecotec, Infiniton o HTW), fotografía la etiqueta lateral de la unidad interior y compárala con las fichas del fabricante, o recurre a un mando universal con búsqueda automática para salir del paso en el mismo día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un mando Midea original funciona en un aire acondicionado Comfee o Mundoclima?",
+      "answer": "En la inmensa mayoría de modelos sí, porque Comfee es la segunda marca oficial de Midea y Mundoclima utiliza sus plataformas en gran parte de su catálogo residencial."
+    },
+    {
+      "question": "¿Los mandos de Gree sirven para todos los modelos de Daitsu?",
+      "answer": "Sirven para la mayoría de gamas clásicas fabricadas por Gree, aunque algunas series recientes de Daitsu se fabrican bajo plataforma AUX o Midea. Conviene comprobar la referencia del mando viejo."
+    },
+    {
+      "question": "¿Qué hago si mi mando antiguo tenía código YKR?",
+      "answer": "Los códigos YKR pertenecen al fabricante AUX. En ese caso no te servirá un mando Midea ni Gree; busca un repuesto específico YKR-H/102E o similar para AUX."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

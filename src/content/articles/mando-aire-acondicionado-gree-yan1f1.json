@@ -1,0 +1,302 @@
+{
+  "id": 101,
+  "slug": "mando-aire-acondicionado-gree-yan1f1",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando Gree YAN1F1 y YBOF2: Compatible Daitsu y Vaillant",
+  "metaDescription": "Reseña de los mandos Gree YAN1F1 y YBOF2/YAP1F: función I Feel, bloqueo infantil y lista de marcas hermanas (Daitsu, Vaillant, Saunier Duval, Tosot).",
+  "primaryKeyword": "mando gree yan1f1 ybof2",
+  "secondaryKeywords": [
+    "repuesto mando daitsu vaillant saunier duval",
+    "control remoto aire acondicionado gree"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Gree YAN1F1",
+  "amazonBrandsModels": [
+    "Gree YAN1F1",
+    "Gree YBOF2",
+    "Gree YAP1F",
+    "Chunghop K-1028E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario Gree",
+    "compatibility": "Gree, Daitsu, Vaillant, Saunier Duval, Tosot, Mundoclima",
+    "programming": "Directo sin códigos (o código universal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1890,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando Gree YAN1F1 es el reemplazo directo y sin programación para la mayoría de aires acondicionados split fabricados por Gree y sus marcas OEM hermanas como Daitsu, Vaillant, Saunier Duval, Tosot y Ferroli. Comparte protocolo infrarrojo con las series YBOF2 y YAP1F, conservando funciones clave como el sensor de temperatura I Feel, el modo Turbo y el bloqueo infantil.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Gree YAN1F1 frente a sus alternativas directas y universales",
+    "headers": [
+      "Modelo",
+      "Tipo de mando",
+      "Función I Feel",
+      "Compatibilidad OEM",
+      "Programación"
+    ],
+    "rows": [
+      [
+        "Gree YAN1F1",
+        "Repuesto dedicado Gree",
+        "Sí (sensor en mando)",
+        "Gree, Daitsu, Vaillant, Saunier Duval",
+        "Ninguna (poner pilas y usar)"
+      ],
+      [
+        "Gree YBOF2",
+        "Repuesto dedicado compacto",
+        "Sí",
+        "Gree, Tosot, Mundoclima, Sinclair",
+        "Ninguna (poner pilas y usar)"
+      ],
+      [
+        "Gree YAP1F",
+        "Repuesto serie moderna",
+        "Sí + Wi-Fi botón",
+        "Gree Inverter recientes (2019–2025)",
+        "Ninguna (poner pilas y usar)"
+      ],
+      [
+        "Chunghop K-1028E",
+        "Universal multimarca",
+        "No",
+        "1000 códigos (incluye Gree)",
+        "Código manual o búsqueda auto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Estándar más compatible",
+      "bestFor": "Sustituir mandos de Gree, Daitsu, Vaillant y Saunier Duval sin configurar",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits Gree y OEM (Daitsu, Vaillant, Saunier Duval, Tosot, Ferroli)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 15 € / $10 – $16",
+      "keySpecs": [
+        "Pantalla LCD amplia de alto contraste",
+        "Botón dedicado I Feel con termistor interno",
+        "Control independiente de lamas verticales",
+        "Cambio rápido °C / °F y bloqueo infantil"
+      ],
+      "pros": [
+        "Funciona al instante al insertar las pilas sin buscar códigos",
+        "Conserva menús avanzados como X-FAN (autolimpieza) y Sleep",
+        "Teclas físicas claras con separación cómoda"
+      ],
+      "cons": [
+        "Pantalla LCD sin retroiluminación nocturna",
+        "Carcasa de plástico ligero sensible a caídas sobre baldosa"
+      ],
+      "analysis": "El Gree YAN1F1 es la referencia más versátil cuando pierdes o rompes el control remoto de un equipo de climatización fabricado en las plantas de Gree Electric. Más allá de la propia marca Gree, su trama infrarroja coincide exactamente con miles de splits vendidos bajo etiquetas europeas y latinoamericanas como Daitsu (series ASD), Vaillant (climaVAIR), Saunier Duval, Tosot, Mundoclima y algunos modelos de Ferroli o Lennox. Al insertar dos pilas AAA, responde de inmediato con todas las funciones originales intactas: ajuste de temperatura grado a grado, velocidad del ventilador en tres pasos más Auto, modo Turbo, temporizador Timer On/Off y la función X-FAN que seca el evaporador tras apagar el equipo para evitar malos olores. Su mayor ventaja frente a cualquier mando universal es la presencia real del sensor de temperatura I Feel dentro del propio mando y el acceso directo al bloqueo infantil manteniendo pulsados los botones de subir y bajar temperatura.",
+      "queryES": "mando aire acondicionado Gree YAN1F1",
+      "queryUS": "Gree YAN1F1 air conditioner remote"
+    },
+    {
+      "name": "Gree YBOF2",
+      "badge": "Alternativa compacta",
+      "bestFor": "Equipos Gree y Tosot de gama residencial con diseño más estrecho",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Gree, Tosot, Sinclair, Daitsu y equipos OEM compatibles",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $17",
+      "keySpecs": [
+        "Formato estilizado de menor anchura",
+        "Botones I Feel, Sleep, Timer y Light",
+        "Bloqueo de teclado integrado",
+        "Emisión IR de largo alcance (hasta 8 metros)"
+      ],
+      "pros": [
+        "Más cómodo en mano que el YAN1F1 clásico",
+        "Intercambiable en el 95 % de splits que usan YAN1F1",
+        "Permite apagar el display LED de la unidad interior con Light"
+      ],
+      "cons": [
+        "Botones ligeramente más pequeños",
+        "Tampoco incluye luz de fondo en la pantalla LCD"
+      ],
+      "analysis": "El Gree YBOF2 (a menudo etiquetado también como YB1F2 o YB1FA según lote) comparte la misma codificación infrarroja base que el YAN1F1, por lo que ambos mandos son intercambiables en la gran mayoría de splits e inversores de pared. Su principal diferencia está en la ergonomía: presenta un cuerpo más estilizado y ligero con botones agrupados en filas compactas. Incluye la tecla Light para apagar la pantalla luminosa del propio split por la noche, un detalle muy buscado en dormitorios. Si tu mando original tenía la referencia YB1F2 o YBOF2 en la etiqueta trasera, esta es la opción exacta para no perder ninguna función de confort.",
+      "queryES": "mando aire acondicionado Gree YBOF2",
+      "queryUS": "Gree YBOF2 YB1F2 remote control"
+    },
+    {
+      "name": "Gree YAP1F",
+      "badge": "Generación reciente",
+      "bestFor": "Aires acondicionados Gree Inverter modernos con módulo Wi-Fi",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Gree Pular, Lomo, Fairy, Amber y OEM recientes",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Incluye botón Wi-Fi para emparejar app Gree+",
+        "Control de flujo 3D en modelos compatibles",
+        "Pantalla limpia de fácil lectura",
+        "Compatible hacia atrás con muchos splits YAN1F1"
+      ],
+      "pros": [
+        "Imprescindible si necesitas restablecer el Wi-Fi del split",
+        "Acabado más moderno y resistente al amarilleo",
+        "Soporta modos avanzados de ahorro energético (8 °C / Save)"
+      ],
+      "cons": [
+        "Precio ligeramente superior al YAN1F1",
+        "Algunas teclas extra no hacen nada en splits antiguos"
+      ],
+      "analysis": "Si tu equipo es un inverter fabricado a partir de 2019 (series Fairy, Pular, Amber o equivalentes de Daitsu con conectividad), el Gree YAP1F aporta un detalle que el YAN1F1 no tiene: el botón Wi-Fi dedicado o la combinación para poner el módulo inalámbrico interior en modo emparejamiento. Aunque en las funciones básicas de frío, calor, deshumidificación y ventilación funciona igual que el YAN1F1, elegir el YAP1F te garantiza poder reconectar el aire acondicionado al router si cambias de compañía de internet o de contraseña.",
+      "queryES": "mando aire acondicionado Gree YAP1F",
+      "queryUS": "Gree YAP1F remote control"
+    },
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Plan B universal",
+      "bestFor": "Hogares con dudas sobre si el equipo es OEM Gree o de otro fabricante",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 1.000 códigos (Gree, Midea, Daikin, Mitsubishi, LG, Fujitsu)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Búsqueda automática de códigos con un botón",
+        "Linterna LED superior y pantalla con luz",
+        "Botones rápidos de Frío y Calor directo",
+        "Memoria no volátil al cambiar las pilas"
+      ],
+      "pros": [
+        "Sirve si finalmente tu minisplit no era fabricado por Gree",
+        "Pantalla retroiluminada útil de noche",
+        "Muy barato y fácil de conseguir"
+      ],
+      "cons": [
+        "Sin función I Feel ni botón X-FAN específico",
+        "Requiere introducir código (rango 000–039 para Gree)"
+      ],
+      "analysis": "El Chunghop K-1028E es el comodín económico cuando la pegatina del aparato interior se ha borrado y no estás 100 % seguro de que la electrónica sea Gree. Cubre los códigos de Gree (generalmente entre el 000 y el 039) y permite lanzar una búsqueda automática apuntando al split hasta que suene el pitido de confirmación. A cambio de esa versatilidad universal, pierdes la medición de temperatura en el mando (I Feel) y los modos de autolimpieza propios del fabricante.",
+      "queryES": "mando universal aire acondicionado Chunghop K-1028E",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-marcas-hermanas-oem",
+      "heading": "Por qué el Gree YAN1F1 funciona en Daitsu, Vaillant y Saunier Duval",
+      "level": 2,
+      "paragraphs": [
+        "Gree Electric es uno de los mayores fabricantes mundiales de equipos de climatización OEM. Esto significa que muchas marcas europeas y americanas comercializan splits y minisplits diseñados y ensamblados en las líneas de Gree, cambiando únicamente el logotipo frontal del aparato y el nombre impreso en la parte inferior del mando.",
+        "Cuando comparas el mando original de un Daitsu serie ASD, un Vaillant climaVAIR, un Saunier Duval VivAir o un Tosot con el Gree YAN1F1, verás que la distribución exacta de las teclas y los iconos de la pantalla LCD son idénticos. Todos escuchan la misma trama infrarroja de 38 kHz, de modo que no hace falta introducir ningún código."
+      ],
+      "table": {
+        "caption": "Marcas compatibles directamente con el mando Gree YAN1F1",
+        "headers": [
+          "Marca comercial",
+          "Series habituales compatibles",
+          "¿Requiere programación?"
+        ],
+        "rows": [
+          [
+            "Gree",
+            "Lomo, Bora, Viola, Cozy, Fairy, Change",
+            "No (uso directo)"
+          ],
+          [
+            "Daitsu",
+            "ASD9UI, ASD12UI, Artic, Eco",
+            "No (uso directo)"
+          ],
+          [
+            "Vaillant",
+            "climaVAIR VAI 1, VAI 3, VAI 5",
+            "No (uso directo)"
+          ],
+          [
+            "Saunier Duval",
+            "VivAir SDH 17 / SDH 19",
+            "No (uso directo)"
+          ],
+          [
+            "Tosot / Mundoclima",
+            "Muse, Bora, H11, MUPR",
+            "No (uso directo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funciones-avanzadas-ifeel-xfan-bloqueo",
+      "heading": "Cómo usar I Feel, X-FAN y el bloqueo infantil en el YAN1F1",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios reemplazan su control remoto averiado por un universal básico y pierden tres funciones que marcan la diferencia en consumo y confort diario. El Gree YAN1F1 mantiene intactos estos modos de fábrica.",
+        "La función I Feel activa un pequeño sensor térmico dentro del propio mando. En lugar de guiarse por la sonda situada arriba en el split junto al techo (donde siempre hace más calor), el mando envía cada pocos minutos la temperatura real de la mesa o mesilla donde lo dejes apoyado, logrando una climatización mucho más estable."
+      ],
+      "bullets": [
+        "I Feel: Pulsa el botón I FEEL para activar el termistor del mando; deja el mando apuntando hacia el split a menos de 7 metros.",
+        "Bloqueo infantil (Child Lock): Mantén pulsados simultáneamente los botones + y - durante 2 segundos hasta que aparezca el icono del candado en el LCD.",
+        "Cambio de °C a °F: Con el mando apagado (OFF), mantén pulsados a la vez el botón MODE y el botón - (bajar temperatura).",
+        "X-FAN (Autolimpieza): Al activarlo en modo frío o deshumidificación, el ventilador interior sigue girando suavemente unos minutos tras apagar el equipo para secar la batería y evitar moho."
+      ],
+      "callout": {
+        "label": "Modo Wi-Fi en equipos recientes",
+        "text": "Si tu mando original tenía un botón Wi-Fi o tu manual indica pulsar MODE + WIFI para enlazar el aire al móvil, el YAN1F1 no trae esa tecla física. En ese caso concreto te conviene elegir el modelo Gree YAP1F."
+      }
+    },
+    {
+      "id": "diferencias-yan1f1-ybof2-yap1f",
+      "heading": "Diferencias prácticas entre Gree YAN1F1, YBOF2 y YAP1F",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar repuestos en tiendas online aparecen tres referencias muy parecidas: YAN1F1, YBOF2 (o YB1F2) y YAP1F. Aunque comparten el núcleo de comandos infrarrojos para encender, apagar, cambiar modo y regular temperatura, presentan matices físicos que conviene conocer antes de pulsar comprar.",
+        "El YAN1F1 es el modelo clásico ligeramente más ancho y robusto, con botones grandes para el pulgar. El YBOF2 apuesta por una silueta más estrecha y suele incluir un botón directo para apagar la luz LED del split. Por último, el YAP1F moderniza la estética e incorpora gestión Wi-Fi y, en ciertas versiones, control de deflexión lateral de las lamas."
+      ]
+    },
+    {
+      "id": "comprobacion-antes-de-devolver",
+      "heading": "Qué comprobar si tu YAN1F1 nuevo no hace pitar al split",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas pilas nuevas en el mando recién recibido y el aire acondicionado no emite el pitido de recepción, no asumas de inmediato que el mando está defectuoso. Primero apunta el LED frontal hacia la cámara frontal de tu móvil y pulsa el botón rojo de encendido para confirmar que parpadea en color violeta.",
+        "También conviene verificar que el mando no esté bloqueado con el icono del candado o que no haya otro split diferente (como un equipo Midea antiguo remarcado) en esa habitación. Si la cámara muestra destello IR y el split no reacciona tras cortar el automático eléctrico durante un minuto, puede tratarse de un fallo en el receptor infrarrojo de la placa display del aire acondicionado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu mando Gree",
+    "paragraphs": [
+      "Fíjate en dos detalles antes de elegir entre el YAN1F1, el YBOF2 y el YAP1F: la presencia del botón Wi-Fi en tu mando roto y si tu split es frío/calor o solo frío. Muchos mandos de reemplazo OEM vienen configurados de fábrica para bomba de calor; si tu equipo es solo frío, simplemente ignora el icono del sol (Heat) en la pantalla.",
+      "Evita los reemplazos sin marca que imitan la carcasa pero omiten el sensor interno I Feel para abaratar costes. Si esa función es importante en tu dormitorio o salón, asegúrate de que la ficha del producto especifique explícitamente la compatibilidad con I Feel y el código de modelo YAN1F1 o YBOF2."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Gree YAN1F1 sirve para un aire acondicionado Daitsu sin configurar nada?",
+      "answer": "Sí. La mayoría de splits domésticos Daitsu están fabricados por Gree y utilizan exactamente la misma frecuencia y codificación infrarroja. Solo tienes que colocar dos pilas AAA alcalinas y apuntar al equipo."
+    },
+    {
+      "question": "¿Cómo quito el candado de la pantalla si el mando no obedece?",
+      "answer": "El icono del candado indica que el bloqueo infantil está activado. Para desbloquearlo, mantén pulsados los botones de subir (+) y bajar (-) temperatura al mismo tiempo durante unos 2 o 3 segundos hasta que el símbolo desaparezca."
+    },
+    {
+      "question": "¿Funciona el Gree YAN1F1 si mi equipo tiene el botón Wi-Fi en el mando antiguo?",
+      "answer": "Funcionará perfectamente para todas las órdenes de climatización (encender, temperatura, modos, ventilador y temporizador), pero no podrás iniciar el emparejamiento Wi-Fi desde el mando. Si necesitas configurar el Wi-Fi, compra el Gree YAP1F."
+    },
+    {
+      "question": "¿Qué hago si la temperatura aparece en grados Fahrenheit (°F) en lugar de Celsius (°C)?",
+      "answer": "Apaga el mando pulsando el botón Power (ON/OFF) para que la pantalla quede en espera. Con el mando apagado, mantén pulsados simultáneamente el botón MODE y el botón de bajar temperatura (-) durante un par de segundos para alternar entre °C y °F."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

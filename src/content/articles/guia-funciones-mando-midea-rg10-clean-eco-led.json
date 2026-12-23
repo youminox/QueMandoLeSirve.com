@@ -1,0 +1,224 @@
+{
+  "id": 165,
+  "slug": "guia-funciones-mando-midea-rg10-clean-eco-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Guía Completa del Mando Midea RG10: Eco, Gear, Self Clean y LED",
+  "metaDescription": "Exprime todas las funciones ocultas del mando Midea RG10 (y marcas hermanas): autolimpieza Clean, limitador de potencia Gear 50%/75% y apagado de pantalla.",
+  "primaryKeyword": "como usar mando midea rg10 funciones",
+  "secondaryKeywords": [
+    "boton clean eco gear led mando midea",
+    "activar modo silencio midea carrier"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar mando midea rg10 funciones",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Midea R51M/E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (protocolo Midea/Carrier)",
+    "compatibility": "Splits Midea, Carrier, Comfee, Mundoclima, Tosot y Beko OEM",
+    "programming": "Sin código (emparejamiento directo por protocolo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1559,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando Midea RG10 controla tanto splits Midea como equipos remarcados de Carrier, Comfee o Mundoclima mediante infrarrojos a 38 kHz. Sus botones más infrautilizados —Eco, Gear, Self Clean y LED— permiten limitar el consumo del compresor al 50 % o 75 %, secar la batería interior para evitar malos olores y apagar el display luminoso del aparato durante la noche sin interrumpir la climatización.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF Original / OEM",
+      "badge": "Repuesto oficial",
+      "bestFor": "Sustituir mandos perdidos de splits Midea, Carrier, Comfee o Mundoclima",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados split e inverter serie RG10 y compatibles R51M/E",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Botones directos Eco, Gear, Clean y LED",
+        "Alcance infrarrojo de hasta 8 metros",
+        "Lectura en °C y °F con bloqueo infantil"
+      ],
+      "pros": [
+        "Funciona al instante sin introducir códigos",
+        "Incluye todas las funciones inverter avanzadas",
+        "Tacto firme en la cruceta de temperatura"
+      ],
+      "cons": [
+        "No incluye pilas AAA en el paquete",
+        "Algunas versiones genéricas carecen de retroiluminación LCD"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es el estándar de facto para millones de equipos de aire acondicionado tipo split vendidos en España y Latinoamérica bajo marcas como Midea, Carrier, Comfee, Daitsu, Mundoclima o Inventor. Al utilizar exactamente la misma trama infrarroja de 38 kHz que los modelos originales de fábrica, basta con colocar dos pilas AAA para recuperar funciones específicas que los mandos universales genéricos suelen omitir, como el limitador de potencia Gear o la autolimpieza térmica. Conviene verificar que la referencia trasera coincida con RG10A o RG10B si tu split dispone de bomba de calor o sensor Follow Me.",
+      "queryES": "mando aire acondicionado midea rg10a bgef",
+      "queryUS": "midea rg10a bgef remote control"
+    },
+    {
+      "name": "Midea R51M/E Repuesto Clásico",
+      "badge": "Alternativa veterana",
+      "bestFor": "Equipos Midea y Carrier antiguos anteriores a la serie RG10",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits Midea R51M/E, R51/E y Carrier antiguos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Carcasa compacta con tapa deslizante o botones expuestos",
+        "Control básico de modos Cool, Heat, Dry y Fan",
+        "Temporizador On/Off de 24 horas",
+        "Alcance IR de 7 metros"
+      ],
+      "pros": [
+        "Muy económico y fácil de usar para personas mayores",
+        "Compatible con gamas Midea anteriores a 2018",
+        "Bajo consumo de pilas"
+      ],
+      "cons": [
+        "No incorpora tecla Gear ni Self Clean en todas sus variantes",
+        "Pantalla sin luz de fondo"
+      ],
+      "analysis": "Si tu equipo de aire acondicionado tiene más de siete u ocho años y el mando original era más estrecho con botones grises, el R51M/E es el repuesto adecuado. Aunque comparte la base del protocolo infrarrojo de Midea para encendido, temperatura y modos básicos, carece de las tramas extendidas del RG10 para gestionar el escalado de potencia inverter por pasos.",
+      "queryES": "mando aire acondicionado midea r51m e",
+      "queryUS": "midea r51m e replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-mando-midea-rg10",
+      "heading": "Por qué el mando Midea RG10 funciona en tantas marcas distintas",
+      "level": 2,
+      "paragraphs": [
+        "Midea es uno de los mayores fabricantes OEM de climatización del mundo. Esto significa que diseña la placa electrónica y el receptor infrarrojo de unidades interiores que luego se comercializan en tiendas europeas y latinoamericanas con logotipos como Carrier, Comfee, Mundoclima, Inventor, Kaisai, Beko o ciertos modelos de Daitsu y Hisense.",
+        "Todas esas máquinas comparten la misma codificación de pulsos infrarrojos a 38 kHz. Por eso, si perdiste el control remoto original de tu minisplit y ves que el código en la etiqueta trasera de un vecino empieza por RG10, un repuesto Midea RG10A o RG10B ejecutará exactamente las mismas órdenes sin necesidad de programación."
+      ],
+      "bullets": [
+        "Comprueba la pegatina trasera del mando antiguo o el manual del split: las variantes más comunes son RG10A(B2S)/BGEF, RG10B(B)/BGEF y RG10L1(C2HS)/BGEF.",
+        "La diferencia entre submodelos suele estar en si incorporan botón de calefacción (Heat) o únicamente frío y ventilación en máquinas Solo Frío."
+      ],
+      "callout": {
+        "label": "Nota de compatibilidad",
+        "text": "Si tu mando RG10 muestra la temperatura en grados Fahrenheit (°F) por error, mantén pulsadas simultáneamente las flechas de subir y bajar temperatura durante 3 segundos para volver a grados Celsius (°C)."
+      },
+      "table": null
+    },
+    {
+      "id": "tabla-funciones-ocultas-rg10",
+      "heading": "Mapa de botones especiales: Eco, Gear, Self Clean y LED",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios solo utiliza el botón de encendido, el selector de modo y las flechas de temperatura. Sin embargo, el mando RG10 integra cuatro funciones clave pensadas para reducir el recibo eléctrico, mantener limpia la turbina interior y evitar molestias luminosas en el dormitorio."
+      ],
+      "bullets": [],
+      "callout": null,
+      "table": {
+        "caption": "Funciones principales y combinaciones de teclas del Midea RG10",
+        "headers": [
+          "Función / Botón",
+          "Qué hace en el split",
+          "Condición de uso"
+        ],
+        "rows": [
+          [
+            "Eco / iEco",
+            "Fija el equipo a 24 °C–26 °C optimizando el compresor durante 8 horas",
+            "Solo disponible en modo Refrigeración (Cool)"
+          ],
+          [
+            "Gear (75 % / 50 %)",
+            "Limita la potencia máxima eléctrica del compresor inverter",
+            "Solo en modo Cool; cada pulsación alterna 75 % -> 50 % -> Normal"
+          ],
+          [
+            "Self Clean / Clean",
+            "Congela y descongela el evaporador para arrastrar polvo y secar humedad",
+            "Activar con el equipo en reposo o tras apagarlo (dura 20–30 min)"
+          ],
+          [
+            "LED",
+            "Apaga el display numérico de la unidad interior sin detener el aire",
+            "Pulsar una vez para apagar; pulsar otra vez para encender"
+          ],
+          [
+            "Follow Me",
+            "Usa el termostato integrado en el propio mando en lugar del split",
+            "Mantener el mando apuntando hacia la consola cada 3 minutos"
+          ],
+          [
+            "Bloqueo infantil",
+            "Inhabilita todos los botones para evitar cambios accidentales",
+            "Mantener pulsados Turbo + Clean (o + y -) durante 5 segundos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-eco-y-gear",
+      "heading": "Eco frente a Gear: cuál usar para ahorrar luz sin pasar calor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos botones buscan reducir el consumo eléctrico, actúan de forma distinta sobre la electrónica inverter del aparato. El modo Eco impone una consigna fija eficiente (habitualmente 24 °C en algunos firmwares europeos o 26 °C en mercados cálidos) y ajusta la velocidad del ventilador automáticamente durante un ciclo de ocho horas, tras el cual el equipo se apaga.",
+        "La tecla Gear, en cambio, te permite mantener la temperatura exacta que tú elijas (por ejemplo, 22 °C o 23 °C) mientras pones un tope físico al trabajo del compresor exterior. Al pulsar Gear una vez, la pantalla muestra 75 %; al pulsar de nuevo, baja al 50 %. Es la herramienta más útil si tienes poca potencia eléctrica contratada en casa y quieres evitar que salte el interruptor al encender otro electrodoméstico."
+      ],
+      "bullets": [
+        "Usa Gear al 50 % por la noche o en habitaciones pequeñas ya climatizadas para mantener el frescor con un consumo mínimo.",
+        "Evita activar Gear al 50 % si la estancia está a más de 32 °C y acabas de encender el equipo, ya que tardará mucho más en enfriar."
+      ],
+      "callout": null,
+      "table": null
+    },
+    {
+      "id": "autolimpieza-self-clean-y-silencio",
+      "heading": "Cómo activar Self Clean, el modo Silencio y Follow Me",
+      "level": 2,
+      "paragraphs": [
+        "El olor a humedad en un aire acondicionado split aparece cuando la batería interior queda mojada tras apagar el modo frío. El botón Self Clean ejecuta un ciclo automático de unos 20 a 30 minutos: primero baja la temperatura del intercambiador para formar escarcha, luego la descongela rápidamente para arrastrar suciedad hacia el desagüe y finalmente seca el serpentín con aire templado o ventilación.",
+        "Para activar el modo Silencio (Silence), busca la tecla Breeze Away o mantén pulsado el botón Fan durante 2 segundos según la variante de tu carcasa RG10. Esto reduce las revoluciones de la turbina por debajo de los 20 dB en modelos compatibles. Si además notas que el split se apaga antes de que la cama esté fresca, pulsa Follow Me: el mando enviará su propia lectura de temperatura ambiente cada tres minutos para que el compresor trabaje según donde estés tú sentado o acostado."
+      ],
+      "bullets": [
+        "No interrumpas el ciclo Self Clean antes de que la consola muestre 'CL' o se apague sola.",
+        "Si activas Follow Me, deja el mando sobre una mesa frente al split sin obstáculos que bloqueen el emisor IR."
+      ],
+      "callout": null,
+      "table": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar si necesitas comprar un mando Midea RG10 nuevo",
+    "paragraphs": [
+      "Antes de pedir un repuesto, confirma si tu equipo tiene bomba de calor. Algunos mandos RG10 económicos vendidos en marketplaces están capados para máquinas Solo Frío y carecen de la opción Heat en el selector Mode. Si vives en una zona donde usas el split en invierno, asegúrate de que la fotografía del producto muestre el icono del sol en la pantalla LCD o que la referencia exacta sea RG10A(B2S)/BGEF.",
+      "Por último, comprueba siempre la salud del emisor infrarrojo de tu mando actual antes de desecharlo: apunta el LED frontal hacia la cámara trasera de tu teléfono móvil y pulsa cualquier tecla. Si ves un destello violeta en la pantalla del móvil, el mando funciona y el problema está en el receptor de la consola o en unas pilas sulfatadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no me funciona el botón Heat en mi mando Midea RG10?",
+      "answer": "Puede deberse a dos motivos: o bien tu aire acondicionado es un modelo Solo Frío (sin válvula de cuatro vías para calefacción), o bien has comprado un mando RG10 de repuesto configurado únicamente para refrigeración. En algunos modelos con interruptor interno en el portapilas, cambiar la posición de un pequeño selector habilita el modo calor."
+    },
+    {
+      "question": "¿Cómo quito el candado de la pantalla del mando Midea RG10?",
+      "answer": "Cuando aparece el icono de un candado en el LCD, los botones quedan bloqueados. Mantén pulsados a la vez durante 5 segundos los botones Turbo y Clean (en carcasas modernas) o las dos flechas de temperatura + y - en versiones anteriores hasta que desaparezca el símbolo."
+    },
+    {
+      "question": "¿El botón LED del mando gasta más batería o daña el equipo?",
+      "answer": "No. Pulsar LED simplemente apaga la iluminación de la pantalla digital situada en el frontal de la unidad interior de pared para que no moleste al dormir. El compresor y la turbina siguen operando con total normalidad."
+    },
+    {
+      "question": "¿Puedo usar un mando Midea RG10 en un aire acondicionado Carrier o Comfee?",
+      "answer": "Sí, en la gran mayoría de splits domésticos vendidos desde 2018. Carrier, Comfee, Mundoclima y Beko utilizan electrónica fabricada por Midea con el mismo código infrarrojo de 38 kHz, por lo que el RG10A suele funcionar de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

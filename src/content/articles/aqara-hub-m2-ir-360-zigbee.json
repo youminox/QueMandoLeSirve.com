@@ -1,0 +1,302 @@
+{
+  "id": 161,
+  "slug": "aqara-hub-m2-ir-360-zigbee",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Aqara Hub M2 (IR 360° + Zigbee 3.0): Análisis Domótico",
+  "metaDescription": "Reseña del Aqara Hub M2 con emisor IR 360° integrado, puerto Ethernet RJ45, Zigbee 3.0 y compatibilidad nativa con Apple HomeKit y Home Assistant.",
+  "primaryKeyword": "aqara hub m2 ir zigbee",
+  "secondaryKeywords": [
+    "hub domotico homekit emisor infrarrojos",
+    "aqara hub m3 ir",
+    "controlar aire acondicionado homekit"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Aqara Hub M2",
+  "amazonBrandsModels": [
+    "Aqara Hub M2",
+    "Aqara Hub M3",
+    "SwitchBot Hub 2",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 360° (38 kHz) + Zigbee 3.0 + BLE + Ethernet RJ45",
+    "compatibility": "Apple HomeKit, Matter (vía actualización), Alexa, Google Home, Home Assistant",
+    "programming": "App Aqara Home + aprendizaje IR directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "11 min de lectura",
+  "wordCount": 2156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara Hub M2 es la opción más sólida si buscas un puente domótico con emisor infrarrojos de 360° y puerto Ethernet RJ45 cableado para estabilizar tu red Zigbee 3.0 y exponer aires acondicionados o televisores hacia Apple HomeKit y Matter. Frente al BroadLink RM4 Pro, aporta ecosistema de sensores Zigbee; frente al SwitchBot Hub 2, ofrece conexión por cable y mayor estabilidad en automatizaciones locales.",
+  "comparisonTable": {
+    "caption": "Aqara Hub M2 frente a sus rivales directos de control IR y domótica",
+    "headers": [
+      "Modelo",
+      "Emisión IR / RF",
+      "Protocolo domótico",
+      "Conectividad red",
+      "HomeKit / Matter",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Aqara Hub M2",
+        "IR 360° (sin RF 433)",
+        "Zigbee 3.0 + BLE",
+        "Ethernet RJ45 + Wi-Fi 2.4 GHz",
+        "HomeKit nativo + Matter",
+        "Micro-USB 5V/1A"
+      ],
+      [
+        "Aqara Hub M3",
+        "IR 360° doble cara",
+        "Thread + Zigbee 3.0 + BLE",
+        "PoE / RJ45 + Wi-Fi Dual Band",
+        "HomeKit + Matter Controller",
+        "PoE o USB-C"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "IR frontal potente + sensor Temp/Hum",
+        "BLE Mesh SwitchBot",
+        "Wi-Fi 2.4 GHz",
+        "Matter Bridge (incluye IR en HomeKit)",
+        "USB-C (con sensor en cable)"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "IR 360° + RF 433/315 MHz",
+        "Ninguno (solo mando)",
+        "Wi-Fi 2.4 GHz",
+        "Solo mediante Homebridge / HA",
+        "Micro-USB 5V/1A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Hub M2 (Global / EU)",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Hogares con Apple HomeKit, red Zigbee y aparatos por infrarrojos en una misma estancia",
+      "signalType": "IR 360° + Zigbee 3.0 + Bluetooth 5.0",
+      "compatibilityScope": "Aires acondicionados, TV, barras de sonido, proyectores + hasta 128 dispositivos Zigbee Aqara",
+      "powerOrBattery": "Cable Micro-USB 5V 1A (adaptador no siempre incluido según lote)",
+      "priceRange": "48 € – 59 € / $52 – $64",
+      "keySpecs": [
+        "Emisor infrarrojos omnidireccional de 360° con alcance efectivo de hasta 10 metros",
+        "Puerto Ethernet RJ45 10/100 Mbps integrado para conexión sin caídas Wi-Fi",
+        "Puente Zigbee 3.0 y soporte Matter tras actualización de firmware",
+        "Altavoz interno integrado utilizable como sirena o timbre de alertas"
+      ],
+      "pros": [
+        "Estabilidad excelente al conectarse por cable Ethernet al router",
+        "Permite crear escenas locales con sensores Aqara de puerta o temperatura",
+        "Expone aires acondicionados IR a Apple HomeKit mediante Matter o Siri Shortcuts"
+      ],
+      "cons": [
+        "No emite radiofrecuencia (RF 433 MHz) para persianas o ventiladores antiguos",
+        "Sigue utilizando conector Micro-USB en lugar de USB-C",
+        "No incluye sensor de temperatura y humedad integrado en el chasis"
+      ],
+      "analysis": "El Aqara Hub M2 ocupa un lugar particular dentro del catálogo de controladores infrarrojos porque no es simplemente un mando universal Wi-Fi, sino un concentrador domótico completo. Su cilindro negro mate oculta un anillo de diodos emisores IR de 360 grados capaz de alcanzar un split de aire acondicionado en la pared opuesta y un televisor en el mismo salón sin necesidad de apuntar. Lo que realmente lo diferencia de alternativas económicas es su puerto Ethernet RJ45 trasero y su radio Zigbee 3.0. Al conectar el Hub M2 por cable al router, eliminas la latencia y las desconexiones típicas de los puentes Wi-Fi de 2.4 GHz cuando se satura la red doméstica. Con el firmware actualizado a Matter Bridge, los dispositivos infrarrojos aprendidos (como un aire acondicionado) pueden mostrarse como termostatos o interruptores dentro de Apple Home, Google Home o Home Assistant. Como punto a vigilar, no dispone de transmisor RF 433 MHz ni sensor climático propio, por lo que si quieres automatizar el aire por temperatura necesitarás emparejarle un sensor Zigbee de la propia marca.",
+      "queryES": "Aqara Hub M2 zigbee IR",
+      "queryUS": "Aqara Hub M2 smart home bridge IR"
+    },
+    {
+      "name": "Aqara Hub M3",
+      "badge": "Hermano mayor avanzado",
+      "bestFor": "Instalaciones domóticas grandes con Thread, PoE y Wi-Fi 5 GHz",
+      "signalType": "IR 360° de alta potencia + Zigbee 3.0 + Thread Border Router",
+      "compatibilityScope": "Equipos IR + dispositivos Matter, Thread y Zigbee con almacenamiento local",
+      "powerOrBattery": "USB-C o alimentación PoE por Ethernet",
+      "priceRange": "115 € – 130 € / $125 – $139",
+      "keySpecs": [
+        "Doble matriz IR con mayor alcance y montaje posible en techo o pared",
+        "Thread Border Router y controlador Matter completo",
+        "Alimentación PoE (Power over Ethernet) y puerto USB-C",
+        "Almacenamiento local de 8 GB eMMC para automatizaciones sin nube"
+      ],
+      "pros": [
+        "Ejecuta automatizaciones localmente aunque se caiga internet",
+        "Soporte nativo para dispositivos Thread y Wi-Fi de doble banda",
+        "Permite fijarlo en el techo para cubrir estancias muy amplias por IR"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Hub M2",
+        "Sobredimensionado si solo buscas controlar un televisor y un aire acondicionado"
+      ],
+      "analysis": "El Aqara Hub M3 es la evolución natural del M2 para quienes construyen una vivienda domótica desde cero. Mantiene el puerto Ethernet (añadiendo compatibilidad PoE para llevar datos y corriente con un solo cable), sustituye el Micro-USB por USB-C e incorpora un emisor IR mejorado diseñado incluso para colgarse del techo. Su gran salto reside en actuar como Thread Border Router y controlador Matter completo con memoria interna eMMC, reduciendo la dependencia de la nube. Sin embargo, para un salón estándar donde solo quieres automatizar el aire acondicionado, la TV y un par de sensores Zigbee, el Hub M2 ofrece el 85 % de la experiencia práctica por la mitad de precio.",
+      "queryES": "Aqara Hub M3 matter",
+      "queryUS": "Aqara Hub M3 thread matter IR"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Alternativa con pantalla y sensores",
+      "bestFor": "Controlar aire acondicionado con lectura de temperatura/humedad sin comprar sensores extra",
+      "signalType": "IR frontal de largo alcance + Bluetooth Low Energy",
+      "compatibilityScope": "Aires acondicionados, TV, dispositivos SwitchBot + Matter Bridge para IR",
+      "powerOrBattery": "USB-C (el sensor térmico va integrado en el propio cable)",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Pantalla LED frontal con temperatura, humedad y dos botones táctiles configurables",
+        "Exposición directa de dispositivos IR hacia Apple HomeKit vía Matter",
+        "Sensor de luz ambiental para ajustar brillo automáticamente",
+        "Cable USB-C con sonda externa para evitar lecturas falseadas por el calor del hub"
+      ],
+      "pros": [
+        "Todo en uno: incluye higrómetro, termómetro y emisor IR en un solo aparato",
+        "Integración muy limpia de aires acondicionados como termostato en Apple Home",
+        "Botones físicos frontales para lanzar escenas sin usar el móvil"
+      ],
+      "cons": [
+        "No tiene puerto Ethernet ni radio Zigbee 3.0",
+        "Su emisión IR es principalmente frontal y hacia arriba, menos omnidireccional que el M2"
+      ],
+      "analysis": "El SwitchBot Hub 2 compite directamente con el Aqara Hub M2 en el terreno de llevar mandos infrarrojos a Apple HomeKit mediante Matter. Su ventaja inmediata es que incluye en la caja un termómetro e higrómetro de precisión montados en el cable USB-C, junto con una pantalla legible y dos botones táctiles. Si solo quieres encender el aire acondicionado según la temperatura de la habitación y verlo en la app Casa de Apple, el SwitchBot Hub 2 evita comprar un sensor aparte. En cambio, carece de red Zigbee y puerto Ethernet, por lo que queda por detrás del Aqara M2 en escalabilidad domótica.",
+      "queryES": "SwitchBot Hub 2 matter",
+      "queryUS": "SwitchBot Hub 2 matter IR remote"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Especialista en IR + RF",
+      "bestFor": "Controlar tanto aparatos IR como motores o toldos por radiofrecuencia 433 MHz",
+      "signalType": "IR 360° + RF 433/315 MHz (código fijo)",
+      "compatibilityScope": "Televisores, aires acondicionados, proyectores, ventiladores RF y cortinas motorizadas",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "39 € – 48 € / $42 – $49",
+      "keySpecs": [
+        "Doble emisor: infrarrojos 360° y radiofrecuencia 433/315 MHz",
+        "Amplia base de datos de mandos chinos y europeos en su app",
+        "Compatible con Alexa, Google Assistant y Home Assistant sin nube (vía integración local)",
+        "Admisión opcional del cable sensor HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "El único de esta comparativa capaz de clonar mandos RF de ventiladores de techo o estores",
+        "Precio muy contenido para su potencia de emisión",
+        "Excelente soporte en Home Assistant con control local"
+      ],
+      "cons": [
+        "Sin compatibilidad nativa con Apple HomeKit ni Matter",
+        "No gestiona sensores Zigbee ni tiene puerto Ethernet"
+      ],
+      "analysis": "Si tu objetivo incluye controlar un ventilador de techo con mando RF, una pantalla de proyector motorizada o un interruptor de radiofrecuencia de código fijo a 433 MHz, el Aqara Hub M2 no te servirá porque carece de antena RF. En ese escenario el BroadLink RM4 Pro es la herramienta correcta. Aunque requiere soluciones intermedias como Homebridge o Home Assistant para aparecer en Apple HomeKit, su capacidad para aprender códigos infrarrojos y de radiofrecuencia a un precio inferior a 50 euros lo mantiene como referencia cuando no necesitas ecosistema Zigbee.",
+      "queryES": "BroadLink RM4 Pro",
+      "queryUS": "BroadLink RM4 Pro IR RF"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-ir-360-y-zigbee",
+      "heading": "Cómo funciona el emisor IR 360° y el puente Zigbee 3.0 del Hub M2",
+      "level": 2,
+      "paragraphs": [
+        "El Aqara Hub M2 combina dos radios independientes bajo una misma carcasa de aluminio y policarbonato negro. La parte superior rodea un conjunto de diodos infrarrojos calibrados a 38 kHz que disparan la señal en un plano horizontal de 360 grados y hacia arriba, logrando rebotar en paredes blancas para alcanzar splits de aire acondicionado incluso si no hay línea de visión directa.",
+        "Por otro lado, su chip Zigbee 3.0 actúa como coordinador para hasta 128 dispositivos hijo (sensores de temperatura, apertura de puertas, detectores de presencia o interruptores de pared). Al unificar ambos sistemas en un único equipo conectado por Ethernet, las automatizaciones entre un sensor de ventana abierta y el apagado infrarrojo del aire acondicionado ocurren en milisegundos."
+      ],
+      "bullets": [
+        "El receptor IR integrado permite copiar botones de cualquier mando antiguo en segundos desde Aqara Home.",
+        "Los comandos infrarrojos no atraviesan paredes ni puertas cerradas: necesitas un Hub M2 por cada estancia independiente.",
+        "El altavoz interno emite tonos de alarma o avisos personalizados, útil si usas sensores de puerta."
+      ]
+    },
+    {
+      "id": "integracion-homekit-matter-home-assistant",
+      "heading": "Integración real con Apple HomeKit, Matter y Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, el Aqara Hub M2 cuenta con certificación nativa para Apple HomeKit, lo que expone todos los sensores Zigbee conectados a él en la app Casa de iOS y macOS. Sin embargo, HomeKit clásico no tenía una categoría nativa para mandos infrarrojos genéricos. Para saltarse esta limitación existen dos métodos dentro del propio M2.",
+        "El primero es crear escenas en Aqara Home y exportarlas como Atajos de Siri o activar la actualización a Matter Bridge. Al vincular el Hub M2 como puente Matter, los aires acondicionados configurados mediante infrarrojos aparecen directamente como entidades controlables en plataformas compatibles con Matter. Si utilizas Home Assistant, puedes integrarlo mediante HomeKit Device (totalmente en local sin depender de la nube de Aqara) o mediante Matter."
+      ],
+      "callout": {
+        "label": "Nota sobre Apple Home y mandos IR",
+        "text": "Cuando exportas un aire acondicionado infrarrojo por Matter o escenas, ten presente que la comunicación es unidireccional: si alguien cambia la temperatura usando el mando físico original del split, el Hub M2 no se enterará del cambio de estado."
+      }
+    },
+    {
+      "id": "configuracion-aire-acondicionado-y-tv",
+      "heading": "Configuración paso a paso de un aire acondicionado o televisor",
+      "level": 2,
+      "paragraphs": [
+        "En la aplicación Aqara Home, el alta de un dispositivo infrarrojo sigue un flujo guiado muy rápido. Seleccionas el Hub M2, pulsas en Añadir dispositivo IR y eliges la categoría (Aire acondicionado, TV, Ventilador, Proyector o Personalizado). Para marcas conocidas como Daikin, Mitsubishi Electric, Fujitsu, LG o Samsung, la app prueba dos o tres códigos maestros hasta que el equipo pita y responde.",
+        "Si tu aparato es un modelo poco común, un decodificador de operador local o una barra de sonido específica, el modo Aprendizaje (DIY) te pide apuntar el mando original a unos 15 centímetros del Hub M2 y pulsar cada tecla una sola vez para grabar su tren de pulsos."
+      ],
+      "table": {
+        "caption": "Capacidades del Aqara Hub M2 según el tipo de aparato a controlar",
+        "headers": [
+          "Tipo de equipo",
+          "Método de alta",
+          "Funciones disponibles",
+          "Limitación conocida"
+        ],
+        "rows": [
+          [
+            "Aire acondicionado split",
+            "Base de datos o coincidencia rápida",
+            "Encendido, modo, temperatura, ventilador",
+            "Sin lectura real de estado si usas mando físico"
+          ],
+          [
+            "Televisor / Barra de sonido",
+            "Base de datos o aprendizaje DIY",
+            "Power, volumen, entradas, silencio, flechas",
+            "No sustituye comandos Bluetooth por voz"
+          ],
+          [
+            "Ventilador IR",
+            "Base de datos o aprendizaje DIY",
+            "Encendido, velocidades, oscilación, timer",
+            "No compatible con ventiladores RF 433 MHz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-el-hub-m2",
+      "heading": "Ubicación óptima y fuente de alimentación recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su emisión es de 360 grados, la ubicación física determina la fiabilidad del disparo infrarrojo. Evita meter el Hub M2 dentro de un mueble cerrado o detrás del televisor: aunque el Zigbee atraviesa madera sin problemas, la luz infrarroja queda bloqueada por cualquier obstáculo opaco.",
+        "Colócalo sobre un estante despejado o mueble bajo con visión directa hacia el split del aire y el frontal del televisor. Asimismo, utiliza un cargador USB de pared de al menos 5V/1A reales; conectarlo al puerto USB de servicio de un televisor antiguo suele provocar reinicios del hub cada vez que el TV entra en reposo profundo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Aqara Hub M2 y cuándo elegir otra alternativa",
+    "paragraphs": [
+      "El Aqara Hub M2 es una compra excelente si ya utilizas dispositivos Zigbee de Aqara (o planeas añadir sensores de temperatura, puertas y fugas de agua) y quieres centralizar también el mando de la televisión y el aire acondicionado en el mismo dispositivo con conexión Ethernet por cable. Su relación entre estabilidad, precio por debajo de 60 euros y compatibilidad con Apple HomeKit sigue siendo muy difícil de igualar.",
+      "Por el contrario, descártalo en dos escenarios concretos: primero, si necesitas controlar persianas, toldos o ventiladores que funcionen por radiofrecuencia RF 433 MHz (en ese caso compra el BroadLink RM4 Pro); y segundo, si solo quieres controlar un aire acondicionado por temperatura sin comprar sensores Zigbee adicionales ni complicarte con cables Ethernet (donde el SwitchBot Hub 2 resulta más directo gracias a su sonda térmica integrada)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aqara Hub M2 funciona sin internet si ya está configurado?",
+      "answer": "Las automatizaciones locales entre sensores Zigbee de Aqara y acciones IR o dispositivos Zigbee siguen ejecutándose de forma local dentro del propio Hub M2 aunque se corte la conexión a internet, siempre que tenga corriente eléctrica."
+    },
+    {
+      "question": "¿Sirve el Aqara Hub M2 para controlar un ventilador de techo con mando?",
+      "answer": "Depende del tipo de mando de tu ventilador. Si el mando original lleva un LED infrarrojo en la punta (similar al de un televisor), el Hub M2 lo controlará sin problemas. Si el mando funciona por radiofrecuencia (RF 433 MHz, sin necesidad de apuntar), necesitarás un BroadLink RM4 Pro."
+    },
+    {
+      "question": "¿Incluye el enchufe de corriente en la caja?",
+      "answer": "Normalmente el Aqara Hub M2 incluye únicamente el cable USB-A a Micro-USB. Deberás utilizar cualquier adaptador de pared USB de 5V/1A o 5V/2A que tengas disponible, evitando los puertos USB de bajo amperaje de televisores que se apagan en standby."
+    },
+    {
+      "question": "¿Puedo ver la temperatura de la habitación solo con el Hub M2?",
+      "answer": "No. El Hub M2 no incorpora sensor de temperatura ni humedad en su chasis. Para automatizar tu aire acondicionado en función de los grados reales de la sala, debes vincularle un sensor de temperatura y humedad Zigbee de Aqara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

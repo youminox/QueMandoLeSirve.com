@@ -1,0 +1,208 @@
+{
+  "id": 105,
+  "slug": "por-que-televisor-no-responde-mando-si-emite-ir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "El Mando Emite Luz IR Pero la TV No Responde: Causas y Solución",
+  "metaDescription": "Si tu mando pasa la prueba de la cámara pero el televisor no obedece, revisa estas 6 causas reales: sensor obstruido, interferencias LED, condensadores y reinicio.",
+  "primaryKeyword": "televisor no responde al mando pero si emite luz",
+  "secondaryKeywords": [
+    "fallo sensor receptor infrarrojo tv",
+    "mando funciona solo muy cerca"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre televisor no responde al mando pero si emite luz",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "WeChip G20S Pro BT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth",
+    "compatibility": "Televisores LED, OLED, QLED y Smart TV",
+    "programming": "Diagnóstico sin códigos / Emparejamiento BT alternativo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1516,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando ves el destello violeta del diodo infrarrojo en la cámara del móvil pero el televisor no reacciona, el fallo suele estar en el receptor IR de la pantalla, en pilas con voltaje insuficiente para modular la portadora de 38 kHz, en interferencias de luces LED o en un bloqueo del firmware del televisor.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: síntoma frente a causa más probable y solución",
+    "headers": [
+      "Síntoma observado",
+      "Causa técnica probable",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Emite luz en cámara, pero no hace nada ni a 10 cm",
+        "Firmware bloqueado o receptor IR del televisor averiado",
+        "Desenchufar TV 60 s y probar botones físicos del chasis"
+      ],
+      [
+        "Funciona solo a menos de 50 cm del televisor",
+        "Pilas agotadas (bajo voltaje) o diodo IR desoldado/sucio",
+        "Cambiar a pilas alcalinas nuevas y limpiar la ventana IR"
+      ],
+      [
+        "Falla de noche con la lámpara del salón encendida",
+        "Interferencia óptica de bombillas LED o fluorescentes",
+        "Apagar luces cercanas y reubicar barra de sonido"
+      ],
+      [
+        "Enciende la TV, pero fallan volumen o navegación",
+        "Desemparejamiento Bluetooth (solo funciona la parte IR)",
+        "Volver a vincular el mando por Bluetooth en Ajustes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Prueba y reemplazo Wi-Fi",
+      "bestFor": "Verificar si el sensor IR de la TV sigue vivo y controlar por móvil",
+      "signalType": "IR 38 kHz omnidireccional + Wi-Fi 2,4 GHz",
+      "compatibilityScope": "Más de 50.000 modelos de TV, decodificadores y aires acondicionados",
+      "powerOrBattery": "Cable USB 5V (sin pilas)",
+      "priceRange": "22 € – 29 € / $24 – $30",
+      "keySpecs": [
+        "7 emisores IR internos de 360°",
+        "Alcance efectivo hasta 8 metros sin obstáculos",
+        "Base de datos en la nube con aprendizaje de códigos",
+        "Compatible con Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Permite descartar al instante si falla el mando o el televisor",
+        "Potencia de emisión muy superior a un mando con pilas gastadas",
+        "Sustituye múltiples controles remotos desde el teléfono"
+      ],
+      "cons": [
+        "Requiere red Wi-Fi de 2,4 GHz estable",
+        "No incluye adaptador de corriente en la caja"
+      ],
+      "analysis": "El BroadLink RM4 Mini es la herramienta más práctica cuando sospechas que el sensor infrarrojo de tu televisor funciona de forma errática o que tu control remoto original emite una señal demasiado débil. Al conectarlo por USB y vincularlo a la red Wi-Fi de 2,4 GHz, sus siete diodos emisores de alta potencia envían ráfagas de 38 kHz en 360 grados. Si la pantalla obedece al RM4 Mini pero ignora tu mando físico (aunque este parpadee en la cámara), confirmas que el receptor del televisor está sano y que el problema reside en el voltaje, la frecuencia o el cristal oscilador de tu mando viejo.",
+      "queryES": "BroadLink RM4 Mini mando universal infrarrojos wifi",
+      "queryUS": "BroadLink RM4 Mini universal IR remote"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Alternativa USB / Bluetooth",
+      "bestFor": "Smart TV con sensor infrarrojo interno dañado",
+      "signalType": "RF 2,4 GHz (receptor USB) + Bluetooth 5.0 + IR aprendizaje",
+      "compatibilityScope": "Android TV, Google TV, TV Box y pantallas con puerto USB libre",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $23",
+      "keySpecs": [
+        "Receptor nano USB Plug & Play incluido",
+        "Giroscopio de 6 ejes para puntero Air Mouse",
+        "Botón de encendido programable por IR",
+        "Retroiluminación LED completa y micrófono de voz"
+      ],
+      "pros": [
+        "Esquiva por completo un receptor IR roto en la TV",
+        "Funciona sin apuntar directamente a la pantalla",
+        "Teclas retroiluminadas muy cómodas a oscuras"
+      ],
+      "cons": [
+        "No enciende televisores antiguos que exijan pulso IR puro si el sensor murió",
+        "El modo puntero requiere unos minutos de adaptación"
+      ],
+      "analysis": "Si tras realizar las comprobaciones descubres que el módulo receptor infrarrojo de tu Smart TV está averiado y no quieres abrir el chasis para sustituirlo, el WeChip G20S Pro BT ofrece una salida limpia y económica. Utiliza un pequeño receptor USB de radiofrecuencia a 2,4 GHz o conexión Bluetooth directa, por lo que no depende del sensor óptico frontal del televisor para moverte por menús, subir el volumen o usar aplicaciones de streaming.",
+      "queryES": "WeChip G20S Pro BT mando bluetooth air mouse",
+      "queryUS": "WeChip G20S Pro BT voice air mouse remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-camara-engana",
+      "heading": "Por qué la prueba de la cámara no garantiza que el mando funcione",
+      "level": 2,
+      "paragraphs": [
+        "Apuntar el mando a distancia hacia la cámara trasera o frontal del teléfono confirma únicamente que el LED emisor recibe corriente y se enciende. Sin embargo, los televisores modernos esperan una señal modulada con precisión a 38 kHz (o entre 36 y 40 kHz según el fabricante) con un patrón binario específico.",
+        "Cuando las pilas caen por debajo de 1,2 voltios por celda, el diodo todavía logra iluminarse de forma tenue ante el sensor de la cámara, pero la caída de tensión impide que el circuito integrado mantenga la frecuencia de portadora correcta o el alcance mínimo. El resultado es un destello visible en el móvil que el televisor descarta como ruido."
+      ],
+      "bullets": [
+        "Sustituye siempre las pilas recargables NiMH (1,2 V nominales) por pilas alcalinas nuevas de 1,5 V para descartar falta de potencia.",
+        "Revisa si el LED frontal parpadea de forma continua sin pulsar nada: un botón atascado por suciedad bloquea cualquier otra orden."
+      ]
+    },
+    {
+      "id": "sensor-ir-tv-y-obstaculos",
+      "heading": "Obstrucciones, barras de sonido e interferencias de luz LED",
+      "level": 2,
+      "paragraphs": [
+        "El receptor infrarrojo del televisor suele esconderse tras un plástico oscuro translúcido en el marco inferior central o en una esquina. Es extremadamente habitual colocar una barra de sonido justo delante de esa pequeña ventana, tapando la línea de visión directa.",
+        "Además, las bombillas LED económicas de bajo coste, los tubos fluorescentes envejecidos y la luz solar directa que incide sobre el panel emiten radiación infrarroja cercana a los 940 nanómetros. Ese ruido óptico satura el fotodiodo del televisor, impidiendo que distinga las ráfagas del control remoto."
+      ],
+      "callout": {
+        "label": "Prueba rápida de interferencia",
+        "text": "Apaga todas las luces de la habitación y corre las cortinas durante un minuto. Si el televisor vuelve a obedecer al instante desde el sofá, el culpable es una fuente de luz artificial o el propio brillo dinámico del panel."
+      }
+    },
+    {
+      "id": "bloqueo-firmware-y-condensadores",
+      "heading": "Bloqueo del sistema operativo y fallo de condensadores en la placa",
+      "level": 2,
+      "paragraphs": [
+        "Las Smart TV actuales mantienen un pequeño microcontrolador siempre activo en modo espera para escuchar el pulso de encendido. Tras semanas en reposo o después de una actualización automática de Android TV, webOS o Tizen, ese proceso puede quedarse colgado: el LED rojo de standby sigue encendido, pero el televisor ignora cualquier orden.",
+        "Para descartar un cuelgue lógico, desenchufa el cable de corriente de la pared, mantén pulsado el botón físico de encendido en el chasis del televisor durante 15 segundos para descargar los condensadores y espera un minuto antes de volver a enchufar."
+      ],
+      "bullets": [
+        "Si tras el reinicio eléctrico tampoco responden los botones físicos traseros o inferiores, el problema está en la placa base (mainboard).",
+        "En televisores con más de cinco años, un condensador electrolítico hinchado en la línea de 5 V standby provoca que el sensor IR pierda sensibilidad hasta dejar de funcionar."
+      ]
+    },
+    {
+      "id": "mandos-hibridos-ir-bluetooth",
+      "heading": "El caso de los mandos híbridos (Samsung, LG, Sony y Android TV)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios notan que el botón de encendido funciona, pero las flechas, el volumen o el micrófono no hacen absolutamente nada. Esto ocurre porque los mandos modernos de Samsung SolarCell, LG Magic Remote o Sony Bravia son híbridos: el botón de Power envía una señal infrarroja clásica, mientras que el resto de teclas viajan por Bluetooth.",
+        "Si el televisor perdió el emparejamiento Bluetooth tras un corte de luz, verás el LED IR encenderse al pulsar Power (y quizá algún botón suelto), pero la navegación quedará muerta. Entra en los ajustes de red o accesorios del televisor usando la app oficial del fabricante en el móvil y vuelve a vincular el mando."
+      ]
+    },
+    {
+      "id": "cristal-oscilador-caidas",
+      "heading": "Desajuste del resonador cerámico tras una caída del mando",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la placa del control remoto existe un pequeño componente amarillo o azul llamado resonador cerámico (habitualmente de 455 kHz o 4 MHz). Es el reloj interno que marca el ritmo de los pulsos infrarrojos.",
+        "Un golpe fuerte contra el suelo puede fracturar internamente ese cristal sin romper la carcasa ni apagar el LED infrarrojo. El mando sigue emitiendo luz visible en la cámara del móvil, pero a una frecuencia desplazada que el filtro pasa banda de 38 kHz del televisor rechaza por completo. En ese escenario, la reparación no compensa frente a un repuesto nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo reparar el sensor del televisor y cuándo cambiar de mando",
+    "paragraphs": [
+      "Antes de comprar un mando nuevo o llamar al servicio técnico, realiza la prueba cruzada con una aplicación oficial por Wi-Fi (SmartThings, LG ThinQ o Google TV) o con un emisor como el BroadLink RM4 Mini. Si el televisor responde por Wi-Fi pero no por infrarrojos con ningún emisor externo, el módulo receptor de la tele (una pieza pequeña conectada por un cable plano junto al LED de encendido) está averiado.",
+      "Si el televisor es una Smart TV con puertos USB libres y solo falla la recepción óptica, añadir un mando RF/Bluetooth con receptor USB como el WeChip G20S Pro BT te ahorra desmontar el panel. Por el contrario, si otro mando universal sí logra encender y cambiar canales sin acercarte, tu mando original sufrió un daño en el resonador o en el diodo emisor y toca reemplazarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando funciona solo si me acerco a menos de medio metro del televisor?",
+      "answer": "Casi siempre se debe a pilas con poco voltaje, suciedad acumulada en la ventana frontal del televisor o una soldadura agrietada en las patillas del LED infrarrojo tras una caída."
+    },
+    {
+      "question": "¿Puedo usar el móvil como mando si se ha roto el sensor IR de la tele?",
+      "answer": "Sí, siempre que sea una Smart TV conectada a la misma red Wi-Fi que tu teléfono. Puedes usar la app Google TV, LG ThinQ o Samsung SmartThings sin necesidad de infrarrojos."
+    },
+    {
+      "question": "¿Cuánto cuesta reparar el sensor infrarrojo de un televisor?",
+      "answer": "La placa receptora IR suele costar entre 10 € y 25 € como recambio de segunda mano o despiece, aunque con mano de obra técnica el arreglo ronda entre 50 € y 90 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": 210,
+  "slug": "mandos-distancia-ventiladores-techo-pantallas-rf",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Mejores Kits de Mando RF para Ventiladores de Techo y Pantallas",
+  "metaDescription": "Guía para elegir un kit receptor + mando universal RF para ventilador de techo con luz (AC vs DC) o sustituir el mando RF de una pantalla de proyección motorizada.",
+  "primaryKeyword": "mandos distancia ventiladores techo rf",
+  "secondaryKeywords": [
+    "kit mando universal ventilador techo con luz",
+    "control remoto pantalla proyeccion rf"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos distancia ventiladores techo rf",
+  "amazonBrandsModels": [
+    "Kit Universal RF Ventilador Techo AC",
+    "BroadLink RM4 Pro",
+    "Sonoff iFan04",
+    "MOES Tuya WiFi IR+RF"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "RF 433,92 MHz / 315 MHz (código fijo) + Wi-Fi en hubs",
+    "compatibility": "Ventiladores de techo AC con luz y pantallas motorizadas RF",
+    "programming": "Instalación de receptor en florón o clonación en hub RF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "11 min de lectura",
+  "wordCount": 2115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu ventilador de techo lleva motor AC tradicional (con condensador de arranque y cadenas o regulador de pared), un kit universal RF con receptor para el florón te devuelve mando a distancia en 15 minutos. Si ya tienes un mando RF 433 MHz de código fijo en tu ventilador o pantalla de proyección motorizada y quieres unificarlo en el móvil o Alexa, el BroadLink RM4 Pro es la solución más estable.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones RF para ventiladores de techo y pantallas motorizadas",
+    "headers": [
+      "Modelo / Tipo",
+      "Frecuencia / Protocolo",
+      "Compatible con",
+      "Requiere cableado",
+      "Control por voz / App"
+    ],
+    "rows": [
+      [
+        "Kit Universal RF Ventilador AC",
+        "RF 433 MHz propietario",
+        "Ventiladores techo motor AC + luz",
+        "Sí (en el florón del techo)",
+        "No (solo mando físico)"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "IR 38 kHz + RF 433/315 MHz",
+        "Pantallas proyección RF y ventiladores RF código fijo",
+        "No (clona el mando existente)",
+        "Sí (App, Alexa, Google)"
+      ],
+      [
+        "Sonoff iFan04",
+        "Wi-Fi 2.4 GHz + RF 433 MHz",
+        "Ventiladores techo motor AC + luz",
+        "Sí (sustituye receptor en techo)",
+        "Sí (eWeLink, Alexa, Google)"
+      ],
+      [
+        "MOES Tuya WiFi IR+RF",
+        "IR + RF 433/315 MHz + Wi-Fi",
+        "Pantallas RF, estores y ventiladores RF",
+        "No (clona el mando existente)",
+        "Sí (Smart Life / Tuya, Alexa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit Universal RF Ventilador Techo AC",
+      "badge": "Reemplazo completo más económico",
+      "bestFor": "Ventiladores de techo con motor AC cuyo mando o receptor original se averió",
+      "signalType": "RF 433 MHz",
+      "compatibilityScope": "Motores AC estándar de 3 velocidades + circuito de iluminación (hasta 300W luz / 100W motor)",
+      "powerOrBattery": "2× AAA en mando / Receptor a 220-240V (o 110V según versión)",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Receptor compacto para alojar dentro del florón del techo",
+        "3 velocidades independientes (Low, Med, High) + Stop",
+        "Botón separado de encendido/apagado de luz",
+        "Temporizador integrado (1h, 2h, 4h, 8h)"
+      ],
+      "pros": [
+        "Soluciona el problema aunque el receptor original del ventilador esté quemado",
+        "No depende de Wi-Fi ni de aplicaciones para funcionar",
+        "Alcance superior a 15 metros atravesando tabiques"
+      ],
+      "cons": [
+        "No sirve para motores DC (corriente continua) modernos",
+        "Exige desconectar la luz y conectar 5 cables en el techo"
+      ],
+      "analysis": "Cuando pierdes el mando de un ventilador de techo antiguo o su receptor interno deja de responder, comprar un mando suelto rara vez funciona porque cada fabricante cambia la codificación interna. Este kit universal corta por lo sano: sustituyes la pastilla receptora oculta en la campana del techo por la nueva y estrenas mando RF emparejado de fábrica. El cableado es directo —entrada de fase y neutro desde el techo, y tres salidas hacia motor, luz y neutro común—, por lo que funciona en prácticamente cualquier ventilador AC con cadenas de marcas como Westinghouse, Hunter, Faro o modelos de grandes superficies. Eso sí, mide antes el hueco libre dentro del florón y verifica que tu ventilador sea AC, porque los motores DC llevan controladoras electrónicas incompatibles.",
+      "queryES": "kit mando universal ventilador techo receptor RF",
+      "queryUS": "universal ceiling fan remote control kit AC"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Mejor puente Wi-Fi a RF para pantallas y ventiladores",
+      "bestFor": "Clonar mandos RF 433 MHz de pantallas de proyección y ventiladores existentes",
+      "signalType": "Wi-Fi + IR + RF 433/315 MHz",
+      "compatibilityScope": "Pantallas motorizadas RF (Optoma, Celexon, Kimex), estores RF y ventiladores RF de código fijo",
+      "powerOrBattery": "USB 5V 1A (cable incluido)",
+      "priceRange": "39 € – 48 € / $42 – $50",
+      "keySpecs": [
+        "Emisor RF dual 433,92 MHz y 315 MHz de largo alcance",
+        "Emisor IR de 360° para proyector, TV y receptor AV",
+        "Rutinas combinadas (encender proyector + bajar pantalla con una orden)",
+        "Compatible con Alexa, Google Assistant y Home Assistant"
+      ],
+      "pros": [
+        "Permite automatizar la bajada de la pantalla de proyección junto con el proyector",
+        "Gran estabilidad de señal RF sin necesidad de línea de visión directa",
+        "Base comunitaria amplia para Home Assistant"
+      ],
+      "cons": [
+        "No clona mandos RF de código variable (rolling code)",
+        "Requiere conservar el mando original funcionando para aprender sus botones"
+      ],
+      "analysis": "En salas de cine en casa, el problema habitual no es que falte el mando de la pantalla motorizada, sino tener que usar un mando RF para bajar la tela y otro mando IR para encender el proyector. El BroadLink RM4 Pro resuelve ambos mundos en un solo dispositivo: aprende la señal RF de 433 MHz de subida, bajada y parada de la pantalla de proyección, y al mismo tiempo dispara los comandos infrarrojos del proyector y de la barra de sonido. Con una sola rutina de voz en Alexa puedes bajar la pantalla, encender el equipo y atenuar la sala. También clona sin dificultad la mayoría de ventiladores de techo con mando RF de código fijo, aunque debes verificar la frecuencia exacta en la etiqueta trasera de tu mando original.",
+      "queryES": "BroadLink RM4 Pro mando universal WiFi RF",
+      "queryUS": "BroadLink RM4 Pro universal IR RF remote"
+    },
+    {
+      "name": "Sonoff iFan04",
+      "badge": "Mejor kit RF + Wi-Fi para ventilador AC",
+      "bestFor": "Añadir control desde el móvil y voz a un ventilador AC manteniendo mando físico",
+      "signalType": "Wi-Fi 2.4 GHz + RF 433 MHz",
+      "compatibilityScope": "Ventiladores de techo con motor AC (versión L para 100-240V / H según región) y luz ON/OFF",
+      "powerOrBattery": "CR2032 en mando RF / Receptor a red eléctrica",
+      "priceRange": "22 € – 30 € / $24 – $32",
+      "keySpecs": [
+        "Receptor inteligente con conectividad Wi-Fi y radiofrecuencia 433 MHz",
+        "Incluye mando físico RM433 con base imantada de pared",
+        "Regulación de 3 velocidades y encendido de luz independiente",
+        "Compatible con eWeLink, Alexa, Google Home y firmware Tasmota"
+      ],
+      "pros": [
+        "Combina mando físico en la mesilla con control por voz y app",
+        "El mando RM433 tiene diseño limpio y soporte de pared",
+        "Muy popular entre usuarios de domótica local"
+      ],
+      "cons": [
+        "El receptor tiene un tamaño algo mayor que los kits genéricos",
+        "No compatible con ventiladores de motor DC ni con luz regulable (dimmer)"
+      ],
+      "analysis": "El Sonoff iFan04 lleva el concepto del kit receptor universal un paso más allá al integrar un módulo Wi-Fi dentro de la misma carcasa que va en el techo. Esto te permite manejar las tres velocidades del ventilador y su lámpara tanto desde la aplicación eWeLink o asistentes de voz como desde el mando físico RM433 incluido en la caja, algo fundamental para visitas o para no depender del teléfono al acostarse. A nivel eléctrico funciona exactamente igual que un receptor AC convencional, con condensadores calibrados para velocidades baja, media y alta sin zumbidos excesivos en el motor.",
+      "queryES": "Sonoff iFan04 controlador ventilador techo WiFi RF",
+      "queryUS": "Sonoff iFan04 WiFi ceiling fan controller"
+    },
+    {
+      "name": "MOES Tuya WiFi IR+RF",
+      "badge": "Alternativa económica en ecosistema Tuya",
+      "bestFor": "Quienes ya usan Smart Life / Tuya para luces y persianas",
+      "signalType": "Wi-Fi 2.4 GHz + IR + RF 433/315 MHz",
+      "compatibilityScope": "Pantallas de proyección RF, motores de cortina RF y ventiladores RF código fijo",
+      "powerOrBattery": "USB 5V",
+      "priceRange": "20 € – 28 € / $22 – $30",
+      "keySpecs": [
+        "Soporte combinado para RF 433 MHz, 315 MHz e infrarrojos 38 kHz",
+        "Integración nativa en apps Tuya Smart y Smart Life",
+        "Función de aprendizaje manual botón a botón",
+        "Escenas automáticas por horario o temperatura"
+      ],
+      "pros": [
+        "Más barato que el BroadLink RM4 Pro",
+        "Evita instalar otra app si ya tienes enchufes o bombillas Tuya",
+        "Tamaño compacto fácil de ocultar tras un mueble"
+      ],
+      "cons": [
+        "El aprendizaje de ciertas señales RF largas es menos fino que en BroadLink",
+        "Documentación técnica escasa en español"
+      ],
+      "analysis": "Si tu hogar ya gira en torno a Smart Life o Tuya Smart, el puente MOES IR+RF ofrece una alternativa directa y más económica al BroadLink RM4 Pro. Permite clonar los tres botones clásicos de una pantalla de proyección motorizada (Subir, Parar, Bajar) o las teclas de un ventilador RF de 433 MHz siempre que utilicen código fijo. Su antena RF interna ofrece buena cobertura dentro de una misma estancia o salón abierto, y permite crear automatizaciones sencillas junto a sensores de temperatura Tuya para encender el ventilador automáticamente en verano.",
+      "queryES": "MOES Tuya WiFi IR RF mando universal",
+      "queryUS": "MOES Tuya WiFi IR RF smart remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventilador-ac-vs-dc-regla-oro",
+      "heading": "Motor AC vs Motor DC: la comprobación obligatoria antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al buscar un mando universal para ventilador de techo es ignorar el tipo de motor. Los ventiladores tradicionales con motor de corriente alterna (AC) suelen tener 3 velocidades, a menudo incorporan cadenitas colgantes y regulan su velocidad mediante condensadores incluidos en el propio receptor del kit universal.",
+        "En cambio, los ventiladores modernos ultrasilenciosos con motor de corriente continua (DC) tienen 5 o 6 velocidades y utilizan una fuente de alimentación conmutada específica que genera pulsos trifásicos hacia el motor. Si instalas un kit universal AC o un Sonoff iFan04 en un ventilador DC, no funcionará e incluso puedes dañar la electrónica. Para un ventilador DC averiado debes pedir el repuesto oficial de la marca o clonar su mando en un puente RF si usa código fijo en 433 MHz."
+      ],
+      "callout": {
+        "label": "Cómo saber si es AC o DC",
+        "text": "Si tu ventilador tiene 3 velocidades y gira en un solo sentido o cambia de giro con un interruptor deslizante físico en la carcasa del motor, es casi seguro AC. Si tiene 5 o 6 velocidades y cambia de sentido (modo invierno/verano) desde un botón del mando, es motor DC."
+      }
+    },
+    {
+      "id": "pantallas-proyeccion-rf-433-vs-rolling",
+      "heading": "Pantallas de proyección motorizadas: código fijo frente a rolling code",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de pantallas de proyección eléctricas económicas y de gama media (como Celexon, Kimex, DisplayMATIC, Luxscreen o modelos OEM vendidos en Amazon) operan en la banda de 433,92 MHz con modulación OOK/ASK y código fijo (habitualmente chips EV1527 o PT2262). Esto significa que cualquier clonador RF o hub como el BroadLink RM4 Pro puede copiar el código de Subir, Bajar y Stop en segundos.",
+        "Sin embargo, algunas pantallas profesionales o motores de marcas europeas específicas (como ciertos modelos Somfy RTS en 433,42 MHz o sistemas con código rotativo) cambian la clave criptográfica en cada pulsación o usan una frecuencia ligeramente desplazada. En esos casos, un puente RF genérico no podrá clonar el mando y deberás usar un mando original de la marca o un módulo de contacto seco conectado al puerto trigger de 12V del proyector."
+      ]
+    },
+    {
+      "id": "instalacion-floron-y-seguridad",
+      "heading": "Instalación del receptor en el techo y medidas de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Instalar un kit receptor en un ventilador de techo requiere cortar siempre el magnetotérmico general de iluminación antes de bajar el florón o campana superior. Dentro encontrarás la regleta del techo (fase y neutro) y los cables que bajan hacia el motor y el portalámparas. El receptor universal simplemente se intercala en medio usando conectores rápidos o regletas aisladas.",
+        "Un detalle práctico importante es el espacio físico: algunos ventiladores de diseño muy plano tienen florones estrechos donde cuesta encajar el receptor junto a los cables. Mide el ancho del hueco antes de comprar y recuerda no cortar nunca el pequeño cable antena que sobresale del receptor; déjalo extendido por fuera del cuerpo metálico para no perder alcance RF."
+      ],
+      "bullets": [
+        "Desconecta el interruptor diferencial/magnetotérmico y verifica ausencia de tensión.",
+        "Comprueba que el mando original no tenga microinterruptores DIP en el compartimento de las pilas (si los tiene, un mando clonador 433 MHz puede copiarlo sin cambiar el receptor).",
+        "No conectes reguladores de pared (dimmers) en serie con un receptor RF electrónico."
+      ]
+    },
+    {
+      "id": "alcance-interferencias-y-mantenimiento",
+      "heading": "Alcance real en casa, interferencias en 433 MHz y pilas",
+      "level": 2,
+      "paragraphs": [
+        "La banda de 433,92 MHz atraviesa paredes de pladur y ladrillo hueco con facilidad, ofreciendo un alcance práctico de 12 a 20 metros dentro de una vivienda. Sin embargo, al tratarse de una frecuencia libre compartida con estaciones meteorológicas, timbres inalámbricos y sensores de alarma, los receptores más baratos pueden sufrir microcortes si colocas el puente BroadLink o MOES pegado a un router Wi-Fi o a un transformador LED conmutado.",
+        "En cuanto a mantenimiento, la mayoría de mandos RF planos emplean pilas botón CR2032 o pilas alcalinas de 12V tipo 23A/27A que se descargan de golpe cuando llevan meses guardadas. Si notas que tienes que acercarte a menos de dos metros de la pantalla de proyección para que baje, sustituye la pila antes de asumir que el receptor del motor se ha estropeado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar según tu caso concreto",
+    "paragraphs": [
+      "Para decidir sin equivocarte, empieza identificando qué parte ha fallado o qué quieres conseguir. Si tienes una pantalla de proyección motorizada y su mando funciona pero quieres controlarla con Alexa o desde el móvil junto al proyector, no toques cables: elige un BroadLink RM4 Pro (o un MOES Tuya si ya usas esa app) y clona la señal de 433 MHz. Asegúrate antes de mirar la etiqueta trasera del mando original para confirmar que trabaja en 433 MHz o 315 MHz y no por infrarrojos.",
+      "Si el problema está en un ventilador de techo con motor AC cuyo mando se rompió o que originalmente solo tenía cadenitas, necesitas un kit con receptor para el florón. Escoge un kit universal RF estándar si prefieres máxima sencillez y cero dependencia del router, o da el salto al Sonoff iFan04 si quieres encenderlo desde la cama con la voz o programar su apagado automático a mitad de la noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un mando clonador RF de garaje para mi pantalla de proyección?",
+      "answer": "En pantallas con chip EV1527 o PT2262 a 433,92 MHz de código fijo, muchos mandos duplicadores de 4 botones pueden copiar los comandos de Subir, Parar y Bajar acercando ambos mandos. No obstante, suele ser más cómodo usar un hub RF Wi-Fi o un mando específico de la marca."
+    },
+    {
+      "question": "¿Qué hago si mi ventilador tiene dos ventiladores iguales en la misma habitación?",
+      "answer": "Si compras dos kits universales, busca modelos que permitan emparejar cada mando de forma independiente mediante secuencia de encendido o que incluyan selector de código DIP en el mando y el receptor; de lo contrario, un mando encenderá ambos ventiladores a la vez."
+    },
+    {
+      "question": "¿El BroadLink RM4 Pro sirve si mi ventilador de techo es de motor DC?",
+      "answer": "Depende del protocolo RF que use el fabricante. Si el ventilador DC emplea 433,92 MHz con código fijo, el RM4 Pro suele aprenderlo. Sin embargo, muchos ventiladores DC modernos utilizan RF de 2,4 GHz o código variable, protocolos que el RM4 Pro no puede leer ni emitir."
+    },
+    {
+      "question": "¿Un kit universal para ventilador AC permite regular la intensidad de la luz LED?",
+      "answer": "La inmensa mayoría de kits universales económicos y el Sonoff iFan04 solo ofrecen encendido y apagado (ON/OFF) para la luminaria, no regulación de brillo (dimming). Si conectas bombillas regulables estándar, funcionarán al 100 % de potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

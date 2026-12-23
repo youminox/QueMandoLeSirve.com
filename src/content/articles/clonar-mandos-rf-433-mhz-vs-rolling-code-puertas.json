@@ -1,0 +1,207 @@
+{
+  "id": 28,
+  "slug": "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Clonar Mandos RF 433 MHz vs Rolling Code: Qué Sí y Qué No Copia",
+  "metaDescription": "Evita compras inútiles: diferencia entre código fijo RF 433 MHz (ventiladores, pantallas, persianas) y código rodante encriptado (puertas de garaje y coches).",
+  "primaryKeyword": "clonar mando rf 433 mhz vs codigo rodante rolling code",
+  "secondaryKeywords": [
+    "que mandos rf puede copiar broadlink rm4 pro",
+    "frecuencia 433 vs 868 mhz garaje"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre clonar mando rf 433 mhz vs codigo rodante rolling code",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Pro",
+    "MOES Tuya WiFi IR+RF"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "RF 433.92 MHz ASK/OOK vs Rolling Code",
+    "compatibility": "Motores de persianas, ventiladores, enchufes y tiras LED",
+    "programming": "Aprendizaje por captura de trama fija"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un mando RF de 433 MHz solo puede clonarse con un concentrador Wi-Fi como el BroadLink RM4 Pro si transmite un código fijo sin cifrado, algo habitual en ventiladores de techo, persianas motorizadas y pantallas de proyector. Si tu puerta de garaje, cancela o vehículo utiliza código rodante (rolling code) o frecuencia de 868 MHz, el sistema cambia la clave en cada pulsación y bloquea cualquier copia externa por seguridad.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre radiofrecuencia de código fijo y código rodante",
+    "headers": [
+      "Característica",
+      "Código fijo (Fixed Code)",
+      "Código rodante (Rolling Code)"
+    ],
+    "rows": [
+      [
+        "Frecuencias habituales",
+        "433.92 MHz (y algunos 315 MHz en América)",
+        "433.92 MHz u 868.35 MHz"
+      ],
+      [
+        "Comportamiento de la señal",
+        "Emite siempre la misma trama binaria",
+        "Genera un código único cifrado en cada clic"
+      ],
+      [
+        "Chips de ejemplo",
+        "EV1527, PT2262, HT12E",
+        "Microchip KeeLoq (HCS301), Hormann BiSecur"
+      ],
+      [
+        "¿Lo clona un BroadLink RM4 Pro?",
+        "Sí, en menos de cinco segundos",
+        "No; el receptor rechaza códigos repetidos"
+      ],
+      [
+        "Dispositivos típicos",
+        "Ventiladores, estores, luces, timbres",
+        "Puertas de garaje comunitarias, alarmas, coches"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Referencia IR + RF",
+      "bestFor": "Centralizar ventiladores, persianas y equipos IR",
+      "signalType": "Wi-Fi 2.4 GHz + IR 38 kHz + RF 433 MHz",
+      "compatibilityScope": "Mandos RF de código fijo (433.92 MHz) y miles de TV/minisplits IR",
+      "powerOrBattery": "Cable USB 5V (adaptador no incluido en todas las cajas)",
+      "priceRange": "38 € – 48 € / $40 – $49",
+      "keySpecs": [
+        "Emisor infrarrojo 360 grados con alcance de 8 a 10 metros",
+        "Transceptor RF 433.92 MHz para aprendizaje de código fijo",
+        "Compatible con Alexa, Google Home y Siri mediante atajos",
+        "Admite sensor externo HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "Atraviesa paredes y techos al operar por radiofrecuencia",
+        "Base de datos muy amplia para mandos infrarrojos de salón",
+        "App estable con rutinas programables por horario"
+      ],
+      "cons": [
+        "No copia mandos de código rodante ni frecuencia 868 MHz",
+        "Exige red Wi-Fi de 2.4 GHz durante la configuración inicial"
+      ],
+      "analysis": "El BroadLink RM4 Pro es la herramienta más fiable para sustituir controles de radiofrecuencia de código fijo en casa. Su antena interna captura la modulación ASK/OOK en 433.92 MHz con un par de pulsaciones y permite disparar motores de persianas, pantallas motorizadas o ventiladores desde el móvil o por voz. Conviene tener claro su límite físico: si abres el mando original de tu garaje y ves un circuito con protocolo KeeLoq o un cristal de 868 MHz, el RM4 Pro no podrá replicarlo porque la centralita del motor espera un contador sincronizado que un hub doméstico no conoce.",
+      "queryES": "BroadLink RM4 Pro mando universal wifi",
+      "queryUS": "BroadLink RM4 Pro IR RF universal remote"
+    },
+    {
+      "name": "MOES Tuya WiFi IR+RF",
+      "badge": "Alternativa económica",
+      "bestFor": "Usuarios integrados en Smart Life / Tuya",
+      "signalType": "Wi-Fi 2.4 GHz + IR + RF 433/315 MHz",
+      "compatibilityScope": "Equipos IR y mandos RF de código fijo en 433 MHz y 315 MHz",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Soporte dual de radiofrecuencia 433 MHz y 315 MHz",
+        "Integración nativa en la app Smart Life / Tuya Smart",
+        "Función de aprendizaje manual botón por botón",
+        "Control compartido entre varios miembros del hogar"
+      ],
+      "pros": [
+        "Soporta también 315 MHz, útil en equipos antiguos de EE. UU. y México",
+        "Precio más contenido que el modelo de BroadLink",
+        "Se integra directo con automatizaciones de otros enchufes Tuya"
+      ],
+      "cons": [
+        "Tampoco admite rolling code ni cifrado propietario",
+        "Biblioteca automática de ventiladores RF algo más limitada"
+      ],
+      "analysis": "El concentrador MOES IR+RF es una opción práctica si ya gestionas bombillas o interruptores dentro del ecosistema Tuya Smart Life y quieres evitar instalar otra aplicación. Su ventaja frente a otros módulos genéricos reside en incluir soporte para 315 MHz además de 433.92 MHz, un detalle relevante en Latinoamérica donde muchos ventiladores de techo importados trabajan en esa banda. Al igual que el BroadLink, solo aprende tramas estáticas de código fijo.",
+      "queryES": "MOES Tuya WiFi IR RF 433",
+      "queryUS": "MOES Tuya WiFi IR RF universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-codigo-fijo",
+      "heading": "Cómo funciona un mando RF de código fijo en 433 MHz",
+      "level": 2,
+      "paragraphs": [
+        "Un mando de código fijo funciona de manera muy parecida a un sello de tinta: cada vez que pulsas el botón de encender o subir la persiana, el transmisor emite exactamente la misma secuencia de unos y ceros modulada sobre la portadora de 433.92 MHz. El receptor instalado en el ventilador de techo o en la caja de la persiana simplemente escucha esa dirección binaria y ejecuta la orden sin comprobar si la señal proviene del mando original o de un clonador.",
+        "Esta sencillez técnica es la razón por la que los concentradores Wi-Fi domésticos y los mandos copiadores de ferretería pueden replicar estos controles sin esfuerzo. Basta con poner el dispositivo receptor en modo escucha, pulsar el botón original durante un segundo y guardar la trama capturada en la memoria."
+      ],
+      "bullets": [
+        "Ventiladores de techo con control de velocidad y luz (como modelos de Westinghouse, Cecotec o Create).",
+        "Motores de persianas enrollables, toldos y pantallas de proyector motorizadas básicas.",
+        "Enchufes radiocontrolados económicos, tiras LED RF y timbres inalámbricos.",
+        "Interruptores de pared inalámbricos sin neutro basados en chip EV1527."
+      ]
+    },
+    {
+      "id": "que-es-rolling-code-garaje",
+      "heading": "Por qué el código rodante (Rolling Code) bloquea la clonación",
+      "level": 2,
+      "paragraphs": [
+        "En una puerta de garaje comunitaria, una cancela motorizada o la llave de un automóvil, un código fijo sería un fallo grave de seguridad: cualquier persona con un receptor portátil en la acera podría grabar tu señal al abrir la puerta y reproducirla después para entrar. Para impedir ese ataque de repetición, la industria adoptó el código rodante o rolling code, siendo KeeLoq uno de los algoritmos más extendidos.",
+        "Cada vez que presionas un mando rolling code, un contador interno avanza y cifra el nuevo paquete con una clave única vinculada a ese mando. La centralita de la puerta espera el siguiente número de la secuencia; si un hub Wi-Fi graba un código ya utilizado e intenta reenviarlo más tarde, el receptor lo detecta como caducado y lo ignora por completo."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Algunos mandos de garaje antiguos llevan una fila de 8 a 12 pequeños interruptores deslizantes (DIP switches) junto a la pila. Esos sí son de código fijo y se pueden copiar, pero la gran mayoría de instalaciones posteriores a 2005 utilizan código evolutivo encriptado."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-mando-es-copiable",
+      "heading": "Cómo saber en dos minutos si tu mando es de código fijo o rodante",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un emisor RF inteligente, conviene comprobar qué tecnología usa el mando que quieres sustituir. El método más rápido consiste en buscar la referencia impresa en la parte trasera de la carcasa o abrir el compartimento de la batería para revisar la placa electrónica.",
+        "Si ves marcas como Nice, Somfy RTS, Hormann BiSecur, Clemsa, BFT o Chamberlain Security+ 2.0, estás ante protocolos evolutivos o frecuencias de 868 MHz que ningún hub IR+RF estándar podrá clonar. En cambio, si el mando pertenece a un ventilador, una barra LED o un motor genérico con etiqueta 433.92 MHz sin cifrado, la copia funcionará a la primera."
+      ],
+      "bullets": [
+        "Prueba de doble pulsación rápida: en la app de un hub RF, si al pulsar el mismo botón dos veces seguidas el receptor detecta códigos hexadecimales distintos, es rolling code.",
+        "Revisa el cristal metálico de la placa: si indica 868.35 MHz, queda fuera del rango de 433 MHz y 315 MHz de los hubs domésticos.",
+        "Consulta el manual del motor: términos como 'código evolutivo', 'mutancode', 'KeeLoq' o 'alta seguridad' confirman que no es clonable por Wi-Fi."
+      ]
+    },
+    {
+      "id": "alternativas-para-puertas-garaje",
+      "heading": "Alternativas reales si quieres abrir el garaje desde el móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo era controlar la puerta del garaje con Alexa o desde el teléfono, no necesitas clonar el mando por radiofrecuencia. La solución correcta es instalar un relé Wi-Fi de contacto seco (como un módulo Meross MSG100 o Shelly 1) conectado directamente a los bornes de pulsador manual que ya existen en el cuadro del motor.",
+        "Otra vía en garajes privados es emparejar un receptor externo de 433 MHz de código fijo en paralelo al motor, aunque en comunidades de vecinos suele estar prohibido manipular la centralita compartida por motivos de seguridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un clonador RF",
+    "paragraphs": [
+      "Verifica primero la banda exacta de trabajo de tus equipos. En Europa y gran parte de Sudamérica domina los 433.92 MHz, mientras que en Norteamérica y ciertos equipos importados en México abundan los 315 MHz. Si tu equipo usa 868 MHz o Zigbee, un emisor de 433 MHz no recibirá ni una sola señal.",
+      "Ten en cuenta también el formato de las pilas o la alimentación: un concentrador Wi-Fi como el BroadLink RM4 Pro necesita estar enchufado de forma continua mediante USB en una zona despejada, preferiblemente a menos de 10 o 12 metros del ventilador o persiana que quieras controlar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede el BroadLink RM4 Pro abrir mi puerta de garaje?",
+      "answer": "Solo si el motor del garaje es antiguo y funciona con código fijo de 433.92 MHz (por ejemplo, mandos con interruptores DIP internos). Si tu garaje usa código rodante o frecuencia de 868 MHz, el BroadLink no podrá abrirlo."
+    },
+    {
+      "question": "¿Sirve un mando copiador de ferretería para ventiladores de techo?",
+      "answer": "Sí, siempre que el ventilador opere en 433.92 MHz con código fijo y el mando copiador trabaje en esa misma frecuencia. No obstante, un mando de garaje de 4 botones suele quedarse corto para replicar velocidades, temporizador y luz de un ventilador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 433 MHz y 868 MHz?",
+      "answer": "Son dos bandas de radiofrecuencia distintas. Los 433 MHz se emplean en electrónica doméstica económica y domótica básica, mientras que los 868 MHz se reservan en Europa para alarmas, sensores avanzados y automatismos de garaje con menos interferencias y protocolos cifrados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

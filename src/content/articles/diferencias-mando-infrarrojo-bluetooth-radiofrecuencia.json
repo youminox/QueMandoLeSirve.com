@@ -1,0 +1,242 @@
+{
+  "id": 41,
+  "slug": "diferencias-mando-infrarrojo-bluetooth-radiofrecuencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Infrarrojo (IR), Bluetooth o RF: Cómo Saber Qué Señal Usa tu Mando",
+  "metaDescription": "Aprende a distinguir en un minuto si tu equipo funciona por infrarrojos, Bluetooth o radiofrecuencia antes de comprar un mando universal incompatible.",
+  "primaryKeyword": "diferencias mando infrarrojo bluetooth radiofrecuencia",
+  "secondaryKeywords": [
+    "como saber si mi mando es ir o bluetooth",
+    "ir vs ble vs rf 433 mhz"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre diferencias mando infrarrojo bluetooth radiofrecuencia",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth LE / RF 433 MHz",
+    "compatibility": "Televisores, decodificadores, domótica y equipos AV",
+    "programming": "Detección visual y pruebas de alcance"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1639,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué señal usa tu mando, abre la cámara de tu móvil y apunta la punta del control remoto hacia la lente mientras pulsas un botón: si ves un parpadeo violeta, es infrarrojo (IR). Si no hay luz pero funciona debajo de una manta o desde otra habitación, es Bluetooth o radiofrecuencia (RF). Los mandos con micrófono suelen combinar Bluetooth para voz e IR para el televisor.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Infrarrojos (IR), Bluetooth (BLE) y Radiofrecuencia (RF)",
+    "headers": [
+      "Característica",
+      "Infrarrojos (IR)",
+      "Bluetooth (BLE)",
+      "Radiofrecuencia (RF 433 / 2.4 GHz)"
+    ],
+    "rows": [
+      [
+        "Frecuencia habitual",
+        "38 kHz (luz invisible 940 nm)",
+        "2,4 GHz (salto de frecuencia)",
+        "433 MHz / 868 MHz / 2,4 GHz propietario"
+      ],
+      [
+        "Necesita línea de visión",
+        "Sí, obligatoria",
+        "No, atraviesa paredes y muebles",
+        "No, atraviesa obstáculos"
+      ],
+      [
+        "Alcance efectivo",
+        "5 a 8 metros en ángulo de 45°",
+        "Hasta 10 metros omnidireccional",
+        "15 a 30 metros"
+      ],
+      [
+        "Requiere emparejamiento",
+        "No, funciona al poner pilas",
+        "Sí, vinculación por código o botón",
+        "A veces (receptor USB o código fijo)"
+      ],
+      [
+        "Compatible con mando universal IR",
+        "Sí, al 100 %",
+        "Solo con hubs/mandos BT (SofaBaton)",
+        "No (salvo hubs RF como BroadLink RM4 Pro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "Universal IR + Bluetooth",
+      "bestFor": "Controlar en un solo mando televisores IR antiguos y dispositivos Bluetooth como Fire TV o Nvidia Shield",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Más de 500.000 dispositivos IR y reproductores streaming Bluetooth",
+      "powerOrBattery": "2× AA",
+      "priceRange": "55 € – 69 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior para cambiar de dispositivo al instante",
+        "Emisor IR de largo alcance + radio Bluetooth integrada",
+        "Configuración rápida desde app móvil iOS/Android",
+        "Rueda de desplazamiento y macros de encendido"
+      ],
+      "pros": [
+        "Uno de los pocos mandos universales que maneja dispositivos Bluetooth reales",
+        "Base de datos en la nube actualizada constantemente",
+        "Aprendizaje IR para copiar cualquier mando infrarrojo raro"
+      ],
+      "cons": [
+        "No tiene micrófono para dictado por voz",
+        "No es compatible con persianas o enchufes RF 433 MHz"
+      ],
+      "analysis": "La mayoría de mandos universales económicos del mercado solo emiten señal infrarroja, por lo que quedan inútiles frente a un Apple TV, un Chromecast con Google TV o una Nvidia Shield. El SofaBaton U2 combina emisores IR de alta potencia con un chip Bluetooth capaz de emparejarse como teclado o controlador multimedia. Esto lo convierte en la herramienta idónea cuando en un mismo mueble conviven un televisor o proyector infrarrojo y un reproductor de streaming moderno oculto detrás de la pantalla.",
+      "queryES": "sofabaton u2 mando universal",
+      "queryUS": "sofabaton u2 universal remote"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Hub puente IR + RF",
+      "bestFor": "Controlar equipos infrarrojos y dispositivos RF 433 MHz (pantallas de proyector, ventiladores, estores) desde el móvil o Alexa",
+      "signalType": "Wi-Fi + IR + RF 433 MHz",
+      "compatibilityScope": "Aires acondicionados, TVs, barras IR y motores RF 433 MHz de código fijo",
+      "powerOrBattery": "USB 5V (cable incluido)",
+      "priceRange": "39 € – 48 € / $40 – $49",
+      "keySpecs": [
+        "Emisor IR 360° omnidireccional en sobremesa",
+        "Transmisor de radiofrecuencia 433 MHz integrado",
+        "Compatible con Alexa, Google Home y Siri (atajos)",
+        "Cable sensor opcional de temperatura y humedad"
+      ],
+      "pros": [
+        "Unifica en una app mandos IR de tele/aire y mandos RF de ventiladores o pantallas motorizadas",
+        "No requiere apuntar: llena toda la habitación de señal infrarroja",
+        "Permite crear rutinas automáticas por horario"
+      ],
+      "cons": [
+        "No es un mando físico con botones, se controla por móvil o voz",
+        "No clona mandos RF de código variable (rolling code) como portones de garaje"
+      ],
+      "analysis": "Si tras hacer las pruebas descubres que la pantalla motorizada de tu proyector o el ventilador de techo funcionan por radiofrecuencia de 433 MHz, ningún mando universal de TV tradicional podrá copiarlos. El BroadLink RM4 Pro actúa como puente Wi-Fi capaz de aprender y retransmitir tanto ráfagas infrarrojas en 360 grados como señales RF de código fijo, resolviendo de raíz el exceso de mandos distintos en salones domotizados.",
+      "queryES": "broadlink rm4 pro ir rf",
+      "queryUS": "broadlink rm4 pro universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-camara-movil-infrarrojos",
+      "heading": "La prueba de la cámara del móvil en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano no puede ver la luz infrarroja de 940 nanómetros que emiten los mandos a distancia tradicionales, pero el sensor CMOS de casi cualquier cámara de smartphone sí es sensible a esa longitud de onda (especialmente la cámara frontal o selfie, que suele llevar un filtro IR menos restrictivo).",
+        "Para realizar la prueba, abre la aplicación de cámara, apunta el extremo delantero del mando hacia la lente a unos 15 centímetros y mantén pulsado el botón de volumen o encendido. Si observas una luz blanca o violeta parpadeando rápidamente en la pantalla del teléfono, ese botón emite por infrarrojos. Si no ves ninguna luz aunque el equipo responda, la orden viaja por Bluetooth o radiofrecuencia."
+      ],
+      "callout": {
+        "label": "Precaución con iPhone recientes",
+        "text": "La cámara trasera principal de algunos iPhone modernos incluye un filtro infrarrojo muy estricto. Usa siempre la cámara frontal (selfie) o un teléfono Android para evitar falsos negativos."
+      }
+    },
+    {
+      "id": "como-distinguir-bluetooth-de-rf",
+      "heading": "Cómo distinguir Bluetooth de Radiofrecuencia (RF) si no hay luz",
+      "level": 2,
+      "paragraphs": [
+        "Si la cámara no muestra ningún destello y además el equipo reacciona cuando tapas el mando con un cojín o desde otra habitación, estás ante una señal de radio. Diferenciar entre Bluetooth y RF propietario (433 MHz o 2,4 GHz con dongle USB) es decisivo antes de comprar un reemplazo.",
+        "Los mandos Bluetooth suelen venir en Smart TV con control por voz, dispositivos Android TV, Google TV, Apple TV y Fire TV. Requieren un proceso previo de emparejamiento desde el menú de ajustes del equipo y aparecen listados en el apartado de accesorios inalámbricos. Por el contrario, los mandos RF de 433 MHz pertenecen a tiras LED, ventiladores de techo, enchufes, pantallas de proyección motorizadas o decodificadores antiguos con antena: no requieren menú de emparejamiento y suelen llevar un diminuto cristal metálico oscilador en su placa interna."
+      ],
+      "table": {
+        "caption": "Pistas visuales y de uso para identificar la tecnología sin abrir el mando",
+        "headers": [
+          "Pista observada",
+          "Tecnología más probable",
+          "Ejemplo real"
+        ],
+        "rows": [
+          [
+            "Ventana de plástico negro brillante o LED visible en la punta",
+            "Infrarrojo (IR)",
+            "Mandos de TDT, aire acondicionado split, TV básica"
+          ],
+          [
+            "Botón de micrófono + sin cristal IR en la punta",
+            "Bluetooth o híbrido BT+IR",
+            "Mando LG Magic Remote, Samsung SolarCell, Chromecast"
+          ],
+          [
+            "Funciona a 20 metros atravesando paredes sin menú de ajuste",
+            "Radiofrecuencia (RF 433 MHz)",
+            "Ventiladores de techo, estores, pantallas de proyector"
+          ],
+          [
+            "Incluye un pequeño receptor USB conectado a la TV Box",
+            "RF 2,4 GHz propietario",
+            "Air Mouse / teclados inalámbricos para Android TV Box"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mandos-hibridos-porque-confunden",
+      "heading": "El caso de los mandos híbridos (Bluetooth + IR en el mismo cuerpo)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se confunden al comprobar que un mismo control remoto parpadea en la cámara al pulsar el botón de encendido, pero no emite ninguna luz al pulsar la cruceta o el botón de micrófono. No es una avería: se trata de un mando híbrido, estándar en casi todos los televisores y reproductores de streaming actuales.",
+        "El motivo es técnico y energético. Enviar voz o mover un puntero en pantalla exige ancho de banda bidireccional que solo ofrece Bluetooth. Sin embargo, cuando el televisor está apagado en modo espera profundo, su chip Bluetooth puede quedar desconectado para ahorrar electricidad; por eso el botón de encendido sigue confiando en un pulso infrarrojo de 38 kHz capaz de despertar la fuente de alimentación de la pantalla."
+      ]
+    },
+    {
+      "id": "que-mando-comprar-segun-senal",
+      "heading": "Qué repuesto o mando universal comprar según tu señal",
+      "level": 2,
+      "paragraphs": [
+        "Comprobar la señal antes de comprar te ahorrará devoluciones innecesarias. Si tu equipo usa exclusivamente infrarrojos, cualquier mando universal IR de marca reconocida (One For All, Meliconi, Philips) o un repuesto compatible sin programación funcionará desde el primer minuto.",
+        "Si tu dispositivo depende de Bluetooth (como un Chromecast, Fire TV o una TV Box certificada), un mando universal infrarrojo barato de 10 euros no podrá navegar por los menús aunque anuncie compatibilidad con miles de marcas. En ese caso necesitas un repuesto Bluetooth específico del fabricante o un mando híbrido avanzado como el SofaBaton U2. Finalmente, si buscas controlar automatismos RF de 433 MHz, necesitarás un hub puente como el BroadLink RM4 Pro o un mando copiador de frecuencia fija de la misma banda."
+      ],
+      "bullets": [
+        "Equipos IR: compatibles con mandos universales clásicos y clonadores por aprendizaje.",
+        "Equipos Bluetooth: requieren mando oficial, repuesto Bluetooth emparejable o SofaBaton.",
+        "Equipos RF 2,4 GHz con dongle USB: solo funcionan con su dongle o un nuevo Air Mouse con receptor propio.",
+        "Equipos RF 433 MHz: compatibles con hubs RF (BroadLink) o mandos copiadores de 433 MHz de código fijo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla de oro antes de elegir un reemplazo",
+    "paragraphs": [
+      "Nunca compres un mando universal guiándote únicamente por el logotipo de la marca del televisor en la caja. Muchos televisores Samsung, LG, Sony o Xiaomi modernos incluyen dos mandos compatibles: uno por infrarrojos básico que sí funciona con universales baratos (porque la pantalla mantiene su receptor IR en el marco inferior) y un mando inteligente Bluetooth con voz.",
+      "Si solo necesitas subir el volumen, cambiar de canal y moverte por las apps sin usar el micrófono, casi todos los televisores actuales siguen aceptando comandos infrarrojos tradicionales de esa misma marca. En cambio, en dispositivos sin receptor IR integrado —como el Chromecast con Google TV, el Fire TV Stick oculto tras la pantalla o un proyector instalado en falso techo sin visión directa— el Bluetooth o un extensor IR son obligatorios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si mi televisor venía con mando Bluetooth puedo usar un mando infrarrojo normal?",
+      "answer": "En el 95 % de los televisores (Samsung, LG, Sony, Hisense, TCL) sí, porque mantienen un sensor IR en el marco inferior para funciones de encendido y compatibilidad universal. La excepción son dispositivos sin sensor IR como el Chromecast o algunos sticks HDMI."
+    },
+    {
+      "question": "¿Por qué mi mando no parpadea en la cámara pero sigue funcionando perfectamente?",
+      "answer": "Porque utiliza Bluetooth o radiofrecuencia en lugar de infrarrojos, o porque estás probando con la cámara trasera de un teléfono con filtro IR muy fuerte. Prueba con la cámara frontal y, si tampoco se ve luz, confirma que funciona tapando la punta del mando."
+    },
+    {
+      "question": "¿Un mando universal puede copiar una señal de radiofrecuencia de 433 MHz?",
+      "answer": "Los mandos universales de televisión estándar no pueden copiar ni emitir en 433 MHz porque solo llevan un diodo infrarrojo. Necesitas un mando copiador específico de 433 MHz o un controlador inteligente como BroadLink RM4 Pro."
+    },
+    {
+      "question": "¿Qué señal gasta más pilas, infrarrojos o Bluetooth?",
+      "answer": "Bluetooth Low Energy consume algo más en reposo y transmisión continua (especialmente si el mando incluye micrófono o sensor de movimiento), por lo que las pilas suelen durar entre 4 y 8 meses frente a los 12 o 24 meses de un mando IR tradicional."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

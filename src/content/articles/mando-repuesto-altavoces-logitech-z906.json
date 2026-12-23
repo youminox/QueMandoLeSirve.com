@@ -1,0 +1,266 @@
+{
+  "id": 182,
+  "slug": "mando-repuesto-altavoces-logitech-z906",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mando de Repuesto para Logitech Z906 5.1: Análisis y Opciones",
+  "metaDescription": "Cómo reemplazar el mando infrarrojo perdido de tus altavoces Logitech Z906 5.1 THX: repuestos exactos con control de niveles de subwoofer y satélite.",
+  "primaryKeyword": "mando repuesto logitech z906",
+  "secondaryKeywords": [
+    "control remoto altavoces 5.1 logitech",
+    "sustituto mando z906 amazon"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Repuesto Logitech Z906 IR",
+  "amazonBrandsModels": [
+    "Repuesto Logitech Z906 IR",
+    "One For All Evolve 4 URC7145",
+    "SofaBaton U2",
+    "BroadLink RM4 Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR 38 kHz, código NEC propietario Logitech)",
+    "compatibility": "Sistema de altavoces 5.1 Logitech Z906 THX (Consola de control)",
+    "programming": "Sin configuración (repuesto directo) o código/base en la nube"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1949,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor sustituto para el sistema Logitech Z906 5.1 es el mando de repuesto IR específico para Z906, ya que incluye las teclas dedicadas de nivel independiente para subwoofer, altavoz central y traseros sin necesidad de programación. Si además quieres unificar televisor y consola en un solo cuerpo, el SofaBaton U2 y el One For All Evolve 4 son las alternativas universales más fiables.",
+  "comparisonTable": {
+    "caption": "Comparativa del repuesto dedicado Logitech Z906 frente a alternativas universales",
+    "headers": [
+      "Modelo",
+      "Tipo de mando",
+      "Niveles Sub / Central / Trasero",
+      "Controla TV y otros equipos",
+      "Configuración"
+    ],
+    "rows": [
+      [
+        "Repuesto Logitech Z906 IR",
+        "Dedicado plug-and-play",
+        "Sí, botones directos independientes",
+        "No (solo Z906)",
+        "Ninguna (poner pilas y usar)"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "Universal 4 en 1",
+        "Parcial (requiere mapeo)",
+        "Sí (hasta 4 dispositivos)",
+        "Código rápido o aprendizaje"
+      ],
+      [
+        "SofaBaton U2",
+        "Universal Bluetooth + IR",
+        "Sí (personalizable en pantalla)",
+        "Sí (hasta 15 dispositivos)",
+        "App móvil con base en nube"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "Hub Wi-Fi a IR (sin botones)",
+        "Sí (vía app y Alexa/Google)",
+        "Sí (ilimitado por IR)",
+        "App BroadLink por Wi-Fi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Repuesto Logitech Z906 IR",
+      "badge": "Recomendado Directo",
+      "bestFor": "Quienes buscan recuperar exactamente las 12 funciones originales del Z906 sin configurar nada",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Logitech Z906 5.1 Surround Sound Speaker System",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Disposición exacta de teclas: Power, Input, Mute, Level, Effect, Volume +/-",
+        "Control directo del nivel de Subwoofer, Center y Rear sin menús complejos",
+        "Alcance infrarrojo de hasta 8 metros hacia la consola de escritorio",
+        "Listo para usar al instante sin introducir códigos"
+      ],
+      "pros": [
+        "Cero curva de aprendizaje y cero configuración previa",
+        "Mantiene el acceso directo al selector de entradas 1 a 5 (óptica, coaxial, RCA)",
+        "Precio muy económico frente a un mando universal avanzado"
+      ],
+      "cons": [
+        "No permite controlar el televisor ni un reproductor externo",
+        "Construcción en plástico ligero con botones de goma básicos"
+      ],
+      "analysis": "El sistema Logitech Z906 no utiliza HDMI-CEC porque sus entradas digitales son ópticas (TOSLINK) y coaxiales, además de analógicas de 6 canales. Por ese motivo, perder el mando original resulta especialmente molesto: aunque la consola central permite subir el volumen general, ajustar por separado la ganancia del subwoofer, del canal central o cambiar entre el modo 3D, 4.1 y 2.1 se vuelve engorroso sin las teclas dedicadas Level y Effect. El repuesto específico IR para Logitech Z906 replica los códigos NEC exactos de fábrica desde el primer segundo. Solo debes insertar dos pilas AAA nuevas y apuntar al sensor infrarrojo situado en el frontal de la consola de control (junto a los LEDs de volumen). Su respuesta es instantánea y conserva el tacto de pulsación corta ideal para ajustar pasos de decibelios con precisión. Para un usuario que escucha música, juega en PC o ve películas conectado por cable óptico y no necesita gobernar el televisor desde el mismo mando, es la compra más lógica y económica.",
+      "queryES": "mando repuesto Logitech Z906",
+      "queryUS": "Logitech Z906 replacement remote control"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Alternativa 4 en 1",
+      "bestFor": "Salones donde quieres controlar TV, decodificador y Z906 desde un mando tradicional",
+      "signalType": "Infrarrojo (IR) + Aprendizaje IR",
+      "compatibilityScope": "TV, Set-Top Box, Blu-ray y Equipos de Audio (incluido Logitech Z906)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "20 € – 27 € / $22 – $29",
+      "keySpecs": [
+        "Controla hasta 4 dispositivos con selector superior",
+        "Modo CombiWatch para subir volumen del Z906 sin cambiar de modo TV",
+        "Base de códigos integrada compatible con sistemas de audio Logitech",
+        "Ángulo de emisión IR amplio de hasta 160 grados"
+      ],
+      "pros": [
+        "Sustituye cuatro mandos de la mesa del salón",
+        "El volumen puede bloquearse siempre hacia los altavoces Logitech",
+        "Construcción sólida y botones bien diferenciados"
+      ],
+      "cons": [
+        "Requiere configurar el código de dispositivo de audio al sacarlo de la caja",
+        "Las teclas Effect y Level no vienen rotuladas de fábrica"
+      ],
+      "analysis": "Si utilizas el Logitech Z906 conectado por cable óptico a tu televisor, el mayor inconveniente del repuesto original es tener que usar dos mandos: uno para cambiar de canal o app en la tele y otro para el volumen del 5.1. El One For All Evolve 4 soluciona esto mediante su función Audio Punch-Through: puedes dejar el mando en modo TV para navegar por Netflix, pero las teclas de volumen y silencio enviarán automáticamente la señal infrarroja hacia la consola del Z906. Además, su emisor IR de gran angular tolera apuntar de forma menos estricta hacia la consola.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All Evolve 4 URC7145 universal remote"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Universal Avanzado",
+      "bestFor": "Equipos complejos con proyector, consola, streaming y Logitech Z906",
+      "signalType": "Infrarrojo + Bluetooth + Pantalla OLED",
+      "compatibilityScope": "Más de 500,000 dispositivos en la nube, incluido Logitech Z906",
+      "powerOrBattery": "2× AA",
+      "priceRange": "49 € – 60 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED lateral con rueda selectora de dispositivos",
+        "Perfil oficial descargable para Logitech Z906 desde la app móvil",
+        "Remapeo total de botones y macros de encendido simultáneo",
+        "Emisor IR de alta potencia sin necesidad de hub externo"
+      ],
+      "pros": [
+        "Muestra el nombre exacto de cada función (Sub+, Center+, Input 1) en pantalla",
+        "Combina Bluetooth para Fire TV/Apple TV con IR para el Z906",
+        "Permite crear macros como encender TV y Z906 con un botón"
+      ],
+      "cons": [
+        "Requiere usar el móvil la primera vez para cargar los perfiles",
+        "Precio notablemente superior al repuesto simple"
+      ],
+      "analysis": "El SofaBaton U2 ocupa el lugar dejado por los antiguos Logitech Harmony en configuraciones de cine en casa. Desde su aplicación móvil descargas el perfil completo del Logitech Z906, incluyendo comandos discretos de selección de entrada (Input 1 a 5) y ajustes de nivel de canales, asignándolos a las teclas físicas o a la pantalla OLED integrada. Es la opción ideal si acompañas tus altavoces 5.1 con un proyector y un reproductor Bluetooth, ya que evita tener cuatro controles distintos sobre la mesa.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Control por Voz / App",
+      "bestFor": "Automatizar el encendido y volumen del Z906 con Alexa, Google Home o el móvil",
+      "signalType": "Wi-Fi 2.4 GHz a Infrarrojo 360°",
+      "compatibilityScope": "Cualquier equipo IR en la misma habitación, incluido Logitech Z906",
+      "powerOrBattery": "Cable USB 5V (incluido)",
+      "priceRange": "22 € – 29 € / $23 – $29",
+      "keySpecs": [
+        "Emisión IR omnidireccional de 360 grados",
+        "Base de códigos en nube con perfil Logitech Z906",
+        "Integración con Alexa y Google Assistant para volumen y encendido",
+        "Rutinas automáticas desde el smartphone"
+      ],
+      "pros": [
+        "Permite encender el Z906 y cambiar de entrada con comandos de voz",
+        "No requiere apuntar hacia la consola desde el sofá",
+        "Controla también televisor y aire acondicionado en la misma sala"
+      ],
+      "cons": [
+        "No tiene botones físicos para ajustes rápidos a ciegas",
+        "Solo funciona en redes Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "Si tu consola del Logitech Z906 está colocada detrás de un monitor, dentro de un mueble o en una posición incómoda donde la línea de visión falla, el BroadLink RM4 Mini resuelve el problema emitiendo señales infrarrojas de 360 grados junto a la consola. Puedes usarlo desde el móvil como mando virtual o pedirle a Alexa que encienda los altavoces y suba el volumen cuando te sientas a ver una película.",
+      "queryES": "BroadLink RM4 Mini",
+      "queryUS": "BroadLink RM4 Mini IR blaster"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-control-ir-z906",
+      "heading": "Particularidades técnicas del receptor infrarrojo del Logitech Z906",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las barras de sonido modernas conectadas por HDMI ARC/eARC, el Logitech Z906 es un sistema THX analógico-digital que carece de comunicación bidireccional con el televisor. Esto implica dos consecuencias prácticas: nunca podrás controlarlo mediante HDMI-CEC desde la tele, y todas las funciones de calibración de canales dependen de su receptor infrarrojo integrado en la consola de control.",
+        "El receptor IR de la consola utiliza modulación estándar de 38 kHz con códigos NEC de Logitech. El mando original incluye 12 botones clave, entre ellos el selector secuencial 'Level' (que alterna entre volumen general, subwoofer, canal central y altavoces traseros) y 'Effect' (para conmutar entre decodificación 3D, 4.1, 2.1 o entrada directa)."
+      ],
+      "bullets": [
+        "El mando original no requiere emparejamiento Bluetooth: cualquier repuesto compatible funciona al instante.",
+        "La consola debe tener visibilidad directa hacia el frente; los plásticos ahumados de algunos muebles bloquean la señal IR.",
+        "Las entradas 3 y 4 (ópticas) y la entrada 5 (coaxial) se seleccionan mediante pulsaciones en la tecla Input."
+      ]
+    },
+    {
+      "id": "por-que-elegir-repuesto-dedicado",
+      "heading": "Por qué el repuesto dedicado sigue siendo la opción más práctica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los mandos universales ofrecen la ventaja de unificar varios aparatos, en sistemas 5.1 como el Z906 suelen quedarse cortos en las teclas de calibración rápida. Si estás viendo una película de acción por la noche y necesitas bajar tres puntos el subwoofer sin reducir las voces del canal central, un mando universal sin teclas 'Level' y 'Effect' rotuladas te obligará a memorizar botones secundarios.",
+        "El repuesto dedicado para Logitech Z906 reproduce exactamente la matriz de botones del original (normalmente en un formato algo más compacto que el original de 2011, o idéntico según el fabricante compatible). No necesitas descargar aplicaciones ni buscar códigos de 4 dígitos: basta con colocar dos pilas AAA alcalinas y comprobar que la luz naranja de la consola parpadea al recibir la señal."
+      ]
+    },
+    {
+      "id": "unificar-mando-tv-y-z906",
+      "heading": "Cómo controlar el Z906 con el mando de tu Smart TV o universal",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios buscan eliminar mandos de la mesa cuando conectan el Z906 al televisor por cable óptico. Si tu televisor es un Samsung Smart Remote (modelos recientes) o LG Magic Remote con función de Mando Universal integrada, puedes intentar registrar el Z906 en el asistente de 'Configuración de mando universal' eligiendo 'Sistema de Cine en Casa > Logitech > Z906'.",
+        "No obstante, en televisores que no incluyen base IR para sistemas de audio de PC o cuando el cable óptico no permite subir el volumen desde la tele, necesitarás un mando universal programable como el One For All Evolve 4 o el SofaBaton U2. Ambos te permiten bloquear las teclas de volumen hacia la consola Logitech mientras el resto de botones siguen manejando el televisor."
+      ],
+      "callout": {
+        "label": "Prueba rápida de avería del receptor",
+        "text": "Antes de asumir que tu mando antiguo murió o que el repuesto no sirve, abre la cámara de tu móvil, apunta el LED frontal del mando hacia la lente y pulsa cualquier botón. Si ves un destello violeta o blanco en la pantalla del teléfono, el mando emite señal y el fallo podría estar en el receptor de la consola Z906."
+      }
+    },
+    {
+      "id": "mantenimiento-y-durabilidad-z906",
+      "heading": "Durabilidad, pilas recomendadas y cuidados del repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Los repuestos compatibles de Logitech Z906 suelen emplear membranas de silicona con contactos de grafito. Con el paso de los años, la grasa de las manos o la humedad ambiental pueden crear una película aislante sobre la placa que obliga a apretar con fuerza los botones de volumen.",
+        "Para alargar la vida útil del mando de repuesto, utiliza siempre pilas alcalinas AAA de buena calidad (evitando marcas económicas propensas a sulfatarse dentro del compartimento) y limpia el frontal de la consola de control con un paño seco de microfibra para no atenuar el receptor infrarrojo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando para tu Logitech Z906",
+    "paragraphs": [
+      "Lo primero es decidir si vas a usar los altavoces en un escritorio con ordenador o en el salón frente al televisor. Para escritorio o gaming en PC, donde ya tienes teclado y ratón, el repuesto directo de Logitech Z906 es imbatible por precio, tamaño reducido y acceso inmediato al nivel del subwoofer y cambios de entrada.",
+      "Para el salón, evalúa cuántos mandos manejas cada día. Si solo quieres sustituir el original perdido sin complicaciones técnicas, el repuesto dedicado por menos de 17 € resuelve el problema en diez segundos. Si prefieres gobernar el televisor Samsung/LG, un Fire TV o Apple TV y el volumen del Z906 desde un único dispositivo sin cambiar de mando, invierte en el SofaBaton U2 o en el One For All Evolve 4."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando de repuesto compatible del Logitech Z906 necesita programación?",
+      "answer": "No. Viene preprogramado de fábrica con los códigos infrarrojos exactos del sistema Z906. Solo tienes que introducir dos pilas AAA y empezar a usarlo."
+    },
+    {
+      "question": "¿Sirve el mando del antiguo Logitech Z-5500 para el Z906?",
+      "answer": "No es compatible de forma directa en todas las funciones. Aunque ambos usan infrarrojos de Logitech, la distribución de comandos y códigos internos entre el Z-5500 y el Z906 varía, por lo que conviene adquirir el repuesto específico de Z906."
+    },
+    {
+      "question": "¿Puedo ajustar los graves del subwoofer con un mando universal?",
+      "answer": "Con un mando universal avanzado como el SofaBaton U2 sí, porque descarga el perfil completo con las teclas Level y Effect. Con mandos universales básicos a menudo solo funcionan el encendido, el volumen general y el silencio."
+    },
+    {
+      "question": "¿Por qué la consola Z906 no responde al mando cuando la conecto por cable óptico a mi TV?",
+      "answer": "Asegúrate de que el cable óptico no bloquea la vista del sensor frontal y recuerda que el televisor no enviará órdenes de volumen por fibra óptica; debes apuntar el mando directamente hacia la consola de escritorio del Z906."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

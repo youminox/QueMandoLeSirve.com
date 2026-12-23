@@ -1,0 +1,302 @@
+{
+  "id": 25,
+  "slug": "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Mando Fire TV Stick L5B83G y L5B83H (3.ª Gen): Guía de Repuesto",
+  "metaDescription": "Comprueba qué repuesto sirve para tu Fire TV Stick 4K, 4K Max, Lite o 3.ª Gen (códigos L5B83G vs L5B83H), diferencias con clones baratos y emparejamiento.",
+  "primaryKeyword": "repuesto mando fire tv stick l5b83g l5b83h",
+  "secondaryKeywords": [
+    "mando compatible fire tv stick 4k lite",
+    "mando alexa 3 generacion repuesto"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Amazon Alexa Voice Remote L5B83G",
+  "amazonBrandsModels": [
+    "Amazon Alexa Voice Remote L5B83G",
+    "Amazon Alexa Voice Remote L5B83H",
+    "Amazon Alexa Voice Remote Pro",
+    "Sideclick Fire TV"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR 38 kHz (TV/Audio)",
+    "compatibility": "Fire TV Stick Lite, 3.ª Gen, 4K, 4K Max y Cube",
+    "programming": "Emparejamiento automático (pulsar Home 10 s)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amazon Alexa Voice Remote L5B83G (3.ª generación) y su variante L5B83H son los repuestos oficiales más fiables para prácticamente cualquier Fire TV Stick actual (Lite, HD 3.ª Gen, 4K, 4K Max y Fire TV Cube). El L5B83G incluye control de volumen y encendido del televisor por infrarrojos y botones directos de streaming; conviene evitar clones sin Bluetooth.",
+  "comparisonTable": {
+    "caption": "Diferencias entre L5B83G, L5B83H, Voice Remote Pro y el complemento Sideclick",
+    "headers": [
+      "Modelo",
+      "Botones TV (IR)",
+      "Botones de apps",
+      "Voz Alexa",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Alexa Voice Remote L5B83G",
+        "Sí (Power, Vol, Mute)",
+        "4 accesos directos",
+        "Sí (botón azul)",
+        "Fire TV Stick 3.ª Gen, 4K, 4K Max y Cube"
+      ],
+      [
+        "Alexa Voice Remote L5B83H",
+        "No (solo Fire TV)",
+        "Sin apps o básicos",
+        "Sí (botón azul)",
+        "Fire TV Stick Lite sin control de TV"
+      ],
+      [
+        "Alexa Voice Remote Pro",
+        "Sí + 2 programables",
+        "4 apps + luz teclas",
+        "Sí + buscador",
+        "Uso nocturno, pitido localizador y cascos BT"
+      ],
+      [
+        "Sideclick Fire TV",
+        "8 botones IR extra",
+        "Usa mando original",
+        "Conserva mando",
+        "Barras ópticas o proyectores extra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Alexa Voice Remote L5B83G (3.ª Gen)",
+      "badge": "Repuesto recomendado",
+      "bestFor": "Sustituir el mando perdido o roto de Fire TV Stick 4K, 4K Max, 3.ª Gen o Cube",
+      "signalType": "Bluetooth (Fire TV) + Infrarrojos (TV/Barra)",
+      "compatibilityScope": "Fire TV Stick (2.ª y 3.ª Gen), Lite, 4K, 4K Max y Cube",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "22 € – 30 € / $25 – $30",
+      "keySpecs": [
+        "Bluetooth para el Stick + IR para volumen TV",
+        "Botón de guía TV en directo",
+        "4 accesos directos a streaming",
+        "Micrófono integrado Alexa"
+      ],
+      "pros": [
+        "Unifica encendido y volumen de la tele",
+        "Emparejamiento en 10 segundos con Home",
+        "Cruceta firme y micrófono preciso"
+      ],
+      "cons": [
+        "Incompatible con Fire TV Stick 1.ª Gen (2014)",
+        "Sin retroiluminación de teclas"
+      ],
+      "analysis": "El código L5B83G corresponde al mando oficial de tercera generación con control de televisor. Su ventaja frente al L5B83H es la inclusión de encendido, volumen y silencio por infrarrojos, además de cuatro botones directos a plataformas. Incluso si tenías un Fire TV Stick Lite, comprar el L5B83G te añade control de volumen y apagado del televisor en el mismo mando. Utiliza Bluetooth Low Energy para comunicarse con el Stick oculto detrás de la pantalla sin línea de visión directa, y un emisor IR frontal para gestionar el televisor o la barra de sonido.",
+      "queryES": "mando Fire TV Stick L5B83G original Alexa",
+      "queryUS": "Amazon Alexa Voice Remote L5B83G 3rd Gen"
+    },
+    {
+      "name": "Amazon Alexa Voice Remote L5B83H (Lite)",
+      "badge": "Opción básica",
+      "bestFor": "Reemplazo económico para Fire TV Stick Lite si controlas el volumen aparte",
+      "signalType": "Bluetooth únicamente (sin emisor IR)",
+      "compatibilityScope": "Fire TV Stick Lite, 3.ª Gen, 4K y 4K Max",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "15 € – 22 € / $18 – $23",
+      "keySpecs": [
+        "Diseño compacto sin volumen TV",
+        "Micrófono integrado Alexa",
+        "Navegación completa Bluetooth",
+        "Peso muy ligero"
+      ],
+      "pros": [
+        "Algo más económico en ofertas",
+        "Emparejamiento idéntico al L5B83G",
+        "Misma fluidez en Fire OS"
+      ],
+      "cons": [
+        "Obliga a usar otro mando para el volumen",
+        "A veces cuesta casi igual que el L5B83G"
+      ],
+      "analysis": "El código L5B83H identifica al mando incluido con el Fire TV Stick Lite. Por Bluetooth funciona exactamente igual que el L5B83G, incluido el micrófono para Alexa. Sin embargo, prescinde del emisor infrarrojo y de los botones de Power, Volumen y Mute. Solo compensa comprarlo si está claramente más barato que el L5B83G o si regulas el audio siempre desde un equipo externo.",
+      "queryES": "mando Fire TV Stick L5B83H Lite",
+      "queryUS": "Amazon Alexa Voice Remote Lite L5B83H"
+    },
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Mejor experiencia premium",
+      "bestFor": "Uso nocturno, quienes pierden el mando en el sofá o usan auriculares Bluetooth",
+      "signalType": "Bluetooth + IR + Altavoz localizador",
+      "compatibilityScope": "Fire TV Stick (2.ª y 3.ª Gen), 4K, 4K Max, Cube y TV Fire TV",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "34 € – 40 € / $35",
+      "keySpecs": [
+        "Retroiluminación automática al levantarlo",
+        "Buscador remoto por pitido con Alexa",
+        "2 botones personalizables",
+        "Botón rápido de auriculares Bluetooth"
+      ],
+      "pros": [
+        "Teclas iluminadas ideales de noche",
+        "El pitido localizador ahorra búsquedas",
+        "Conexión rápida para cascos inalámbricos"
+      ],
+      "cons": [
+        "Precio superior al L5B83G",
+        "Consume algo más de pila"
+      ],
+      "analysis": "Si usas el Fire TV a diario en el salón, el Alexa Voice Remote Pro mejora tangiblemente al L5B83G. Su retroiluminación blanca se enciende al cogerlo a oscuras, sus dos botones programables lanzan apps o rutinas, y su zumbador interno permite hacerlo sonar desde Alexa cuando desaparece entre cojines.",
+      "queryES": "mando Alexa Voice Remote Pro Amazon",
+      "queryUS": "Amazon Alexa Voice Remote Pro"
+    },
+    {
+      "name": "Sideclick Universal para Fire TV",
+      "badge": "Accesorio expansivo",
+      "bestFor": "Controlar proyector o barra óptica sin soltar el mando Fire TV",
+      "signalType": "Infrarrojos con aprendizaje (8 teclas)",
+      "compatibilityScope": "Se acopla al lateral del mando Fire TV L5B83G / L5B83H",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "25 € – 32 € / $25 – $30",
+      "keySpecs": [
+        "Funda lateral con 8 botones IR programables",
+        "Copia señales de barras o proyectores",
+        "No interfiere con Bluetooth ni Alexa",
+        "Incluye clips adaptadores"
+      ],
+      "pros": [
+        "Controla equipos complejos desde un mando",
+        "Útil cuando falla el HDMI-CEC",
+        "Programación cara a cara sencilla"
+      ],
+      "cons": [
+        "Ensancha el mando en la mano",
+        "Requiere conservar el mando original"
+      ],
+      "analysis": "Si tienes un proyector o una barra conectada por cable óptico que no obedece al HDMI-CEC, el Sideclick se acopla al lateral del mando de Amazon y añade ocho teclas IR programables para no cambiar de mando.",
+      "queryES": "Sideclick mando acoplable Fire TV",
+      "queryUS": "Sideclick remote attachment for Amazon Fire TV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-l5b83g-vs-l5b83h",
+      "heading": "Qué significan exactamente los códigos L5B83G y L5B83H",
+      "level": 2,
+      "paragraphs": [
+        "Las referencias L5B83G y L5B83H son los números de parte impresos dentro del compartimento de las pilas de los mandos de tercera generación de Amazon.",
+        "El L5B83G es el mando completo con botones de encendido y volumen por infrarrojos más accesos directos; el L5B83H es el mando simplificado del Stick Lite sin control de televisor. Por Bluetooth ambos son intercambiables."
+      ],
+      "table": {
+        "caption": "Compatibilidad cruzada de los mandos L5B83G y L5B83H",
+        "headers": [
+          "Reproductor Fire TV",
+          "L5B83G",
+          "L5B83H",
+          "Notas"
+        ],
+        "rows": [
+          [
+            "Fire TV Stick 1.ª Gen (2014)",
+            "No",
+            "No",
+            "Usa Wi-Fi Direct antiguo"
+          ],
+          [
+            "Fire TV Stick 2.ª y 3.ª Gen",
+            "Sí (100%)",
+            "Sí (sin IR TV)",
+            "Recomendable L5B83G"
+          ],
+          [
+            "Fire TV Stick Lite",
+            "Sí (mejora)",
+            "Sí (original)",
+            "L5B83G añade volumen TV"
+          ],
+          [
+            "Fire TV Stick 4K / 4K Max",
+            "Sí (100%)",
+            "Sí (sin IR TV)",
+            "Emparejamiento en 10 s"
+          ],
+          [
+            "Fire TV Cube",
+            "Sí (100%)",
+            "Sí (sin IR TV)",
+            "Voz y menú completos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-clones-sin-voz",
+      "heading": "Cuidado con los clones baratos de 9 euros sin Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan repuestos idénticos por fuera al L5B83G a mitad de precio, pero la mayoría omiten el chip Bluetooth o el micrófono real.",
+        "Algunos clones solo funcionan vía HDMI-CEC enviando infrarrojos a la tele, lo que causa retardo y anula a Alexa. Confirma siempre que incluya Bluetooth y voz real."
+      ]
+    },
+    {
+      "id": "como-emparejar-mando-nuevo-fire-tv",
+      "heading": "Cómo emparejar un mando nuevo (cuando el viejo ya no existe)",
+      "level": 2,
+      "paragraphs": [
+        "Desenchufa el Fire TV Stick de la corriente cinco segundos y vuelve a conectarlo. Cuando cargue el menú principal, acércate a menos de un metro y mantén pulsado el botón Home (casita) en el mando nuevo durante 10 a 15 segundos.",
+        "El LED parpadeará en ámbar y luego en azul tres veces confirmando la vinculación. Si tenías siete mandos antiguos ocupando la memoria, usa temporalmente la app móvil Fire TV para borrarlos en Configuración > Mandos y dispositivos Bluetooth."
+      ],
+      "callout": {
+        "label": "Configurar el volumen de la TV",
+        "text": "En el Fire TV ve a Configuración > Control de equipo > Gestionar equipo > TV > Cambiar TV para descargar el código IR de tu televisor o barra."
+      }
+    },
+    {
+      "id": "reset-mando-bloqueado",
+      "heading": "Cómo resetear el L5B83G si parpadea en naranja y no responde",
+      "level": 2,
+      "paragraphs": [
+        "Desenchufa el Fire TV Stick y mantén pulsados a la vez en el mando los botones Izquierda, Menú (tres rayas) y Atrás durante 12 segundos.",
+        "Espera cinco segundos, retira las pilas, vuelve a enchufar el Stick y coloca pilas nuevas manteniendo Home 10 segundos para forzar un enlace limpio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando de repuesto elegir para tu Fire TV Stick",
+    "paragraphs": [
+      "Para cualquier Fire TV Stick de 2.ª generación en adelante (Lite, HD, 4K, 4K Max o Cube), la compra más equilibrada es el Alexa Voice Remote L5B83G. Incluso en un Stick Lite merece la pena pagar la pequeña diferencia frente al L5B83H para controlar el volumen y el apagado de la tele.",
+      "Sube al Voice Remote Pro solo si ves la tele a oscuras y necesitas teclas iluminadas o el localizador por pitido. Si tu Stick es la primera versión de 2014, ninguno de estos mandos servirá y conviene renovar el reproductor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando L5B83G sirve para un Fire TV Stick Lite?",
+      "answer": "Sí, es 100% compatible y además añade botones infrarrojos para encender el televisor y regular el volumen."
+    },
+    {
+      "question": "¿Puedo usar el L5B83G en un Smart TV sin Fire TV Stick?",
+      "answer": "No. La navegación y los botones de apps funcionan solo por Bluetooth vinculados a un Fire TV."
+    },
+    {
+      "question": "¿Cómo distingo un repuesto original de un clon sin voz?",
+      "answer": "Verifica que especifique explícitamente Bluetooth y micrófono Alexa funcional; los clones baratos suelen funcionar solo por IR/CEC."
+    },
+    {
+      "question": "¿Cuántos mandos admite un mismo Fire TV?",
+      "answer": "Hasta siete mandos o accesorios Bluetooth simultáneamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 177,
+  "slug": "mandos-repuesto-decodificadores-tdt-hd-dvb-t2",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Mejores Mandos para Decodificadores TDT HD DVB-T2 y Cable",
+  "metaDescription": "Recupera el control de tu sintonizador TDT HD o unifica en un solo mando el televisor y el decodificador de cable/satélite con opciones 2 en 1 programables.",
+  "primaryKeyword": "mandos repuesto decodificadores tdt hd dvb-t2",
+  "secondaryKeywords": [
+    "mando universal tdt tv 2 en 1",
+    "control remoto decodificador cable satelite"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos repuesto decodificadores tdt hd dvb-t2",
+  "amazonBrandsModels": [
+    "One For All Evolve 2 URC7125",
+    "One For All Zapper+ URC6820",
+    "Meliconi Gumbody Light",
+    "Superior 2-in-1 TDT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz multibanda",
+    "compatibility": "Sintonizadores TDT HD DVB-T2, satélite, cable IPTV y televisores",
+    "programming": "Código 4 dígitos, búsqueda automática y aprendizaje IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1637,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir el mando de un decodificador TDT HD DVB-T2 o unirlo con el televisor, el One For All Evolve 2 URC7125 es la opción más completa gracias a su base de códigos europea, botones EPG/Info/Grabación y modo aprendizaje. Si prefieres botones grandes sin teclas sobrantes para personas mayores, el One For All Zapper+ URC6820 simplifica el uso diario controlando tele y sintonizador a la vez.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos compatibles con decodificadores TDT HD DVB-T2 y TV",
+    "headers": [
+      "Modelo",
+      "Dispositivos",
+      "Teclas TDT (EPG / Info / PVR)",
+      "Aprendizaje IR",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "One For All Evolve 2 URC7125",
+        "2 (TV + TDT/Satélite/Cable)",
+        "Completas + teclado numérico",
+        "Sí (tecla a tecla)",
+        "Sustitución total de mando TDT HD y televisor"
+      ],
+      [
+        "One For All Zapper+ URC6820",
+        "2 o 3 (TV + TDT/Audio)",
+        "Básicas (sin teclado numérico)",
+        "Sí (tecla a tecla)",
+        "Personas mayores o uso simplificado"
+      ],
+      [
+        "Meliconi Gumbody Light Digital",
+        "2 (TV + TDT/Satélite)",
+        "Completas + guía y teletexto",
+        "No (vía códigos)",
+        "Resistencia a golpes gracias a funda de goma"
+      ],
+      [
+        "Superior 2-in-1 TDT Programable",
+        "2 (TV + TDT/DVD)",
+        "Completas + subtitulos y audio",
+        "Sí (mediante USB/PC o IR según versión)",
+        "Decodificadores de marcas blancas poco comunes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Evolve 2 URC7125",
+      "badge": "Mejor opción global",
+      "bestFor": "Controlar decodificador TDT HD DVB-T2 y televisor con todas las teclas originales",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores y decodificadores TDT, DVB-T2, satélite (Astra/Movistar) y cable",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Control independiente para 2 dispositivos (TV + STB/TDT)",
+        "Modo Combi: volumen al TV y canales al TDT sin cambiar de modo",
+        "Tecla Watch TV que enciende ambos equipos a la vez",
+        "Función de aprendizaje IR para copiar botones raros"
+      ],
+      "pros": [
+        "Incluye EPG, Info, Menú, Exit, colores y botones PVR de grabación USB",
+        "Amplísimo ángulo de emisión infrarroja de hasta 160 grados",
+        "Base de códigos muy actualizada para sintonizadores vendidos en España y LatAm"
+      ],
+      "cons": [
+        "No tiene retroiluminación en los botones",
+        "Algunos decodificadores chinos genéricos requieren búsqueda automática"
+      ],
+      "analysis": "El One For All Evolve 2 URC7125 resuelve de raíz el inconveniente más molesto de los decodificadores TDT externos: tener un mando para encender y subir el volumen del televisor y otro distinto para cambiar los canales del sintonizador. Gracias a su actividad integrada, los botones de volumen y mute actúan directamente sobre el televisor o barra de sonido, mientras que el teclado numérico, los cursores, la guía EPG y los botones de grabación por USB envían la señal al decodificador DVB-T2. Si tu sintonizador tiene una tecla específica de resolución o cambio de audio que no aparece por código, su modo de aprendizaje permite copiarla si aún conservas el mando viejo operativo.",
+      "queryES": "One For All Evolve 2 URC7125",
+      "queryUS": "One For All Evolve 2 URC7125"
+    },
+    {
+      "name": "One For All Zapper+ URC6820",
+      "badge": "Más sencillo y botones grandes",
+      "bestFor": "Personas mayores o quienes solo cambian canales y volumen en TDT y TV",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores, decodificadores TDT/cable y barras de sonido",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 21 € / $17 – $23",
+      "keySpecs": [
+        "Botones extragrandes de alto contraste en goma suave",
+        "Sin teclado numérico para evitar cambios accidentales de entrada",
+        "Dos teclas de encendido diferenciadas por color",
+        "Copia de funciones mediante aprendizaje infrarrojo"
+      ],
+      "pros": [
+        "Imposible desconfigurar el televisor pulsando botones equivocados",
+        "Muy cómodo en mano gracias a su contorno curvado",
+        "Unifica volumen del TV y zapping del decodificador"
+      ],
+      "cons": [
+        "No tiene números del 0 al 9 para marcar canales directos",
+        "Carece de botones de grabación PVR o menú avanzado"
+      ],
+      "analysis": "Cuando un familiar mayor utiliza un decodificador TDT HD conectado a un televisor antiguo por Euroconector o HDMI, el exceso de teclas diminutas de los mandos originales provoca que cambien sin querer la fuente HDMI o entren en menús de sintonización. El One For All Zapper+ URC6820 elimina el teclado numérico y deja únicamente lo imprescindible: encendido de ambos equipos, volumen, silencio, subir/bajar canal y un botón de Favoritos. Al ser programable en menos de tres minutos, es la solución más práctica para evitar llamadas de soporte doméstico.",
+      "queryES": "One For All Zapper URC6820",
+      "queryUS": "One For All Zapper URC6820"
+    },
+    {
+      "name": "Meliconi Gumbody Light Digital",
+      "badge": "Máxima resistencia a golpes",
+      "bestFor": "Hogares con caídas frecuentes que necesitan mando TDT completo y protegido",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores y decodificadores TDT terrestres, satélite y cable",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "16 € – 22 € / $18 – $24",
+      "keySpecs": [
+        "Cuerpo recubierto en goma blanda antigolpes",
+        "Acceso directo a Guía TV, Info, Teletexto y menú de decodificador",
+        "Modo Combo para controlar TV y TDT sin conmutar",
+        "Soporte técnico web con buscador de códigos por modelo exacto"
+      ],
+      "pros": [
+        "Carcasa amortiguada que resiste caídas sobre suelo duro",
+        "Botones bien separados con serigrafía clara",
+        "Excelente compatibilidad con marcas europeas de TDT (Engel, Televes, Strong, Metronic)"
+      ],
+      "cons": [
+        "Sin función de aprendizaje IR en la versión Light estándar",
+        "La goma exterior puede atraer algo de polvo con el tiempo"
+      ],
+      "analysis": "Meliconi cuenta con una de las bases de datos mejor calibradas para sintonizadores vendidos en Europa, incluyendo marcas habituales en comercios locales como Engel, Metronic, Strong, Edision o Televes. El Meliconi Gumbody Light Digital destaca por su armazón protegido en goma blanda que absorbe impactos si se resbala de la mesa o el sofá. Incorpora teclas completas para navegar por la guía de programación, activar subtítulos, cambiar pista de audio y acceder a las grabaciones en pendrive del decodificador, manteniendo el control de volumen asignado al televisor.",
+      "queryES": "Meliconi Gumbody Light Digital 2",
+      "queryUS": "Meliconi Gumbody Light Digital"
+    },
+    {
+      "name": "Superior 2-in-1 TDT Programable",
+      "badge": "Para marcas blancas difíciles",
+      "bestFor": "Decodificadores TDT económicos o genéricos que no responden a códigos estándar",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 260,000 modelos de TV, TDT, DVB-T2, DVD y satélite",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $13 – $19",
+      "keySpecs": [
+        "Programación rápida por código directo o software PC",
+        "Teclas dedicadas para menú DVB, PVR, EPG y formato de pantalla",
+        "Doble memoria para alternar entre TV y decodificador",
+        "Diseño ergonómico ligero"
+      ],
+      "pros": [
+        "Encuentra marcas blancas de TDT que fallan en mandos básicos",
+        "Precio muy económico para sintonizadores de bajo coste",
+        "Botones de colores y reproducción multimedia incluidos"
+      ],
+      "cons": [
+        "Plástico más sencillo que One For All o Meliconi",
+        "La versión programable por PC requiere cable micro-USB específico si se actualiza por ordenador"
+      ],
+      "analysis": "Con el apagón de canales estándar y la transición obligatoria al TDT HD (DVB-T2), proliferaron decenas de sintonizadores económicos remarcados bajo nombres poco conocidos en bases de datos tradicionales. El Superior 2-in-1 destaca precisamente en ese terreno: su catálogo interno cubre cientos de placas chinas habituales en receptores DVB-T2 compactos tipo dongle HDMI o mini caja. Si tu mando original de TDT costaba casi lo mismo que el aparato y dejó de responder, esta alternativa económica permite recuperar todas las funciones de menú sin reemplazar el decodificador.",
+      "queryES": "Superior 2 en 1 mando TDT",
+      "queryUS": "Superior Electronics 2 in 1 remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-marcas-tdt-dvb-t2",
+      "heading": "Por qué fallan algunos mandos universales con decodificadores TDT HD",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los televisores de grandes fabricantes (Samsung, LG, Sony, Philips), donde el protocolo infrarrojo se mantiene estable durante décadas, muchos decodificadores TDT HD DVB-T2 comparten placas base OEM con códigos IR poco documentados. Un mando universal diseñado únicamente para televisores no incluye la tabla de receptores terrestres o de satélite.",
+        "Por eso es fundamental elegir un mando etiquetado explícitamente como 2 en 1 o compatible con STB (Set-Top Box), DVB-T2 y satélite. Estos modelos incorporan bancos de memoria separados para televisores y receptores externos, además de teclas imprescindibles como EPG, Info, Audio, Subtítulos y colores rojo/verde/amarillo/azul."
+      ],
+      "bullets": [
+        "Marcas habituales con soporte directo: Engel, Strong, Thomson, Televes, Metronic, Fonestar, Edision, Ferguson y Amiko.",
+        "Decodificadores de operadoras (cable/fibra/satélite): asegúrate de que tu receptor use infrarrojos y no únicamente Bluetooth (algunos decos modernos de operadora permiten IR como respaldo)."
+      ]
+    },
+    {
+      "id": "unificar-volumen-tv-y-canales-tdt",
+      "heading": "Cómo configurar volumen en la TV y canales en el TDT en un solo mando",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al configurar un mando 2 en 1 es dejarlo en modo manual, teniendo que pulsar el botón 'TV' para subir el volumen y después el botón 'STB' o 'TDT' para cambiar de cadena. Todos los mandos recomendados en esta comparativa incluyen una función llamada Combi, Punch-Through o bloqueo de volumen.",
+        "Una vez emparejados el televisor en el botón TV y el decodificador en el botón STB, activas el envío cruzado de volumen para que las teclas Vol+, Vol- y Mute apunten siempre al televisor. De ese modo, te olvidas de cambiar de dispositivo al sentarte en el sofá."
+      ],
+      "callout": {
+        "label": "Truco práctico",
+        "text": "Si tu televisor antiguo se enciende directamente en el canal 1 en lugar de ir al puerto HDMI del TDT, programa el botón de Fuente/AV en modo aprendizaje para cambiar de entrada con un solo toque."
+      }
+    },
+    {
+      "id": "cuando-usar-aprendizaje-ir",
+      "heading": "Qué hacer si el decodificador es de marca blanca sin código conocido",
+      "level": 2,
+      "paragraphs": [
+        "Si el manual no lista tu marca de decodificador DVB-T2, utiliza primero el método de búsqueda automática manteniendo pulsada la tecla de configuración y apuntando al receptor encendido hasta que se apague o cambie de canal.",
+        "Si tras probar los códigos el mando enciende el TDT pero no abre la guía de programas o no muestra el menú de grabación USB, utiliza la función de aprendizaje IR colocando el mando viejo frente al nuevo a unos 3 centímetros de distancia. Aunque el mando viejo tenga varios botones rotos, suele bastar con que funcione la tecla concreta que necesitas clonar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un mando para TDT HD DVB-T2",
+    "paragraphs": [
+      "Comprueba primero si necesitas teclado numérico completo o si prefieres un mando simplificado. Para televisores en salones principales o para personas que marcan el número de canal directamente (por ejemplo, pulsar 1, 5 o 24h), modelos completos como el One For All Evolve 2 URC7125 o el Meliconi Gumbody Light son indispensables. En cambio, para personas mayores que solo avanzan canal arriba y abajo, el Zapper+ evita desajustes accidentales.",
+      "Verifica también si tu decodificador TDT es de tipo oculto detrás del televisor (mini receptor conectado directo al HDMI). En ese caso, el sensor infrarrojo suele ir conectado por un pequeño cable extensor negro que debe quedar visible en el marco frontal de la tele; sin línea de visión directa hacia ese ojo receptor, ningún mando infrarrojo universal funcionará."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un mando universal de TV normal para un decodificador TDT?",
+      "answer": "No si solo es de 1 dispositivo (solo TV). Necesitas un mando universal 2 en 1 o multidispositivo que incluya categoría DVB-T / STB / Satélite en su base de códigos."
+    },
+    {
+      "question": "¿Puedo controlar también un televisor antiguo conectado por Euroconector?",
+      "answer": "Sí. Tanto los televisores de tubo o LCD antiguos con Euroconector como las pantallas planas con HDMI funcionan perfectamente con estos mandos 2 en 1 mediante infrarrojos."
+    },
+    {
+      "question": "¿Cómo sé si mi decodificador TDT usa infrarrojos o Bluetooth?",
+      "answer": "La inmensa mayoría de sintonizadores TDT HD DVB-T2 independientes usan infrarrojos. Puedes comprobarlo mirando la punta del mando viejo con la cámara trasera de tu móvil mientras pulsas un botón: si ves una luz violeta parpadeante, es infrarrojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

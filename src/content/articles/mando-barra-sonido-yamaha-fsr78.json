@@ -1,0 +1,302 @@
+{
+  "id": 145,
+  "slug": "mando-barra-sonido-yamaha-fsr78",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mando Yamaha FSR78 (ZP80790): Repuesto para YAS-108/109/209",
+  "metaDescription": "Reseña del repuesto directo Yamaha FSR78 / ZP80790 para barras de sonido Yamaha YAS y ATS, más guía rápida para receptores AV Yamaha serie RAV531.",
+  "primaryKeyword": "mando barra sonido yamaha fsr78",
+  "secondaryKeywords": [
+    "repuesto yamaha yas-108 yas-109 yas-209",
+    "mando receptor av yamaha rav531"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Yamaha FSR78 ZP80790",
+  "amazonBrandsModels": [
+    "Yamaha FSR78 ZP80790",
+    "Yamaha RAV531",
+    "One For All Evolve 4 URC7145",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR 38 kHz NEC)",
+    "compatibility": "Barras Yamaha YAS-108, YAS-109, YAS-209, ATS-1080, ATS-2090",
+    "programming": "Sin código (funcionamiento directo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "11 min de lectura",
+  "wordCount": 2232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha FSR78 (referencia interna ZP80790) es el repuesto directo ideal si perdiste o dañaste el control remoto de tu barra de sonido YAS-108, YAS-109, YAS-209 o ATS-1080. Funciona por infrarrojos sin programación previa y conserva accesos dedicados como Clear Voice, Bass Ext y modos Surround 3D que los mandos universales genéricos suelen omitir.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Yamaha FSR78 frente a repuestos de receptor AV y mandos universales",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Protocolo",
+      "Equipos compatibles",
+      "Botones dedicados Yamaha"
+    ],
+    "rows": [
+      [
+        "Yamaha FSR78 ZP80790",
+        "Repuesto dedicado",
+        "IR 38 kHz",
+        "YAS-108, YAS-109, YAS-209, ATS-1080/2090",
+        "Clear Voice, Bass Ext, 3D Surround, Alexa"
+      ],
+      [
+        "Yamaha RAV531",
+        "Repuesto receptor AV",
+        "IR 38 kHz",
+        "Receptores HTR-3068, RX-V379, RX-V381, RX-V479",
+        "Scene, Straight, Enhancer, Setup"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "Universal IR 4 en 1",
+        "IR + Aprendizaje",
+        "TV, barra de sonido, decodificador, reproductor",
+        "Requiere mapeo o aprendizaje manual"
+      ],
+      [
+        "SofaBaton U2",
+        "Universal con app",
+        "IR + Bluetooth",
+        "Más de 500.000 dispositivos en base en la nube",
+        "Personalizables desde app y pantalla OLED"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha FSR78 ZP80790",
+      "badge": "Repuesto directo YAS",
+      "bestFor": "Propietarios de barras Yamaha YAS-108, YAS-109, YAS-209, ATS-1080 y ATS-2090",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Barras de sonido Yamaha series YAS y ATS",
+      "powerOrBattery": "1× pila botón CR2025 (3 V)",
+      "priceRange": "11 € – 18 € / $12 – $19",
+      "keySpecs": [
+        "Referencia exacta ZP80790 / FSR78 con códigos IR nativos de Yamaha",
+        "Teclas directas para Clear Voice, Bass Extension y 3D Surround",
+        "Selector independiente de entradas HDMI, TV (Óptico), Bluetooth y AUX",
+        "Formato compacto de membrana sellada resistente a derrames leves"
+      ],
+      "pros": [
+        "No requiere códigos ni emparejamiento; pones la pila y responde al instante",
+        "Mantiene acceso al ajuste independiente de subwoofer y modos DSP",
+        "Precio muy inferior al recambio oficial en servicio técnico autorizado"
+      ],
+      "cons": [
+        "Usa pila de botón CR2025 en lugar de pilas AAA estándar",
+        "Al ser IR puro, necesita línea de visión directa hacia el frontal de la barra"
+      ],
+      "analysis": "El Yamaha FSR78 (identificado en catálogo como ZP80790) resuelve el problema más habitual en las barras de sonido YAS-108, YAS-109 y YAS-209: recuperar el control completo de los perfiles de audio sin depender de la app Sound Bar Controller ni del limitado mando del televisor. Aunque HDMI-CEC permite subir y bajar el volumen o encender la barra junto con la pantalla, no ofrece acceso rápido a funciones críticas como Clear Voice para realzar diálogos en series, Bass Extension para reforzar graves en habitaciones grandes o la conmutación directa entre entrada óptica y Bluetooth. El FSR78 replica la matriz exacta de pulsaciones NEC de 38 kHz de Yamaha. Su cuerpo compacto incorpora botones de goma de recorrido corto y una distribución lógica por zonas: encendido arriba, entradas en el segundo bloque, modos de sonido en el centro y volumen/silencio abajo. Es imprescindible comprobar que tu barra pertenezca a la generación YAS-108 en adelante o equivalente ATS-1080/2090, ya que modelos anteriores como la YAS-101 utilizan el FSR60 con códigos parcialmente distintos. Para quien busca simplicidad inmediata sin configurar macros, es la compra más segura.",
+      "queryES": "mando yamaha fsr78 zp80790 yas 109",
+      "queryUS": "yamaha fsr78 zp80790 replacement remote yas 109 209"
+    },
+    {
+      "name": "Yamaha RAV531",
+      "badge": "Para receptores AV",
+      "bestFor": "Quienes tienen un receptor AV Yamaha (RX-V o HTR) y no una barra de sonido",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Receptores Yamaha RX-V377, RX-V379, RX-V381, HTR-3067, HTR-3068",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "13 € – 22 € / $14 – $24",
+      "keySpecs": [
+        "Teclas Scene 1–4 para cambiar fuente y perfil acústico en un toque",
+        "Acceso al menú Setup y ajuste de nivel por canal de altavoces",
+        "Botones físicos diferenciados por forma para uso a oscuras",
+        "Alimentación estándar con dos pilas AAA de larga duración"
+      ],
+      "pros": [
+        "Indispensable para entrar al menú OSD y calibrar altavoces YPAO",
+        "Ergonomía clásica de tamaño completo con buen alcance infrarrojo",
+        "Funciona sin configuración inicial en receptores RX-V y HTR compatibles"
+      ],
+      "cons": [
+        "No es compatible con las barras de sonido compactas de la serie YAS",
+        "Carece de retroiluminación en los botones numéricos y de entrada"
+      ],
+      "analysis": "Muchos usuarios confunden el mando de una barra Yamaha con el de un receptor AV de la misma marca, pero sus códigos infrarrojos son completamente distintos. Si tu equipo es un amplificador multicanal como el RX-V379, RX-V381 o HTR-3068, el FSR78 no responderá; el repuesto adecuado es el Yamaha RAV531. Este control remoto recupera la botonera completa necesaria para navegar por el menú en pantalla del receptor, lanzar la calibración de micrófono YPAO y seleccionar las cuatro memorias Scene. Su carcasa alargada resulta mucho más cómoda en la mano que los mandos tipo tarjeta y ofrece una potencia de emisión IR notable incluso rebotando la señal en la pared opuesta. Al trabajar con dos pilas AAA estándar, la autonomía supera fácilmente el año de uso diario.",
+      "queryES": "mando yamaha rav531 receptor av",
+      "queryUS": "yamaha rav531 av receiver replacement remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Universal 4 en 1",
+      "bestFor": "Salones que quieren unificar TV, barra Yamaha y decodificador en un solo mando",
+      "signalType": "Infrarrojos (IR) + Aprendizaje tecla a tecla",
+      "compatibilityScope": "Televisores, barras de sonido, decodificadores TDT/cable y Blu-ray",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Controla hasta 4 dispositivos con tecla dedicada de actividad Watch TV",
+        "Función CombiControl para manejar volumen de la barra mientras controlas la TV",
+        "Base de datos actualizada con códigos de barras de sonido Yamaha",
+        "Modo aprendizaje para copiar comandos específicos si falta algún botón DSP"
+      ],
+      "pros": [
+        "Elimina la necesidad de tener tres mandos distintos sobre la mesa",
+        "Ángulo de emisión amplio (hasta 160°) para no apuntar con precisión milimétrica",
+        "Construcción robusta con peso equilibrado y teclado bien separado"
+      ],
+      "cons": [
+        "Requiere configurar códigos de 4 dígitos la primera vez",
+        "Si ya perdiste el mando original Yamaha, no podrás clonar teclas raras por aprendizaje"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 es la alternativa lógica cuando no solo se ha estropeado el mando de la barra Yamaha, sino que quieres dejar de alternar entre el control remoto del televisor, el de la barra y el del decodificador de fibra o TDT. Su función más práctica es el bloqueo de volumen: puedes dejar la botonera principal asignada a los canales y menús de la pantalla mientras las teclas de subir, bajar y silenciar volumen envían siempre la orden infrarroja a la barra Yamaha, incluso si está conectada por cable óptico sin HDMI-CEC. Incluye códigos pregrabados para barras YAS y receptores AV Yamaha, aunque para activar modos muy concretos como Bass Extension conviene comprobar si el código asignado los mapea en las teclas de colores.",
+      "queryES": "one for all evolve 4 urc7145 mando universal",
+      "queryUS": "one for all urc7145 evolve 4 universal remote"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Universal avanzado",
+      "bestFor": "Usuarios con varios equipos IR y Bluetooth (Fire TV, Apple TV, barra Yamaha)",
+      "signalType": "Infrarrojos (IR) + Bluetooth",
+      "compatibilityScope": "Barras de sonido, TV, reproductores streaming y proyectores",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "55 € – 69 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda giratoria para cambiar de dispositivo",
+        "Configuración completa desde app móvil iOS/Android por Bluetooth",
+        "Permite crear macros de encendido secuencial y reasignar cada botón",
+        "Emisor IR de largo alcance con ángulo mejorado respecto al modelo U1"
+      ],
+      "pros": [
+        "Admite equipos Bluetooth como Fire TV o Nvidia Shield además de la barra Yamaha",
+        "No dependes de códigos impresos en papel; todo se descarga desde la app",
+        "Teclas retroiluminadas activadas por movimiento"
+      ],
+      "cons": [
+        "Precio tres veces superior al de un repuesto directo FSR78",
+        "Curva de configuración inicial de 10 a 15 minutos desde el móvil"
+      ],
+      "analysis": "Cuando el salón combina una barra Yamaha por cable óptico o HDMI con un reproductor Bluetooth como un Fire TV Stick o un Apple TV, un mando universal tradicional se queda corto. El SofaBaton U2 resuelve esa brecha integrando emisor infrarrojo potente y radio Bluetooth en el mismo chasis. Desde la aplicación móvil buscas el modelo exacto de tu barra Yamaha (YAS-109, YAS-209 o RX-V) y descargas el perfil completo, incluyendo comandos discretos de entrada y modos de audio que puedes reubicar en la tecla que prefieras. La rueda lateral y la pantalla OLED permiten saltar de un equipo a otro al instante, y la retroiluminación facilita su uso durante sesiones de cine con la luz apagada.",
+      "queryES": "sofabaton u2 mando universal bluetooth",
+      "queryUS": "sofabaton u2 universal remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-fsr78-yas-ats",
+      "heading": "Modelos Yamaha compatibles con el mando FSR78 (ZP80790)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un repuesto, conviene verificar la etiqueta trasera o inferior de tu barra de sonido. El Yamaha FSR78 (código de pieza ZP80790) comparte exactamente el mismo juego de códigos infrarrojos en las series comerciales YAS vendidas en tiendas generalistas y en las series ATS comercializadas a través de grandes superficies o clubes de compra.",
+        "En la práctica, las barras ATS-1080, ATS-1090 y ATS-2090 son internamente idénticas en electrónica y receptor IR a las YAS-108, YAS-109 y YAS-209 respectivamente. Si tu barra es una YAS-107 o ATS-1070 también suele responder a las funciones básicas de volumen y encendido, aunque la tecla Alexa y el acceso directo a 3D Surround corresponden específicamente a la generación YAS-109/209."
+      ],
+      "table": {
+        "caption": "Matriz de compatibilidad rápida del repuesto Yamaha FSR78",
+        "headers": [
+          "Modelo de barra Yamaha",
+          "Compatibilidad FSR78",
+          "Observaciones técnicas"
+        ],
+        "rows": [
+          [
+            "YAS-108 / ATS-1080",
+            "Total (100%)",
+            "Todos los botones de entrada, Clear Voice y Bass Ext operativos"
+          ],
+          [
+            "YAS-109 / YAS-209",
+            "Total (100%)",
+            "Control completo incluyendo botón de micrófono/Alexa y 3D Surround"
+          ],
+          [
+            "ATS-2090",
+            "Total (100%)",
+            "Equivalente exacto a YAS-209 con subwoofer inalámbrico"
+          ],
+          [
+            "YAS-107 / YAS-207",
+            "Parcial (90%)",
+            "Volumen, entradas y Clear Voice funcionan; cambia el mapeo de 3D Surround"
+          ],
+          [
+            "Receptores RX-V / HTR",
+            "Incompatible (0%)",
+            "Requieren mando serie RAV (como Yamaha RAV531)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-fsr78-vs-rav531",
+      "heading": "FSR78 vs RAV531: cómo no equivocarse entre barra de sonido y receptor AV",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al buscar un mando Yamaha en tiendas online es confundir la familia FSR con la familia RAV. Las siglas FSR identifican históricamente a los mandos compactos tipo tarjeta o barra fina diseñados para barras de sonido (Front Surround System), mientras que los códigos RAV corresponden a receptores AV de cine en casa con múltiples salidas de altavoces.",
+        "Aunque ambos trabajan con portadora infrarroja estándar de 38 kHz bajo protocolo NEC, los códigos hexadecimales de fabricante y dispositivo son distintos para evitar interferencias si tienes dos equipos Yamaha en la misma habitación. Un RAV531 nunca encenderá una YAS-109, y un FSR78 tampoco servirá para acceder al menú de un RX-V381."
+      ],
+      "callout": {
+        "label": "Verificación rápida en 10 segundos",
+        "text": "Si tu equipo es una barra alargada que se coloca bajo el televisor, necesitas el FSR78 (ZP80790). Si es una caja metálica pesada con bornes traseros para 5 o 7 altavoces y rueda grande de volumen frontal, necesitas el RAV531 u otro modelo RAV compatible con tu generación RX-V."
+      }
+    },
+    {
+      "id": "funciones-que-pierdes-sin-mando",
+      "heading": "Qué funciones pierdes si solo usas el mando del televisor por HDMI-CEC",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan prescindir del mando de la barra usando únicamente HDMI ARC y el protocolo HDMI-CEC del televisor. Esa solución cubre el encendido simultáneo y el control de volumen maestro, pero deja bloqueados los ajustes acústicos internos de la barra.",
+        "Sin el FSR78 (o sin abrir la app móvil cada vez que quieras cambiar algo), no puedes activar Clear Voice cuando una película tiene diálogos bajos respecto a la música, ni activar Bass Extension, ni ajustar el nivel independiente del subwoofer inalámbrico en las YAS-209. Tampoco podrás cambiar manualmente a la entrada Bluetooth si el televisor está apagado y quieres enviar música desde el teléfono."
+      ],
+      "bullets": [
+        "Clear Voice: realza las frecuencias medias de voz sin disparar el volumen de las explosiones.",
+        "Bass Extension / Subwoofer +/-: ajusta la pegada de graves según la hora del día.",
+        "3D Surround y modos DSP (Movie, Music, TV, Game): imposibles de conmutar desde el mando de la TV.",
+        "Botón Dimmer / LED: atenúa o apaga los indicadores frontales blancos si molestan a oscuras."
+      ]
+    },
+    {
+      "id": "solucion-pila-cr2025-y-aprendizaje",
+      "heading": "Mantenimiento, pila CR2025 y truco de aprendizaje en la propia barra",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha FSR78 utiliza una pila de litio tipo moneda CR2025 de 3 V. Un detalle técnico importante: si colocas una CR2032 (ligeramente más gruesa, 3,2 mm frente a 2,5 mm), la bandeja trasera puede forzar las pestañas de plástico o impedir que cierre al ras. Respeta siempre la medida CR2025 para evitar falsos contactos.",
+        "Por otro lado, recuerda que las barras YAS-108 y YAS-109 incorporan una función poco conocida llamada TV Remote Repeater y aprendizaje IR propio: si alguna vez quieres controlar el volumen de la barra usando un mando infrarrojo antiguo de televisor por cable óptico, puedes enseñarle las señales a la propia barra manteniendo pulsado el botón de entrada TV en el panel superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar",
+    "paragraphs": [
+      "Lo primero es confirmar si buscas un reemplazo idéntico sin complicaciones o una unificación de mandos. Si tu televisor ya gestiona bien las aplicaciones de streaming y solo te falta el control de la barra Yamaha, el FSR78 (ZP80790) te da compatibilidad instantánea por menos de 20 euros y mantiene cada tecla DSP en su sitio. Asegúrate de retirar la lámina transparente protectora de la bandeja de la pila si viene instalada de fábrica antes de probarlo.",
+      "Si en tu mesa conviven tres o cuatro controles remotos (televisor, barra Yamaha, decodificador de operadora y consola o reproductor), invertir un poco más en un One For All Evolve 4 o un SofaBaton U2 tiene más sentido. En ese caso, prioriza modelos con aprendizaje IR o base de datos en la nube para no perder accesos clave como el cambio de entrada óptica o la activación nocturna de Clear Voice."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Yamaha FSR78 necesita programación o código para funcionar?",
+      "answer": "No. El FSR78 viene preprogramado de fábrica con los códigos infrarrojos nativos de las barras de sonido Yamaha YAS y ATS compatibles. Solo debes colocar una pila CR2025 con el polo positivo hacia arriba y apuntar hacia la barra."
+    },
+    {
+      "question": "¿Sirve el Yamaha FSR78 para una barra YAS-109 o YAS-209?",
+      "answer": "Sí, es el repuesto directo para ambas. Controla encendido, volumen, silencio, selección de entradas (HDMI, TV óptico, Bluetooth, AUX), Clear Voice, Bass Extension, nivel de subwoofer en la YAS-209 y modos Surround."
+    },
+    {
+      "question": "¿Puedo usar un FSR78 con un receptor AV Yamaha RX-V379 o HTR-3068?",
+      "answer": "No. Los receptores AV de Yamaha utilizan otro juego de códigos infrarrojos. Para modelos RX-V377, RX-V379, RX-V381, HTR-3067 o HTR-3068 debes adquirir el repuesto Yamaha RAV531 o equivalente de la serie RAV."
+    },
+    {
+      "question": "¿Qué hago si el FSR78 nuevo no responde al sacarlo de la caja?",
+      "answer": "Comprueba primero que la pila CR2025 esté instalada y sin plástico aislante. Después verifica con la cámara de tu móvil si el LED frontal del mando parpadea en tono violáceo al pulsar un botón; si emite luz pero la barra no responde, limpia la ventana frontal de la barra y revisa que no haya otro equipo bloqueando la línea de visión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 36,
+  "slug": "como-resetear-enlazar-mando-fire-tv-stick",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Resetear y Volver a Enlazar el Mando de Fire TV Stick",
+  "metaDescription": "Secuencia oficial de reinicio de fábrica (Izquierda + Menú + Atrás 12 segundos) cuando el mando de tu Fire TV parpadea en naranja o dejó de responder.",
+  "primaryKeyword": "como resetear enlazar mando fire tv stick",
+  "secondaryKeywords": [
+    "mando fire tv parpadea naranja",
+    "reemparejar control alexa no responde"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como resetear enlazar mando fire tv stick",
+  "amazonBrandsModels": [
+    "Amazon Alexa Voice Remote Pro",
+    "Amazon Alexa Voice Remote L5B83G"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR (TV/Barra de sonido)",
+    "compatibility": "Fire TV Stick HD, Lite, 4K, 4K Max y Fire TV Cube",
+    "programming": "Reset Izquierda + Menú + Atrás (12 s) / Enlace Home (10 s)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resetear el mando de tu Fire TV Stick, desenchufa el Stick de la corriente, mantén pulsados a la vez los botones Izquierda, Menú y Atrás durante 12 segundos, suéltalos, espera 5 segundos y retira las pilas. Luego vuelve a conectar el Fire TV, coloca las pilas y mantén pulsado el botón Inicio (Home) durante 10 segundos hasta que el LED parpadee rápido y enlace.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Amazon Alexa Voice Remote (3.ª generación / L5B83G)",
+      "badge": "Repuesto oficial estándar",
+      "bestFor": "Sustituir un mando perdido o dañado en Fire TV Stick Lite, HD, 4K y 4K Max",
+      "signalType": "Bluetooth + Infrarrojo (IR)",
+      "compatibilityScope": "Fire TV Stick (2.ª y 3.ª gen), Lite, 4K, 4K Max y Fire TV Cube",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "24 € – 30 € / $25 – $30",
+      "keySpecs": [
+        "Botón de voz Alexa dedicado",
+        "Control de encendido y volumen del televisor por IR",
+        "4 botones de acceso rápido a plataformas de streaming",
+        "Tecla de guía en directo"
+      ],
+      "pros": [
+        "Emparejamiento automático muy rápido con el Stick",
+        "Configura automáticamente el volumen de casi cualquier televisor",
+        "Ergonomía ligera y botones silenciosos"
+      ],
+      "cons": [
+        "No tiene retroiluminación ni buscador acústico",
+        "No es compatible con Fire TV Stick de 1.ª generación (2014)"
+      ],
+      "analysis": "El mando de voz Alexa de 3.ª generación (referencia L5B83G / L5B83H según el lote) es el reemplazo oficial más equilibrado para la familia Fire TV. A diferencia de los mandos genéricos Bluetooth que obligan a usar el Stick con el móvil para navegar hasta los ajustes, el modelo oficial responde al instante con la pulsación de 10 segundos en Home.",
+      "queryES": "mando alexa voice remote fire tv stick",
+      "queryUS": "amazon alexa voice remote 3rd gen fire tv"
+    },
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Gama alta retroiluminado",
+      "bestFor": "Salones oscuros y usuarios que pierden el mando entre los cojines",
+      "signalType": "Bluetooth + Infrarrojo (IR)",
+      "compatibilityScope": "Compatible con la mayoría de Fire TV Stick modernos y Fire TV Cube",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "35 € – 40 € / $30 – $35",
+      "keySpecs": [
+        "Retroiluminación automática activada por movimiento",
+        "Buscador remoto que emite un pitido desde la app o Alexa",
+        "Dos botones programables (1 y 2) para apps o rutinas",
+        "Botón dedicado de Bluetooth para auriculares"
+      ],
+      "pros": [
+        "Se acabó perder el mando gracias al altavoz buscador integrado",
+        "Teclas iluminadas en blanco muy cómodas por la noche",
+        "Acceso directo a emparejamiento de auriculares"
+      ],
+      "cons": [
+        "Consume las pilas AAA algo más rápido por la iluminación",
+        "Precio cercano al de un Fire TV Stick nuevo en oferta"
+      ],
+      "analysis": "El Alexa Voice Remote Pro eleva la experiencia si ves cine con la luz apagada. Sus botones retroiluminados se encienden en cuanto detectan movimiento y sus dos teclas personalizables permiten abrir una aplicación o ejecutar una rutina de casa conectada con un solo toque.",
+      "queryES": "alexa voice remote pro fire tv",
+      "queryUS": "alexa voice remote pro fire tv"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-led-naranja-fire-tv",
+      "heading": "Qué significa que el LED del mando Fire TV parpadee en naranja",
+      "level": 2,
+      "paragraphs": [
+        "El pequeño diodo LED oculto en la parte superior del mando de Fire TV ofrece un diagnóstico inmediato de su estado de conexión. Cuando pulsas un botón y el indicador parpadea en color ámbar o naranja de forma intermitente, significa que el mando está en modo descubrimiento o ha perdido el vínculo Bluetooth con el dongle HDMI.",
+        "También es habitual ver el parpadeo naranja tras cambiar de televisor o después de que una actualización de Fire OS reinicie el módulo de radio. En algunos casos, un parpadeo naranja muy lento acompañado de fallos intermitentes indica que las pilas AAA están agotadas y no tienen fuerza para sostener la transmisión Bluetooth."
+      ],
+      "table": {
+        "caption": "Código de colores del LED en el mando Alexa Voice Remote",
+        "headers": [
+          "Patrón del LED",
+          "Estado técnico del mando",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Naranja parpadeando lento",
+            "Mando desvinculado buscando el Fire TV Stick",
+            "Mantener Home 10 segundos cerca del Stick"
+          ],
+          [
+            "Naranja parpadeando rápido",
+            "Modo emparejamiento activo",
+            "Esperar 15 segundos a que enlace con el sistema"
+          ],
+          [
+            "Azul (3 parpadeos)",
+            "Emparejamiento completado o comando aceptado",
+            "Listo para usar con normalidad"
+          ],
+          [
+            "Rojo / Sin luz al pulsar",
+            "Pilas agotadas o mando bloqueado en firmware",
+            "Cambiar pilas alcalinas y ejecutar reset de 12 seg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedimiento-reset-fabrica",
+      "heading": "Secuencia oficial de reseteo de fábrica paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si simplemente mantener pulsado el botón de inicio no funciona, la memoria Bluetooth del mando puede haber quedado bloqueada con una sesión corrupta. El reinicio completo limpia tanto el mando como el caché de enlace del Stick:"
+      ],
+      "bullets": [
+        "1. Desenchufa el Fire TV Stick de la toma de corriente (o del puerto USB) y espera 60 segundos.",
+        "2. Mientras el Stick está apagado, mantén pulsados simultáneamente los botones Izquierda (cruceta), Menú (tres rayas horizontales) y Atrás (flecha curva) durante 12 segundos exactos.",
+        "3. Suelta los tres botones y espera 5 segundos sin tocar nada.",
+        "4. Retira las pilas del mando.",
+        "5. Vuelve a enchufar el Fire TV Stick a la corriente y espera a que aparezca el menú principal en la pantalla (aunque indique que no detecta el mando).",
+        "6. Coloca de nuevo las pilas en el mando y mantén pulsado el botón Inicio (Home / Casita) durante 10 segundos."
+      ],
+      "callout": {
+        "label": "Nota para mandos antiguos (1.ª generación)",
+        "text": "En el mando original antiguo sin botones de volumen ni encendido, la combinación de reseteo es distinta: mantén pulsados Izquierda y Menú durante 12 segundos (sin pulsar Atrás)."
+      }
+    },
+    {
+      "id": "enlazar-segundo-mando-app",
+      "heading": "Cómo enlazar un mando nuevo usando la app del móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste un mando de repuesto porque perdiste el original y el Stick no lo detecta automáticamente tras mantener pulsado Home 10 segundos, puedes forzar el emparejamiento desde el menú de Fire OS utilizando tu teléfono móvil conectado a la misma red Wi-Fi.",
+        "Descarga la aplicación oficial Amazon Fire TV en iOS o Android, conéctala al Stick y navega hasta Configuración > Mandos y dispositivos Bluetooth > Mandos por voz Alexa > Añadir nuevo mando. Una vez en esa pantalla, mantén pulsado Home durante 10 segundos en el mando nuevo y aparecerá en la lista para vincularlo."
+      ]
+    },
+    {
+      "id": "fallos-volumen-tv-ir",
+      "heading": "Qué hacer si el mando controla el menú pero no el volumen de la tele",
+      "level": 2,
+      "paragraphs": [
+        "Al resetear el mando de Fire TV, es posible que se borre el perfil infrarrojo asignado a tu televisor o barra de sonido. Verás que puedes moverte por Netflix y Prime Video por Bluetooth, pero las teclas de volumen y encendido no hacen nada.",
+        "Para restaurarlo, entra en Configuración > Control de equipo > Gestionar equipo > TV > Cambiar TV. El sistema realizará una prueba rápida enviando ráfagas infrarrojas hasta que confirmes que tu pantalla se apaga o cambia de volumen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene reemplazar el mando en lugar de resetear",
+    "paragraphs": [
+      "El mando de Fire TV es muy fiable a nivel de firmware, pero sus membranas internas sufren si caen líquidos o si una pila sulfatada daña los contactos de cobre. Si tras ejecutar el reseteo de 12 segundos con pilas nuevas el LED sigue sin encenderse en absoluto, el problema es físico.",
+      "Antes de comprar un mando suelto, revisa el precio del conjunto completo: en campañas de descuento, un Alexa Voice Remote Pro cuesta casi lo mismo que un Fire TV Stick HD nuevo que ya incluye mando estándar. Si tienes un modelo 4K Max reciente, merece la pena optar por el mando oficial L5B83G o el Pro para no perder el control IR de tu televisor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona la secuencia Izquierda + Menú + Atrás en mi mando?",
+      "answer": "Asegúrate de estar pulsando el borde izquierdo del anillo de dirección (no el botón de rebobinar) junto con Menú y Atrás al mismo tiempo durante 12 segundos completos. Si las pilas están por debajo del 10 %, el reset tampoco se ejecutará."
+    },
+    {
+      "question": "¿Puedo usar el mando de un Fire TV Stick antiguo en un Fire TV 4K Max?",
+      "answer": "Sí, los mandos de 2.ª y 3.ª generación son compatibles entre distintas generaciones de Fire TV Stick, siempre que sigas el proceso de añadir nuevo mando desde Configuración o manteniendo Home 10 segundos."
+    },
+    {
+      "question": "¿Cuántos mandos puedo tener enlazados a un mismo Fire TV Stick?",
+      "answer": "Puedes vincular hasta 7 dispositivos Bluetooth simultáneamente, incluyendo varios mandos de Fire TV, mandos de consola para juegos y auriculares inalámbricos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv"
+  ]
+}

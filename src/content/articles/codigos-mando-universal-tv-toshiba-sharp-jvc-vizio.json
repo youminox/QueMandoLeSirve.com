@@ -1,0 +1,229 @@
+{
+  "id": 70,
+  "slug": "codigos-mando-universal-tv-toshiba-sharp-jvc-vizio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Toshiba, Sharp, JVC y Vizio",
+  "metaDescription": "Recopilación técnica de códigos universales para Toshiba, Sharp Aquos, JVC y Vizio en España y Latinoamérica, incluyendo chasis Vestel y Funai.",
+  "primaryKeyword": "codigos mando universal toshiba sharp jvc vizio",
+  "secondaryKeywords": [
+    "codigos control remoto pantallas japonesas americanas",
+    "codigo vizio toshiba vestel"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal toshiba sharp jvc vizio",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "GE 33709 Backlit"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (NEC / RC-5 / Sharp-IR)",
+    "compatibility": "TV Toshiba, Sharp Aquos, JVC y Vizio (Europa y América)",
+    "programming": "Código de 4 o 5 dígitos / Búsqueda automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1619,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos universales para Toshiba, Sharp, JVC y Vizio varían según el fabricante real del chasis y el mercado. En Europa, muchos televisores Toshiba, Sharp y JVC emplean placas Vestel o UMC que responden a códigos Vestel o Philips RC-5, mientras que en Latinoamérica y Norteamérica usan protocolos japoneses NEC o Sharp-IR. En Vizio, el código estándar de 4 dígitos más fiable es 1758 o 2757, y 11758 en mandos de 5 dígitos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Mejor en Europa (Vestel / UMC)",
+      "bestFor": "Televisores Toshiba, Sharp y JVC europeos con chasis Vestel o UMC",
+      "signalType": "IR 38 kHz con función aprendizaje",
+      "compatibilityScope": "Más de 700 marcas de TV en España y Europa",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 17 € / $14 – $19",
+      "keySpecs": [
+        "Base de datos actualizada con códigos Vestel, UMC y Sharp",
+        "Función de aprendizaje IR tecla a tecla desde el mando original",
+        "Teclas dedicadas de guía TDT, teletexto e información",
+        "Memoria no volátil al cambiar las pilas"
+      ],
+      "pros": [
+        "Incluye códigos específicos para Toshiba y JVC fabricados por Vestel",
+        "Permite copiar botones de Smart TV o menú si faltan en el código base",
+        "Muy sencillo de programar en menos de dos minutos"
+      ],
+      "cons": [
+        "No incorpora micrófono ni conectividad Bluetooth para búsquedas por voz",
+        "Las teclas carecen de retroiluminación nocturna"
+      ],
+      "analysis": "El One For All Contour TV URC1210 destaca cuando se busca un reemplazo económico para pantallas Toshiba, Sharp o JVC vendidas en España. Su gran ventaja frente a mandos genéricos antiguos reside en su base de datos de 4 dígitos, que ya contempla las variantes de placas turcas Vestel y eslovacas UMC utilizadas en estos televisores desde 2016. Si algún acceso directo como el menú de imagen o la tecla Source no coincide tras introducir el código principal, su modo de aprendizaje infrarrojo permite clonar esa función desde otro mando operativo en pocos segundos.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All URC1210"
+    },
+    {
+      "name": "GE 33709 Backlit Universal Remote",
+      "badge": "Mejor en América (Vizio / Funai)",
+      "bestFor": "Pantallas Vizio, Toshiba y Sharp vendidas en Latinoamérica y EE. UU.",
+      "signalType": "IR 38 kHz (4 dispositivos)",
+      "compatibilityScope": "TV, streaming box, barras de sonido y Blu-ray en América",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 20 € / $11 – $16",
+      "keySpecs": [
+        "Retroiluminación azul completa para uso a oscuras",
+        "Códigos de 4 dígitos compatibles con Vizio SmartCast, Toshiba Fire TV IR y Sharp",
+        "Control maestro de volumen independiente por dispositivo",
+        "Botones de navegación fluida para menús de streaming"
+      ],
+      "pros": [
+        "Reconoce de forma inmediata la mayoría de pantallas Vizio y Funai",
+        "Teclado retroiluminado muy legible sin encender la luz del salón",
+        "Excelente alcance del diodo emisor infrarrojo"
+      ],
+      "cons": [
+        "No incluye códigos optimizados para marcas blancas europeas de TDT",
+        "Sin aprendizaje IR manual para botones propietarios"
+      ],
+      "analysis": "Para usuarios en México, Colombia o Estados Unidos con pantallas Vizio, Sharp Aquos o Toshiba de chasis Funai, el GE 33709 es una apuesta muy sólida. Sus códigos preprogramados cubren tanto modelos LED clásicos como las series Vizio V-Series y M-Series con soporte infrarrojo, además de ofrecer control independiente de barra de sonido en el mismo cuerpo retroiluminado.",
+      "queryES": "GE 33709 mando universal",
+      "queryUS": "GE 33709 Backlit Universal Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-codigos-toshiba-sharp-jvc",
+      "heading": "Por qué fallan los códigos clásicos en Toshiba, Sharp y JVC",
+      "level": 2,
+      "paragraphs": [
+        "Quien intenta programar un mando universal antiguo en un televisor Toshiba, Sharp o JVC comprado en los últimos diez años suele encontrarse con que los códigos tradicionales del manual no apagan la pantalla. El motivo es puramente industrial: ninguna de estas marcas fabrica ya el cien por cien de sus placas base bajo un único protocolo.",
+        "En España y el resto de Europa, Toshiba y JVC licencian la fabricación de la mayoría de sus televisores a Vestel, mientras que Sharp comercializa equipos ensamblados por UMC (Sharp Consumer Electronics Poland) o Hisense según la gama y el año. En Latinoamérica y Norteamérica, en cambio, predominan chasis de Funai, Compal, Hisense o protocolos originales japoneses. Por eso un código que funciona en un Toshiba de 43 pulgadas en Madrid puede no hacer nada en un modelo idéntico vendido en Ciudad de México."
+      ],
+      "bullets": [
+        "Toshiba en Europa (desde 2016): protocolo Vestel RC-5 o NEC modificado.",
+        "Sharp Aquos clásico vs. UMC/Hisense: el protocolo Sharp-IR original no es compatible con placas Hisense ni Vestel.",
+        "JVC en España vs. América: modelos europeos usan códigos Vestel; modelos americanos usan códigos JVC-IR o Roku TV IR.",
+        "Vizio: mantiene una familia de códigos muy estable basada en protocolo NEC de 38 kHz, compartida casi en toda su historia."
+      ],
+      "callout": {
+        "label": "Regla práctica de diagnóstico",
+        "text": "Mira la etiqueta trasera del televisor junto al número de serie. Si aparece la referencia 'VES' o el menú de instalación es idéntico al de un Telefunken o Hitachi europeo, prueba primero los códigos de Vestel o Bush en lugar de los de Toshiba."
+      }
+    },
+    {
+      "id": "tabla-codigos-universales-4-y-5-digitos",
+      "heading": "Tabla maestra de códigos universales (4 y 5 dígitos)",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla reúne los códigos verificados para mandos universales de 4 dígitos (estándar One For All, GE, Meliconi y Thomson) y de 5 dígitos (estándar RCA, Philips americano y receptores de cable o satélite). Empieza siempre por los dos primeros valores de cada fila, ya que cubren la mayoría de modelos actuales."
+      ],
+      "table": {
+        "caption": "Códigos IR verificados por marca, región y chasis interno",
+        "headers": [
+          "Marca / Chasis",
+          "Códigos 4 dígitos (One For All / GE / Meliconi)",
+          "Códigos 5 dígitos (RCA / Cable / Satélite)",
+          "Notas de compatibilidad"
+        ],
+        "rows": [
+          [
+            "Toshiba (Original / Funai América)",
+            "1508, 0156, 0060, 2724, 1656",
+            "11508, 10156, 12724, 10060",
+            "Válido para LCD/LED antiguos y modelos americanos"
+          ],
+          [
+            "Toshiba (Vestel Europa / Smart)",
+            "2676, 1508, 1037, 2125, 0556",
+            "12676, 11037, 12125",
+            "Si falla, probar código Vestel 1037 o Bush 2125"
+          ],
+          [
+            "Sharp Aquos (Japón / América)",
+            "0093, 2360, 1659, 0818, 0039",
+            "10093, 12360, 10818, 10039",
+            "Protocolo Sharp-IR original; 2360 cubre Aquos modernos"
+          ],
+          [
+            "Sharp (UMC Europa / Hisense)",
+            "2951, 3867, 1193, 3519",
+            "12951, 13867, 13519",
+            "Modelos europeos UMC y Sharp fabricados por Hisense"
+          ],
+          [
+            "JVC (Original / América)",
+            "1774, 0053, 1601, 2271, 0463",
+            "11774, 10053, 11601, 12271",
+            "Pantallas JVC tradicionales y series Roku/Fire americanas"
+          ],
+          [
+            "JVC (Vestel Europa)",
+            "1037, 2676, 1892, 0653",
+            "11037, 12676, 11892",
+            "Modelos vendidos en España y Europa desde 2015"
+          ],
+          [
+            "Vizio (Todas las series IR)",
+            "1758, 2757, 1756, 0178, 3758",
+            "11758, 12757, 11756, 10178",
+            "1758 y 11758 funcionan en el 90 % de pantallas Vizio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-programar-y-que-hacer-si-faltan-botones",
+      "heading": "Cómo introducir el código y resolver botones desubicados",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de mandos universales, el procedimiento de carga manual sigue la misma secuencia: mantén pulsada la tecla SET o MAGIC (o TV + OK en mandos GE/Philips) durante tres segundos hasta que el LED rojo quede fijo, introduce los 4 o 5 dígitos de la tabla y comprueba si el botón de encendido apaga el televisor. Si la pantalla se apaga, vuelve a encenderla y verifica volumen, cambio de canal y la tecla Source o Input antes de guardar la configuración.",
+        "Cuando el encendido y el volumen responden pero las flechas de dirección o la tecla Exit no coinciden, no abandones todavía: prueba el segundo o tercer código de la lista. En televisores con chasis Vestel o Hisense es habitual que dos códigos distintos enciendan el equipo, pero solo uno mapee correctamente la cruceta central para navegar por los ajustes de imagen y la guía de programación de la TDT o del decodificador."
+      ],
+      "bullets": [
+        "Si ningún código de la marca responde, inicia la búsqueda automática apuntando al sensor IR del televisor.",
+        "Ten paciencia durante el escaneo automático: puede tardar entre 2 y 4 minutos en recorrer la memoria.",
+        "En Smart TV con Android TV o Fire TV integrados, el mando universal IR controlará encendido, volumen, entradas HDMI y cruceta básica, pero no las funciones de voz Bluetooth."
+      ]
+    },
+    {
+      "id": "diferencias-vizio-smartcast-y-toshiba-fire-tv",
+      "heading": "Particularidades de Vizio SmartCast, Toshiba Fire TV y Roku TV",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios en Latinoamérica y Estados Unidos compran pantallas Vizio SmartCast o Toshiba con Fire TV integrado y temen que un mando infrarrojo no sirva. Aunque el mando original de fábrica utilice Bluetooth o Wi-Fi Direct para el micrófono, casi todos estos televisores conservan el receptor infrarrojo de 38 kHz en el marco inferior.",
+        "En el caso de Vizio, el código 1758 (o 11758) permite controlar el panel completo sin emparejamiento inalámbrico, incluyendo la entrada a aplicaciones básicas mediante las flechas. Para Toshiba Fire TV Edition vendidos en América, el código 1508 suele manejar volumen y encendido, mientras que para los modelos europeos de Toshiba con Alexa o VIDAA es preferible usar un mando universal con base de datos Vestel o Hisense actualizada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando universal elegir según tu televisor y región",
+    "paragraphs": [
+      "Antes de comprar un mando universal para Toshiba, Sharp, JVC o Vizio, confirma dos datos: el año aproximado del televisor y si tu mando original tenía botones de voz. Si el televisor es europeo y posterior a 2016, evita mandos universales genéricos de hace diez años que no incluyan las tablas modernas de Vestel y UMC; modelos como el One For All Contour TV URC1210 incorporan esos códigos de serie y suman aprendizaje IR para rescatar teclas específicas.",
+      "Si vives en Latinoamérica o usas un televisor Vizio o Sharp Aquos importado de Norteamérica, prioriza mandos con biblioteca americana completa como el GE 33709, donde el código 1758 de Vizio y las variantes Funai están garantizados desde el primer intento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código más efectivo para un televisor Vizio?",
+      "answer": "El código 1758 (en mandos de 4 dígitos) y 11758 (en mandos de 5 dígitos) funciona en la inmensa mayoría de pantallas Vizio LED, QLED y SmartCast. Si no responde en tu unidad, prueba 2757 o 1756."
+    },
+    {
+      "question": "¿Por qué mi Toshiba europeo no responde al código 1508 o 0156?",
+      "answer": "Porque muchos televisores Toshiba vendidos en España y Europa están fabricados con electrónica Vestel. En esos casos debes probar los códigos 2676, 1037 o 2125, o bien usar la búsqueda automática del mando universal."
+    },
+    {
+      "question": "¿Sirve un mando universal IR para un Sharp Aquos Smart TV?",
+      "answer": "Sí, para encender, apagar, subir volumen, cambiar entradas HDMI y moverte por los menús. Si el modelo es un Sharp europeo moderno de UMC o Hisense, usa los códigos 2951 o 3867 en lugar del clásico 0093."
+    },
+    {
+      "question": "¿Cómo sé si mi mando universal soporta aprendizaje si falta un botón?",
+      "answer": "Revisa si el mando incluye una función llamada Learning, Copy o Aprendizaje IR. Te permitirá colocar el mando viejo frente al nuevo y copiar cualquier tecla suelta, siempre que el mando original aún emita señal infrarroja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

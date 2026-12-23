@@ -1,0 +1,265 @@
+{
+  "id": 187,
+  "slug": "controladores-wifi-aire-acondicionado-antiguo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mejores Controladores Wi-Fi para Aire Acondicionado Antiguo",
+  "metaDescription": "Convierte cualquier aire acondicionado split antiguo en inteligente sin obras: comparativa de Tado° V3+, Sensibo Sky, SwitchBot Hub 2 y BroadLink RM4 Mini.",
+  "primaryKeyword": "controladores wifi aire acondicionado antiguo",
+  "secondaryKeywords": [
+    "hacer inteligente minisplit sin wifi",
+    "encender aire acondicionado desde el movil fuera de casa"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: controladores wifi aire acondicionado antiguo",
+  "amazonBrandsModels": [
+    "Tado Smart AC Control V3+",
+    "Sensibo Sky",
+    "SwitchBot Hub 2",
+    "BroadLink RM4 Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz a Infrarrojos (IR 38 kHz)",
+    "compatibility": "Splits, minisplits y aires portátiles con mando IR con pantalla LCD",
+    "programming": "Detección automática mediante mando original o selección de marca en app"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1801,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas la mejor automatización climática, pantalla táctil en pared y geolocalización precisa, el Tado° Smart AC Control V3+ es la opción más completa. Para un control directo y fiable con excelente relación calidad-precio destaca el Sensibo Sky, mientras que el SwitchBot Hub 2 aporta compatibilidad Matter y el BroadLink RM4 Mini es la alternativa económica ideal.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores controladores Wi-Fi infrarrojos para aire acondicionado antiguo",
+    "headers": [
+      "Modelo",
+      "Sensores integrados",
+      "Pantalla física",
+      "Ecosistemas compatibles",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Tado° Smart AC Control V3+",
+        "Temperatura y humedad",
+        "Sí (táctil LED en pared)",
+        "HomeKit, Alexa, Google Home",
+        "85 € – 109 € / $90 – $115"
+      ],
+      [
+        "Sensibo Sky",
+        "Temperatura y humedad",
+        "No (solo LED indicador)",
+        "Alexa, Google Home, Siri Shortcuts",
+        "79 € – 99 € / $85 – $105"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "Temperatura, humedad y luz (en cable)",
+        "Sí (LED numérico + 2 botones)",
+        "Matter, HomeKit (vía Matter), Alexa, Google",
+        "69 € – 79 € / $70 – $80"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "Requiere cable sensor HTS2 aparte",
+        "No",
+        "Alexa, Google Home, IFTTT",
+        "24 € – 32 € / $25 – $35"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tado° Smart AC Control V3+",
+      "badge": "Mejor experiencia global",
+      "bestFor": "Usuarios de Apple HomeKit y hogares que buscan un termostato de pared elegante con pantalla",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360°",
+      "compatibilityScope": "Aires split, de ventana y portátiles con mando IR con pantalla (Daikin, Mitsubishi, Fujitsu, LG, Carrier, etc.)",
+      "powerOrBattery": "Cable USB 5V (adaptador incluido)",
+      "priceRange": "85 € – 109 € / $90 – $115",
+      "keySpecs": [
+        "Pantalla LED táctil capacitiva para ajustar grados sin el móvil",
+        "Integración nativa con Apple HomeKit, Alexa y Google Home",
+        "Sensores precisos de temperatura ambiente y humedad",
+        "Detección de ventanas abiertas y geolocalización"
+      ],
+      "pros": [
+        "Diseño limpio que sustituye visualmente al mando tradicional en la pared",
+        "Base de datos gigantesca de códigos de climatización europeos y americanos",
+        "Integración nativa con Apple HomeKit sin puentes adicionales"
+      ],
+      "cons": [
+        "Algunas automatizaciones avanzadas (geolocalización automática) requieren suscripción Auto-Assist",
+        "Es el modelo más caro de la comparativa"
+      ],
+      "analysis": "El Tado° Smart AC Control V3+ convierte cualquier minisplit o split antiguo en un termostato inteligente real. A diferencia de otros puentes IR que solo envían órdenes a ciegas, Tado° mide constantemente la temperatura y humedad de la estancia para regular el compresor o apagarlo cuando alcanzas el confort deseado. Su panel frontal táctil permite subir o bajar grados directamente en la habitación sin depender del teléfono, y su compatibilidad nativa con Apple HomeKit lo sitúa un paso por delante para usuarios de iPhone.",
+      "queryES": "tado smart ac control v3+",
+      "queryUS": "tado smart ac control v3+"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Especialista en clima",
+      "bestFor": "Controlar el aire acondicionado desde cualquier lugar con programación por temperatura real",
+      "signalType": "Wi-Fi 2.4 GHz + IR de largo alcance",
+      "compatibilityScope": "Más de 10.000 modelos de aire acondicionado split y minisplit con mando IR",
+      "powerOrBattery": "Cable Micro-USB 5V",
+      "priceRange": "79 € – 99 € / $85 – $105",
+      "keySpecs": [
+        "Modo Climate React (enciende/apaga según umbrales de °C o humedad)",
+        "Sincronización bidireccional si alguien usa el mando original cerca",
+        "Emisor infrarrojo potente capaz de cubrir estancias amplias",
+        "Compatible con Amazon Alexa, Google Assistant y SmartThings"
+      ],
+      "pros": [
+        "Configuración en menos de dos minutos apuntando el mando original al sensor",
+        "La función Climate React mantiene la habitación estable sin gastar electricidad de más",
+        "Incluye recordatorios de limpieza de filtros"
+      ],
+      "cons": [
+        "No tiene pantalla física para ver la temperatura en el propio aparato",
+        "No es compatible de forma nativa con Apple HomeKit (requiere Sensibo Air para ello)"
+      ],
+      "analysis": "Sensibo Sky es un dispositivo veterano y extremadamente fiable diseñado exclusivamente para climatización. Su punto fuerte es la precisión con la que lee la trama infrarroja de tu mando original durante la instalación: basta con pulsar el botón de encendido frente al Sensibo para que identifique el protocolo exacto de marcas como Mitsubishi Electric, Daikin, Gree, Haier o Hisense. Además, su receptor IR escucha cuando alguien en la habitación usa el mando físico tradicional, manteniendo el estado actualizado en la app para evitar desincronizaciones.",
+      "queryES": "sensibo sky controlador wifi aire acondicionado",
+      "queryUS": "sensibo sky smart ac controller"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor con Matter y HomeKit",
+      "bestFor": "Quienes quieren controlar el aire acondicionado y unificar domótica con estándar Matter",
+      "signalType": "Wi-Fi 2.4 GHz + Bluetooth + IR + Matter",
+      "compatibilityScope": "Aires acondicionados IR, televisores, ventiladores y dispositivos SwitchBot",
+      "powerOrBattery": "Cable USB-C 5V con sensor termo-higrómetro integrado en el cable",
+      "priceRange": "69 € – 79 € / $70 – $80",
+      "keySpecs": [
+        "Puente Matter oficial compatible con Apple Home, Google y Alexa",
+        "Pantalla digital con temperatura, humedad y dos botones táctiles programables",
+        "Sensor de temperatura y humedad ubicado en el cable (evita calor interno del hub)",
+        "Emisor IR de alta potencia con aprendizaje inteligente"
+      ],
+      "pros": [
+        "Al tener el sensor en el cable USB-C, la lectura térmica es mucho más exacta",
+        "Controla también televisores, barras de sonido y ventiladores en la misma estancia",
+        "Dos botones físicos frontales para lanzar escenas rápidas"
+      ],
+      "cons": [
+        "Requiere conexión por cable USB-C constante, no funciona con pilas",
+        "La interfaz de climatización en Apple Home vía Matter es más básica que la de Tado°"
+      ],
+      "analysis": "El SwitchBot Hub 2 destaca por resolver uno de los fallos típicos de los controladores IR: el calor generado por el chip Wi-Fi altera la medición del termómetro interno. SwitchBot coloca el sensor de temperatura y humedad directamente sobre el cable USB-C, lejos de la carcasa. Además, actúa como puente Matter completo, permitiéndote llevar tu aire acondicionado antiguo a la app Casa de Apple, Google Home o Alexa, y aprovechar el mismo aparato para encender la tele o el ventilador del salón.",
+      "queryES": "switchbot hub 2 controlador ir matter",
+      "queryUS": "switchbot hub 2"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Presupuestos ajustados que solo necesitan encender el aire antes de llegar a casa",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360°",
+      "compatibilityScope": "Aires acondicionados split/minisplit, TV, decodificadores y equipos IR",
+      "powerOrBattery": "Micro-USB 5V (cable incluido, sin adaptador de pared)",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Cobertura infrarroja multidireccional de 360 grados",
+        "Base de datos extensa en app BroadLink y modo aprendizaje manual",
+        "Compatible con Alexa, Google Home e IFTTT",
+        "Opcionalmente ampliable con cable sensor HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "Precio imbatible frente a controladores dedicados de climatización",
+        "Muy compacto y discreto, cabe en cualquier rincón con visión al split",
+        "Permite controlar múltiples aparatos IR de la misma habitación"
+      ],
+      "cons": [
+        "No incluye sensor de temperatura de serie (debes comprar el cable HTS2 aparte)",
+        "La configuración de tramas largas en aires muy raros puede requerir aprendizaje botón a botón"
+      ],
+      "analysis": "Si tu objetivo principal es encender el aire acondicionado veinte minutos antes de llegar a casa desde el móvil o darle órdenes por voz a Alexa sin gastar casi cien euros, el BroadLink RM4 Mini cumple con solvencia. Su emisor IR de 360 grados alcanza hasta 8 metros sin obstáculos y su base de datos cubre la mayoría de splits comerciales. Su única limitación de serie es que no sabe a qué temperatura real está la habitación a menos que adquieras por separado su cable sensor HTS2.",
+      "queryES": "broadlink rm4 mini wifi ir",
+      "queryUS": "broadlink rm4 mini"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-controladores-wifi-ir",
+      "heading": "Cómo hacen inteligente un aire acondicionado sin obras ni técnicos",
+      "level": 2,
+      "paragraphs": [
+        "Todos los aires acondicionados split o minisplit fabricados en los últimos veinte años reciben órdenes mediante pulsos de luz infrarroja a 38 kHz. Un controlador Wi-Fi no se conecta a la placa electrónica interna del aparato ni requiere abrir la carcasa: simplemente se enchufa a una toma de corriente en la misma habitación y emite exactamente las mismas señales infrarrojas que tu mando original.",
+        "Al conectarse a la red Wi-Fi de 2.4 GHz de tu hogar, puedes enviar la orden desde tu smartphone estando en la oficina o de viaje. El controlador traduce tu petición en la trama infrarroja específica de tu marca (modo Frío, 23 °C, ventilador automático) y la dispara hacia el receptor del split."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Los mandos de aire acondicionado no envían una orden suelta como 'subir 1 grado', sino un paquete completo con temperatura, modo, velocidad de ventilador y estado del flap en cada pulsación. Por eso los controladores especializados como Tado° o Sensibo funcionan mejor que un mando universal genérico."
+      }
+    },
+    {
+      "id": "requisitos-de-instalacion-y-ubicacion",
+      "heading": "Dónde colocar el controlador para que no falle la señal",
+      "level": 2,
+      "paragraphs": [
+        "Al trabajar mediante infrarrojos, el controlador necesita línea de visión directa (o un buen rebote en una pared clara) hacia la unidad interior del aire acondicionado. No lo guardes dentro de un cajón ni detrás del televisor.",
+        "Colócalo sobre una mesilla, estantería o fijado en la pared frente al split, a una distancia máxima recomendada de 6 a 8 metros. Si el aparato incorpora sensor de temperatura (como Tado°, Sensibo o SwitchBot Hub 2), evita ponerlo encima de un router, decodificador o bajo la luz directa del sol, ya que el calor residual falseará los grados mostrados en la aplicación."
+      ],
+      "bullets": [
+        "Verifica que tu router tenga activa la banda Wi-Fi de 2.4 GHz; ninguno de estos cuatro modelos conecta a redes exclusivas de 5 GHz.",
+        "Si tienes dos aires acondicionados en habitaciones distintas, necesitarás un controlador por cada estancia."
+      ]
+    },
+    {
+      "id": "que-pasa-si-alguien-usa-el-mando-original",
+      "heading": "Sincronización cuando alguien usa el mando físico tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual al automatizar un minisplit es qué ocurre si otra persona en casa enciende el aparato con el mando de plástico de toda la vida. En modelos económicos como el BroadLink RM4 Mini, la app no se entera del cambio y seguirá mostrando el aire como apagado hasta que vuelvas a pulsar un botón desde el móvil.",
+        "Modelos dedicados como Sensibo Sky y Tado° V3+ incluyen un receptor IR atento al entorno: si apuntas el mando original en dirección al split y al controlador, este lee la trama enviada y actualiza el estado real en la aplicación al instante."
+      ]
+    },
+    {
+      "id": "ahorro-energetico-automatizaciones",
+      "heading": "Automatizaciones reales para ahorrar en la factura de luz",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de encender el aire desde el coche, el verdadero retorno de inversión llega al programar reglas térmicas. Con Sensibo o SwitchBot Hub 2 puedes crear un disparador que apague el split automáticamente si la habitación baja de 22 °C durante la madrugada o lo encienda en modo Deshumidificador si la humedad supera el 65%.",
+        "También puedes vincularlo con sensores de puerta/ventana abierta o con rutinas de salida de casa en Google Home y Apple Home para que jamás quede un compresor encendido por descuido durante todo el fin de semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el controlador Wi-Fi adecuado para tu aire acondicionado",
+    "paragraphs": [
+      "Lo primero es comprobar que tu aire acondicionado antiguo funcione actualmente con un mando a distancia infrarrojo que tenga pantalla LCD. Si tu climatización es por conductos con termostato cableado en la pared (sin receptor infrarrojo en el techo), ninguno de estos controladores IR te servirá y deberás buscar un termostato cableado inteligente o una pasarela de marca.",
+      "Si confirmas que usa mando IR estándar, decide según tu ecosistema y presupuesto: elige Tado° V3+ si usas Apple HomeKit y quieres pantalla táctil en la pared; Sensibo Sky si buscas control climático puro y lectura del mando original; SwitchBot Hub 2 si quieres el nuevo estándar Matter y controlar también la TV; o BroadLink RM4 Mini si solo buscas encender y apagar desde el móvil gastando lo mínimo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve para un aire acondicionado portátil con tubo?",
+      "answer": "Sí, siempre que el aire acondicionado portátil incluya un mando a distancia por infrarrojos. Solo tienes que colocar el controlador Wi-Fi con línea de visión hacia el panel frontal del equipo portátil."
+    },
+    {
+      "question": "¿Puedo controlar dos splits diferentes con un mismo dispositivo?",
+      "answer": "No se recomienda en habitaciones separadas porque la señal infrarroja no atraviesa paredes. Si ambos splits están en el mismo salón amplio y responden a códigos distintos, el SwitchBot Hub 2 o el BroadLink RM4 Mini pueden almacenar ambos mandos, aunque si son de la misma marca se encenderán los dos a la vez."
+    },
+    {
+      "question": "¿Qué ocurre si se va internet en casa?",
+      "answer": "Tu mando a distancia original de infrarrojos seguirá funcionando exactamente igual que siempre, ya que el controlador Wi-Fi no modifica ni interrumpe el receptor físico del aire acondicionado."
+    },
+    {
+      "question": "¿Consumen mucha electricidad estos controladores?",
+      "answer": "No, se alimentan por USB a 5 voltios y consumen alrededor de 1 a 2 vatios de media, lo que equivale a menos de dos o tres euros al año en la factura eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

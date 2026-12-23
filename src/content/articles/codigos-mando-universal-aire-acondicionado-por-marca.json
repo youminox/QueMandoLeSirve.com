@@ -1,0 +1,226 @@
+{
+  "id": 29,
+  "slug": "codigos-mando-universal-aire-acondicionado-por-marca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Tabla de Códigos de Aire Acondicionado por Marca (K-1028E y Más)",
+  "metaDescription": "Rangos exactos de códigos universales para Daikin, Mitsubishi, Fujitsu, LG, Midea, Carrier, Gree, Samsung, Panasonic, Hisense, Haier y marcas blancas.",
+  "primaryKeyword": "codigos mando universal aire acondicionado marcas",
+  "secondaryKeywords": [
+    "lista codigos k-1028e daikin mitsubishi fujitsu lg midea",
+    "codigos minisplit universal"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal aire acondicionado marcas",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) con trama de estado completa",
+    "compatibility": "Splits y minisplits inverter o convencionales",
+    "programming": "Código de 3 o 4 dígitos / Búsqueda automática"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos universales de aire acondicionado más populares, como el Chunghop K-1028E, agrupan miles de perfiles en rangos numéricos de cuatro dígitos por fabricante. Para Daikin se concentran entre 0740 y 0759, Mitsubishi entre 0551 y 0599, Fujitsu entre 0700 y 0719, LG entre 0600 y 0609, y Midea o marcas blancas en 0260–0265. Si tu split no responde al primer número, la búsqueda automática barre toda la memoria hasta hacerlo pitar.",
+  "comparisonTable": {
+    "caption": "Rangos principales de códigos para mando universal Chunghop K-1028E (1000 en 1)",
+    "headers": [
+      "Marca de aire / minisplit",
+      "Rango de códigos K-1028E",
+      "Códigos más habituales",
+      "Observaciones técnicas"
+    ],
+    "rows": [
+      [
+        "Daikin",
+        "0740 – 0759",
+        "0740, 0741, 0745, 0750",
+        "Modelos inverter suelen responder en 0740–0742"
+      ],
+      [
+        "Mitsubishi Electric / Heavy",
+        "0551 – 0599",
+        "0551, 0560, 0575, 0590",
+        "Probar primero 0551 para Electric y 0580 para Heavy"
+      ],
+      [
+        "Fujitsu / General",
+        "0700 – 0719",
+        "0700, 0705, 0710",
+        "General y Fuji Electric comparten la misma base IR"
+      ],
+      [
+        "LG",
+        "0600 – 0609",
+        "0600, 0601, 0605",
+        "Rango corto; muy rápido de probar manualmente"
+      ],
+      [
+        "Samsung",
+        "0610 – 0629",
+        "0610, 0612, 0618",
+        "Algunos equipos WindFree requieren búsqueda automática"
+      ],
+      [
+        "Midea / Carrier / Toshiba",
+        "0260 – 0265 / 0690 – 0699",
+        "0260, 0261, 0690, 0630",
+        "Midea fabrica chasis para múltiples marcas blancas"
+      ],
+      [
+        "Gree / Hisense / Haier",
+        "0000 – 0039 / 0220 – 0239 / 0450 – 0479",
+        "0000, 0020, 0220, 0450",
+        "Gree cubre también marcas como Mirage y Mundoclima"
+      ],
+      [
+        "Panasonic / National",
+        "0660 – 0689",
+        "0660, 0661, 0671",
+        "Comprobar que el modo frío y calor cambian bien"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Estándar más compatible",
+      "bestFor": "Sustituir mandos perdidos de casi cualquier split",
+      "signalType": "Infrarrojo (IR) hasta 8 metros",
+      "compatibilityScope": "Más de 1.000 códigos de splits domésticos y minisplits",
+      "powerOrBattery": "2× pilas AAA (no incluidas)",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada con reloj y temporizador",
+        "Botones rápidos de frío, calor, oscilación y ventilador",
+        "Búsqueda automática y entrada directa de 4 dígitos",
+        "Función de linterna LED básica integrada"
+      ],
+      "pros": [
+        "Precio muy económico y fácil de conseguir",
+        "Compatible con marcas europeas, asiáticas y latinoamericanas",
+        "Guarda el código aunque cambies las pilas rápido"
+      ],
+      "cons": [
+        "No incluye funciones propietarias como limpieza automática o Wi-Fi",
+        "Plástico sencillo frente a un mando original de marca japonesa"
+      ],
+      "analysis": "El Chunghop K-1028E es el mando universal de aire acondicionado más extendido por su equilibrio entre precio y cobertura real. A diferencia de un mando universal de televisor, que solo envía la orden del botón pulsado, el K-1028E transmite en cada clic la trama infrarroja completa con temperatura, modo, velocidad del ventilador y posición de las lamas. Funciona con el mismo protocolo en equipos europeos y en minisplits populares en México o Colombia fabricados por Midea y Gree.",
+      "queryES": "Chunghop K-1028E mando aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    },
+    {
+      "name": "One For All URC1035",
+      "badge": "Acabado superior",
+      "bestFor": "Quien busca mejor ergonomía y guía en español",
+      "signalType": "Infrarrojo (IR) gran angular",
+      "compatibilityScope": "Principales marcas de aire acondicionado (Daikin, LG, Mitsubishi, Carrier)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "18 € – 24 € / $19 – $26",
+      "keySpecs": [
+        "Base de datos depurada con configuración en tres pasos",
+        "Pantalla amplia de alto contraste",
+        "Botones dedicados de encendido, modo y temporizador",
+        "Construcción robusta pensada para uso diario"
+      ],
+      "pros": [
+        "Manual claro en español sin traducciones confusas",
+        "Diodo emisor potente que responde sin apuntar tan recto",
+        "Materiales más sólidos que los modelos genéricos"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un K-1028E",
+        "Menor cobertura en marcas blancas muy minoritarias"
+      ],
+      "analysis": "El One For All URC1035 apunta a usuarios que prefieren evitar las listas interminables de cuatro dígitos de los mandos asiáticos genéricos. Su asistente de configuración identifica la marca rápidamente y el tacto de la goma ofrece una respuesta mucho más precisa en el salón o el dormitorio.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All universal air conditioner remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-introducir-codigo-manual",
+      "heading": "Cómo introducir un código manualmente en el mando universal",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes localizado el rango de tu fabricante en la tabla superior, la programación manual lleva menos de treinta segundos. Asegúrate primero de que el equipo de aire acondicionado está conectado a la corriente eléctrica, pero apagado desde el mando anterior o el disyuntor.",
+        "Apunta el mando hacia el receptor infrarrojo de la unidad interior (normalmente situado detrás de la tapa frontal o junto a los LEDs de estado) y sigue esta secuencia:"
+      ],
+      "bullets": [
+        "Mantén pulsado el botón SET durante unos 3 segundos hasta que los cuatro dígitos del código parpadeen en la esquina inferior de la pantalla.",
+        "Introduce el código de cuatro cifras usando las teclas de temperatura + y - (o el teclado numérico si tu modelo lo incluye).",
+        "Cuando el split emita un pitido de confirmación y encienda las lamas o el piloto, pulsa OK para fijar el código en la memoria.",
+        "Comprueba que responden el cambio a modo frío (copo de nieve), modo calor (sol), subida de grados y velocidad del ventilador."
+      ]
+    },
+    {
+      "id": "busqueda-automatica-marcas-blancas",
+      "heading": "Qué hacer si tu aire es marca blanca o ningún código funciona",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica abundan los aparatos etiquetados con marcas de distribuidor o tiendas de bricolaje (como Mirage, Mundoclima, Johnson, Infiniton, Saivod, York o Prime). Estos fabricantes no diseñan su propia electrónica infrarroja: compran la placa base a gigantes OEM como Gree, Midea, AUX o TCL.",
+        "Si no sabes qué fabricante real hay detrás de tu split, usa la búsqueda automática del K-1028E. Mantén pulsado el botón SET durante 6 segundos hasta que el número de código empiece a avanzar solo de uno en uno. En el instante en que la unidad interior pite y se encienda, pulsa cualquier tecla (habitualmente OK o SET) para detener el barrido."
+      ],
+      "callout": {
+        "label": "Truco de comprobación",
+        "text": "Si el split pita durante el barrido pero luego no cambia de modo calor a frío o no responde el ventilador, repite la búsqueda automática desde el código siguiente: muchas marcas comparten el pulso de encendido pero varían en las tramas avanzadas."
+      }
+    },
+    {
+      "id": "por-que-no-sirve-mando-tv",
+      "heading": "Por qué un mando universal de TV no controla un aire acondicionado",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda frecuente cuando se pierde el control del minisplit: un mando universal de televisor envía comandos independientes por cada botón (por ejemplo, subir volumen manda una orden aislada). En cambio, el protocolo infrarrojo de un aire acondicionado es de estado completo.",
+        "Cada vez que cambias un grado en la pantalla LCD de un mando de climatización, el diodo LED transmite un paquete largo que contiene simultáneamente encendido, temperatura objetivo, modo de trabajo, velocidad de turbina y ángulo del deflector. Por esa razón necesitas obligatoriamente un mando diseñado para aire acondicionado con pantalla propia."
+      ]
+    },
+    {
+      "id": "modelos-compatibles-sin-codigo",
+      "heading": "Alternativa si quieres olvidarte de los códigos: control Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Si cambias de piso con frecuencia o te resulta incómodo buscar códigos numéricos, un controlador Wi-Fi infrarrojo como BroadLink RM4 Mini o Sensibo Sky detecta el protocolo de tu split apuntando el mando antiguo una sola vez o eligiendo la marca desde una lista visual en el teléfono.",
+        "Además de evitar pérdidas de mando, permite programar horarios reales desde el móvil y encender la climatización antes de llegar a casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir un mando de aire universal",
+    "paragraphs": [
+      "Comprueba siempre que tu equipo original funcionaba por infrarrojos y no por cable de pared sin receptor IR (algo habitual en sistemas de conductos centralizados antiguos). Si la unidad interior tiene una pequeña ventana oscura o un piloto receptor en el frente, es compatible con mandos universales.",
+      "Elige modelos que incluyan tecla física de cambio entre grados Celsius y Fahrenheit si compras en tiendas internacionales, y verifica que conserva el código guardado durante al menos 30 segundos al sustituir las pilas AAA."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué código pongo para un aire acondicionado Mirage, Mundoclima o Saivod?",
+      "answer": "La mayoría de modelos de Mirage y Mundoclima utilizan placas de Gree o Midea, por lo que conviene probar primero los rangos 0000–0039 y 0260–0265. En Saivod o marcas de gran superficie suelen funcionar los códigos de Midea (0260) o AUX (0180–0199)."
+    },
+    {
+      "question": "¿Por qué mi aire pita con un código pero no enfría o no abre las lamas?",
+      "answer": "Has encontrado un código parcialmente compatible de la misma familia de fabricantes, pero con distinto mapa de bits para el compresor o el deflector. Anota ese número por si acaso y continúa probando los códigos siguientes dentro del mismo bloque de la marca."
+    },
+    {
+      "question": "¿Sirve el K-1028E para un aire acondicionado portátil tipo pingüino?",
+      "answer": "Sí, siempre que el aire portátil cuente con receptor infrarrojo y haya traído mando a distancia de fábrica. Si es un modelo OEM chino, la búsqueda automática suele localizarlo en menos de dos minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

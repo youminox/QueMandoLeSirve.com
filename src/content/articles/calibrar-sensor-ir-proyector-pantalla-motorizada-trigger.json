@@ -1,0 +1,192 @@
+{
+  "id": 197,
+  "slug": "calibrar-sensor-ir-proyector-pantalla-motorizada-trigger",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Bajar la Pantalla Motorizada al Encender el Proyector (1 Clic)",
+  "metaDescription": "Compara los dos métodos más limpios para unificar proyector IR y pantalla RF en un solo toque: cable Trigger 12V frente a una macro con BroadLink RM4 Pro.",
+  "primaryKeyword": "sincronizar proyector y pantalla motorizada un mando",
+  "secondaryKeywords": [
+    "automatizar bajar pantalla al encender proyector",
+    "trigger 12v vs broadlink rf"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre sincronizar proyector y pantalla motorizada un mando",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Pro",
+    "SofaBaton X1S"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Trigger 12V DC / RF 433 MHz + IR 38 kHz",
+    "compatibility": "Proyectores Epson, BenQ, Optoma y pantallas eléctricas RF",
+    "programming": "Cable jack 3,5 mm o macro IR + RF en hub universal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen dos formas limpias de bajar la pantalla motorizada automáticamente al encender el proyector: usar la salida Trigger 12V del proyector conectada por cable o módulo inalámbrico a la pantalla, o crear una macro en un hub híbrido como el BroadLink RM4 Pro que envíe la señal IR al proyector y el código RF 433 MHz a la pantalla en un solo clic.",
+  "comparisonTable": {
+    "caption": "Trigger 12V frente a macro IR + RF: qué método conviene en tu sala",
+    "headers": [
+      "Criterio técnico",
+      "Cable o emisor Trigger 12V",
+      "Macro con Hub IR + RF (BroadLink RM4 Pro)"
+    ],
+    "rows": [
+      [
+        "Fiabilidad de sincronización",
+        "100 % hardware (detecta estado real encendido/apagado)",
+        "Muy alta, aunque depende de que ambos equipos reciban la orden"
+      ],
+      [
+        "Instalación",
+        "Requiere puerto Trigger Out 12V en el proyector",
+        "Sin cables hasta la pantalla; 100 % inalámbrico"
+      ],
+      [
+        "Compatibilidad con mando original",
+        "Sí, funciona usando el mando original del proyector",
+        "Se controla desde app, voz o mando universal"
+      ],
+      [
+        "Retardos y otros equipos",
+        "Solo controla la pantalla (sin receptor AV ni luces)",
+        "Enciende proyector, baja pantalla y activa barra de sonido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Mejor puente híbrido IR + RF",
+      "bestFor": "Salas donde el proyector no tiene puerto Trigger 12V o no se puede pasar cable hasta la pantalla.",
+      "signalType": "IR 38 kHz + RF 433 MHz / 315 MHz + Wi-Fi",
+      "compatibilityScope": "Proyectores Epson, BenQ, Optoma, XGIMI y pantallas motorizadas de código fijo 433 MHz",
+      "powerOrBattery": "Cable USB 5V/1A incluido",
+      "priceRange": "42 € – 52 € / $44 – $49",
+      "keySpecs": [
+        "Emisor infrarrojo omnidireccional de 360 grados",
+        "Transmisor de radiofrecuencia de código fijo 433 MHz",
+        "Creación de rutinas secuenciales con pausas entre comandos",
+        "Compatible con Alexa, Google Home y Home Assistant"
+      ],
+      "pros": [
+        "Unifica el mando IR del proyector y el mando RF de la pantalla sin pasar cables",
+        "Permite añadir el encendido del receptor AV o barra de sonido en la misma escena",
+        "Precio muy inferior al de un mando universal de gama alta"
+      ],
+      "cons": [
+        "No clona mandos de pantalla con código variable (rolling code)",
+        "El control físico exige usar el móvil, altavoz de voz o un botón domótico"
+      ],
+      "analysis": "El BroadLink RM4 Pro es la solución más práctica cuando tu proyector carece de salida Trigger 12V o cuando la pantalla motorizada está empotrada en el techo y resulta imposible tirar un cable de control. Su ventaja clave frente a los emisores básicos es que combina en un solo chasis un anillo infrarrojo de 360 grados y un transmisor de radiofrecuencia en la banda de 433 MHz, que es la frecuencia estándar de casi todas las pantallas motorizadas (Elite Screens, Celexon, Luxscreen o Kimex). Mediante la app puedes grabar los botones de tu mando RF y el encendido IR del proyector para agruparlos en una escena llamada Modo Cine. Además, permite insertar una pausa de 2 segundos si tu proyector exige doble pulsación para apagar, asegurando una sincronización perfecta sin levantarte del sofá.",
+      "queryES": "BroadLink RM4 Pro mando universal RF IR",
+      "queryUS": "BroadLink RM4 Pro IR RF universal remote"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Alternativa con mando físico",
+      "bestFor": "Quienes prefieren un mando físico con botones reales en lugar de usar el teléfono o la voz.",
+      "signalType": "IR + Bluetooth + Wi-Fi (sin RF 433 MHz nativo)",
+      "compatibilityScope": "Proyectores IR/Bluetooth, receptores AV y pantallas motorizadas con receptor IR",
+      "powerOrBattery": "Batería recargable USB-C",
+      "priceRange": "179 € – 199 € / $169 – $189",
+      "keySpecs": [
+        "Hub con dos repetidores IR externos",
+        "Actividades programables de un solo toque",
+        "Pantalla OLED con retroiluminación",
+        "Control Bluetooth para Nvidia Shield o Apple TV"
+      ],
+      "pros": [
+        "Ofrece experiencia de mando físico tradicional con botones táctiles",
+        "Gestiona retardos de encendido entre proyector y receptor AV con precisión"
+      ],
+      "cons": [
+        "No emite RF 433 MHz nativo; requiere que la pantalla tenga receptor IR o usar Trigger 12V"
+      ],
+      "analysis": "Si tu pantalla motorizada dispone de ojo receptor infrarrojo además de radiofrecuencia, el SofaBaton X1S permite controlar toda la sala desde un mando físico tradicional sin depender del móvil. Al pulsar la actividad Ver Cine, el hub envía la orden de encendido al proyector, activa la entrada HDMI del receptor AV y manda el código IR de bajada a la pantalla en secuencia automática.",
+      "queryES": "SofaBaton X1S mando universal",
+      "queryUS": "SofaBaton X1S universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-trigger-12v",
+      "heading": "Método 1: Sincronización directa mediante salida Trigger 12V",
+      "level": 2,
+      "paragraphs": [
+        "Muchos proyectores de cine en casa de marcas como Epson, BenQ, Sony o JVC incorporan en su panel trasero un conector minijack de 3,5 mm etiquetado como Trigger Out o 12V Out. Al encender el proyector con su mando original, este puerto entrega una corriente continua de 12 voltios que se mantiene activa mientras la lámpara o el láser están funcionando.",
+        "Cuando conectas ese puerto a la entrada Trigger de la caja de control de tu pantalla motorizada (mediante un cable mono de 3,5 mm o un transmisor inalámbrico Trigger 12V), la pantalla recibe la orden automática de bajar. Al apagar el proyector y terminar su ciclo de enfriamiento, los 12V desaparecen y la tela sube sola."
+      ],
+      "bullets": [
+        "Comprueba en el menú del proyector que la salida Trigger 12V está configurada en modo Encendido y no desactivada.",
+        "Si no puedes pasar un cable por el techo, existen kits transmisores inalámbricos 12V Trigger a RF que se conectan directamente al jack del proyector.",
+        "Ten en cuenta que la pantalla no subirá hasta que el ventilador del proyector complete el enfriamiento si el corte de 12V va ligado al estado final."
+      ]
+    },
+    {
+      "id": "macro-ir-rf-broadlink",
+      "heading": "Método 2: Macro inalámbrica combinando IR y RF 433 MHz",
+      "level": 2,
+      "paragraphs": [
+        "Los proyectores compactos, modelos de tiro ultracorto y equipos económicos rara vez incluyen puerto Trigger 12V. En esos casos, la alternativa más limpia consiste en utilizar un hub híbrido como el BroadLink RM4 Pro para unificar el infrarrojo del proyector y la radiofrecuencia de la pantalla.",
+        "Primero debes confirmar que el mando de tu pantalla opera en 433,92 MHz de código fijo (habitual en la mayoría de motores tubulares domésticos). Una vez clonados los botones de bajar, parar y subir en la aplicación, creas una rutina secuencial que dispare ambos códigos con un segundo de diferencia."
+      ],
+      "bullets": [
+        "Paso 1: Graba el botón Power ON del proyector (IR) y el botón Bajar de la pantalla (RF 433 MHz).",
+        "Paso 2: En el apagado, recuerda que muchos proyectores requieren pulsar Power dos veces para confirmar; programa dos envíos IR separados por 1,5 segundos.",
+        "Paso 3: Vincula la escena con Alexa o Google Home para ejecutar todo diciendo 'Modo Cine'."
+      ],
+      "callout": {
+        "label": "Atención al calibrar el sensor IR",
+        "text": "Si tu proyector está colgado del techo boca abajo, el receptor IR trasero o frontal puede quedar parcialmente tapado. Coloca el hub emisor en una estantería lateral con línea directa hacia la lente o usa un cable extensor IR."
+      }
+    },
+    {
+      "id": "ajuste-limites-bajada-pantalla",
+      "heading": "Calibración de topes de bajada y evitar desincronizaciones",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente al automatizar la pantalla es que baje demasiado o quede corta respecto al marco de proyección. Los motores eléctricos de pantalla incorporan dos tornillos de ajuste (normalmente amarillo y blanco) en un extremo del cajetín superior para fijar los topes mecánicos de subida y bajada.",
+        "Antes de crear macros en el mando, ajusta físicamente el tope inferior con la llave Allen incluida para que el área blanca coincida exactamente con la imagen del proyector. Así evitarás tener que calcular temporizadores por segundos en el mando universal, lo cual suele fallar si cambia la tensión eléctrica."
+      ]
+    },
+    {
+      "id": "errores-comunes-apagado",
+      "heading": "Cómo resolver el clásico fallo de doble pulsación al apagar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de proyectores muestran un aviso en pantalla preguntando si realmente deseas apagar el equipo para proteger la lámpara de pulsaciones accidentales. Si tu macro solo envía una orden de Power, la pantalla subirá mientras el proyector sigue encendido.",
+        "Para evitarlo, entra en la configuración de tu proyector y busca la opción 'Apagado directo' o 'Direct Power Off' si está disponible, o bien programa tu mando universal para enviar la señal de Power dos veces seguidas con una pausa de 1,5 segundos entre ambas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sincronizar proyector y pantalla usando HDMI-CEC?",
+      "answer": "No directamente. El estándar HDMI-CEC sirve para encender una barra de sonido o un reproductor desde el proyector, pero las pantallas motorizadas no tienen puertos HDMI y requieren señal Trigger 12V, IR o RF."
+    },
+    {
+      "question": "¿Qué hago si mi pantalla usa un mando RF de código variable o 868 MHz?",
+      "answer": "Si el motor de la pantalla utiliza código dinámico (rolling code) o frecuencias distintas a 433/315 MHz, un hub como BroadLink no podrá clonarlo. En ese caso necesitarás un relé Trigger 12V conectado al interruptor de pared o un puente específico como Bond Bridge."
+    },
+    {
+      "question": "¿El Trigger 12V puede dañar el motor de la pantalla?",
+      "answer": "No, siempre que el receptor de la pantalla esté diseñado para entrada Trigger de 5V-12V. Nunca conectes el cable de 12V directamente a los cables de corriente alterna de 220V/110V del motor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "mando-proyector-benq-rc02-optoma-br3075w"
+  ]
+}

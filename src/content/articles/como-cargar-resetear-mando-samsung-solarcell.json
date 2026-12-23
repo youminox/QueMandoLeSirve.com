@@ -1,0 +1,199 @@
+{
+  "id": 98,
+  "slug": "como-cargar-resetear-mando-samsung-solarcell",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Cargar y Resetear el Mando Samsung SolarCell si No Responde",
+  "metaDescription": "Qué cargador USB-C usar sin dañar la batería del mando Samsung SolarCell, cómo ver el porcentaje real de carga en el televisor y cómo hacer un reinicio completo.",
+  "primaryKeyword": "como cargar resetear mando samsung solarcell",
+  "secondaryKeywords": [
+    "mando solar samsung no carga",
+    "ver nivel bateria mando solarcell tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como cargar resetear mando samsung solarcell",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "Samsung BN59-01312A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Dual: IR (encendido) + Bluetooth (navegación y voz)",
+    "compatibility": "Televisores Samsung QLED, Neo QLED, OLED y Crystal UHD (2021–2026)",
+    "programming": "Reset: Return + Play/Pause (3 seg) / Carga: Panel solar + USB-C 5V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1281,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Carga el mando Samsung SolarCell mediante su puerto USB-C inferior usando un cargador estándar de 5V (o un puerto USB del propio televisor) durante 1 a 2 horas, evitando cargadores rápidos de portátil de alto voltaje que no negocien 5V correctamente. Si el mando no responde tras cargarlo, apunta al televisor y mantén pulsados Return (flecha atrás) + Play/Pause durante 3 a 5 segundos para resetear y reemparejar el Bluetooth.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Repuesto Oficial Solar",
+      "bestFor": "Televisores Samsung 2021–2026 si tu mando SolarCell original sufrió daños",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Samsung Crystal UHD, QLED, Neo QLED, OLED y The Frame (Tizen OS)",
+      "powerOrBattery": "Batería recargable interna (Panel Solar + USB-C)",
+      "priceRange": "32 € – 49 € / $35 – $54",
+      "keySpecs": [
+        "Panel solar trasero de carga continua con luz ambiental",
+        "Puerto USB-C inferior para carga rápida de emergencia",
+        "Micrófono integrado para Bixby y Alexa",
+        "Diseño ecológico sin pilas desechables"
+      ],
+      "pros": [
+        "Olvídate de comprar pilas AAA gracias a la carga solar y por radiofrecuencia RF en modelos recientes",
+        "Control fluido por Bluetooth y encendido instantáneo por IR",
+        "Consulta del porcentaje exacto de batería desde los ajustes de Tizen"
+      ],
+      "cons": [
+        "Precio elevado frente a los mandos Samsung con pilas tradicionales",
+        "Si la batería interna se degrada tras años, requiere sustitución completa o apertura técnica"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E (y sus variantes TM2180E / TM2280E) sustituye las pilas alcalinas por una batería interna recargable alimentada por un panel fotovoltaico trasero y un puerto USB-C de respaldo. En condiciones normales de salón iluminado basta con dejarlo boca abajo sobre la mesa durante el día, pero si pasa semanas dentro de un cajón o en una habitación oscura necesitará carga puntual por cable. Si tras probar todos los métodos de reseteo y carga el LED superior ni siquiera parpadea al conectarlo por USB-C, este modelo es el reemplazo oficial directo.",
+      "queryES": "mando samsung solarcell tm2360e original",
+      "queryUS": "samsung solarcell remote tm2360e replacement"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Alternativa con Pilas",
+      "bestFor": "Quienes prefieren volver a las pilas AAA tradicionales sin depender de carga USB-C",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Televisores Samsung Smart TV con Bluetooth y control por voz",
+      "powerOrBattery": "2× AA o 2× AAA según versión",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Misma ergonomía One Remote con micrófono integrado",
+        "Alimentación mediante pilas reemplazables en segundos",
+        "Emparejamiento directo con Return + Play/Pause",
+        "Coste notablemente inferior al modelo SolarCell"
+      ],
+      "pros": [
+        "Nunca te quedas sin mando esperando a que cargue una batería interna",
+        "Más económico como repuesto o segundo mando del salón",
+        "Compatible con la mayoría de Smart TV Samsung modernos"
+      ],
+      "cons": [
+        "Requiere recambio periódico de pilas",
+        "No incluye panel solar ni puerto USB-C"
+      ],
+      "analysis": "El Samsung BN59-01312A ofrece la misma experiencia de uso minimalista del mando One Remote —incluyendo los interruptores basculantes de volumen y canal más el micrófono— pero utilizando pilas convencionales en lugar de batería integrada. Muchos usuarios lo eligen como alternativa práctica cuando el SolarCell original agota su vida útil o cuando prefieren tener siempre pilas de repuesto listas en el cajón.",
+      "queryES": "mando samsung bn59-01312a smart remote",
+      "queryUS": "samsung bn59-01312a voice remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cargar-mando-samsung-solarcell-usb-c",
+      "heading": "Cómo cargar el mando Samsung SolarCell por USB-C sin dañarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el mando SolarCell está diseñado para mantenerse cargado con la luz solar indirecta y la iluminación artificial de tu salón (basta dejarlo con el panel trasero hacia arriba), cuando la batería se descarga por completo la carga solar es demasiado lenta para despertarlo rápido. En ese caso debes usar el puerto USB-C situado en el borde inferior.",
+        "Un detalle importante: utiliza un cable USB-A a USB-C conectado a un puerto USB del propio televisor Samsung o a un cargador de móvil estándar de 5 V (1 A o 2 A). Algunos cargadores USB-C PD (Power Delivery) de ordenadores portátiles o carga ultrarrápida no negocian bien el voltaje mínimo con circuitos de bajo consumo, haciendo que el mando no inicie la carga. Al conectarlo correctamente, el pequeño LED rojo delantero se encenderá fijo y se apagará (o cambiará a verde según generación) al completarse la carga en unos 90 minutos."
+      ],
+      "table": {
+        "caption": "Métodos de carga del mando Samsung SolarCell y tiempos estimados",
+        "headers": [
+          "Método de carga",
+          "Tiempo para carga útil",
+          "Indicador LED",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Cable USB-C a puerto USB del TV (5V)",
+            "15 min (uso rápido) / 90 min (100 %)",
+            "LED rojo fijo cargando",
+            "Método más seguro y rápido"
+          ],
+          [
+            "Cargador de móvil USB 5V / 1A–2A",
+            "60 – 90 minutos",
+            "LED rojo fijo cargando",
+            "Evitar cargadores de portátil >45W"
+          ],
+          [
+            "Luz solar directa tras ventana",
+            "Varias horas",
+            "Sin LED fijo",
+            "No dejar al sol extremo en verano"
+          ],
+          [
+            "Luz LED interior del salón",
+            "Mantenimiento continuo",
+            "Sin LED fijo",
+            "Dejar el mando boca abajo de día"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ver-porcentaje-bateria-en-tv",
+      "heading": "Cómo ver el porcentaje exacto de batería en tu televisor Samsung",
+      "level": 2,
+      "paragraphs": [
+        "Si sospechas que el mando pierde carga demasiado rápido o quieres comprobar si el panel solar está funcionando, puedes consultar el nivel exacto de batería desde el menú del propio televisor con sistema Tizen.",
+        "Pulsa el botón Home, entra en Ajustes (icono de engranaje) y navega hasta General y privacidad (o General en modelos 2021) > Energía y ahorro energético > Batería disponible del mando a distancia. Verás un porcentaje del 0 % al 100 % actualizado en tiempo real mientras el mando esté vinculado por Bluetooth."
+      ],
+      "callout": {
+        "label": "Precaución térmica",
+        "text": "Nunca dejes el mando SolarCell sobre un radiador ni detrás de un cristal al sol directo en pleno verano a más de 45 °C. El calor excesivo degrada rápidamente la celda interna de ion-litio y puede abombar la carcasa."
+      }
+    },
+    {
+      "id": "como-resetear-y-reemparejar-mando-samsung",
+      "heading": "Cómo resetear y volver a emparejar el mando Samsung SolarCell",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando tiene batería pero solo funciona el botón de encendido (que va por infrarrojos) o directamente no responde ninguna tecla, realiza un reinicio y emparejamiento manual:",
+        "Sitúate a menos de 50 centímetros del sensor inferior del televisor encendido. Mantén pulsados simultáneamente los botones Return (flecha curva hacia atrás) y Play/Pause durante al menos 3 a 5 segundos. El LED del mando parpadeará y en la pantalla aparecerá el icono de búsqueda seguido del mensaje 'Emparejamiento completado'."
+      ],
+      "bullets": [
+        "Si no responde ni siquiera con Return + Play/Pause, haz un reinicio eléctrico del televisor: desenchufa la TV de la pared durante 60 segundos y vuelve a conectarla.",
+        "Alternativa de reinicio del mando: mantén pulsados Return + Vol+ + Vol- durante 5 segundos en generaciones 2023–2025 si el método clásico no activa el parpadeo."
+      ]
+    },
+    {
+      "id": "si-el-mando-sigue-sin-responder",
+      "heading": "Qué comprobar si el LED no enciende ni al conectar el cable",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas el cable USB-C y el LED rojo delantero no da señales de vida tras diez minutos, prueba primero otro cable USB-A a USB-C que sepas que funciona con un teléfono. Muchos cables incluidos con auriculares o lámparas baratas tienen conectores flojos o solo de datos sin pines de carga estables.",
+        "También conviene inspeccionar el puerto USB-C del mando con una linterna para retirar pelusas acumuladas usando un palillo de madera o plástico (nunca metálico). Si tras limpiar el puerto y probar un cargador de 5 V sigue completamente muerto, la batería interna ha llegado al final de su vida útil y toca sustituir el mando."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar el cargador rápido de mi móvil Samsung para el mando SolarCell?",
+      "answer": "Sí, siempre que sea un cargador estándar USB-C que entregue 5 V base sin forzar voltajes altos. No obstante, el método más recomendable y libre de riesgos es conectarlo directamente a un puerto USB lateral del propio televisor."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse el mando Samsung solo con la luz del salón?",
+      "answer": "La luz artificial está pensada para mantener la carga diaria cuando el mando ya tiene batería, no para cargarlo desde el 0 %. Cargar completamente una batería agotada solo con luz interior puede llevar varios días; usa el cable USB-C para recuperarlo en hora y media."
+    },
+    {
+      "question": "¿Cómo sé si mi mando SolarCell está emitiendo señal infrarroja?",
+      "answer": "Abre la cámara trasera de tu móvil, apunta la punta delantera del mando hacia la lente y pulsa el botón de encendido. Si ves un destello violeta en la pantalla del teléfono, el emisor IR funciona correctamente."
+    },
+    {
+      "question": "¿Sirve un mando Samsung normal con pilas si se estropea mi SolarCell?",
+      "answer": "Sí. Tanto los mandos Samsung One Remote con pilas (como el BN59-01312A) como los mandos Samsung tradicionales de botones numéricos funcionan perfectamente en los televisores que venían de serie con el mando SolarCell."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

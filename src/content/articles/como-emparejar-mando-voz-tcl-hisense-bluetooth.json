@@ -1,0 +1,208 @@
+{
+  "id": 96,
+  "slug": "como-emparejar-mando-voz-tcl-hisense-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Emparejar el Mando de Voz Bluetooth en TV TCL e Hisense",
+  "metaDescription": "Combinaciones exactas de teclas para vincular mandos Bluetooth de voz en televisores TCL (Home + OK) e Hisense (Menú / Back) sin perder las teclas IR.",
+  "primaryKeyword": "como emparejar mando voz tcl hisense",
+  "secondaryKeywords": [
+    "vincular control bluetooth tcl google tv",
+    "sincronizar mando hisense vidaa"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como emparejar mando voz tcl hisense",
+  "amazonBrandsModels": [
+    "TCL RC902V FMR1",
+    "Hisense ERF3A90"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Dual: IR 38 kHz + Bluetooth Low Energy (BLE)",
+    "compatibility": "Televisores TCL (Google TV / Android TV) e Hisense (VIDAA U / Google TV)",
+    "programming": "Combinación de teclas (Home + OK / Back / Menú)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emparejar el mando de voz Bluetooth en un televisor TCL, mantén pulsados simultáneamente los botones Home (Casita) y OK durante 3 a 5 segundos a menos de un metro de la pantalla. En televisores Hisense (VIDAA o Google TV), mantén pulsado el botón Menú (tres rayas) o Back (flecha atrás) durante 3 a 5 segundos hasta que parpadee el LED del mando y aparezca el aviso en pantalla.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "TCL RC902V FMR1",
+      "badge": "Original TCL Voz",
+      "bestFor": "Televisores TCL con Google TV y Android TV (series C, P y Q)",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "TCL 4K QLED, MiniLED y UHD con receptor Bluetooth integrado",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Micrófono integrado para Google Assistant",
+        "Accesos directos a Netflix, Prime Video, YouTube y TCL Channel",
+        "Control dual: encendido por IR y navegación/voz por Bluetooth",
+        "Emparejamiento rápido mediante Home + OK"
+      ],
+      "pros": [
+        "No requiere apuntar al televisor una vez vinculado por Bluetooth",
+        "Búsqueda por voz rápida y precisa en Google TV",
+        "El botón de encendido sigue funcionando por infrarrojos si se desvincula"
+      ],
+      "cons": [
+        "El consumo de pilas es mayor que en un mando solo IR por el micrófono y la radio BLE",
+        "Algunos modelos TCL básicos sin Bluetooth no aprovechan el micrófono"
+      ],
+      "analysis": "El TCL RC902V FMR1 es el mando estándar de voz que acompaña a la mayoría de televisores TCL con Google TV y Android TV. Funciona mediante un sistema híbrido inteligente: la tecla de encendido y apagado transmite por infrarrojos para despertar el televisor desde el modo de reposo profundo, mientras que la navegación fluida y el micrófono utilizan Bluetooth Low Energy. Si has comprado este modelo como repuesto porque perdiste el original, podrás encender la tele desde el primer segundo gracias al IR, pero necesitarás completar el emparejamiento con Home + OK para que el botón de Google Assistant funcione.",
+      "queryES": "mando tcl rc902v fmr1 voz bluetooth",
+      "queryUS": "tcl rc902v fmr1 voice remote"
+    },
+    {
+      "name": "Hisense ERF3A90",
+      "badge": "Original Hisense Voz",
+      "bestFor": "Televisores Hisense con sistema VIDAA U y modelos compatibles con Alexa/VIDAA Voice",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Hisense ULED, QLED y series A6/A7/E7 con Bluetooth",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "16 € – 25 € / $17 – $27",
+      "keySpecs": [
+        "Micrófono integrado para VIDAA Voice / Alexa según región",
+        "Teclas dedicadas de plataformas de streaming",
+        "Emparejamiento mediante pulsación larga en botón Menú",
+        "Construcción ergonómica con cruceta de respuesta rápida"
+      ],
+      "pros": [
+        "Integración nativa con los menús de imagen y sonido de VIDAA U",
+        "Permite controlar el televisor incluso si hay una barra de sonido tapando el sensor IR",
+        "Emparejamiento sencillo en menos de 10 segundos"
+      ],
+      "cons": [
+        "Verifica la referencia exacta (ERF3A90, ERF3I80H o ERF6A80) porque Hisense cambia teclas según el año",
+        "Las teclas de aplicaciones no son reprogramables de fábrica"
+      ],
+      "analysis": "El Hisense ERF3A90 es uno de los controles remotos de voz más extendidos en la gama media y alta de Hisense con sistema operativo VIDAA. Al igual que ocurre con TCL, combina infrarrojos tradicionales para el encendido básico con enlace Bluetooth para comandos de voz y navegación sin línea de visión directa. Es la opción recomendada cuando el mando original deja de responder al micrófono o sufre daños físicos, asegurando que tanto la vinculación inicial como el acceso directo a los ajustes de VIDAA respondan sin retardos.",
+      "queryES": "mando hisense erf3a90 voz bluetooth",
+      "queryUS": "hisense erf3a90 voice remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-mando-enciende-la-tv-pero-no-va-la-voz",
+      "heading": "Por qué el mando enciende el televisor pero no funciona el micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un mando de voz TCL o Hisense permite subir el volumen, cambiar de canal o encender la pantalla, pero al pulsar el botón del micrófono aparece un mensaje pidiendo vincular el control remoto, el problema no es una avería física. Casi todos los mandos Smart TV modernos son híbridos: combinan un emisor infrarrojo (IR) tradicional con un chip Bluetooth Low Energy (BLE).",
+        "Las teclas básicas funcionan por infrarrojos desde el momento en que pones las pilas, sin configuración alguna. En cambio, el audio del micrófono y la navegación omnidireccional viajan por Bluetooth, un protocolo bidireccional que exige un emparejamiento previo entre el mando y el televisor. Tras una actualización de firmware, un cambio lento de pilas o la compra de un repuesto nuevo, esa vinculación Bluetooth se pierde y debe repetirse manualmente."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si el mando solo funciona cuando apuntas directamente al logotipo inferior del televisor, está operando únicamente en modo infrarrojo. Una vez emparejado por Bluetooth, podrás cambiar de canal incluso tapando la punta del mando con la mano."
+      }
+    },
+    {
+      "id": "como-emparejar-mando-tcl",
+      "heading": "Cómo emparejar un mando Bluetooth TCL (Google TV y Android TV)",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento en televisores TCL (series C6, C7, C8, P6, P7 y Q) es uniforme en casi toda la gama actual. Antes de empezar, asegúrate de que el televisor esté encendido, con la pantalla de inicio cargada, y sitúa el mando a una distancia máxima de 1 metro.",
+        "Mantén pulsados al mismo tiempo los botones Home (el icono de la casita) y OK (el botón central de la cruceta) durante 3 a 5 segundos. Verás que el indicador LED superior del mando comienza a parpadear rápidamente y, tras unos segundos, aparecerá una notificación en la esquina superior derecha del televisor confirmando que el mando se ha emparejado."
+      ],
+      "bullets": [
+        "Alternativa en modelos TCL antiguos o Roku TV: mantén pulsados Home + Back (flecha atrás) durante 5 segundos.",
+        "Si falla el atajo automático, entra por IR en Ajustes > Mandos y accesorios > Añadir accesorio y repite la combinación Home + OK mientras la TV busca dispositivos Bluetooth."
+      ]
+    },
+    {
+      "id": "como-emparejar-mando-hisense",
+      "heading": "Cómo emparejar un mando Bluetooth Hisense (VIDAA y Google TV)",
+      "level": 2,
+      "paragraphs": [
+        "En Hisense la combinación de teclas varía ligeramente según si tu televisor utiliza el sistema propio VIDAA U o Google TV/Android TV. En la gran mayoría de modelos VIDAA europeos y latinoamericanos, el método estándar consiste en mantener pulsado el botón Menú (icono de tres líneas horizontales o un cuadrado con líneas) durante 3 a 5 segundos apuntando hacia el televisor.",
+        "En los modelos Hisense con Google TV (o en mandos de la serie ERF3 sin tecla Menú clásica), la combinación equivalente es mantener pulsado el botón Back (flecha atrás), o bien Back + Home simultáneamente durante 5 segundos. En ambos casos el LED del mando parpadeará y la pantalla mostrará 'Emparejando control remoto' hasta confirmar la conexión."
+      ],
+      "table": {
+        "caption": "Tabla rápida de combinaciones de emparejamiento Bluetooth",
+        "headers": [
+          "Marca",
+          "Sistema operativo",
+          "Combinación de teclas",
+          "Tiempo de pulsación",
+          "Señal de éxito"
+        ],
+        "rows": [
+          [
+            "TCL",
+            "Google TV / Android TV",
+            "Home (Casita) + OK",
+            "3 – 5 segundos",
+            "Parpadeo LED + aviso en pantalla"
+          ],
+          [
+            "TCL",
+            "Modelos alternativos / RC802V",
+            "Home + Back (Atrás)",
+            "5 segundos",
+            "Notificación 'Mando vinculado'"
+          ],
+          [
+            "Hisense",
+            "VIDAA U (U4 / U5 / U6 / U7)",
+            "Botón Menú (3 rayas)",
+            "3 – 5 segundos",
+            "Aviso 'Emparejamiento completado'"
+          ],
+          [
+            "Hisense",
+            "Google TV / Android TV",
+            "Back (Atrás) + Home",
+            "5 segundos",
+            "Nombre del mando en Ajustes BT"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-no-empareja",
+      "heading": "Qué hacer si el mando no empareja o se desconecta solo",
+      "level": 2,
+      "paragraphs": [
+        "Si repites la combinación de teclas y el televisor no detecta el mando, el culpable más habitual es un nivel bajo de batería. Aunque las pilas tengan suficiente voltaje para encender el LED infrarrojo, la radio Bluetooth es mucho más exigente y aborta el emparejamiento cuando el voltaje cae por debajo de 2,4 V. Sustituye ambas pilas por unas alcalinas nuevas.",
+        "El segundo paso es reiniciar la memoria Bluetooth tanto del televisor como del mando. Desenchufa el televisor de la corriente eléctrica durante 60 segundos completos (no basta con apagarlo desde el mando). Mientras tanto, quita las pilas del control remoto y mantén pulsado el botón de encendido durante 10 segundos para descargar los condensadores internos. Vuelve a enchufar la TV, coloca las pilas y repite el emparejamiento desde el menú de Ajustes > Mandos y accesorios."
+      ],
+      "bullets": [
+        "Comprueba en Ajustes > Mandos y accesorios si aparece un mando fantasma antiguo conectado; elimínalo o 'Desvincúlalo' antes de añadir el nuevo.",
+        "Evita obstáculos metálicos o receptores USB 3.0 mal apantallados justo al lado del módulo Wi-Fi/Bluetooth del televisor, ya que generan interferencias en la banda de 2,4 GHz."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Pierdo las funciones infrarrojas si emparejo el mando por Bluetooth?",
+      "answer": "No. El mando conserva las órdenes infrarrojas para encender el televisor desde el modo de espera y, en muchos casos, para controlar el volumen de barras de sonido o receptores antiguos mediante HDMI-CEC o IR."
+    },
+    {
+      "question": "¿Por qué mi televisor TCL o Hisense no tiene opción de emparejar el micrófono?",
+      "answer": "Algunos televisores de gama de entrada de ambas marcas no integran chip Bluetooth para periféricos ni soporte de voz, aunque compartan carcasa externa parecida. Verifica en Ajustes si existe el apartado 'Mandos y accesorios' o 'Bluetooth'."
+    },
+    {
+      "question": "¿Puedo vincular un mando de voz TCL en un televisor Hisense o viceversa?",
+      "answer": "No de forma completa. Aunque ambos usan Bluetooth estándar, los códigos de botones y las tramas infrarrojas de encendido son propietarios de cada fabricante, por lo que las teclas de volumen, micrófono y menús no coincidirán."
+    },
+    {
+      "question": "¿Cuántos mandos Bluetooth se pueden conectar a la vez en Google TV o VIDAA?",
+      "answer": "Por norma general solo conviene mantener un mando de voz principal emparejado simultáneamente para evitar conflictos con el micrófono, aunque puedes usar a la vez un mando IR tradicional y la aplicación móvil oficial (Google TV o VIDAA App) por Wi-Fi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

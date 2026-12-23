@@ -1,0 +1,263 @@
+{
+  "id": 93,
+  "slug": "mejores-mandos-tv-samsung",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos para TV Samsung: SolarCell, Voz e IR Directo",
+  "metaDescription": "Comparamos toda la gama de mandos para televisores Samsung (OLED, QLED, Crystal UHD y LED): cuándo elegir SolarCell TM2360E, BN59-01312A o AA59-00741A.",
+  "primaryKeyword": "mejores mandos tv samsung",
+  "secondaryKeywords": [
+    "que mando sirve para televisor samsung",
+    "mando original vs compatible samsung",
+    "solarcell bn59 aa59"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos tv samsung",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "Samsung BN59-01312A",
+    "Samsung AA59-00741A",
+    "One For All URC4910"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz Samsung + Bluetooth Low Energy (Smart Remote)",
+    "compatibility": "Samsung LED, Crystal UHD, The Frame, QLED y QD-OLED",
+    "programming": "IR directo sin códigos / Emparejamiento Return + Play/Pause"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1628,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los televisores Samsung comparten el mismo código infrarrojo básico para encender, subir el volumen y navegar por menús, por lo que cualquier mando Samsung AA59 o BN59 clásico funciona sin programar nada. Sin embargo, para recuperar el control por voz, no apuntar al televisor y evitar pilas desechables en modelos QLED, OLED y Crystal UHD modernos, los mejores son el Samsung SolarCell TM2360E (carga solar/USB-C) y el Smart Remote BN59-01312A.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores mandos para televisores Samsung",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Alimentación",
+      "Micrófono / Voz",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Samsung SolarCell TM2360E",
+        "Bluetooth + IR encendido",
+        "Panel solar + USB-C",
+        "Sí (Bixby / Alexa)",
+        "QLED, OLED, The Frame y Crystal UHD (2021–2026)"
+      ],
+      [
+        "Samsung BN59-01312A",
+        "Bluetooth + IR encendido",
+        "2× AA",
+        "Sí (Bixby)",
+        "QLED, RU/TU/AU y Smart TV 2018–2023"
+      ],
+      [
+        "Samsung AA59-00741A",
+        "IR directo clásico",
+        "2× AAA",
+        "No",
+        "LED antiguos, TDT, personas mayores y repuesto barato"
+      ],
+      [
+        "One For All URC4910",
+        "IR + Aprendizaje IR",
+        "2× AAA",
+        "No",
+        "Sustituto robusto con botones de apps y barra de sonido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "El más avanzado sin pilas",
+      "bestFor": "Televisores Samsung QLED, QD-OLED, Neo QLED y Crystal UHD recientes",
+      "signalType": "Bluetooth + IR (encendido)",
+      "compatibilityScope": "Smart TV Samsung desde 2020 en adelante con módulo Bluetooth",
+      "powerOrBattery": "Batería interna recargable (Panel solar + USB-C)",
+      "priceRange": "42 € – 59 € / $45 – $59",
+      "keySpecs": [
+        "Panel fotovoltaico trasero que recarga con luz natural o artificial",
+        "Puerto USB-C inferior para carga rápida de emergencia",
+        "Palancas basculantes para Volumen y Canales muy intuitivas",
+        "Botones directos Netflix, Prime Video, Disney+ y Samsung TV Plus"
+      ],
+      "pros": [
+        "Olvídate de comprar pilas para siempre",
+        "Control sin apuntar gracias al enlace Bluetooth",
+        "Diseño compacto, ligero y muy agradable al tacto"
+      ],
+      "cons": [
+        "Precio elevado frente a un mando IR tradicional",
+        "En televisores Samsung antiguos sin Bluetooth solo funciona el botón Power"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E (y sus variantes regionales TM2280E/TM2361E) representa la generación actual de Samsung Smart Remote. Su mayor logro es prescindir por completo de pilas AA o AAA integrando una batería de litio alimentada por un panel solar trasero capaz de cargarse incluso con la iluminación interior del salón, además de un puerto USB-C estándar por si pasa semanas boca abajo. Al comunicarse por Bluetooth con Tizen OS, no necesitas apuntar hacia el marco inferior del televisor, y el micrófono integrado responde rápido en búsquedas de YouTube o comandos de Bixby y Alexa. Antes de comprarlo, asegúrate de que tu televisor Samsung soporte Smart Remote por Bluetooth (prácticamente todos los modelos de gama media y alta desde 2018).",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell Remote TM2360E"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Mejor Smart Remote clásico",
+      "bestFor": "Quienes buscan mando Smart con voz y pilas AA intercambiables",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Samsung QLED Q60R/Q70R/Q80R, series RU7400/RU8000, TU, AU y compatibles",
+      "powerOrBattery": "2× AA",
+      "priceRange": "24 € – 34 € / $22 – $32",
+      "keySpecs": [
+        "Teclas metálicas/basculantes de volumen y canal",
+        "Micrófono superior para control por voz",
+        "Tres botones directos de streaming (Netflix, Prime Video, Rakuten/WWW)",
+        "Emparejamiento en 3 segundos pulsando Return + Play/Pause"
+      ],
+      "pros": [
+        "Más económico que el SolarCell manteniendo todas las funciones Smart",
+        "Sin desgaste de batería interna a largo plazo",
+        "Muy ergonómico con agarre curvo"
+      ],
+      "cons": [
+        "Abundan las copias sin Bluetooth en marketplaces (solo IR, sin voz)",
+        "Sin teclado numérico físico"
+      ],
+      "analysis": "El BN59-01312A es uno de los mandos más populares de Samsung por su equilibrio entre tamaño, peso y facilidad de uso. A diferencia de los mandos minimalistas demasiado delgados, su trasera curva llena bien la mano y las dos pilas AA duran más de un año. Ojo al comprar online: existen réplicas baratas con el mismo código BN59-01312A que eliminan el chip Bluetooth y el micrófono. Si quieres voz y no apuntar al televisor, verifica siempre en la ficha que incluya Bluetooth y emparejamiento.",
+      "queryES": "Samsung BN59-01312A mando original bluetooth",
+      "queryUS": "Samsung BN59-01312A original bluetooth remote"
+    },
+    {
+      "name": "Samsung AA59-00741A",
+      "badge": "Mejor económico con números",
+      "bestFor": "Personas mayores, uso de TDT tradicional o televisores Samsung LED sin Bluetooth",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Todos los televisores Samsung desde 2008 hasta 2026 (LCD, LED, QLED y OLED)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "7 € – 12 € / $8 – $13",
+      "keySpecs": [
+        "Teclado numérico completo del 0 al 9",
+        "Botones físicos grandes para SOURCE, MENU, GUIDE, TOOLS e INFO",
+        "Cero emparejamiento: poner pilas y usar",
+        "Compatible incluso con los últimos QLED y OLED de Samsung"
+      ],
+      "pros": [
+        "Universal dentro de la marca Samsung sin excepción",
+        "Ideal para cambiar canales de TDT directamente por número",
+        "Muy barato y resistente"
+      ],
+      "cons": [
+        "No tiene micrófono ni Bluetooth",
+        "Requiere apuntar hacia el receptor inferior del televisor"
+      ],
+      "analysis": "Aunque parezca un mando veterano, el Samsung AA59-00741A sigue siendo la solución favorita de quienes odian los mandos sin números. Gracias a la retrocompatibilidad infrarroja de Samsung, si lo apuntas a un televisor OLED o Crystal UHD de este año podrás encenderlo, cambiar canales numéricos al instante, abrir el Smart Hub (tecla Smart/Home) y navegar por Netflix con las flechas. Además, sirve como salvavidas si alguna vez se desvincula el mando Bluetooth.",
+      "queryES": "Samsung AA59-00741A mando TV",
+      "queryUS": "Samsung AA59-00741A remote control"
+    },
+    {
+      "name": "One For All URC4910",
+      "badge": "Mejor compatible robusto",
+      "bestFor": "Sustituir un mando Samsung roto ganando botones de streaming y aprendizaje IR",
+      "signalType": "Infrarrojo (IR) + Aprendizaje IR",
+      "compatibilityScope": "100 % compatible con televisores Samsung LCD, LED, Plasma, QLED y OLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $19 – $25",
+      "keySpecs": [
+        "Incluye teclado numérico completo + accesos directos a Netflix, Prime Video y YouTube",
+        "Función Learning para copiar volumen de barras de sonido",
+        "No requiere configuración en la mayoría de TV Samsung",
+        "Plástico de alta durabilidad con garantía europea"
+      ],
+      "pros": [
+        "Combina lo mejor del AA59 (números) con teclas modernas de apps",
+        "Calidad de botones muy superior a copias chinas genéricas",
+        "Controla barra de sonido y TV a la vez"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni control por voz",
+        "Cuesta más que una réplica básica IR"
+      ],
+      "analysis": "El One For All URC4910 ocupa el hueco perfecto entre el mando clásico con números y los Smart Remote modernos. Funciona por infrarrojos sin emparejamientos complejos nada más poner las pilas, añade teclas físicas de acceso rápido a las tres principales apps de vídeo y permite aprender el volumen de un equipo de audio externo.",
+      "queryES": "One For All URC4910 mando Samsung",
+      "queryUS": "One For All URC4910 Samsung replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-aa59-bn59-y-tm",
+      "heading": "Cómo entender las referencias AA59, BN59 y TM en Samsung",
+      "level": 2,
+      "paragraphs": [
+        "Samsung identifica sus mandos con tres prefijos que suelen generar confusión al buscar repuestos. Los códigos que empiezan por AA59 corresponden casi siempre a mandos infrarrojos clásicos con teclado numérico completo, pensados para televisores LED estándar y gamas de entrada.",
+        "Los códigos BN59 abarcan tanto mandos infrarrojos de transición como toda la generación de Smart Remote Bluetooth (los estilizados mandos con micrófono y pocos botones). Por último, la nomenclatura TM (como TM2180E, TM2280E o TM2360E) identifica a los Smart Remote de última generación con batería SolarCell."
+      ],
+      "bullets": [
+        "Cualquier mando IR Samsung (AA59 o BN59 IR) funciona en cualquier televisor Samsung actual para funciones básicas y menú Smart.",
+        "Un Smart Remote Bluetooth (BN59-01312A o TM2360E) solo aporta voz y control sin apuntar si tu televisor tiene módulo Bluetooth integrado.",
+        "Si el televisor es un modelo básico sin Smart TV (o un monitor TV antiguo), quédate con un AA59 o el One For All URC4910."
+      ]
+    },
+    {
+      "id": "como-enlazar-smart-remote-samsung",
+      "heading": "Cómo emparejar un mando Bluetooth Samsung en 5 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando recibes un SolarCell TM2360E o un BN59-01312A nuevo, el televisor lo primero que reconoce por infrarrojos es el botón de Encendido. Una vez encendido el televisor, si las flechas no responden o aparece 'No disponible' al pulsar el micrófono, debes enlazar el canal Bluetooth manualmente.",
+        "Acércate a menos de un metro del televisor y mantén pulsados simultáneamente el botón Volver (flecha curva hacia atrás) y el botón Reproducir/Pausa durante 3 a 5 segundos hasta que aparezca en pantalla el mensaje 'Emparejando...'. Si tienes el mando anterior aún conectado o la memoria Bluetooth saturada, desconecta el televisor de la corriente 30 segundos antes de repetir la secuencia."
+      ],
+      "callout": {
+        "label": "Truco de comprobación",
+        "text": "Si compraste un BN59-01312A barato y al mantener Return + Play/Pause no aparece ningún aviso de emparejamiento en la pantalla del televisor, te han enviado una réplica solo infrarroja sin chip Bluetooth."
+      }
+    },
+    {
+      "id": "mando-original-vs-compatible-samsung",
+      "heading": "Mando original Samsung frente a compatible: cuándo merece la pena pagar más",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas Bluetooth, micrófono para dictar búsquedas en YouTube o la carga solar del TM2360E, busca siempre el repuesto original de Samsung: las imitaciones baratas suelen recortar el micrófono, fallan en el emparejamiento tras actualizar Tizen o drenan las pilas en pocas semanas.",
+        "En cambio, si solo buscas un mando infrarrojo con botones numéricos para ver TDT, cambiar de HDMI o usar en una segunda habitación, tanto el AA59-00741A como el One For All URC4910 ofrecen una fiabilidad excelente por una fracción del precio del SolarCell."
+      ]
+    },
+    {
+      "id": "problemas-comunes-carga-solar-y-pilas",
+      "heading": "Mantenimiento del panel SolarCell y comprobación infrarroja",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un mando SolarCell y notas que responde con retardo o parpadea el LED rojo frontal, déjalo boca abajo junto a una ventana durante dos horas o conéctalo 20 minutos a un cargador estándar USB-C de 5 V (evita dejarlo al sol directo tras un cristal en verano para no sobrecalentar la batería de litio).",
+        "Para comprobar si un mando AA59 o URC4910 sigue emitiendo señal tras una caída, apunta su extremo superior hacia la cámara frontal de tu teléfono y pulsa Encender: un destello violeta confirma que el diodo IR está sano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir tu mando Samsung",
+    "paragraphs": [
+      "Fíjate primero en cómo usas el televisor. Si ves principalmente canales de TDT o televisión por cable y tecleas el número de canal a diario, los mandos minimalistas BN59 y SolarCell pueden resultarte lentos porque obligan a abrir el teclado virtual en pantalla; en ese perfil ganan por goleada el One For All URC4910 y el AA59-00741A.",
+      "Por el contrario, si tu televisor es un QLED, Neo QLED, The Frame o QD-OLED y navegas casi todo el tiempo por Netflix, YouTube, Disney+ o Prime Video, la comodidad de pulsar desde cualquier ángulo sin apuntar y dictar títulos por voz hace que el Samsung SolarCell TM2360E o el BN59-01312A original merezcan la inversión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mando Samsung SolarCell TM2360E para un televisor Samsung antiguo?",
+      "answer": "Si el televisor no tiene Bluetooth (modelos básicos o anteriores a 2016), el SolarCell solo podrá encenderlo y apagarlo por infrarrojos, pero no navegará por los menús. Para modelos antiguos elige el AA59-00741A o el One For All URC4910."
+    },
+    {
+      "question": "¿Qué hago si mi mando Samsung solo enciende y apaga el televisor pero no cambia de canal?",
+      "answer": "Es el síntoma clásico de un mando Smart Remote Bluetooth desvinculado (el botón Power va por IR y el resto por Bluetooth). Mantén pulsados Volver + Play/Pause durante 5 segundos frente al televisor para volver a enlazarlo."
+    },
+    {
+      "question": "¿Se puede usar un mando Samsung con botones numéricos en una QLED nueva?",
+      "answer": "Sí, al 100 %. Samsung mantiene intactos sus códigos infrarrojos en toda la gama actual, así que un AA59-00741A funciona directamente en una QLED o QD-OLED de última generación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

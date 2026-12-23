@@ -1,0 +1,194 @@
+{
+  "id": 198,
+  "slug": "controlar-tv-philips-panasonic-movil-teclado-trasero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Emparejar el Teclado Trasero Philips y Usar Apps en Panasonic",
+  "metaDescription": "Soluciona fallos del teclado QWERTY trasero en mandos Philips Ambilight y configura las apps oficiales de control remoto para Philips y Panasonic Viera.",
+  "primaryKeyword": "emparejar teclado trasero mando philips ambilight",
+  "secondaryKeywords": [
+    "app mando tv philips panasonic movil",
+    "teclado qwerty philips no escribe"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre emparejar teclado trasero mando philips ambilight",
+  "amazonBrandsModels": [
+    "Philips YKF474-B001",
+    "Panasonic N2QAYB000829"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "RF / Bluetooth (teclado QWERTY) + IR 38 kHz + Wi-Fi",
+    "compatibility": "Philips Ambilight (Saphi / Android / Google TV) y Panasonic Viera",
+    "programming": "Emparejamiento por combinación de teclas o app oficial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El teclado QWERTY trasero de los mandos Philips Ambilight funciona por radiofrecuencia o Bluetooth, no por infrarrojos; si deja de escribir mientras la cara frontal sigue funcionando, debes reemparejarlo manteniendo pulsados los botones rojo y azul (o Ajustes/Fuente según el año) cerca del televisor. Como alternativa rápida para escribir contraseñas en Philips y Panasonic Viera, puedes usar las apps oficiales en tu móvil conectadas a la misma red Wi-Fi.",
+  "comparisonTable": {
+    "caption": "Combinaciones de emparejamiento y aplicaciones oficiales para Philips y Panasonic",
+    "headers": [
+      "Marca / Sistema",
+      "Protocolo de teclado / voz",
+      "Combinación de enlace físico",
+      "App móvil oficial recomendada"
+    ],
+    "rows": [
+      [
+        "Philips Ambilight (2016–2020)",
+        "RF / Bluetooth",
+        "Botón Rojo + Botón Azul (3 segundos)",
+        "Philips TV Remote"
+      ],
+      [
+        "Philips Android / Google TV (2021+)",
+        "Bluetooth LE",
+        "Botón Sources + Pair / Home + Back",
+        "Google TV (Android/iOS)"
+      ],
+      [
+        "Panasonic Viera (Smart OS / My Home Screen)",
+        "IR clásico + Wi-Fi LAN",
+        "No requiere enlace BT en mandos IR",
+        "Panasonic TV Remote 2 / Remote 3"
+      ],
+      [
+        "Panasonic Android / Fire TV",
+        "Bluetooth + IR",
+        "Botón Home + Atrás (o App/Vol-)",
+        "Google TV / Fire TV App"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips YKF474-B001 (398GR10BEPHN0041HT)",
+      "badge": "Repuesto oficial con teclado QWERTY",
+      "bestFor": "Televisores Philips Ambilight con teclado trasero averiado o extraviado.",
+      "signalType": "IR 38 kHz + Bluetooth / RF",
+      "compatibilityScope": "Gama Philips Ambilight OLED y LED (series PUS7304, PUS8505, OLED805 y equivalentes)",
+      "powerOrBattery": "2× AAA alcalinas",
+      "priceRange": "28 € – 39 € / $32 – $42",
+      "keySpecs": [
+        "Cara frontal infrarroja/BT con botones directos de Netflix, Rakuten y Ambilight",
+        "Teclado QWERTY completo en la cara trasera con sensor de orientación",
+        "Micrófono integrado para Google Assistant",
+        "Sensor giroscópico que desactiva la cara que mira hacia abajo"
+      ],
+      "pros": [
+        "El sensor de gravedad evita pulsaciones accidentales al sostenerlo",
+        "Materiales originales con tacto firme y letras serigrafiadas duraderas"
+      ],
+      "cons": [
+        "Consume pilas algo más rápido si las de repuesto son de baja calidad",
+        "Muchos clones baratos no incluyen el chip Bluetooth ni el teclado trasero funcional"
+      ],
+      "analysis": "El Philips YKF474-B001 es uno de los mandos más singulares del mercado gracias a su diseño de doble cara: botones multimedia tradicionales en el frente y un teclado QWERTY completo en la parte posterior. El fallo más habitual al comprar reemplazos genéricos en internet es adquirir una copia que solo integra el diodo infrarrojo frontal, dejando inoperativo el teclado y el micrófono. Este modelo original incorpora el sensor de inclinación interno que bloquea automáticamente la cara que apunta hacia el suelo para que nunca cambies de canal sin querer mientras escribes una búsqueda en YouTube. Si el tuyo ha dejado de responder tras una caída o derrame, sustituirlo por la referencia original garantiza recuperar el emparejamiento Bluetooth con el televisor.",
+      "queryES": "mando original Philips YKF474-B001 teclado",
+      "queryUS": "Philips Ambilight remote QWERTY YKF474"
+    },
+    {
+      "name": "Panasonic N2QAYB000829 / N2QAYB001010",
+      "badge": "Repuesto clásico Panasonic",
+      "bestFor": "Televisores Panasonic Viera que requieren botones dedicados para sintonizador TDT y aplicaciones.",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores Panasonic Viera LED y Plasma con Smart TV",
+      "powerOrBattery": "2× AA / AAA según versión",
+      "priceRange": "14 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Funcionamiento inmediato sin programación previa",
+        "Botón dedicado My Home Screen y acceso rápido a Apps",
+        "Construcción robusta resistente a caídas cotidianas"
+      ],
+      "pros": [
+        "Cero configuración: pones las pilas y controla el televisor al instante",
+        "Excelente alcance infrarrojo incluso con ángulo lateral"
+      ],
+      "cons": [
+        "No incluye teclado QWERTY físico para escribir texto largo"
+      ],
+      "analysis": "En los televisores Panasonic Viera tradicionales, el mando físico opera íntegramente por infrarrojos, lo que lo hace inmune a desincronizaciones Bluetooth pero bastante lento para introducir usuarios y contraseñas en aplicaciones. Mantener el mando original para el zapping diario y apoyarse en la app móvil cuando toca buscar títulos ofrece la combinación más cómoda.",
+      "queryES": "mando original Panasonic Viera N2QAYB",
+      "queryUS": "Panasonic Viera replacement remote N2QAYB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-teclado-trasero-philips",
+      "heading": "Por qué funciona la cara frontal del mando Philips pero no el teclado QWERTY",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos de doble cara de Philips utilizan dos tecnologías distintas al mismo tiempo. La cara frontal con los números y el volumen emite señales infrarrojas (IR) que funcionan siempre, incluso si el mando nunca se ha vinculado. En cambio, el teclado QWERTY trasero y el micrófono transmiten por radiofrecuencia o Bluetooth.",
+        "Cuando las pilas caen por debajo de 1,2 voltios cada una, el chip Bluetooth deja de arrancar mientras el LED infrarrojo frontal sigue teniendo fuerza suficiente para cambiar de canal. Además, un sensor interno de inclinación desactiva el teclado si el mando no está girado prácticamente en horizontal mirando hacia arriba."
+      ],
+      "bullets": [
+        "Cambia ambas pilas por alcalinas nuevas de 1,5V antes de intentar cualquier reinicio.",
+        "Asegúrate de girar el mando completamente boca arriba; si lo inclinas más de 45 grados, el sensor bloquea las teclas.",
+        "Comprueba que no has comprado un mando compatible económico sin chip Bluetooth trasero."
+      ]
+    },
+    {
+      "id": "pasos-emparejar-teclado-philips",
+      "heading": "Pasos exactos para emparejar el teclado trasero Philips Ambilight",
+      "level": 2,
+      "paragraphs": [
+        "Si el cambio de pilas no resuelve el problema, debes forzar el emparejamiento inalámbrico entre el mando y el televisor situándote a menos de un metro de la pantalla:",
+        "En modelos Philips con sistema Saphi o Android TV anteriores a 2021, apunta hacia el logotipo inferior de la tele y mantén pulsados simultáneamente los botones Rojo y Azul de colores durante 3 a 5 segundos hasta que aparezca un mensaje de confirmación en pantalla. En modelos más recientes con Google TV, mantén pulsados los botones Fuentes (Sources) y Emparejar (o Home + Atrás durante 5 segundos) desde el menú Ajustes > Mandos y accesorios."
+      ],
+      "callout": {
+        "label": "Prueba rápida de diagnóstico",
+        "text": "Si el teclado trasero sigue sin escribir tras emparejarlo, abre el menú de Ajustes del televisor > Inalámbrico y redes > Bluetooth y comprueba si el módulo Bluetooth del televisor está activado."
+      }
+    },
+    {
+      "id": "usar-movil-mando-philips-panasonic",
+      "heading": "Cómo controlar televisores Philips y Panasonic desde el móvil por Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el teclado físico falla o cuando tu televisor Panasonic Viera solo cuenta con un mando infrarrojo clásico sin teclas de letras, el smartphone conectado a la misma red Wi-Fi resuelve la escritura al instante.",
+        "Para televisores Philips con Android TV o Google TV, la aplicación oficial Google TV (disponible en iOS y Android) integra un mando virtual con teclado del teléfono para pegar contraseñas directamente. Si tu Philips usa sistema Saphi o Linux, descarga 'Philips TV Remote'. En televisores Panasonic con sistema My Home Screen, instala 'Panasonic TV Remote 3' (o Remote 2 en modelos anteriores a 2018) y activa la opción 'Control por red' o 'VIERA Link / Red' dentro de los ajustes de red del televisor."
+      ],
+      "bullets": [
+        "El móvil y el televisor deben estar en la misma red Wi-Fi (no uses datos móviles ni red de invitados).",
+        "En Panasonic, entra en Menú > Red > Configuración de TV Remote y activa la opción para que la app encuentre la tele.",
+        "Puedes usar el teclado del teléfono para escribir búsquedas en YouTube o contraseñas largas sin fallos."
+      ]
+    },
+    {
+      "id": "teclado-usb-inalambrico-alternativa",
+      "heading": "Alternativa infalible: conectar un mini teclado USB o dongle inalámbrico",
+      "level": 2,
+      "paragraphs": [
+        "Tanto los televisores Philips como los Panasonic Smart TV reconocen teclados USB estándar de ordenador en cualquiera de sus puertos USB traseros o laterales. Si el módulo Bluetooth interno de tu televisor falla o el mando original está descatalogado, conectar un receptor USB de 2,4 GHz de un mini teclado con touchpad cuesta menos de 15 euros y funciona al instante sin configurar apps ni emparejamientos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el teclado trasero de mi Philips escribe letras equivocadas o con retraso?",
+      "answer": "Suele deberse a interferencias en la banda de 2,4 GHz (routers Wi-Fi pegados al televisor) o pilas agotadas. Reemplaza las pilas por alcalinas nuevas y vuelve a emparejar con los botones Rojo y Azul."
+    },
+    {
+      "question": "¿Puedo encender un televisor Panasonic apagado desde la app del móvil?",
+      "answer": "Solo si activas la opción 'Encendido vía LAN / Wake on Wi-Fi' en los ajustes de red del televisor. De lo contrario, cuando la tele entra en reposo profundo corta la tarjeta Wi-Fi y solo responde al mando infrarrojo."
+    },
+    {
+      "question": "¿Sirve la app Philips TV Remote en televisores Philips de 2023 o 2024?",
+      "answer": "Los modelos recientes con Google TV funcionan mejor con la app oficial de Google TV o la app Philips Smart TV actualizada, ya que la antigua app para Saphi no detecta el sistema Google TV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 81,
+  "slug": "como-programar-mando-universal-one-for-all",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Mando One For All (SimpleSet, Código y Magic)",
+  "metaDescription": "Guía práctica de los tres métodos oficiales de One For All (SimpleSet por tecla de marca, código de 4/5 dígitos y clonado Magic) para Contour, Evolve y Essence.",
+  "primaryKeyword": "como programar mando universal one for all",
+  "secondaryKeywords": [
+    "simpleset magic key one for all",
+    "configurar urc1210 urc7145 sin manual"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal one for all",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (SimpleSet / Códigos / Learning)",
+    "compatibility": "Series One For All Contour, Evolve, Essence y Zapper",
+    "programming": "SimpleSet por tecla, código 4/5 dígitos o Magic"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar un mando universal One For All sin manual tienes tres métodos oficiales: SimpleSet (mantener pulsada la tecla Magic y luego la tecla numérica asignada a tu marca hasta que la TV se apague), introducción directa de código de 4 o 5 dígitos tras dos parpadeos del LED, o búsqueda automática si tu televisor es de una marca poco común.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Más económico y directo",
+      "bestFor": "Quienes solo necesitan controlar un televisor mediante SimpleSet o código de 4 dígitos",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Televisores de más de 700 marcas (Samsung, LG, Sony, Philips, Hisense, TCL)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Configuración SimpleSet en menos de 30 segundos",
+        "Tecla Magic dedicada con indicador LED rojo",
+        "Función de aprendizaje tecla a tecla",
+        "Botones grandes y bien espaciados"
+      ],
+      "pros": [
+        "Muy sencillo de programar incluso sin el manual impreso",
+        "Precio muy accesible para sustituir mandos averiados",
+        "Buena respuesta infrarroja en salas medianas"
+      ],
+      "cons": [
+        "Solo controla un único dispositivo (TV)",
+        "Sin retroiluminación ni acceso directo a apps"
+      ],
+      "analysis": "El One For All Contour TV URC1210 es el referente de entrada de la marca para probar los tres métodos de programación descritos en esta guía. Incluye la clásica tecla Magic en la parte superior y un LED rojo muy visible que confirma cada paso con dos parpadeos. Si buscas un mando básico únicamente para el televisor de la cocina o el dormitorio, ofrece compatibilidad sólida y permite copiar funciones concretas de otro mando si algún botón secundario no coincide con tu modelo.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All URC1210 Contour remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Ideal para 4 equipos",
+      "bestFor": "Salones con TV, barra de sonido, decodificador y reproductor multimedia",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Hasta 4 dispositivos simultáneos (TV, STB, Audio, Blu-ray)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Configuración SimpleSet de nueva generación",
+        "Tecla de actividad Watch TV",
+        "Ángulo de emisión ultra amplio (160°)",
+        "Bloqueo de volumen para barra de sonido"
+      ],
+      "pros": [
+        "Unifica cuatro controles en un solo chasis ergonómico",
+        "No requiere apuntar con precisión milimétrica al sensor",
+        "Permite asignar el volumen a un equipo de audio fijo"
+      ],
+      "cons": [
+        "Requiere elegir correctamente el modo de dispositivo antes de programar",
+        "Más botones que un mando dedicado simple"
+      ],
+      "analysis": "El Evolve 4 URC7145 utiliza exactamente la misma lógica de la tecla Magic que el resto de la gama One For All, pero añade selector de dispositivo en la fila superior. Es la opción recomendada si además del televisor quieres controlar un decodificador de TDT/cable o una barra de sonido mediante el bloqueo de volumen integrado.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All URC7145 Evolve 4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-1-simpleset-tecla-marca",
+      "heading": "Método 1: Programación rápida SimpleSet por tecla de marca",
+      "level": 2,
+      "paragraphs": [
+        "SimpleSet es el sistema más rápido de One For All porque agrupa los códigos más frecuentes de las diez marcas principales directamente en las teclas numéricas del 0 al 9. Sirve para los modelos Contour, Essence, Evolve y Smart Control, y no necesitas conocer ningún código numérico previo.",
+        "Antes de empezar, enciende el televisor manualmente y apunta el mando hacia el sensor infrarrojo. Si tu mando es multi-dispositivo (como el Evolve 4), pulsa primero la tecla TV para indicarle qué aparato vas a configurar."
+      ],
+      "bullets": [
+        "Mantén pulsada la tecla Magic (en algunos modelos se llama Setup) durante 3 segundos hasta que el LED rojo parpadee dos veces.",
+        "Consulta la tabla inferior y mantén pulsado sin soltar el número correspondiente a la marca de tu televisor.",
+        "El mando enviará señales de apagado en secuencia cada dos segundos. En cuanto el televisor se apague, suelta inmediatamente la tecla numérica.",
+        "El LED parpadeará dos veces para confirmar que el código quedó guardado en memoria."
+      ],
+      "table": {
+        "caption": "Mapa estándar de teclas SimpleSet para televisores en mandos One For All",
+        "headers": [
+          "Tecla numérica",
+          "Marcas principales asignadas (TV)",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "1",
+            "Bush / Grundig / Haier",
+            "Cubre modelos europeos y chasis Vestel"
+          ],
+          [
+            "2",
+            "Hisense / Hitachi / JVC",
+            "Compatible con Hisense VIDAA y Android TV"
+          ],
+          [
+            "3",
+            "LG / Goldstar",
+            "Incluye Smart TV webOS y LED antiguos"
+          ],
+          [
+            "4",
+            "Panasonic",
+            "Viera LCD, Plasma y OLED"
+          ],
+          [
+            "5",
+            "Philips",
+            "Modelos europeos y TPVision"
+          ],
+          [
+            "6",
+            "Samsung",
+            "Todas las series LED, QLED y Crystal UHD"
+          ],
+          [
+            "7",
+            "Sharp / TCL / Thomson",
+            "Incluye TCL Google TV y Roku TV"
+          ],
+          [
+            "8",
+            "Sony",
+            "Protocolo Bravia SIRCS completo"
+          ],
+          [
+            "9",
+            "Toshiba",
+            "Modelos clásicos y chasis recientes"
+          ],
+          [
+            "0",
+            "Otras marcas / Genéricos",
+            "Búsqueda general si tu marca no está arriba"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-codigo-4-5-digitos",
+      "heading": "Método 2: Introducir un código de 4 o 5 dígitos manualmente",
+      "level": 2,
+      "paragraphs": [
+        "Si SimpleSet no encuentra el perfil exacto o tu marca no aparece en la lista de los diez fabricantes principales, la programación por código directo te permite probar bancos específicos. Los modelos antiguos de One For All usan códigos de 4 dígitos, mientras que las series recientes (Contour, Evolve, Essence) emplean códigos de 4 o 5 dígitos según la revisión.",
+        "Para introducir un código, selecciona primero el dispositivo (TV, STB o Audio), mantén pulsada la tecla Magic hasta que el LED parpadee dos veces y teclea los dígitos del código. Si el código es válido, el LED volverá a parpadear dos veces al pulsar el último número; si emite un parpadeo largo, el código no existe en la memoria de ese modelo."
+      ],
+      "callout": {
+        "label": "Códigos más frecuentes para probar primero",
+        "text": "Samsung: 2051 / 0618 / 0812 • LG: 1423 / 2182 / 0178 • Sony: 1505 / 1825 / 0011 • Philips: 1506 / 0556 / 1867 • Hisense: 2183 / 3519 • TCL: 2434 / 1916. Tras introducirlo, prueba encendido, volumen y menú antes de darlo por definitivo."
+      }
+    },
+    {
+      "id": "metodo-3-busqueda-automatica-clonado",
+      "heading": "Método 3: Búsqueda automática y clonado con tecla Magic (Learning)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ninguna lista de códigos funciona —algo habitual en marcas blancas de supermercado como TD Systems, Engel, Nevir o Infiniton—, puedes lanzar el escaneo completo de la base de datos interna. Mantén pulsada la tecla Magic hasta los dos parpadeos, pulsa 9-9-1 y después presiona la tecla de Encendido/Apagado seguida de Canal + repetidamente cada segundo hasta que el televisor se apague; en ese instante pulsa Magic para guardar.",
+        "Por otro lado, si conservas el mando original pero falla algún botón concreto (como Netflix o el selector de entrada HDMI), la función Learning permite copiar señales infrarrojas directamente. Mantén pulsada la tecla Magic hasta los dos parpadeos, introduce 9-7-5, apunta el mando original a 3 cm del One For All, pulsa la tecla donde quieres guardar la orden y después presiona el botón del mando original hasta que el LED parpadee dos veces."
+      ]
+    },
+    {
+      "id": "solucion-errores-comunes-led",
+      "heading": "Qué significan los parpadeos del LED y cómo resetear el mando",
+      "level": 2,
+      "paragraphs": [
+        "Un parpadeo largo único al confirmar un código o comando indica error de entrada o memoria llena. Antes de dar el mando por averiado, comprueba que las pilas AAA sean alcalinas nuevas, ya que una caída de tensión por debajo de 2,4 V en total provoca que el microcontrolador reinicie la secuencia antes de grabar en la memoria EEPROM.",
+        "Si el mando quedó bloqueado con teclas desordenadas, puedes devolverlo a estado de fábrica fácilmente: mantén pulsada la tecla Magic hasta ver dos parpadeos y marca 9-8-1. El LED parpadeará cuatro veces confirmando el borrado total de códigos y botones aprendidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir un mando One For All",
+    "paragraphs": [
+      "Aunque el procedimiento de programación es muy similar en toda la marca, conviene elegir el modelo adecuado según el número de aparatos de tu salón. Si solo controlas el televisor, el Contour TV URC1210 evita confusiones al no tener botones de cambio de modo que puedan pulsarse por accidente.",
+      "En cambio, si tienes un televisor conectado a una barra de sonido o decodificador sin HDMI-CEC, elige un modelo multi-dispositivo como el Evolve 4 URC7145 o el Essence 4. Asegúrate siempre de que el equipo a controlar funcione por infrarrojos y no exclusivamente por Bluetooth o radiofrecuencia, ya que los mandos universales IR estándar no pueden emparejarse por Bluetooth con Amazon Fire TV Stick o Apple TV antiguos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el LED parpadea dos veces pero no controla mi televisor?",
+      "answer": "Dos parpadeos confirman que el código existe en la base de datos del mando, pero no necesariamente que corresponda al protocolo exacto de tu modelo de TV. Repite el método SimpleSet o prueba el siguiente código de la lista de tu marca."
+    },
+    {
+      "question": "¿Se borra la programación al cambiar las pilas?",
+      "answer": "No. Los mandos One For All utilizan memoria EEPROM no volátil que conserva los códigos y las teclas aprendidas aunque retires las pilas durante varios días."
+    },
+    {
+      "question": "¿Sirve el método SimpleSet para un decodificador o barra de sonido?",
+      "answer": "Sí, en los modelos multi-dispositivo (como Evolve 4 o Essence). Solo debes pulsar primero la tecla del aparato correspondiente (STB o Audio) antes de mantener pulsada la tecla Magic y consultar la tabla de marcas de esa categoría."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

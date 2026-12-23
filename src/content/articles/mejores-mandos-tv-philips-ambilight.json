@@ -1,0 +1,291 @@
+{
+  "id": 147,
+  "slug": "mejores-mandos-tv-philips-ambilight",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos para TV Philips Ambilight: Voz, Teclado e IR",
+  "metaDescription": "Comparamos mandos originales con botón Ambilight y repuestos universales dedicados para televisores Philips Android TV, Google TV, Titan OS y Saphi.",
+  "primaryKeyword": "mejores mandos tv philips ambilight",
+  "secondaryKeywords": [
+    "repuesto mando philips smart tv",
+    "mando boton ambilight philips"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos tv philips ambilight",
+  "amazonBrandsModels": [
+    "Philips YKF474-B001",
+    "One For All URC4913",
+    "Philips 398GR10BEPHN0041BC",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR RC6) + Bluetooth Voz (según modelo)",
+    "compatibility": "Philips Ambilight (Google TV, Android TV, Titan OS y Saphi)",
+    "programming": "Sin código (IR directo) o emparejamiento Pair por Bluetooth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "10 min de lectura",
+  "wordCount": 1910,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor mando para una TV Philips Ambilight depende de si necesitas control por voz Bluetooth o un reemplazo infrarrojo resistente. El Philips 398GR10BEPHN0041BC (o YKF474-B001 según generación) recupera el micrófono y el botón directo Ambilight, mientras que el One For All URC4913 es el mejor repuesto dedicado para uso diario sin configuración.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores mandos de repuesto para televisores Philips Ambilight",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Conectividad",
+      "Botón Ambilight",
+      "Voz / Micrófono"
+    ],
+    "rows": [
+      [
+        "Philips YKF474-B001",
+        "Original / OEM",
+        "IR + Bluetooth",
+        "Sí (dedicado)",
+        "Sí (Google Assistant)"
+      ],
+      [
+        "One For All URC4913",
+        "Repuesto dedicado Philips",
+        "IR + Aprendizaje",
+        "Sí (dedicado)",
+        "No"
+      ],
+      [
+        "Philips 398GR10BEPHN0041BC",
+        "Original moderno",
+        "IR + Bluetooth",
+        "Sí (dedicado)",
+        "Sí (Voz + retroiluminación según serie)"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "Universal 4 en 1",
+        "IR + Aprendizaje",
+        "Configurable por aprendizaje",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips YKF474-B001",
+      "badge": "Original Android/Google TV",
+      "bestFor": "Televisores Philips Ambilight Android TV y Google TV (series OLED y PUS 2019-2023)",
+      "signalType": "Infrarrojos (IR RC6) + Bluetooth",
+      "compatibilityScope": "Philips PUS7505, PUS8505, PUS8506, OLED706, OLED806 y equivalentes",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "24 € – 38 € / $26 – $42",
+      "keySpecs": [
+        "Micrófono integrado para búsquedas por voz en Google Assistant",
+        "Tecla física directa Ambilight para cambiar modos de luz trasera",
+        "Accesos rápidos a Netflix, Rakuten TV y Prime Video",
+        "Emparejamiento Bluetooth sencillo con la tecla PAIR"
+      ],
+      "pros": [
+        "Mantiene el 100% de funciones originales, incluida la voz por Bluetooth",
+        "Encendido instantáneo por IR aunque el Bluetooth entre en reposo",
+        "Acabado de botones con tacto firme y buena respuesta en cruceta"
+      ],
+      "cons": [
+        "Precio más elevado que un repuesto infrarrojo genérico",
+        "Las versiones económicas sin Bluetooth no permiten usar el botón de micrófono"
+      ],
+      "analysis": "El Philips YKF474-B001 es la referencia de fábrica que equipan decenas de televisores Philips Ambilight con Android TV y Google TV. Su punto fuerte es la combinación híbrida de infrarrojos bajo protocolo Philips RC6 para encendido y funciones básicas, junto con enlace Bluetooth para el micrófono de Google Assistant y una respuesta sin retardos desde cualquier ángulo. Incluye el botón específico de Ambilight en la parte superior izquierda para alternar entre seguimiento de vídeo, audio o luz fija de ambiente sin entrar a los ajustes de pantalla. Si compras este modelo, revisa bien la descripción del vendedor para confirmar que incluye el módulo Bluetooth activo y no es una copia solo IR con el icono de micrófono decorativo. Para enlazarlo por primera vez, basta mantener pulsado el botón PAIR durante 3 segundos cerca del televisor.",
+      "queryES": "mando original philips ykf474 b001",
+      "queryUS": "philips ykf474 b001 replacement remote control"
+    },
+    {
+      "name": "One For All URC4913",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Quienes buscan un mando robusto para cualquier Philips Ambilight sin usar voz",
+      "signalType": "Infrarrojos (IR) + Aprendizaje",
+      "compatibilityScope": "Todos los televisores Philips (Saphi, Titan OS, Android TV, Google TV y LED clásicos)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "17 € – 22 € / $18 – $24",
+      "keySpecs": [
+        "Incluye botón físico dedicado para Ambilight, Sources y Smart TV",
+        "Funciona directamente en televisores Philips sin programación previa",
+        "Función de aprendizaje para copiar botones de barra de sonido o decodificador",
+        "Diseño ergonómico resistente a caídas con base antideslizante"
+      ],
+      "pros": [
+        "Precio muy ajustado y disponibilidad constante",
+        "Conserva el botón Ambilight que casi todos los universales pierden",
+        "Permite controlar el volumen de una barra de sonido mediante aprendizaje IR"
+      ],
+      "cons": [
+        "No tiene micrófono ni conectividad Bluetooth",
+        "Requiere apuntar hacia el receptor infrarrojo del televisor"
+      ],
+      "analysis": "El One For All URC4913 está diseñado exclusivamente como reemplazo para televisores Philips, lo que marca una diferencia enorme frente a los mandos universales genéricos. Su mayor acierto es incluir el botón dedicado de Ambilight junto con las teclas de Menú, Guía, Opciones y accesos directos a plataformas de streaming. Al sacar el mando de la caja y ponerle las pilas, funciona al instante en la inmensa mayoría de modelos Philips Saphi, Titan OS y Android TV gracias a los códigos RC6 pregrabados. Además, su memoria de aprendizaje infrarrojo permite que los botones de volumen controlen una barra de sonido externa conectada por cable óptico sin necesidad de usar un segundo mando. Es la opción más duradera y económica si no utilizas dictado por voz en el televisor.",
+      "queryES": "one for all urc4913 mando philips",
+      "queryUS": "one for all urc4913 philips replacement remote"
+    },
+    {
+      "name": "Philips 398GR10BEPHN0041BC",
+      "badge": "Gama alta y reciente",
+      "bestFor": "Modelos Philips Ambilight recientes (series 2022-2025, Google TV y Titan OS)",
+      "signalType": "Infrarrojos (IR) + Bluetooth",
+      "compatibilityScope": "Philips PUS8807, PUS8808, OLED807, OLED808, OLED908 y series nuevas",
+      "powerOrBattery": "2× pilas AAA (o USB-C en variantes de gama OLED)",
+      "priceRange": "29 € – 45 € / $32 – $49",
+      "keySpecs": [
+        "Diseño estilizado con acabado metalizado o tacto suave según versión",
+        "Tecla directa de Ambilight y acceso rápido a Google Assistant / Alexa",
+        "Baja latencia vía Bluetooth para navegar por menús pesados de Google TV",
+        "Distribución moderna con menos botones redundantes"
+      ],
+      "pros": [
+        "Ergonomía superior y tacto premium acorde a televisores OLED y MiniLED",
+        "Navegación fluida por Bluetooth sin apuntar a la pantalla",
+        "Total compatibilidad con comandos de voz y perfiles de imagen"
+      ],
+      "cons": [
+        "Es el repuesto más caro de la comparativa",
+        "Algunos modelos antiguos Saphi no aprovechan el enlace Bluetooth"
+      ],
+      "analysis": "La serie de mandos 398GR10BEPHN0041BC representa la evolución moderna de Philips para sus televisores Ambilight de gama media-alta y OLED con Google TV y Titan OS. Frente a los mandos alargados llenos de teclas de teletexto de hace unos años, este diseño apuesta por una cruceta central muy precisa, botones de volumen tipo balancín o pulsación limpia y accesos inmediatos a Ambilight y micrófono. La conexión Bluetooth responde con inmediatez en interfaces exigentes como Google TV, evitando los típicos saltos dobles que a veces provocan los mandos infrarrojos baratos. Conviene verificar en la ficha técnica de tu televisor si el modelo de fábrica traía retroiluminación por sensor de movimiento, característica presente en las variantes destinadas a la serie OLED800 y OLED900.",
+      "queryES": "mando philips 398gr10bephn0041bc",
+      "queryUS": "philips 398gr10bephn0041bc remote control"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Multidispositivo 4 en 1",
+      "bestFor": "Salones con TV Philips Ambilight, decodificador de operadora y barra de sonido",
+      "signalType": "Infrarrojos (IR) + Aprendizaje tecla a tecla",
+      "compatibilityScope": "TV Philips + 3 dispositivos adicionales (barra, TDT, Blu-ray)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Control unificado de hasta 4 equipos desde un único mando",
+        "Modo Watch TV para combinar imagen de Philips y audio de barra",
+        "Ángulo de emisión IR extra amplio de hasta 160°",
+        "Base de códigos Philips actualizada con aprendizaje manual"
+      ],
+      "pros": [
+        "Sustituye al mando de la TV, al del decodificador y al del equipo de sonido",
+        "Muy buena construcción y separación clara entre bloques de botones",
+        "Configurable en menos de tres minutos"
+      ],
+      "cons": [
+        "No trae botón impreso con el nombre Ambilight (hay que asignarlo a una tecla de color)",
+        "Sin micrófono Bluetooth para búsquedas por voz"
+      ],
+      "analysis": "Si tu problema no es solo reponer el mando de tu televisor Philips, sino reducir el desorden de tres o cuatro controles remotos sobre la mesa del salón, el One For All Evolve 4 URC7145 es la solución más práctica. Permite asignar la televisión Philips al botón TV, la barra de sonido al botón Audio y el decodificador de cable o satélite al botón STB. Aunque no lleva una tecla rotulada como Ambilight de fábrica, puedes mapear esa función en cualquiera de las teclas de color o en una tecla libre mediante su sistema de códigos avanzados o aprendizaje infrarrojo si todavía conservas el mando viejo parcialmente operativo.",
+      "queryES": "one for all evolve 4 urc7145",
+      "queryUS": "one for all evolve 4 urc7145 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-sistemas-philips",
+      "heading": "Saphi, Titan OS, Android TV y Google TV: qué cambia en el mando",
+      "level": 2,
+      "paragraphs": [
+        "Philips comercializa televisores Ambilight con cuatro plataformas distintas según el año y la gama, y eso influye directamente en el mando que necesitas. Los modelos con Saphi y el reciente Titan OS utilizan sistemas ligeros donde la mayoría de interacciones se realizan por infrarrojos clásico (protocolo Philips RC6), por lo que un repuesto dedicado como el One For All URC4913 cubre el 100% de su uso diario.",
+        "En cambio, los televisores Philips con Android TV y Google TV incorporan búsqueda por voz mediante Google Assistant. Para que el botón del micrófono funcione, el mando necesita obligatoriamente chip Bluetooth y emparejamiento previo con el televisor, algo que solo ofrecen los mandos originales como el YKF474-B001 o el 398GR10BEPHN0041BC."
+      ],
+      "table": {
+        "caption": "Qué mando elegir según el sistema operativo de tu Philips Ambilight",
+        "headers": [
+          "Sistema operativo TV",
+          "¿Usa Bluetooth para voz?",
+          "Mando recomendado"
+        ],
+        "rows": [
+          [
+            "Android TV (2018-2022)",
+            "Sí (Google Assistant)",
+            "Philips YKF474-B001"
+          ],
+          [
+            "Google TV (2023-2026)",
+            "Sí (Google Assistant)",
+            "Philips 398GR10BEPHN0041BC"
+          ],
+          [
+            "Saphi / Titan OS",
+            "Opcional / Mayoría IR",
+            "One For All URC4913"
+          ],
+          [
+            "Philips + Barra + Decodificador",
+            "No (IR unificado)",
+            "One For All Evolve 4 URC7145"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-boton-ambilight",
+      "heading": "Por qué es clave conservar el botón físico de Ambilight",
+      "level": 2,
+      "paragraphs": [
+        "La principal seña de identidad de estos televisores es la iluminación LED trasera dinámica. Cuando utilizas un mando universal genérico barato, puedes encender la pantalla y cambiar de canal, pero pierdes el acceso inmediato al menú de Ambilight.",
+        "Sin esa tecla física, cada vez que quieras pasar de modo Seguir vídeo a Luz de ambiente (o apagar los LED traseros para ver una película oscura sin reflejos) tendrás que navegar por cuatro o cinco niveles dentro de Ajustes > Imagen > Ambilight. Tanto los originales Philips como el One For All URC4913 mantienen ese botón en el primer plano."
+      ]
+    },
+    {
+      "id": "mando-con-teclado-qwerty-trasero",
+      "heading": "Qué pasó con los mandos Philips con teclado QWERTY trasero",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios que tuvieron un televisor Philips entre 2014 y 2019 recuerdan los mandos de doble cara con teclado físico QWERTY en la parte posterior. Philips fue abandonando progresivamente ese formato en sus gamas recientes en favor de micrófonos de voz y teclados en pantalla más rápidos.",
+        "Si tu televisor antiguo traía teclado trasero y ese mando se ha estropeado, puedes reemplazarlo sin problema por el One For All URC4913 o por un mando original de generación equivalente; perderás el teclado físico trasero, pero todas las funciones de Smart TV, Ambilight y navegación seguirán funcionando sin configuración."
+      ],
+      "callout": {
+        "label": "Cómo emparejar un mando Bluetooth Philips",
+        "text": "Coloca pilas nuevas, apaga y vuelve a encender el televisor si lleva días bloqueado y mantén pulsado el botón PAIR (o las teclas Fuente + Rojo durante 3 segundos según modelo) a menos de 1 metro de la pantalla hasta que aparezca el aviso de mando vinculado."
+      }
+    },
+    {
+      "id": "cuidado-copias-sin-bluetooth",
+      "heading": "Cómo detectar copias económicas que prometen voz pero solo tienen IR",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar referencias como YKF474 en marketplaces, aparecen clones económicos de 8 o 10 euros con exactamente la misma carcasa e iconos, incluido el botón de micrófono. Sin embargo, al recibirlos descubres que no emparejan por Bluetooth.",
+        "Esos clones eliminan el módulo de radio Bluetooth y el micrófono interno para abaratar costes, funcionando únicamente por infrarrojos. Sirven perfectamente como mando básico de emergencia si solo quieres subir volumen y abrir Netflix, pero si valoras la búsqueda por voz, exige siempre que la ficha especifique conectividad Bluetooth y función Pair operativa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar",
+    "paragraphs": [
+      "Empieza identificando si realmente usas los comandos de voz en tu televisor Philips. Si dictas títulos en YouTube o Prime Video desde el mando, ve directo a un repuesto original con Bluetooth certificado como el YKF474-B001 o el 398GR10BEPHN0041BC, comprobando la referencia exacta en la etiqueta trasera de la tapa de las pilas de tu mando anterior.",
+      "Si en cambio prefieres un mando resistente a caídas, económico y sin complicaciones de emparejamiento Bluetooth —por ejemplo para una segunda residencia, personas mayores o uso diario intensivo—, el One For All URC4913 ofrece el equilibrio más sólido del mercado gracias a su botón dedicado de Ambilight y su durabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo sé qué referencia exacta de mando original usa mi TV Philips Ambilight?",
+      "answer": "Retira la tapa de las pilas de tu mando original o busca la pegatina blanca en el interior del compartimento: ahí aparece el código de fábrica (como YKF474-B001 o 398GR10B...). También puedes buscar el número de modelo completo de tu televisor (ejemplo 55PUS8506/12) en la etiqueta trasera."
+    },
+    {
+      "question": "¿El One For All URC4913 permite encender y apagar las luces Ambilight?",
+      "answer": "Sí. Incluye un botón físico específico etiquetado como Ambilight que abre el menú rápido de estilos de iluminación trasera igual que el mando original."
+    },
+    {
+      "question": "¿Por qué el botón de micrófono de mi mando Philips nuevo no responde?",
+      "answer": "Primero comprueba que el mando esté emparejado por Bluetooth en Ajustes > Conexiones inalámbricas y redes > Mando a distancia. Si no aparece en la lista y no responde al botón PAIR, es probable que hayas adquirido una versión compatible solo por infrarrojos sin chip Bluetooth."
+    },
+    {
+      "question": "¿Un mando nuevo de Philips funciona con un modelo antiguo Saphi o LED?",
+      "answer": "Sí, en todas las funciones infrarrojas básicas (encendido, volumen, canales, menú y Ambilight) porque Philips mantiene la base de códigos RC6 desde hace más de una década."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

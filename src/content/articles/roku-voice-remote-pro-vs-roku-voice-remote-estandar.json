@@ -1,0 +1,276 @@
+{
+  "id": 213,
+  "slug": "roku-voice-remote-pro-vs-roku-voice-remote-estandar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Roku Voice Remote Pro vs Roku Voice Remote Estándar: Comparativa",
+  "metaDescription": "Evaluamos si vale la pena actualizar al Roku Voice Remote Pro recargable frente al modelo estándar con pilas AAA: batería, luz de botones y buscador perdido.",
+  "primaryKeyword": "roku voice remote pro vs estandar",
+  "secondaryKeywords": [
+    "control remoto roku recargable vs pilas",
+    "diferencias mandos roku"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: roku voice remote pro vs estandar",
+  "amazonBrandsModels": [
+    "Roku Voice Remote Pro 2nd Ed",
+    "Roku Voice Remote RCAL7R",
+    "TCL RC280 Roku"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi Direct (RF) + IR 38 kHz",
+    "compatibility": "Reproductores Roku Express, Streaming Stick, Ultra y Roku TV",
+    "programming": "Emparejamiento RF automático + aprendizaje IR para TV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roku Voice Remote Pro (2.ª edición) supera al modelo estándar gracias a su batería recargable USB-C, botones retroiluminados, buscador de mando perdido y accesos rápidos. El Roku Voice Remote estándar (RCAL7R) cumple bien con voz y control de TV usando pilas AAA, siendo la opción económica si no ves la tele a oscuras.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Roku Voice Remote Pro vs Estándar vs TCL RC280",
+    "headers": [
+      "Característica",
+      "Roku Voice Remote Pro (2.ª Ed.)",
+      "Roku Voice Remote Estándar (RCAL7R)",
+      "TCL RC280 (Roku TV)"
+    ],
+    "rows": [
+      [
+        "Señal",
+        "Wi-Fi Direct (RF) + IR",
+        "Wi-Fi Direct (RF) + IR",
+        "Infrarrojo (IR 38 kHz)"
+      ],
+      [
+        "Alimentación",
+        "Batería interna USB-C",
+        "2× pilas AAA",
+        "2× pilas AAA"
+      ],
+      [
+        "Retroiluminación",
+        "Sí, por movimiento",
+        "No",
+        "No"
+      ],
+      [
+        "Voz / Micrófono",
+        "Sí, botón dedicado",
+        "Sí, botón dedicado",
+        "No"
+      ],
+      [
+        "Buscador sonoro",
+        "Sí, altavoz integrado",
+        "No",
+        "No"
+      ],
+      [
+        "Accesos rápidos",
+        "Guía + Inicio rápido",
+        "4 botones fijos de apps",
+        "4 botones fijos de apps"
+      ],
+      [
+        "Compatibilidad",
+        "Roku OS y Roku TV",
+        "Roku OS y Roku TV",
+        "Solo Roku TV (TCL/Hisense)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roku Voice Remote Pro 2nd Ed",
+      "badge": "Mejor experiencia global",
+      "bestFor": "Usuarios diarios que ven series de noche y evitan pilas",
+      "signalType": "Wi-Fi Direct (RF) + IR 38 kHz",
+      "compatibilityScope": "Roku Express, Stick, Ultra y Roku TV",
+      "powerOrBattery": "Batería recargable USB-C (hasta 3 meses)",
+      "priceRange": "30 € – 35 € / $29 – $30",
+      "keySpecs": [
+        "Botones con retroiluminación blanca automática",
+        "Puerto de carga USB-C universal",
+        "Altavoz integrado para Lost Remote Finder",
+        "Botón de guía en vivo y acceso rápido"
+      ],
+      "pros": [
+        "Autonomía de varios meses con carga rápida USB-C",
+        "Retroiluminación práctica en habitaciones oscuras",
+        "Localizador sonoro eficaz desde app o Roku Ultra"
+      ],
+      "cons": [
+        "Eliminó el jack de 3.5 mm para auriculares",
+        "Sin micrófono manos libres constante"
+      ],
+      "analysis": "La segunda edición del Roku Voice Remote Pro mejora justo lo que faltaba frente al modelo estándar. El salto a USB-C permite cargarlo con el mismo cable del móvil, y su batería dura alrededor de un 50 % más que la primera generación. Al cogerlo de noche, un acelerómetro ilumina la cruceta y los botones principales sin deslumbrar. Además, mantiene el altavoz interno para hacerlo sonar mediante la app móvil de Roku cuando se pierde entre cojines. Sus únicos recortes respecto al Pro original son la ausencia del conector jack de auriculares y del interruptor manos libres.",
+      "queryES": "Roku Voice Remote Pro 2da generacion mando",
+      "queryUS": "Roku Voice Remote Pro 2nd Edition"
+    },
+    {
+      "name": "Roku Voice Remote RCAL7R",
+      "badge": "Equilibrio y ahorro",
+      "bestFor": "Segundos televisores o reemplazo económico con voz",
+      "signalType": "Wi-Fi Direct (RF) + IR 38 kHz",
+      "compatibilityScope": "Roku Express 4K+, Stick, Ultra y Roku TV",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "20 € – 24 € / $19 – $20",
+      "keySpecs": [
+        "Enlace RF sin necesidad de apuntar al equipo",
+        "Micrófono integrado activado por botón",
+        "Control IR de encendido y volumen del televisor",
+        "4 teclas fijas de plataformas de streaming"
+      ],
+      "pros": [
+        "Controla el reproductor oculto tras el televisor",
+        "Precio contenido y uso inmediato",
+        "Ligero y resistente a caídas"
+      ],
+      "cons": [
+        "Requiere pilas AAA periódicamente",
+        "Sin retroiluminación ni buscador sonoro"
+      ],
+      "analysis": "El Roku Voice Remote estándar (RCAL7R) es el mando incluido con la mayoría de Streaming Stick y Express 4K+. Comparte con el Pro lo esencial: enlace bidireccional Wi-Fi Direct para manejar un Roku escondido tras la pantalla, más emisor IR frontal para encender y ajustar el volumen del televisor. Su micrófono responde rápido al buscar títulos o activar subtítulos. A cambio, prescinde de iluminación nocturna, altavoz buscador y personalización en las cuatro teclas inferiores de streaming.",
+      "queryES": "Roku Voice Remote RCAL7R mando original",
+      "queryUS": "Roku Voice Remote RCAL7R"
+    },
+    {
+      "name": "TCL RC280 Roku",
+      "badge": "Básico infrarrojo TV",
+      "bestFor": "Reemplazo barato exclusivo para televisores Roku TV",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Exclusivo para televisores Roku TV (TCL, Hisense)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "8 € – 12 € / $7 – $10",
+      "keySpecs": [
+        "Emisión infrarroja directa sin emparejamiento",
+        "Cruceta Roku con volumen lateral",
+        "Tecla asterisco (*) de ajustes rápidos",
+        "Sin consumo RF en reposo"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un Voice Remote",
+        "Las pilas AAA superan el año de uso",
+        "Funciona al instante en cualquier Roku TV"
+      ],
+      "cons": [
+        "No compatible con Roku Stick ni Express por RF",
+        "Exige apuntar directamente al sensor del televisor"
+      ],
+      "analysis": "El TCL RC280 es el escalón básico para televisores con Roku TV integrado. Al operar únicamente por infrarrojos a 38 kHz, no requiere emparejamiento ni incluye micrófono, pero ofrece un precio mínimo y una autonomía superior al año con dos pilas AAA. Es importante verificar tu equipo: si usas un Roku Streaming Stick conectado por HDMI detrás del televisor, este mando infrarrojo no funcionará.",
+      "queryES": "TCL RC280 mando Roku TV",
+      "queryUS": "TCL RC280 Roku TV Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bateria-usb-c-frente-a-pilas-aaa",
+      "heading": "Batería recargable USB-C frente a pilas AAA: coste y comodidad real",
+      "level": 2,
+      "paragraphs": [
+        "La primera diferencia práctica está en la alimentación. El Roku Voice Remote Pro (2.ª edición) integra una batería de litio recargable por USB-C que aguanta entre dos y tres meses con uso diario. Cuando baja del 15 %, el televisor muestra un aviso en pantalla para enchufarlo unos minutos.",
+        "El Voice Remote estándar funciona con dos pilas AAA que duran de cuatro a seis meses según el uso del micrófono. A lo largo de tres años, el gasto en pilas alcalinas acaba igualando los 10 euros o dólares de diferencia entre ambos mandos."
+      ],
+      "bullets": [
+        "USB-C universal en el Pro 2.ª Ed., compatible con cargadores de móvil.",
+        "El estándar admite pilas AAA recargables si ya tienes cargador en casa.",
+        "El sensor de movimiento apaga la luz del Pro tras unos segundos para ahorrar energía."
+      ],
+      "callout": {
+        "label": "Dato técnico de compatibilidad",
+        "text": "Comprueba que el Pro sea la 2.ª edición (USB-C). La 1.ª edición usaba micro-USB y menor batería, aunque incluía jack de 3.5 mm."
+      }
+    },
+    {
+      "id": "retroiluminacion-y-buscador-de-mando-perdido",
+      "heading": "Retroiluminación nocturna y buscador de mando perdido",
+      "level": 2,
+      "paragraphs": [
+        "Ver cine a oscuras revela rápido la carencia del modelo estándar, donde las teclas laterales de volumen y silencio se confunden al tacto. El modelo Pro incorpora LED blancos suaves bajo los botones principales que se activan automáticamente al levantarlo.",
+        "Además, el Pro integra un altavoz piezoeléctrico para el localizador Lost Remote Finder. Al activarlo desde la app móvil de Roku o desde el botón físico de un Roku Ultra, el mando emite un pitido claro incluso debajo de una manta."
+      ],
+      "table": {
+        "caption": "Funciones de confort diario en cada modelo",
+        "headers": [
+          "Función",
+          "Voice Remote Pro (2.ª Ed.)",
+          "Voice Remote Estándar"
+        ],
+        "rows": [
+          [
+            "Luz en botones",
+            "Sí (automática)",
+            "No"
+          ],
+          [
+            "Pitido localizador",
+            "Sí (altavoz interno)",
+            "No"
+          ],
+          [
+            "Control TV (IR/CEC)",
+            "Sí",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "botones-programables-y-control-por-voz",
+      "heading": "Botones de acceso rápido y control por voz",
+      "level": 2,
+      "paragraphs": [
+        "Ambos mandos oficiales utilizan Wi-Fi Direct para el reproductor y un emisor IR frontal para el televisor o barra de sonido. El reconocimiento de voz funciona con idéntica precisión al pulsar el botón dedicado.",
+        "En accesos directos, la 2.ª edición del Pro sustituye los antiguos botones programables 1 y 2 por una tecla de Guía de TV en vivo y un botón de Inicio Rápido (cohete) configurable en pantalla. El estándar te limita a cuatro logotipos fijos."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-reproductores-antiguos-y-roku-tv",
+      "heading": "Compatibilidad exacta con dispositivos Roku y Roku TV",
+      "level": 2,
+      "paragraphs": [
+        "Ambos mandos de voz son compatibles con televisores Roku TV (TCL, Hisense, Sharp) y reproductores modernos: Roku Express 4K+, Streaming Stick+, Streaming Stick 4K, Premiere y Ultra.",
+        "Quedan fuera únicamente equipos veteranos exclusivos de infrarrojos como el Roku Express original (3700) o el Roku 1 (2710), que carecen de receptor RF para emparejar mandos de voz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir entre Roku Pro y Estándar",
+    "paragraphs": [
+      "Si el mando va al salón principal, lo usa toda la familia y ves series con poca luz, el Roku Voice Remote Pro (2.ª edición) compensa su precio extra desde la primera semana gracias a la retroiluminación, la carga USB-C y el buscador sonoro.",
+      "El Voice Remote estándar (RCAL7R) es la elección sensata para dormitorios secundarios o si ya utilizas pilas AAA recargables. Verifica siempre que tu reproductor Roku no sea un modelo antiguo exclusivamente infrarrojo antes de comprarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Roku Voice Remote Pro 2.ª edición tiene jack para auriculares?",
+      "answer": "No. Roku eliminó el conector de 3.5 mm en la segunda edición (USB-C) para priorizar batería y retroiluminación. La escucha privada sigue disponible mediante la app móvil de Roku."
+    },
+    {
+      "question": "¿Cómo se empareja un Roku Voice Remote nuevo?",
+      "answer": "Mantén pulsado el botón de emparejamiento junto al puerto USB-C o bajo la tapa de pilas durante 5 segundos hasta que parpadee el LED verde; el Roku lo detectará en pantalla automáticamente."
+    },
+    {
+      "question": "¿Puedo controlar el volumen de mi barra de sonido?",
+      "answer": "Sí, mediante HDMI-CEC (ARC/eARC) o configurando el emisor IR del mando desde Ajustes > Mandos y dispositivos."
+    },
+    {
+      "question": "¿Qué cambia entre la 1.ª y la 2.ª edición del Pro?",
+      "answer": "La 1.ª edición tiene jack de auriculares, micro-USB y voz manos libres sin luz; la 2.ª edición añade USB-C, retroiluminación automática y más batería, perdiendo el jack y el manos libres continuo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 192,
+  "slug": "usar-mando-multimedia-ps5-xbox-streaming-sin-gastar-mando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Controlar Streaming en PS5 y Xbox con Mando Multimedia o TV",
+  "metaDescription": "Usa el mando multimedia oficial o el propio mando de tu televisor mediante HDMI-CEC para navegar en Netflix y Prime Video sin agotar la batería del mando de juegos.",
+  "primaryKeyword": "mando multimedia ps5 xbox series streaming",
+  "secondaryKeywords": [
+    "controlar netflix youtube ps5 xbox con mando tv",
+    "hdmi cec consolas"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre mando multimedia ps5 xbox series streaming",
+  "amazonBrandsModels": [
+    "One For All Streamer URC7935",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "HDMI-CEC / IR (Xbox) / Bluetooth (PS5)",
+    "compatibility": "PlayStation 5, Xbox Series X|S, Xbox One y Smart TV 4K",
+    "programming": "Activación HDMI-CEC en ajustes o emparejamiento BT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1159,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes controlar Netflix, YouTube o Prime Video en PS5 y Xbox Series X|S sin gastar batería del DualSense o del mando de Xbox activando HDMI-CEC en los ajustes de la consola y el televisor: así usarás las flechas y el botón OK del mando de tu tele. Si prefieres un controlador dedicado, Xbox Series acepta mandos infrarrojos directamente en su sensor frontal, mientras que PS5 requiere mandos Bluetooth oficiales o universales compatibles.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Streamer URC7935",
+      "badge": "Ideal para streaming y Xbox",
+      "bestFor": "Controlar televisor, barra de sonido y Xbox Series X|S desde un solo mando ergonómico",
+      "signalType": "IR con aprendizaje",
+      "compatibilityScope": "Xbox One, Xbox Series X|S (vía IR), televisores, Apple TV y barras de sonido",
+      "powerOrBattery": "4× AAA",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "4 teclas de acceso rápido personalizables para apps",
+        "Control simultáneo de TV, barra de sonido y reproductor/Xbox",
+        "Anillo LED multicolor retroiluminado",
+        "Función de aprendizaje IR para copiar cualquier botón"
+      ],
+      "pros": [
+        "No requiere configuración compleja para manejar Xbox por IR",
+        "Botones grandes de reproducción y volumen independientes",
+        "Muy cómodo para manejar a oscuras"
+      ],
+      "cons": [
+        "No controla PS5 de forma directa por Bluetooth (solo vía HDMI-CEC del televisor)",
+        "Usa 4 pilas AAA en lugar de batería recargable"
+      ],
+      "analysis": "El One For All Streamer URC7935 resuelve el problema típico de tener que cambiar de mando al pasar de la televisión a la consola. En Xbox Series X|S y Xbox One, que conservan un receptor infrarrojo oculto junto al botón de emparejamiento, basta seleccionar el código de Xbox para navegar por los menús de Plex, Disney+ o YouTube al instante. En PlayStation 5, al carecer la consola de puerto IR, el URC7935 la controla enviando órdenes al televisor para que este las reenvíe por el cable HDMI mediante HDMI-CEC.",
+      "queryES": "One For All Streamer URC7935 mando",
+      "queryUS": "One For All Streamer Remote URC7935"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Universal Bluetooth + IR",
+      "bestFor": "Usuarios que alternan entre PS5/Xbox, reproductor Blu-ray y Smart TV",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Hasta 15 equipos (consolas vía CEC/IR, Fire TV, Nvidia Shield, TV y AVR)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "54 € – 65 € / $59 – $69",
+      "keySpecs": [
+        "Soporte dual infrarrojo y Bluetooth",
+        "Pantalla OLED superior con selector de dispositivos",
+        "Retroiluminación activada por movimiento",
+        "Macros de encendido/apagado para cine"
+      ],
+      "pros": [
+        "Reemplaza hasta 15 mandos en una sola carcasa",
+        "Autonomía muy alta con dos pilas AA"
+      ],
+      "cons": [
+        "Sony restringe el emparejamiento Bluetooth directo de mandos genéricos en PS5",
+        "Precio superior al de un mando multimedia oficial"
+      ],
+      "analysis": "El SofaBaton U2 es una alternativa sólida cuando además de la consola tienes un receptor AV o un Apple TV en el mismo mueble. Permite asignar la navegación por HDMI-CEC a través del televisor para PS5 o el control directo IR en Xbox, manteniendo los botones de volumen ligados siempre a la barra de sonido o amplificador.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "activar-hdmi-cec-ps5-xbox",
+      "heading": "Cómo activar HDMI-CEC en PS5 y Xbox paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "HDMI-CEC (Consumer Electronics Control) permite que el mando de tu televisor envíe pulsaciones de dirección, selección y retorno a través del propio cable HDMI hacia la consola. Así evitas gastar la batería del DualSense o pulsar el stick analógico sin querer mientras ves una película.",
+        "Cada fabricante de televisores bautiza HDMI-CEC con un nombre comercial distinto: Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony y EasyLink en Philips. Debes activarlo tanto en el televisor como en la consola."
+      ],
+      "bullets": [
+        "En PS5: ve a Ajustes > Sistema > HDMI y activa 'Activar enlace de dispositivo HDMI'. Opcionalmente activa 'Activar reproducción con un solo toque' para encender la tele al iniciar la consola.",
+        "En Xbox Series X|S y Xbox One: entra en Perfil y sistema > Configuración > General > Opciones de pantalla y TV > Control de dispositivos > HDMI-CEC y marca 'HDMI-CEC' y 'Permitir que otros dispositivos envíen comandos'.",
+        "En el televisor: asegúrate de que el control CEC está habilitado para la entrada HDMI donde conectaste la consola."
+      ]
+    },
+    {
+      "id": "diferencias-ps5-y-xbox-infrarrojos",
+      "heading": "Diferencias técnicas entre PS5 y Xbox al usar mandos externos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas consolas soportan HDMI-CEC, la forma en que aceptan mandos multimedia físicos es completamente distinta. Conocer esta diferencia te ahorra comprar un controlador incompatible."
+      ],
+      "table": {
+        "caption": "Compatibilidad de mandos multimedia en PS5 vs Xbox Series X|S",
+        "headers": [
+          "Característica",
+          "PlayStation 5",
+          "Xbox Series X|S"
+        ],
+        "rows": [
+          [
+            "Receptor Infrarrojo (IR) integrado",
+            "No dispone de puerto IR",
+            "Sí (oculto en el botón Sync frontal)"
+          ],
+          [
+            "Control con mando del TV (HDMI-CEC)",
+            "Sí (dirección, Enter, Atrás y Play/Pause)",
+            "Sí (requiere activar opciones HDMI-CEC)"
+          ],
+          [
+            "Mandos universales IR directos",
+            "No compatibles directamente",
+            "Totalmente compatibles sin adaptadores"
+          ],
+          [
+            "Mando multimedia oficial",
+            "PS5 Media Remote (Bluetooth + IR para TV)",
+            "Mandos PDP / oficiales Xbox (IR)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-botones-funcionan-y-limitaciones",
+      "heading": "Qué botones funcionan por HDMI-CEC y qué limitaciones existen",
+      "level": 2,
+      "paragraphs": [
+        "Con el mando de tu televisor podrás desplazarte por la interfaz de PS5 y Xbox, abrir aplicaciones de streaming, pausar, reanudar y retroceder menús. En cambio, las consolas no trasladan por CEC funciones específicas de juego como los botones Guía/PS o las capturas de pantalla.",
+        "Otro detalle práctico es el audio: cuando controlas la consola con el mando de la tele, el botón de volumen sigue actuando sobre el televisor o la barra de sonido conectada por HDMI ARC/eARC, de modo que no pierdes el ajuste rápido del sonido."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si en PS5 activas 'Activar apagado de enlace', apagar el televisor pondrá la consola en modo reposo automáticamente; desactívalo si sueles cambiar a la TDT dejando una descarga o juego en pausa."
+      }
+    },
+    {
+      "id": "cuando-comprar-mando-multimedia-dedicado",
+      "heading": "Cuándo merece la pena un mando multimedia dedicado",
+      "level": 2,
+      "paragraphs": [
+        "Si tu televisor es antiguo y su implementación de HDMI-CEC sufre retardos o no mapea bien las teclas de avance rápido y subtítulos en apps como Plex o Kodi, un mando dedicado resulta mucho más ágil.",
+        "En Xbox Series X|S basta con cualquier mando infrarrojo compatible como el One For All Streamer URC7935. En PlayStation 5, si quieres botón físico PS, micrófono y accesos directos nativos a Netflix y Disney+, la única vía directa por Bluetooth sigue siendo el mando multimedia oficial de Sony o usar la app móvil PlayStation/Xbox como control secundario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones antes de elegir un mando para consola",
+    "paragraphs": [
+      "Prueba primero el HDMI-CEC con el mando que ya tienes sobre la mesa: no cuesta dinero y en el 80 % de televisores recientes de Samsung, LG o Sony funciona de forma inmediata tras activar dos casillas en el menú.",
+      "Si optas por comprar un mando universal, comprueba si tu consola es PS5 o Xbox. Para Xbox te servirá prácticamente cualquier mando IR programable; para PS5 asegúrate de que el mando pueda controlar el televisor por IR (para enviar CEC) o recurre al mando oficial Bluetooth si necesitas despertar la consola desde cero sin tocar el DualSense."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo encender la PS5 o Xbox con el mando de la tele?",
+      "answer": "Sí, si activas HDMI-CEC y seleccionas la entrada HDMI correspondiente a la consola en el televisor, muchas teles envían la señal de despertar automáticamente, aunque en algunos modelos de TV debes pulsar OK tras elegir el puerto HDMI."
+    },
+    {
+      "question": "¿El mando multimedia gasta más o menos batería en la consola?",
+      "answer": "El ahorro principal está en la batería interna del DualSense (que suele durar entre 6 y 10 horas) o las pilas del mando de Xbox, que permanecen completamente apagados mientras ves series o películas."
+    },
+    {
+      "question": "¿Por qué el mando de mi TV dejó de controlar la PS5 de repente?",
+      "answer": "Suele ocurrir tras desconectar la tele de la corriente o cambiar el cable HDMI de puerto. Apaga ambos equipos, desconecta el HDMI 30 segundos y vuelve a activar Simplink/Anynet+ en el televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

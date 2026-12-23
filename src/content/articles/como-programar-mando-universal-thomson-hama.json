@@ -1,0 +1,222 @@
+{
+  "id": 153,
+  "slug": "como-programar-mando-universal-thomson-hama",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Mando Universal Thomson (ROC) o Hama",
+  "metaDescription": "Método directo por código de 4 dígitos y búsqueda automática para mandos universales Thomson ROC y Hama en televisores y sintonizadores TDT.",
+  "primaryKeyword": "como programar mando universal thomson hama",
+  "secondaryKeywords": [
+    "codigos mando universal hama 4 en 1",
+    "configurar thomson roc"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal thomson hama",
+  "amazonBrandsModels": [
+    "One For All Evolve 4 URC7145",
+    "One For All Contour TV URC1210"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz universal multiprotocolo",
+    "compatibility": "Televisores, decodificadores TDT/DVB-T2, DVD y equipos de audio",
+    "programming": "Código de 4 dígitos (SETUP) o búsqueda automática por marca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar un mando universal Thomson ROC o Hama, enciende el televisor o TDT, mantén pulsado el botón SETUP (o CODE SEARCH) hasta que el LED quede fijo, pulsa la tecla del dispositivo (TV, SAT/DVB o DVD) e introduce el código de 4 dígitos de tu marca hasta que el LED se apague. Si desconoces el código, usa la búsqueda automática pulsando SETUP + dispositivo y tocando Power repetidamente hasta que el equipo se apague.",
+  "comparisonTable": {
+    "caption": "Códigos orientativos de 4 dígitos para mandos universales Thomson ROC y Hama",
+    "headers": [
+      "Marca del equipo",
+      "Códigos habituales TV",
+      "Códigos habituales TDT / SAT",
+      "Notas de prueba"
+    ],
+    "rows": [
+      [
+        "Samsung",
+        "0060, 0618, 2051, 0812",
+        "1243, 1458",
+        "Prueba primero 2051 en Smart TV recientes"
+      ],
+      [
+        "LG",
+        "0178, 1423, 2182, 0037",
+        "1178, 1621",
+        "0178 y 2182 cubren casi toda la gama webOS"
+      ],
+      [
+        "Sony",
+        "1505, 1825, 0000, 0505",
+        "1651, 0847",
+        "1825 habitual en Bravia Android/Google TV"
+      ],
+      [
+        "Philips",
+        "0556, 1887, 0037, 1506",
+        "1114, 1744",
+        "Algunos Philips usan códigos RC5/RC6"
+      ],
+      [
+        "Hisense / TCL",
+        "0208, 1363, 2425, 3118",
+        "2059, 2553",
+        "En modelos nuevos usar búsqueda automática"
+      ],
+      [
+        "TDT genéricos (Engel, Strong, Metronic)",
+        "—",
+        "1280, 1409, 2034, 1626",
+        "Seleccionar tecla SAT o DVB-T antes de introducir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Alternativa superior 4 en 1",
+      "bestFor": "Quienes sustituyen un mando Hama o Thomson averiado y buscan mayor base de códigos y aprendizaje IR",
+      "signalType": "IR 38 kHz + Aprendizaje IR",
+      "compatibilityScope": "Hasta 4 equipos: TV, decodificador TDT/Cable, barra de sonido y reproductor",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 25 € / $19 – $27",
+      "keySpecs": [
+        "Base de códigos europea y latinoamericana actualizada para Smart TV",
+        "Función SimpleSet para configurar marcas populares en 30 segundos sin códigos",
+        "Aprendizaje tecla a tecla desde cualquier mando original que aún funcione",
+        "Control combinado Watch TV para encender TV y barra/TDT a la vez"
+      ],
+      "pros": [
+        "Tasa de acierto mucho más alta en marcas recientes como Hisense, TCL y Xiaomi",
+        "Permite copiar botones concretos (HDMI, Apps, Guía) que faltan en códigos genéricos",
+        "Guarda la programación en memoria permanente al cambiar las pilas"
+      ],
+      "cons": [
+        "Sin micrófono para control por voz",
+        "Algo más caro que un Hama básico de entrada"
+      ],
+      "analysis": "Tanto Thomson como Hama comparten fabricante matriz en muchos de sus mandos universales europeos, pero sus modelos económicos suelen quedarse cortos cuando intentas controlar televisores recientes de marcas como Hisense, TCL o Xiaomi, o decodificadores TDT DVB-T2 nuevos. Si tu mando Thomson ROC o Hama ya no enlaza bien o perdió la sensibilidad en la cruceta, el One For All Evolve 4 URC7145 es el salto lógico: mantiene el formato 4 en 1, añade aprendizaje infrarrojo directo tecla a tecla y ofrece soporte actualizado para televisores modernos.",
+      "queryES": "One For All Evolve 4 URC7145 mando universal",
+      "queryUS": "One For All Evolve 4 URC7145 universal remote"
+    },
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Solo TV sencillo",
+      "bestFor": "Usuarios que únicamente necesitan controlar el televisor con configuración rápida",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores LED, LCD, OLED y Smart TV de todas las marcas principales",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 14 € / $11 – $15",
+      "keySpecs": [
+        "Configuración dedicada exclusivamente para 1 televisor",
+        "Incluye teclas de colores, teletexto, guía y selector de entradas",
+        "Función de aprendizaje IR para copiar botones faltantes",
+        "Cuerpo ligero y fácil de manejar"
+      ],
+      "pros": [
+        "Evita pulsar por error el botón SAT o DVD y desactivar el control de la TV",
+        "Configuración en menos de un minuto",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "Solo controla un dispositivo a la vez",
+        "Sin retroiluminación"
+      ],
+      "analysis": "Muchos fallos de uso en mandos universales 4 en 1 Thomson o Hama ocurren cuando alguien pulsa sin querer la tecla DVD o VCR y el mando deja de responder en el televisor. Si únicamente manejas una pantalla y no tienes decodificador externo, el One For All Contour TV URC1210 elimina ese problema de raíz dedicando todos los botones al televisor.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All Contour TV URC1210"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-codigo-4-digitos-thomson-hama",
+      "heading": "Método 1: programación directa por código de 4 dígitos",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de mandos universales Thomson (series ROC1128, ROC2407, ROC4407) y Hama (4 en 1 o 8 en 1) utilizan el mismo procedimiento de programación por código de cuatro dígitos. Antes de empezar, enciende manualmente el televisor o el sintonizador TDT y asegúrate de que el mando tenga pilas alcalinas nuevas.",
+        "Apunta el mando hacia el aparato y sigue la secuencia exacta: mantén pulsada la tecla SETUP (en algunos modelos antiguos aparece como CODE SEARCH o S) durante unos tres segundos hasta que el indicador LED rojo quede encendido de forma fija. Pulsa una vez la tecla del aparato que vas a configurar (TV, SAT/DVB, DVD o AUX) y el LED parpadeará una vez volviendo a quedar fijo. Introduce los 4 dígitos de tu marca; al pulsar el cuarto número, el LED se apagará automáticamente confirmando que el código quedó guardado."
+      ],
+      "bullets": [
+        "Prueba inmediatamente Volumen +, Silencio, Menú y Cambiar Canal antes de dar por bueno el código.",
+        "Si el televisor cambia de canal pero no responde el botón de Menú o Input, repite el proceso con el siguiente código de la lista para esa marca.",
+        "Si te equivocas al introducir un dígito, pulsa EXIT o espera 15 segundos sin tocar nada para que el mando salga del modo programación."
+      ],
+      "callout": {
+        "label": "Atención",
+        "text": "Si el LED parpadea varias veces rápido y se apaga al introducir el cuarto dígito, significa que ese código no existe en la memoria de tu revisión de mando."
+      }
+    },
+    {
+      "id": "metodo-busqueda-automatica-sin-manual",
+      "heading": "Método 2: búsqueda automática cuando no tienes el manual",
+      "level": 2,
+      "paragraphs": [
+        "Si has perdido el folleto de códigos o tu televisor pertenece a una marca blanca de supermercado (OK, Engel, Nevir, TD Systems, Thomson, Schneider), la búsqueda automática recorre toda la base de datos interna del mando hasta encontrar la frecuencia compatible.",
+        "Con el televisor encendido, mantén pulsado SETUP hasta que el LED quede fijo, pulsa una vez la tecla TV (o SAT/DVB) y después pulsa el botón POWER de forma repetida (una pulsación cada segundo) apuntando siempre a la pantalla. En el instante en que el televisor se apague, deja de pulsar Power y presiona inmediatamente OK o SETUP para guardar el código encontrado."
+      ],
+      "bullets": [
+        "Paciencia: la búsqueda puede requerir entre 20 y 120 pulsaciones de Power según la posición de la marca en memoria.",
+        "En algunos mandos Hama basta con mantener pulsado Power o Channel + en modo búsqueda para que envíe códigos automáticamente cada segundo.",
+        "Tras guardar, vuelve a encender el televisor con el mando y verifica que los botones de dirección y volumen funcionan bien."
+      ]
+    },
+    {
+      "id": "recuperar-codigo-guardado-y-reset",
+      "heading": "Cómo ver el código guardado y resetear un Thomson o Hama",
+      "level": 2,
+      "paragraphs": [
+        "Si lograste programar el mando mediante búsqueda automática y quieres anotar el código de cuatro dígitos para el futuro, muchos modelos Thomson ROC y Hama permiten consultarlo por parpadeos del LED. Pulsa brevemente la tecla del dispositivo (por ejemplo TV), luego mantén pulsado SETUP hasta que el LED quede fijo, pulsa la tecla 1 y cuenta los parpadeos del LED (cero parpadeos equivale al dígito 0); repite con las teclas 2, 3 y 4.",
+        "Cuando el mando se queda bloqueado, no responde a ningún botón o mezcla señales entre TV y TDT, conviene restaurarlo a valores de fábrica. Mantén pulsado SETUP hasta que el LED quede fijo y pulsa la secuencia 9-9-9 (en algunos modelos Thomson es 9-8-1 o mantener SETUP + MUTE durante 5 segundos) hasta que el LED parpadee dos o tres veces."
+      ]
+    },
+    {
+      "id": "fallos-comunes-tdt-y-smart-tv",
+      "heading": "Por qué fallan ciertas teclas en Smart TV y sintonizadores TDT",
+      "level": 2,
+      "paragraphs": [
+        "Un mando universal infrarrojo Thomson o Hama estándar no puede controlar funciones que operan exclusivamente por Bluetooth o Wi-Fi Direct, como los punteros giroscópicos de LG, el dictado por voz o el enlace de sticks HDMI ocultos. Además, en decodificadores TDT económicos de marcas locales es habitual encontrar receptores con códigos propietarios no incluidos en mandos universales antiguos.",
+        "Si el mando enciende el televisor pero no abre Netflix ni el menú Smart, prueba el botón HOME, MENU o GUIDE bajo diferentes códigos de la misma marca. Si ninguno funciona, necesitarás un mando universal con función de aprendizaje infrarrojo (como el One For All Evolve 4) siempre que aún conserves el mando original parcialmente operativo para copiar esa tecla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena programar y cuándo cambiar el mando",
+    "paragraphs": [
+      "Programar un mando universal Thomson ROC o Hama tiene todo el sentido cuando ya lo tienes en casa, los botones responden bien al tacto y tu equipo funciona por infrarrojos estándar. Dedicando cinco minutos a probar los tres primeros códigos de tu marca o completando una búsqueda automática puedes dejarlo operativo al 100 %.",
+      "En cambio, si el mando ya tiene varios años, las teclas de goma requieren apretar con fuerza o necesitas controlar una Smart TV moderna de marcas emergentes que no aparecen en la tabla del fabricante, invertir en un mando universal con aprendizaje IR actualizado te ahorrará frustraciones y te permitirá unificar televisor, TDT y barra de sonido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando Thomson o Hama parpadea pero no controla la TV?",
+      "answer": "Es probable que el mando esté en modo SAT, DVD o AUX en lugar de TV. Pulsa primero una vez la tecla TV en la parte superior y vuelve a intentarlo; si sigue sin responder, repite la programación con otro código de tu marca."
+    },
+    {
+      "question": "¿Se borran los códigos al cambiar las pilas?",
+      "answer": "La mayoría de modelos Thomson ROC y Hama recientes conservan la memoria durante unos minutos o de forma permanente, pero en versiones antiguas si tardas más de 2 minutos en cambiar las pilas pueden resetearse y tendrás que introducir el código otra vez."
+    },
+    {
+      "question": "¿Cómo programo un decodificador TDT si no viene en la lista de marcas?",
+      "answer": "Selecciona la tecla SAT, DVB-T o AUX durante la programación y utiliza el método de búsqueda automática pulsando Power hasta que el decodificador se apague."
+    },
+    {
+      "question": "¿Qué hago si mi televisor responde al volumen pero no al botón de encendido?",
+      "answer": "Ese código es parcialmente compatible. Vuelve a ejecutar la programación probando el segundo o tercer código listado para tu marca o continúa la búsqueda automática hasta hallar un perfil completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

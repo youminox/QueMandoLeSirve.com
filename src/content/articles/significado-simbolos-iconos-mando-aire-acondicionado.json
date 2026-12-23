@@ -1,0 +1,255 @@
+{
+  "id": 44,
+  "slug": "significado-simbolos-iconos-mando-aire-acondicionado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Qué Significan Todos los Símbolos del Mando del Aire Acondicionado",
+  "metaDescription": "Diccionario visual completo de iconos en pantallas de climatización: copo de nieve, sol, gota de agua, ventilador, triángulo Auto, árbol/casa y luna Sleep.",
+  "primaryKeyword": "significado simbolos mando aire acondicionado",
+  "secondaryKeywords": [
+    "iconos copo sol gota triangulo arbol luna minisplit",
+    "guia botones aire acondicionado"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre significado simbolos mando aire acondicionado",
+  "amazonBrandsModels": [
+    "Chunghop KT-9018E",
+    "Sensibo Sky"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz con pantalla LCD",
+    "compatibility": "Splits y minisplits inverter / on-off",
+    "programming": "Lectura directa de iconos estándar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1759,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cinco iconos principales en cualquier mando de aire acondicionado o minisplit son el copo de nieve (Cool, refrigeración), el sol (Heat, bomba de calor), la gota de agua (Dry, deshumidificación), el aspa (Fan, solo ventilador) y el triángulo o flechas circulares (Auto, selección automática). Otros símbolos frecuentes como la luna (Sleep), el árbol (Ionizador/Salud) o el candado (Bloqueo infantil) regulan funciones secundarias de confort y consumo.",
+  "comparisonTable": {
+    "caption": "Diccionario rápido de símbolos principales en mandos de climatización",
+    "headers": [
+      "Símbolo en pantalla",
+      "Nombre técnico",
+      "Qué hace el equipo",
+      "Cuándo conviene activarlo"
+    ],
+    "rows": [
+      [
+        "Copo de nieve",
+        "Cool (Frío)",
+        "Activa compresor y ventilador para enfriar hasta la temperatura fijada",
+        "Días calurosos por encima de 26 °C en interior"
+      ],
+      [
+        "Sol",
+        "Heat (Calor)",
+        "Invierte el ciclo de la bomba de calor para expulsar aire caliente",
+        "Invierno o estancias por debajo de 19 °C"
+      ],
+      [
+        "Gota de agua",
+        "Dry (Deshumidificador)",
+        "Ciclos cortos de compresor y ventilación baja para condensar humedad",
+        "Ambientes bochornosos con más de 60 % de humedad relativa"
+      ],
+      [
+        "Aspa / Hélice",
+        "Fan (Ventilación)",
+        "Mueve el aire de la sala sin arrancar el compresor exterior",
+        "Renovar o circular aire sin gastar en refrigeración"
+      ],
+      [
+        "Triángulo / Flechas en círculo",
+        "Auto (Automático)",
+        "Alterna solo entre frío, calor o ventilación según el termostato",
+        "Entretiempo con cambios bruscos entre día y noche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Mando universal claro",
+      "bestFor": "Sustituir mandos con pantalla dañada o iconos borrados",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 4000 códigos de splits y minisplits (Daikin, LG, Samsung, Mitsubishi, Gree, Midea)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Pantalla LCD amplia con iconos grandes y retroiluminación",
+        "Botones directos para Cool y Heat sin recorrer menús",
+        "Búsqueda automática de código por infrarrojos",
+        "Indicador de temperatura ambiente integrado"
+      ],
+      "pros": [
+        "Iconos de modo grandes y fáciles de leer sin gafas",
+        "Acceso directo a frío y calor con un solo toque",
+        "Amplia base de datos compatible con marcas asiáticas y europeas"
+      ],
+      "cons": [
+        "No muestra funciones muy específicas como limpieza de filtros por Wi-Fi",
+        "Sin soporte para aires portátiles de marcas poco comunes"
+      ],
+      "analysis": "Si tu mando original tiene la pantalla LCD manchada de negro o los iconos ya no se distinguen, el Chunghop KT-9018E resuelve el problema sin complicaciones. Su pantalla muestra con total nitidez el copo, el sol, la gota, el ventilador y la velocidad de las lamas. Además, incluye teclas dedicadas para pasar directamente a frío o calor en un clic, evitando pulsar cinco veces el botón Mode y cometer errores que disparan el consumo del compresor.",
+      "queryES": "Chunghop KT-9018E mando universal aire acondicionado",
+      "queryUS": "Chunghop KT-9018E universal AC remote"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Control inteligente por app",
+      "bestFor": "Ver modos y temperatura real desde el móvil sin descifrar iconos",
+      "signalType": "IR 38 kHz + Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Cualquier aire acondicionado split, ventana o portátil con mando infrarrojo",
+      "powerOrBattery": "USB 5V con adaptador",
+      "priceRange": "85 € – 105 € / $89 – $109",
+      "keySpecs": [
+        "Reemplaza la interfaz de iconos por texto claro en iOS y Android",
+        "Sensores integrados de temperatura y humedad relativa",
+        "Programación horaria de modos Cool, Dry y Heat",
+        "Compatible con Alexa, Google Home y Siri Shortcuts"
+      ],
+      "pros": [
+        "Elimina cualquier duda sobre qué modo está activo en el split",
+        "Mide la humedad real para activar Dry solo cuando hace falta",
+        "Funciona como puente desde fuera de casa"
+      ],
+      "cons": [
+        "Requiere toma de corriente cercana y Wi-Fi estable de 2.4 GHz",
+        "Precio muy superior al de un mando físico de repuesto"
+      ],
+      "analysis": "Para quienes prefieren olvidarse de interpretar pictogramas en pantallas monocromas pequeñas, Sensibo Sky traslada todo el control a una aplicación en español con etiquetas claras y gráficas de humedad. Su sensor integrado permite automatizar el paso a modo Dry si la estancia supera el 65 % de humedad o apagar el equipo por geolocalización cuando sales de casa.",
+      "queryES": "Sensibo Sky controlador aire acondicionado wifi",
+      "queryUS": "Sensibo Sky smart AC controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modos-principales-climatizacion",
+      "heading": "Los cinco modos principales: qué orden envía cada icono al split",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pulsas el botón MODE en el mando a distancia, el microcontrolador interno cambia la trama infrarroja que envía al receptor del split o minisplit. A diferencia de un televisor, cada pulsación en un mando de aire acondicionado transmite el paquete completo de estado: modo activo, temperatura objetivo, velocidad de turbina y ángulo de las lamas.",
+        "El copo de nieve (Cool) indica al compresor exterior que arranque siempre que la sonda de retorno supere la temperatura elegida. En cambio, el icono del sol (Heat) invierte la válvula de cuatro vías en equipos con bomba de calor para absorber energía del exterior y cederla dentro de la habitación.",
+        "Por su parte, la gota de agua (Dry) prioriza la extracción de vapor de agua manteniendo el ventilador interior al mínimo para que la batería fría condense humedad sin bajar bruscamente los grados. El aspa (Fan) desconecta por completo el compresor y deja girando únicamente la turbina interior, mientras que el triángulo o círculo de flechas (Auto) delega la decisión en la placa electrónica del aparato."
+      ],
+      "bullets": [
+        "En modo Cool conviene fijar entre 24 °C y 26 °C para equilibrar confort y consumo eléctrico.",
+        "En modo Fan el gasto eléctrico baja a unos 25–45 W, equivalente a un ventilador de pie.",
+        "En modo Auto muchos equipos no dejan ajustar manualmente la velocidad del ventilador ni ciertos grados exactos."
+      ]
+    },
+    {
+      "id": "simbolos-confort-ahorro-nocturno",
+      "heading": "Iconos de confort nocturno y ahorro: luna, ECO y Turbo",
+      "level": 2,
+      "paragraphs": [
+        "Junto a los modos básicos, casi todos los mandos actuales de marcas como Daikin, Mitsubishi Electric, LG, Samsung, Gree o Hisense añaden símbolos secundarios pensados para dormir o reducir picos de potencia. El más extendido es la luna creciente o una estrella (Sleep / Good Sleep).",
+        "Al activar la luna en verano, el equipo sube automáticamente la consigna 1 °C durante la primera hora y otro grado en la segunda, manteniendo esa temperatura estable durante seis o siete horas antes de apagarse o estabilizarse. En invierno realiza el ajuste inverso, bajando ligeramente los grados para evitar sensación de agobio bajo las sábanas y recortar el consumo nocturno.",
+        "Otros iconos habituales en este bloque son la palabra ECO (limita la frecuencia máxima del compresor inverter), un muñeco corriendo o rayo (Turbo / Jet / Powerful, fuerza la turbina al máximo durante 15–30 minutos) y una casa o termómetro dentro de una casa (iFeel / Follow Me, que usa el sensor de temperatura del propio mando en lugar del situado en la unidad de pared)."
+      ],
+      "callout": {
+        "label": "Dato técnico sobre iFeel / Follow Me",
+        "text": "Si activas el icono de la casa o el termómetro en el mando, deja el control remoto sobre una mesa cercana a ti y orientado hacia el split; cada pocos minutos enviará una ráfaga IR con la temperatura real de tu zona."
+      }
+    },
+    {
+      "id": "simbolos-flujo-aire-lamas-limpieza",
+      "heading": "Flujo de aire, lamas (Swing), árbol, ionizador y candado",
+      "level": 2,
+      "paragraphs": [
+        "La dirección y calidad del aire se controlan mediante un segundo grupo de pictogramas que suele generar confusión entre usuarios de España y Latinoamérica. Una rejilla con flechas hacia arriba y abajo representa el barrido vertical automático (Swing); si aparecen flechas laterales, el equipo dispone de deflectores horizontales motorizados.",
+        "El símbolo de un árbol, un pino, unas hojas o una burbuja con el texto Plasma/Ion indica que está encendido el generador de iones o filtro electrostático para neutralizar olores y partículas en suspensión. No altera la temperatura ni consume apenas electricidad, pero conviene limpiarlo si el fabricante especifica mantenimiento periódico.",
+        "Cuando en la esquina de la pantalla aparece un candado cerrado, significa que el bloqueo infantil (Child Lock) está activo y ninguna tecla responderá hasta desbloquearlo. En la mayoría de mandos se quita manteniendo pulsados simultáneamente los botones + y – de temperatura durante 3 segundos."
+      ],
+      "table": {
+        "caption": "Símbolos secundarios frecuentes y cómo desactivarlos si molestan",
+        "headers": [
+          "Icono",
+          "Significado habitual",
+          "Efecto práctico",
+          "Cómo quitarlo"
+        ],
+        "rows": [
+          [
+            "Luna / Estrella",
+            "Modo Sleep nocturno",
+            "Reduce ruido y ajusta ±2 °C gradualmente",
+            "Pulsar botón Sleep o cambiar de modo"
+          ],
+          [
+            "Árbol / Hojas",
+            "Ionizador / Health",
+            "Activa purificación de aire interna",
+            "Pulsar botón Health, Ion o Air"
+          ],
+          [
+            "Candado",
+            "Bloqueo de teclas",
+            "Impide cambios accidentales en el mando",
+            "Mantener + y – juntos 3 segundos"
+          ],
+          [
+            "Reloj / Timer",
+            "Temporizador activo",
+            "Enciende o apaga el equipo a una hora fija",
+            "Pulsar Timer Off / Cancel"
+          ],
+          [
+            "Casa con flechas",
+            "Ventilación / Renovación",
+            "Mueve o limpia la batería tras apagar",
+            "Pulsar Clean / X-Fan hasta desaparecer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-pantalla-mando",
+      "heading": "Por qué parpadean algunos símbolos o cambia de °C a °F",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando muestra temperaturas entre 61 y 86 en lugar de 16 a 30, se ha cambiado accidentalmente de grados Celsius a Fahrenheit. En la mayoría de controles de Gree, Midea, Carrier o modelos universales, se revierte manteniendo pulsados Mode y bajar temperatura (–) al mismo tiempo con el mando apagado.",
+        "Cuando el copo o el sol parpadean en la unidad interior —y no en el mando—, el aparato está realizando un ciclo de desescarche exterior en invierno o protegiendo el compresor tras un corte de luz. Si es la pantalla del propio mando la que se atenúa o parpadea al pulsar cualquier tecla, las pilas AAA están agotadas o sulfatadas y la señal infrarroja ya no alcanza el receptor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar de mando o pasar a un controlador claro",
+    "paragraphs": [
+      "Antes de comprar un repuesto, verifica con la cámara trasera de tu teléfono móvil si el diodo emisor del mando actual parpadea en tono violáceo al pulsar botones. Si el LED infrarrojo emite luz pero el split no responde, comprueba que el mando no esté en modo bloqueo (candado) o con un código erróneo tras cambiar pilas.",
+      "Si los segmentos de la pantalla LCD están rotos y no distingues entre copo, sol o gota, un mando universal dedicado de climatización como el Chunghop KT-9018E cuesta menos de 15 euros y recupera todas las funciones estándar al instante. Si buscas control remoto desde fuera de casa y lectura real de humedad sin iconos crípticos, un puente Wi-Fi infrarrojo como Sensibo Sky resulta mucho más práctico a medio plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué significa el símbolo del triángulo en el mando del aire acondicionado?",
+      "answer": "El triángulo o círculo formado por tres flechas representa el modo Auto. En esta posición, el equipo compara la temperatura de la habitación con la marcada en el mando y decide automáticamente si enfriar, calentar o solo ventilar."
+    },
+    {
+      "question": "¿Para qué sirve el icono del árbol o la casa en un minisplit?",
+      "answer": "El árbol o las hojas activan la función Health o ionizador para reducir olores y polvo fino. Una casa con un termómetro suele activar el sensor iFeel (mide la temperatura desde el mando), mientras que una casa con flechas indica limpieza automática o renovación."
+    },
+    {
+      "question": "¿Cómo quito el símbolo del candado que bloquea los botones del mando?",
+      "answer": "Mantén pulsadas a la vez las teclas de subir y bajar temperatura (+ y –) durante 3 a 5 segundos hasta que el icono del candado desaparezca de la pantalla. En algunos modelos LG o Samsung antiguos se usa el botón Timer junto a Set."
+    },
+    {
+      "question": "¿Por qué en mi mando no aparece el icono del sol?",
+      "answer": "Ocurre por dos motivos: tu equipo es solo frío (sin bomba de calor) o estás usando un mando universal configurado con un código de solo refrigeración. Si tu aparato sí tiene bomba de calor, prueba otro código compatible o busca un modelo con tecla directa Heat."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

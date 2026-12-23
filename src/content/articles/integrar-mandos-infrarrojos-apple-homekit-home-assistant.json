@@ -1,0 +1,222 @@
+{
+  "id": 158,
+  "slug": "integrar-mandos-infrarrojos-apple-homekit-home-assistant",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Integrar Mandos IR en Apple HomeKit y Home Assistant",
+  "metaDescription": "Compara los tres caminos técnicos para llevar tus equipos infrarrojos a Apple Casa y Home Assistant: puente Matter (SwitchBot Hub 2), Aqara M2 y SmartIR.",
+  "primaryKeyword": "integrar mandos infrarrojos homekit home assistant",
+  "secondaryKeywords": [
+    "controlar aire tv con siri matter",
+    "broadlink zigbee home assistant smartir"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre integrar mandos infrarrojos homekit home assistant",
+  "amazonBrandsModels": [
+    "SwitchBot Hub 2",
+    "Aqara Hub M2",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Matter over Wi-Fi / Zigbee / RF 433 MHz",
+    "compatibility": "Apple Casa (HomeKit), Siri, Home Assistant y equipos IR antiguos",
+    "programming": "Puente Matter nativo / Integración SmartIR + YAML"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen tres rutas sólidas para llevar un aire acondicionado o televisor infrarrojo a Apple HomeKit y Home Assistant: usar un puente certificado con Matter como el SwitchBot Hub 2 para exponer escenas o termostatos directamente en la app Casa; emplear el Aqara Hub M2 con escenas HomeKit nativas; o instalar un BroadLink RM4 Pro junto con la integración SmartIR en Home Assistant y reenviar las entidades a Apple mediante HomeKit Bridge.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Vía directa Matter para Apple Casa",
+      "bestFor": "Usuarios de iPhone y Apple HomeKit sin servidor Home Assistant",
+      "signalType": "Infrarrojo (IR) + Wi-Fi + Matter + BLE",
+      "compatibilityScope": "Aires acondicionados split, televisores, ventiladores y dispositivos SwitchBot",
+      "powerOrBattery": "Cable USB-C 5V (incluye sensor de temperatura y humedad en el cable)",
+      "priceRange": "65 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Puente Matter oficial compatible con Apple Casa, Google Home y Alexa",
+        "Termohigrómetro integrado de alta precisión en el cable de alimentación",
+        "Emisor IR de 360 grados con aprendizaje de mandos",
+        "Dos botones táctiles programables en el frontal"
+      ],
+      "pros": [
+        "Expone el aire acondicionado como un termostato real dentro de Apple Casa vía Matter",
+        "No requiere conocimientos de programación ni servidores externos",
+        "Incluye lectura de temperatura ambiente en el mismo dispositivo"
+      ],
+      "cons": [
+        "El número de dispositivos IR expuestos por Matter está limitado (hasta 6-8 según firmware)",
+        "Solo emite IR; no soporta radiofrecuencia 433 MHz"
+      ],
+      "analysis": "El SwitchBot Hub 2 es la vía más limpia si tu prioridad es abrir la app Casa de Apple y ver el aire acondicionado split como un termostato con selector de grados y modo frío/calor. Gracias a su certificación como puente Matter, no necesitas trucos con Atajos de Siri ni Homebridge: escaneas el código QR desde el iPhone y los equipos IR configurados aparecen nativamente. Además, su integración en Home Assistant funciona tanto por Matter local como mediante la nube o Bluetooth.",
+      "queryES": "SwitchBot Hub 2 Matter",
+      "queryUS": "SwitchBot Hub 2 Matter"
+    },
+    {
+      "name": "Aqara Hub M2",
+      "badge": "Puente HomeKit + Zigbee",
+      "bestFor": "Ecosistemas Apple HomeKit con sensores Zigbee Aqara",
+      "signalType": "Infrarrojo (IR) 360° + Zigbee 3.0 + Ethernet/Wi-Fi",
+      "compatibilityScope": "Equipos IR (mediante escenas HomeKit/Matter) y sensores Zigbee Aqara",
+      "powerOrBattery": "Micro-USB 5V + Puerto Ethernet RJ45",
+      "priceRange": "49 € – 65 € / $55 – $69",
+      "keySpecs": [
+        "Emisor infrarrojo omnidireccional de 360 grados",
+        "Puerto Ethernet RJ45 para conexión estable sin depender del Wi-Fi",
+        "Controlador Zigbee 3.0 para sensores de puerta y temperatura Aqara",
+        "Soporte nativo HomeKit y actualización Matter"
+      ],
+      "pros": [
+        "Conexión cableada muy fiable y baja latencia en automatizaciones",
+        "Permite combinar el control IR del aire con sensores de ventana abierta en HomeKit"
+      ],
+      "cons": [
+        "Para mandos personalizados en HomeKit clásico dependes de escenas Aqara o Matter",
+        "No soporta radiofrecuencia 433 MHz"
+      ],
+      "analysis": "El Aqara Hub M2 destaca frente a otros emisores IR porque añade conectividad Ethernet cableada y funciona como concentrador Zigbee 3.0. En entornos Apple HomeKit es especialmente práctico si quieres apagar automáticamente el aire acondicionado cuando un sensor magnético detecta que la ventana del salón lleva más de tres minutos abierta. Con la actualización a Matter, también expone dispositivos IR compatibles directamente a Apple Casa y Home Assistant.",
+      "queryES": "Aqara Hub M2",
+      "queryUS": "Aqara Hub M2 Smart Home Bridge"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Rey en Home Assistant + SmartIR",
+      "bestFor": "Usuarios de Home Assistant que buscan control local sin nube",
+      "signalType": "Infrarrojo (IR) + Radiofrecuencia (RF 433/315 MHz)",
+      "compatibilityScope": "Aires, TV, proyectores, ventiladores y persianas/toldos RF",
+      "powerOrBattery": "Micro-USB 5V (compatible con cable sensor HTS2)",
+      "priceRange": "42 € – 52 € / $44 – $52",
+      "keySpecs": [
+        "Integración oficial local en Home Assistant sin depender de servidores externos",
+        "Compatible con SmartIR para crear entidades Climate completas",
+        "Doble radio IR + RF 433 MHz para motores de persianas o pantallas de proyección",
+        "Amplia base de códigos comunitarios ya capturados"
+      ],
+      "pros": [
+        "Control 100% local en Home Assistant con respuesta instantánea",
+        "Único de los tres capaz de manejar tanto mandos IR como mandos RF de persianas o ventiladores",
+        "Puedes reenviar las entidades creadas a Apple HomeKit mediante HomeKit Bridge"
+      ],
+      "cons": [
+        "No es compatible de forma nativa con Apple HomeKit sin pasar por Home Assistant o Homebridge",
+        "Configurar SmartIR requiere editar archivos o usar HACS"
+      ],
+      "analysis": "Para quien ya ejecuta Home Assistant en una Raspberry Pi o mini PC, el BroadLink RM4 Pro sigue siendo el estándar indiscutible. Su integración nativa opera en red local y, al combinarlo con el componente personalizado SmartIR de HACS, transforma un emisor infrarrojo básico en una entidad de climatización completa (Climate) con control de temperatura, velocidad de ventilador y modo. Una vez creada la entidad en Home Assistant, la integración oficial HomeKit Bridge la publica automáticamente en la app Casa del iPhone para controlarla con Siri.",
+      "queryES": "BroadLink RM4 Pro",
+      "queryUS": "BroadLink RM4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-rutas-homekit-home-assistant",
+      "heading": "Los tres caminos técnicos para llevar tus mandos IR a Apple Casa",
+      "level": 2,
+      "paragraphs": [
+        "Apple HomeKit exige certificación MFi o compatibilidad con el estándar Matter para mostrar accesorios dentro de la app Casa. Como un emisor infrarrojo genérico no conoce el estado real de un televisor o un aire acondicionado antiguo, existen tres arquitecturas distintas para salvar esta limitación.",
+        "La elección correcta depende de si quieres una solución plug-and-play desde el iPhone o si prefieres control local absoluto apoyado en Home Assistant."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de integración IR en Apple HomeKit y Home Assistant",
+        "headers": [
+          "Método / Hardware",
+          "Compatibilidad Apple Casa",
+          "Control en Home Assistant",
+          "Soporte RF 433 MHz",
+          "Dificultad técnica"
+        ],
+        "rows": [
+          [
+            "SwitchBot Hub 2 (Matter)",
+            "Nativo vía puente Matter",
+            "Local vía Matter o Bluetooth",
+            "No",
+            "Baja (Plug & Play)"
+          ],
+          [
+            "Aqara Hub M2 (Matter / HomeKit)",
+            "Nativo HomeKit y Matter",
+            "Local vía Matter / HomeKit Device",
+            "No",
+            "Baja-Media"
+          ],
+          [
+            "BroadLink RM4 Pro + SmartIR",
+            "Vía HomeKit Bridge de HA",
+            "100% local con integración oficial",
+            "Sí (persianas, toldos, ventiladores)",
+            "Media-Alta (HACS + YAML)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ruta-1-puente-matter-sin-servidor",
+      "heading": "Ruta 1: Puente Matter directo con SwitchBot Hub 2 o Aqara M2",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres mantener un servidor encendido las 24 horas, el camino más directo consiste en usar un concentrador certificado con Matter sobre Wi-Fi. En el caso del SwitchBot Hub 2, primero configuras el mando de tu aire acondicionado o televisor dentro de su app móvil.",
+        "A continuación, accedes a la sección de dispositivos secundarios Matter dentro de los ajustes del Hub 2 y añades ese equipo IR al puente. Al instante aparecerá en la app Casa de Apple como un termostato o interruptor controlable por Siri desde el iPhone, iPad o Apple Watch."
+      ]
+    },
+    {
+      "id": "ruta-2-broadlink-home-assistant-smartir",
+      "heading": "Ruta 2: BroadLink RM4 Pro, SmartIR y HomeKit Bridge en Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "El enfoque más potente y personalizable pasa por Home Assistant. Tras añadir el BroadLink RM4 Pro desde Ajustes > Dispositivos y servicios (asegurándote de desbloquear el dispositivo en la app oficial de BroadLink tras conectarlo al Wi-Fi), instalas SmartIR a través de HACS.",
+        "SmartIR contiene miles de perfiles JSON para aires acondicionados (Daikin, Mitsubishi, Fujitsu, LG, Samsung), televisores y ventiladores. Al declarar la entidad en tu configuración, Home Assistant genera un termostato virtual completo. Finalmente, añades la integración nativa HomeKit Bridge para exportar esa entidad a Apple Casa en cuestión de segundos."
+      ],
+      "callout": {
+        "label": "Consejo de sincronización",
+        "text": "Como el infrarrojo es unidireccional, si alguien usa el mando físico de pared del aire acondicionado, Home Assistant no se enterará. Coloca un enchufe medidor de consumo o un sensor de puerta/temperatura para deducir el estado real."
+      }
+    },
+    {
+      "id": "ruta-3-atajos-siri-y-limitaciones-estado",
+      "heading": "Atajos de Siri frente a accesorios nativos: qué conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos emisores Wi-Fi económicos prometen compatibilidad con Siri únicamente mediante Atajos de iOS (Siri Shortcuts). Aunque permiten decir 'Oye Siri, enciende el aire', esos comandos no crean un accesorio real dentro de la app Casa.",
+        "Eso significa que no podrás incluir el televisor o el split en automatizaciones por geolocalización de Apple, ni ver su estado en el Centro de Control, ni delegar el control a otros miembros del hogar compartido en HomeKit. Por ello, siempre conviene apostar por Matter o por HomeKit Bridge."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir tu puente infrarrojo",
+    "paragraphs": [
+      "El primer factor determinante es si necesitas controlar motores de radiofrecuencia además de equipos infrarrojos. Si tienes pantallas de proyección motorizadas, ventiladores de techo con mando RF o persianas a 433 MHz, descarta los puentes Matter puros como SwitchBot o Aqara y ve directamente a por el BroadLink RM4 Pro junto a Home Assistant.",
+      "El segundo criterio es el tiempo que quieres dedicar al mantenimiento. Si prefieres configurar tu aire acondicionado en cinco minutos desde el iPhone y olvidarte de actualizaciones YAML o servidores Raspberry Pi, el SwitchBot Hub 2 con Matter te ofrece la experiencia más directa en Apple Casa junto con lectura de temperatura ambiente en el mismo cable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar BroadLink RM4 Mini o Pro directamente en Apple HomeKit sin Home Assistant?",
+      "answer": "No de forma nativa. BroadLink no tiene certificación Apple HomeKit ni soporte Matter. Necesitas un puente intermedio como Home Assistant (con HomeKit Bridge) o Homebridge."
+    },
+    {
+      "question": "¿Necesito un Apple TV o HomePod para usar Matter con mandos IR?",
+      "answer": "Para controlar los equipos desde la misma red Wi-Fi de casa basta el iPhone, pero para usar automatizaciones y controlar el aire o la TV fuera de casa necesitarás un HomePod, HomePod mini o Apple TV actuando como central de accesorios."
+    },
+    {
+      "question": "¿Cuántos equipos infrarrojos puede controlar un solo hub?",
+      "answer": "Un solo BroadLink RM4 Pro en Home Assistant no tiene límite práctico de equipos siempre que estén en la misma habitación con línea de visión. En puentes Matter como el SwitchBot Hub 2, el límite suele rondar entre 6 y 8 subdispositivos expuestos simultáneamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

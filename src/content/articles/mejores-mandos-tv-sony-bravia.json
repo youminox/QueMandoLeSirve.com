@@ -1,0 +1,261 @@
+{
+  "id": 109,
+  "slug": "mejores-mandos-tv-sony-bravia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos para TV Sony Bravia: Voz Bluetooth y Clásicos",
+  "metaDescription": "Descubre qué mando comprar para tu televisor Sony Bravia XR, OLED, Google TV o LED: comparativa entre RMF-TX800U, RMF-TX520E, RMT-TX300E y URC4912.",
+  "primaryKeyword": "mejores mandos tv sony bravia",
+  "secondaryKeywords": [
+    "control remoto sony google tv android tv",
+    "repuesto sony rmf-tx rmt-tx"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos tv sony bravia",
+  "amazonBrandsModels": [
+    "Sony RMF-TX800U",
+    "Sony RMF-TX520E",
+    "Sony RMT-TX300E",
+    "One For All URC4912"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Voz + IR 38 kHz",
+    "compatibility": "Sony Bravia LED, Android TV, Google TV y XR OLED",
+    "programming": "Plug & Play (IR) o emparejamiento Bluetooth en Ajustes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para televisores Sony Bravia con Google TV (2021 en adelante), el Sony RMF-TX800U es el mejor mando por su diseño compacto y micrófono integrado; para modelos Android TV de 2019–2021 con teclado numérico completo destaca el Sony RMF-TX520E; si tienes un Bravia LED clásico sin Bluetooth elige el RMT-TX300E; y como repuesto económico Plug & Play sobresale el One For All URC4912.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos originales y compatibles para televisores Sony Bravia",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Micrófono / Voz",
+      "Teclado numérico",
+      "Generación Bravia ideal"
+    ],
+    "rows": [
+      [
+        "Sony RMF-TX800U",
+        "Bluetooth + IR",
+        "Sí (Google Assistant)",
+        "No (compacto)",
+        "Bravia Google TV / XR (2021–2025)"
+      ],
+      [
+        "Sony RMF-TX520E",
+        "Bluetooth + IR",
+        "Sí (Google Assistant)",
+        "Sí (completo)",
+        "Bravia Android TV (2019–2021)"
+      ],
+      [
+        "Sony RMT-TX300E",
+        "Infrarrojos (IR)",
+        "No",
+        "Sí (completo)",
+        "Bravia LED / Smart TV sin Bluetooth"
+      ],
+      [
+        "One For All URC4912",
+        "Infrarrojos (IR)",
+        "No",
+        "Sí + aprendizaje",
+        "Cualquier Sony Bravia (repuesto rápido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony RMF-TX800U",
+      "badge": "Mejor Google TV / XR",
+      "bestFor": "Televisores Sony Bravia XR, OLED y Google TV recientes que priorizan streaming",
+      "signalType": "Bluetooth + IR (encendido)",
+      "compatibilityScope": "Sony Bravia Google TV (series J, K, L y recientes) y Android TV actualizados",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 42 € / $29 – $45",
+      "keySpecs": [
+        "Diseño estilizado con un 36 % menos de botones que generaciones previas",
+        "Micrófono integrado para búsquedas por voz en Google TV",
+        "Accesos directos a Netflix, Prime Video, Disney+ y YouTube",
+        "Acabado texturizado fácil de limpiar"
+      ],
+      "pros": [
+        "Muy cómodo en la mano al eliminar botones redundantes",
+        "Funciona sin apuntar directamente gracias al enlace Bluetooth",
+        "Compatible retroactivamente con la mayoría de Bravia Android TV"
+      ],
+      "cons": [
+        "Sin teclado numérico para cambiar rápido de canal TDT",
+        "Sin retroiluminación (reservada al modelo superior RMF-TX900U)"
+      ],
+      "analysis": "El Sony RMF-TX800U marcó el cambio de filosofía de Sony hacia el formato compacto que hoy acompaña a sus gamas Bravia XR y Google TV. Al prescindir de los números del 0 al 9 y de teclas heredadas del teletexto, deja más espacio para la cruceta direccional, los botones de volumen y cuatro accesos directos a plataformas de streaming. Su conexión Bluetooth permite cambiar de volumen o dictar búsquedas al micrófono desde cualquier rincón del salón, mientras el botón de encendido sigue usando infrarrojos para despertar al televisor al instante.",
+      "queryES": "Sony RMF-TX800U mando original bravia",
+      "queryUS": "Sony RMF-TX800U voice remote"
+    },
+    {
+      "name": "Sony RMF-TX520E",
+      "badge": "Mejor Android TV clásico",
+      "bestFor": "Usuarios de Bravia Android TV/Google TV que siguen usando TDT y números de canal",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Sony Bravia Android TV y Google TV (series XH, X, A, J, K)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "26 € – 39 € / $28 – $42",
+      "keySpecs": [
+        "Teclado numérico completo de 0 a 9",
+        "Micrófono de voz para Google Assistant",
+        "Botones dedicados de Netflix, YouTube, Prime Video y Google Play",
+        "Chasis alargado con tacto metálico cepillado"
+      ],
+      "pros": [
+        "Conserva tanto el micrófono Bluetooth como los números tradicionales",
+        "Botones de entrada HDMI, Guía y Grabación muy accesibles",
+        "Excelente alcance y respuesta rápida en menús"
+      ],
+      "cons": [
+        "Más largo y pesado que el TX800U",
+        "Los botones de goma pequeños requieren mirar el mando al principio"
+      ],
+      "analysis": "Si tu televisor Sony Bravia venía originalmente con un mando alargado con números y micrófono (como el TX500E o el TX520E) y no quieres renunciar a marcar el canal 5 o el 24 directamente, el Sony RMF-TX520E es el reemplazo más equilibrado. Combina lo mejor de los dos mundos: infrarrojos instantáneos para las funciones básicas, Bluetooth para no depender de la línea de visión y dictado por voz para buscar contenido en YouTube o Prime Video sin usar el teclado en pantalla.",
+      "queryES": "Sony RMF-TX520E mando original bravia",
+      "queryUS": "Sony RMF-TX520E voice remote"
+    },
+    {
+      "name": "Sony RMT-TX300E",
+      "badge": "Mejor Bravia clásico IR",
+      "bestFor": "Televisores Sony Bravia LED o Smart TV antiguos sin receptor Bluetooth",
+      "signalType": "IR puro",
+      "compatibilityScope": "Televisores Sony Bravia desde 2010 hasta gamas actuales por infrarrojos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Funciona al instante sin emparejamiento previo",
+        "Incluye teclas de Netflix y YouTube para modelos compatibles",
+        "Botones amplios de navegación y teletexto",
+        "Compatible con gamas RMT-TX100D, TX102D y TX200E"
+      ],
+      "pros": [
+        "Cero configuración: poner pilas y usar",
+        "Muy fiable en televisores Sony sin Android TV",
+        "Precio contenido frente a los modelos RMF con voz"
+      ],
+      "cons": [
+        "Sin micrófono de voz",
+        "Exige apuntar hacia el receptor frontal del televisor"
+      ],
+      "analysis": "No todos los televisores Sony Bravia necesitan un mando Bluetooth. En las gamas LED de entrada y modelos anteriores a 2018 sin micrófono de serie, pagar por un RMF es tirar el dinero porque la tele no aprovechará la voz. El Sony RMT-TX300E cubre prácticamente todo el catálogo clásico de la marca mediante infrarrojos directos, manteniendo la distribución tradicional de Sony con botones claros de Acción, Menú, Home y Guía.",
+      "queryES": "Sony RMT-TX300E mando tv sony",
+      "queryUS": "Sony RMT-TX300E replacement remote"
+    },
+    {
+      "name": "One For All URC4912",
+      "badge": "Mejor repuesto económico",
+      "bestFor": "Sustituir cualquier mando Sony roto gastando lo mínimo y con aprendizaje IR",
+      "signalType": "IR gran angular",
+      "compatibilityScope": "Todos los televisores Sony Bravia (LED, LCD, Plasma, OLED, Google TV)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Preprogramado de fábrica exclusivamente para televisores Sony",
+        "Función de aprendizaje IR para copiar botones de una barra de sonido",
+        "3 accesos directos a apps de streaming",
+        "Ángulo de emisión amplio y plástico resistente"
+      ],
+      "pros": [
+        "Funciona nada más insertar las pilas en cualquier Sony",
+        "Permite controlar el volumen de una barra de sonido mediante aprendizaje",
+        "Garantía de fabricante europeo frente a clones sin marca"
+      ],
+      "cons": [
+        "Sin micrófono para Google Assistant",
+        "Sin conectividad Bluetooth"
+      ],
+      "analysis": "El One For All URC4912 es el mando dedicado oficial de la marca europea para televisores Sony. Frente a las copias genéricas que imitan la carcasa de Sony con plásticos frágiles y teclas que dejan de responder al año, el URC4912 ofrece gomas duraderas, compatibilidad garantizada con todos los Bravia fabricados en las últimas dos décadas y la posibilidad de aprender las teclas de volumen de tu barra de sonido para no usar dos mandos.",
+      "queryES": "One For All URC4912 mando sony",
+      "queryUS": "One For All URC4912 Sony replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-rmf-vs-rmt",
+      "heading": "Cómo leer las siglas de Sony: RMF frente a RMT",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de Sony encierra la pista definitiva para no equivocarte de repuesto. Todos los mandos que empiezan por RMT (como RMT-TX300E o RMT-TX100D) funcionan únicamente por infrarrojos y carecen de micrófono.",
+        "En cambio, los modelos que empiezan por RMF (como RMF-TX520E, RMF-TX800U o el modelo retroiluminado de aluminio RMF-TX900U) son mandos híbridos con radio Bluetooth y micrófono integrado para el asistente de Google."
+      ],
+      "bullets": [
+        "La letra final (E para Europa, U para EE. UU./Universal) indica la región de distribución, aunque en el caso del RMF-TX800U es compatible sin problemas en televisores europeos y latinoamericanos.",
+        "Un mando RMF también puede controlar funciones básicas por IR incluso antes de emparejarse por Bluetooth."
+      ]
+    },
+    {
+      "id": "como-emparejar-mando-sony-bluetooth",
+      "heading": "Cómo enlazar un mando RMF por Bluetooth en Sony Bravia",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un RMF-TX800U o RMF-TX520E nuevo, nada más poner las pilas podrás encender la tele y moverte por infrarrojos, pero el botón del micrófono no responderá hasta completar la vinculación Bluetooth.",
+        "El proceso tarda menos de 20 segundos: entra en Ajustes > Mandos y accesorios > Mando a distancia en tu Google TV o Android TV, pulsa Conectar nuevo mando y mantén presionados los botones Bajar Volumen (-) y Micrófono durante 3 segundos."
+      ],
+      "callout": {
+        "label": "Si el Bluetooth no vincula",
+        "text": "Desvincula el mando viejo si aparece en la lista de accesorios Bluetooth del televisor, reinicia el sistema manteniendo pulsado el botón Power 5 segundos y repite el emparejamiento con pilas alcalinas nuevas."
+      }
+    },
+    {
+      "id": "retroiluminacion-y-clones",
+      "heading": "Cuidado con los clones sin Bluetooth y la falta de luz",
+      "level": 2,
+      "paragraphs": [
+        "En marketplaces abundan réplicas exactas por fuera del RMF-TX520E o RMF-TX800U por unos 10 euros. El truco está en la letra pequeña: casi todas esas copias eliminan el chip Bluetooth y el micrófono real para abaratar costes, convirtiéndolos en mandos puramente infrarrojos con botones de voz falsos.",
+        "Si necesitas retroiluminación porque ves películas completamente a oscuras, ni el TX800U ni el TX520E iluminan sus teclas. En ese caso tendrías que buscar el modelo superior Sony RMF-TX900U (aluminio con sensor de movimiento) o utilizar la app Google TV desde el móvil."
+      ]
+    },
+    {
+      "id": "compatibilidad-hdmi-cec-bravia-sync",
+      "heading": "Bravia Sync (HDMI-CEC): controla barra de sonido y reproductores",
+      "level": 2,
+      "paragraphs": [
+        "Todos los televisores Sony Bravia modernos integran Bravia Sync, la implementación de HDMI-CEC de la marca. Si tienes una barra de sonido Sony, Sonos o Bose conectada al puerto HDMI ARC/eARC, cualquier mando Bravia de esta comparativa puede subir y bajar el volumen de la barra automáticamente sin configuraciones extra.",
+        "En el caso del One For All URC4912, si tu barra de sonido es antigua y va conectada por cable óptico en lugar de HDMI, puedes usar su función de aprendizaje IR para copiar el volumen y el silencio directamente en el mando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando Sony Bravia elegir según tu televisor",
+    "paragraphs": [
+      "Mira la etiqueta trasera de tu televisor Sony o la pegatina de tu mando viejo. Si tu modelo es un Bravia con Google TV o Android TV reciente y valoras la comodidad del diseño compacto sin números y el dictado por voz, el Sony RMF-TX800U es la compra más acertada.",
+      "Si prefieres conservar los números de canal tradicionales junto con el micrófono, quédate con el RMF-TX520E. Para televisores Bravia clásicos sin Android TV, o si simplemente quieres un repuesto robusto y barato sin funciones de voz, elige entre el RMT-TX300E o el One For All URC4912."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mando nuevo Sony RMF-TX800U en un Bravia Android TV de 2019 o 2020?",
+      "answer": "Sí. Aunque salió para Google TV, es compatible tanto por infrarrojos como por Bluetooth en la mayoría de Sony Bravia con Android TV 9 o superior."
+    },
+    {
+      "question": "¿Por qué mi mando Sony nuevo enciende la tele pero no funciona el micrófono?",
+      "answer": "Porque el encendido funciona por infrarrojos sin configurar nada, pero el micrófono exige emparejar el mando vía Bluetooth desde Ajustes > Mandos y accesorios."
+    },
+    {
+      "question": "¿Puedo usar un mando clásico RMT-TX300E en una Sony Bravia XR OLED moderna?",
+      "answer": "Sí, funcionará perfectamente para encender, cambiar volumen, canales y navegar por menús mediante infrarrojos, aunque perderás la búsqueda por voz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

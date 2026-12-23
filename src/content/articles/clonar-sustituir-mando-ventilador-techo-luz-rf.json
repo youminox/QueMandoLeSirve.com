@@ -1,0 +1,198 @@
+{
+  "id": 193,
+  "slug": "clonar-sustituir-mando-ventilador-techo-luz-rf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Sustituir o Reemparejar el Mando de un Ventilador de Techo",
+  "metaDescription": "Aprende a sincronizar un mando perdido con el receptor del florón (corte de corriente 10 segundos + tecla Pair) y diferencia entre ventiladores de motor AC y DC.",
+  "primaryKeyword": "sustituir emparejar mando ventilador de techo",
+  "secondaryKeywords": [
+    "reemparejar receptor ventilador techo dc ac",
+    "mando ventilador techo no responde"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre sustituir emparejar mando ventilador de techo",
+  "amazonBrandsModels": [
+    "Kit Universal RF Ventilador Techo AC",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Radiofrecuencia RF 433.92 MHz (o 2.4 GHz en DC)",
+    "compatibility": "Ventiladores de techo con motor AC o DC (Create, Faro, Sulion, Westinghouse)",
+    "programming": "Corte eléctrico 10s + pulsación Pair / Kit receptor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reemparejar el mando de un ventilador de techo, corta la corriente desde el interruptor de pared o el cuadro eléctrico durante al menos 10 segundos, vuelve a dar luz y, dentro de los primeros 5 segundos, mantén pulsado el botón Pair (o Luz + Ventilador / Setup según marca) hasta oír dos pitidos o ver parpadear la lámpara. Si perdiste el mando y tu motor es DC, necesitarás el repuesto exacto de la marca; si es AC, puedes instalar un kit receptor universal RF.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Kit Universal RF Ventilador Techo AC",
+      "badge": "Solución para motores AC",
+      "bestFor": "Sustituir mando y receptor averiados en ventiladores de techo de corriente alterna (AC)",
+      "signalType": "RF 433 MHz",
+      "compatibilityScope": "Ventiladores de techo con motor AC de 3 velocidades y luz (Create, Hunter, Westinghouse, genéricos)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Incluye emisor RF + módulo receptor compacto para el florón",
+        "Control de 3 velocidades, apagado de motor y encendido de luz",
+        "Temporizador integrado de 1h, 2h, 4h y 8h",
+        "No requiere línea de visión directa al techo"
+      ],
+      "pros": [
+        "Resuelve el problema aunque el fabricante original ya no venda repuestos",
+        "Instalación sencilla con 5 cables codificados por color",
+        "Alcance RF estable de hasta 15 metros a través de tabiques"
+      ],
+      "cons": [
+        "No compatible con motores DC (corriente continua de 5–6 velocidades)",
+        "Requiere bajar el embellecedor superior para sustituir la pastilla receptora"
+      ],
+      "analysis": "Cuando un ventilador de techo con motor AC pierde su mando o se quema la placa receptora por una subida de tensión, comprar un kit universal receptor + mando es la vía más rápida y económica. La pastilla receptora cabe dentro del florón superior del ventilador y se intercala entre los cables de fase/neutro del techo y los cables de motor y luz del aparato. Al cambiar el conjunto completo emisor-receptor, te aseguras de que ambos hablan el mismo protocolo RF sin pelear con códigos DIP antiguos.",
+      "queryES": "kit mando universal ventilador techo receptor",
+      "queryUS": "universal ceiling fan remote control kit AC"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Control inteligente Wi-Fi + RF",
+      "bestFor": "Clonar mandos de ventilador de techo RF 433 MHz para usarlos desde el móvil o Alexa",
+      "signalType": "RF 433 MHz + IR 38 kHz + Wi-Fi",
+      "compatibilityScope": "Ventiladores de techo con mando RF de código fijo a 433.92 MHz y equipos IR",
+      "powerOrBattery": "USB 5V (cable incluido)",
+      "priceRange": "39 € – 49 € / $42 – $49",
+      "keySpecs": [
+        "Emisor y receptor RF 433 MHz + IR 360 grados",
+        "Aprendizaje de botones desde el mando físico original",
+        "Compatible con Alexa, Google Home y rutinas horarias",
+        "Puerto para sensor opcional de temperatura y humedad HTS2"
+      ],
+      "pros": [
+        "Permite encender el ventilador por voz o desde fuera de casa",
+        "Unifica ventilador, aire acondicionado y televisor en una sola app"
+      ],
+      "cons": [
+        "Requiere tener el mando original funcionando para clonar la señal",
+        "No clona mandos de código variable (rolling code) ni protocolos 2.4 GHz propietarios"
+      ],
+      "analysis": "El BroadLink RM4 Pro es la herramienta más práctica si tu mando actual funciona pero quieres tener un respaldo en el teléfono móvil o automatizar el ventilador por temperatura. Captura la frecuencia 433.92 MHz de la mayoría de ventiladores AC con código fijo y replica los botones de velocidad y luz en la app BroadLink. Es importante verificar antes que el mando original no opere en 2.4 GHz ni utilice códigos rotativos, casos en los que la clonación RF estándar no es posible.",
+      "queryES": "BroadLink RM4 Pro mando RF",
+      "queryUS": "BroadLink RM4 Pro RF IR hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-motor-ac-y-dc",
+      "heading": "Motor AC vs Motor DC: por qué no todos los mandos son intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un mando de repuesto en Amazon o intentar sincronizar uno universal, debes identificar si tu ventilador de techo lleva motor de corriente alterna (AC) o corriente continua (DC). Un mando pensado para motor AC nunca podrá controlar un motor DC porque la electrónica del receptor es totalmente distinta.",
+        "En los ventiladores AC, el receptor simplemente conmuta condensadores para ofrecer 3 velocidades y encender la lámpara. En los modelos DC, el receptor incluye un controlador PWM de 5 o 6 velocidades, inversión de giro electrónica (modo invierno/verano) y regulación de intensidad o tono de luz LED."
+      ],
+      "table": {
+        "caption": "Cómo distinguir un ventilador de techo AC de un DC antes de sustituir el mando",
+        "headers": [
+          "Característica",
+          "Ventilador Motor AC",
+          "Ventilador Motor DC"
+        ],
+        "rows": [
+          [
+            "Número de velocidades",
+            "3 velocidades habituales",
+            "5 o 6 velocidades"
+          ],
+          [
+            "Inversión de giro (invierno)",
+            "Interruptor físico en la carcasa del motor",
+            "Botón específico en el mando a distancia"
+          ],
+          [
+            "Frecuencia habitual del mando",
+            "RF 433.92 MHz (o interruptores DIP)",
+            "RF 433 MHz codificado o 2.4 GHz propietario"
+          ],
+          [
+            "¿Sirve un kit universal?",
+            "Sí, sustituyendo mando y receptor del florón",
+            "No; requiere repuesto original del fabricante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reemparejar-mando-ventilador",
+      "heading": "Paso a paso para reemparejar el mando con el receptor del techo",
+      "level": 2,
+      "paragraphs": [
+        "Si tras cambiar las pilas el mando enciende su LED rojo pero el ventilador no obedece, lo más probable es que el receptor haya perdido la vinculación tras un microcorte eléctrico o que haya que sincronizar un repuesto nuevo.",
+        "El procedimiento estándar funciona en la gran mayoría de marcas actuales (Create Ikohs, Faro Barcelona, Sulion, Cecotec o Westinghouse):"
+      ],
+      "bullets": [
+        "1. Apaga el interruptor de pared que alimenta el ventilador (o baja el automático del circuito de iluminación) durante 10 a 15 segundos completos para descargar los condensadores del receptor.",
+        "2. Vuelve a dar corriente al ventilador.",
+        "3. Antes de que pasen 5 segundos desde que llega la electricidad, mantén pulsado el botón Pair / Setup (en algunos mandos es el botón de encendido de luz o el botón central de apagado del ventilador) durante 3 a 5 segundos.",
+        "4. Sabrás que se ha vinculado cuando el receptor emita dos pitidos cortos o la luz LED del ventilador parpadee dos veces.",
+        "5. Si tienes dos ventiladores iguales en la misma habitación, desconecta el otro de la corriente mientras realizas el emparejamiento para no vincular ambos al mismo mando."
+      ]
+    },
+    {
+      "id": "interruptores-dip-antiguos",
+      "heading": "Qué hacer si tu mando tiene 4 pestañas numéricas (código DIP)",
+      "level": 2,
+      "paragraphs": [
+        "Algunos ventiladores AC con varios años utilizan un sistema de microinterruptores numerados del 1 al 4 dentro del compartimento de las pilas. En ese caso no hay botón Pair: la única forma de sincronizar un mando nuevo es abrir el florón superior del techo, comprobar la posición exacta de las 4 pestañas en el receptor y colocarlas igual en el mando.",
+        "Si el receptor de techo está dañado o no encuentras un mando con la misma frecuencia (habitualmente 433.92 MHz o 303.875 MHz en modelos americanos), la solución más limpia es reemplazar el receptor antiguo por un kit universal AC moderno."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Antes de abrir el florón del techo para mirar el receptor o cambiar cables, corta siempre la corriente desde el cuadro eléctrico general y comprueba ausencia de tensión."
+      }
+    },
+    {
+      "id": "clonar-mando-ventilador-broadlink",
+      "heading": "Cómo clonar un mando RF de ventilador para controlarlo con el móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres evitar quedarte sin control en el futuro o deseas integrar el ventilador con Alexa y Google Home, puedes clonar las señales de tu mando actual en un puente RF como el BroadLink RM4 Pro mientras el mando físico todavía funcione.",
+        "En la app de BroadLink añade un dispositivo RF definido por el usuario, mantén pulsado cada botón del mando original cerca del hub para que capture la frecuencia 433 MHz y asigna nombres claros a cada tecla. Ten en cuenta que los ventiladores DC que comunican en 2.4 GHz (similares a Bluetooth de bajo consumo) no pueden clonarse en hubs de 433 MHz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con el repuesto",
+    "paragraphs": [
+      "Lo primero es verificar la etiqueta del motor o el manual del ventilador para confirmar si es AC o DC. Si es AC, un kit universal RF de 20 euros te dará mando y receptor nuevos en menos de media hora de instalación.",
+      "Si es DC, busca la referencia exacta del ventilador (por ejemplo, Windcalm DC o modelos específicos de Faro/Sulion) para pedir el mando original compatible, ya que el receptor DC suele integrar la fuente de alimentación de la placa LED y no admite kits genéricos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi ventilador pita al dar la luz pero no responde al mando?",
+      "answer": "Ese pitido indica que el receptor recibe corriente y está esperando una señal de emparejamiento o que las pilas del mando están agotadas. Prueba a cambiar las pilas y repetir el corte de 10 segundos + tecla Pair."
+    },
+    {
+      "question": "¿Puedo usar un mando universal de televisión para un ventilador de techo?",
+      "answer": "No, salvo en contados ventiladores muy antiguos que funcionaban por infrarrojos. La inmensa mayoría usa radiofrecuencia (RF 433 MHz o 2.4 GHz), que los mandos de televisor no pueden emitir."
+    },
+    {
+      "question": "¿Dos ventiladores iguales pueden controlarse con un solo mando?",
+      "answer": "Sí. Si ambos receptores están alimentados al mismo tiempo cuando ejecutas la secuencia de emparejamiento, los dos aprenderán el código del mismo mando, aunque pueden desincronizarse si uno pierde un pulso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

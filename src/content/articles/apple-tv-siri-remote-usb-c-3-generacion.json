@@ -1,0 +1,236 @@
+{
+  "id": 107,
+  "slug": "apple-tv-siri-remote-usb-c-3-generacion",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Apple TV Siri Remote (3.ª Gen USB-C): Análisis y Compatibilidad",
+  "metaDescription": "Reseña del Apple TV Siri Remote de 3.ª generación con puerto USB-C y clickpad táctil: compatibilidad con Apple TV 4K/HD antiguos y alternativas económicas.",
+  "primaryKeyword": "apple tv siri remote 3 generacion usb-c",
+  "secondaryKeywords": [
+    "mando apple tv 4k aluminio",
+    "repuesto siri remote mnc73zm",
+    "compatibilidad apple tv hd"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Apple TV Siri Remote 3rd Gen USB-C",
+  "amazonBrandsModels": [
+    "Apple TV Siri Remote 3rd Gen USB-C",
+    "One For All Streamer URC7935",
+    "Function101 Button Remote for Apple TV",
+    "Sideclick Apple TV"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 5.0 + IR (volumen/TV)",
+    "compatibility": "Apple TV 4K (1.ª, 2.ª y 3.ª gen) y Apple TV HD",
+    "programming": "Emparejamiento automático Bluetooth + HDMI-CEC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1584,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Apple TV Siri Remote de 3.ª generación con USB-C (referencia MNC73ZM/A) es el mejor mando disponible para cualquier Apple TV 4K o Apple TV HD: sustituye al fin el puerto Lightning, mantiene el chasis unibody de aluminio y combina cruceta física con superficie táctil. Solo conviene buscar alternativas si prefieres botones físicos tradicionales más económicos o necesitas manejar varios equipos.",
+  "comparisonTable": {
+    "caption": "Apple TV Siri Remote (3.ª Gen USB-C) frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Conexión",
+      "Control de volumen TV",
+      "Siri / Micrófono",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Apple Siri Remote 3.ª Gen (USB-C)",
+        "Bluetooth 5.0 + IR",
+        "Sí (IR o HDMI-CEC)",
+        "Sí (botón lateral)",
+        "65 € – 69 € / $59"
+      ],
+      [
+        "Function101 Button Remote",
+        "Infrarrojos (IR)",
+        "Sí (IR directo)",
+        "No",
+        "30 € – 35 € / $29"
+      ],
+      [
+        "One For All Streamer URC7935",
+        "Infrarrojos (IR)",
+        "Sí (multi-marca)",
+        "No",
+        "24 € – 32 € / $25 – $35"
+      ],
+      [
+        "Sideclick Apple TV (accesorio)",
+        "IR acoplable",
+        "Sí (8 teclas prog.)",
+        "Mantiene el del Siri",
+        "28 € – 34 € / $29"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apple TV Siri Remote (3.ª Gen USB-C)",
+      "badge": "Original oficial",
+      "bestFor": "Usuarios de Apple TV 4K (1.ª–3.ª gen) o Apple TV HD que buscan el mejor tacto y Siri",
+      "signalType": "Bluetooth 5.0 (Apple TV) + IR (volumen y encendido TV/AVR)",
+      "compatibilityScope": "Apple TV 4K (todas las generaciones) y Apple TV HD (4.ª gen) con tvOS 14.5 o superior",
+      "powerOrBattery": "Batería recargable interna por USB-C (meses de autonomía)",
+      "priceRange": "65 € – 69 € / $59",
+      "keySpecs": [
+        "Cuerpo mecanizado en una pieza de aluminio reciclado",
+        "Clickpad táctil de 5 direcciones con anillo exterior giratorio (jog wheel)",
+        "Puerto USB-C inferior para carga universal",
+        "Botones dedicados de encendido, silencio (Mute) y Siri lateral"
+      ],
+      "pros": [
+        "Precisión excelente al combinar clics físicos con gestos táctiles",
+        "El gesto circular en el anillo exterior facilita avanzar o retroceder fotograma a fotograma",
+        "Compatible retroactivamente con modelos Apple TV 4K 2017 y Apple TV HD 2015"
+      ],
+      "cons": [
+        "Precio elevado frente a mandos alternativos IR",
+        "No incluye chip U1/U2 de búsqueda precisa en la app Buscar (Find My)",
+        "Sin cable USB-C incluido en la caja"
+      ],
+      "analysis": "El Apple TV Siri Remote de 3.ª generación (modelo A2854 / referencia comercial MNC73ZM/A) corrige la última espina que quedaba en la excelente generación de aluminio de 2021: cambia el conector Lightning por un puerto USB-C estándar. Más allá del cargador, su punto fuerte sigue siendo el clickpad circular, que permite navegar mediante pulsaciones mecánicas seguras sin clics accidentales, pero conservando el deslizamiento táctil cuando quieres desplazarte rápido por listas largas o girar el dedo sobre el borde para rebobinar un vídeo con precisión quirúrgica. Incorpora transmisor infrarrojo para subir o bajar el volumen de televisores y barras de sonido que no soporten HDMI-CEC, un botón dedicado de silencio (Mute) y el pulsador lateral de Siri para dictar búsquedas sin escribir letra a letra en pantalla. Eso sí, recuerda que Apple no incluyó el chip de banda ultraancha en esta revisión, por lo que no emite pitidos ni flechas en la app Buscar si se pierde entre los cojines.",
+      "queryES": "Apple TV Siri Remote 3 generacion USB-C",
+      "queryUS": "Apple Siri Remote 3rd Generation USB-C"
+    },
+    {
+      "name": "Function101 Button Remote for Apple TV",
+      "badge": "Alternativa botones físicos",
+      "bestFor": "Quienes detestan las superficies táctiles y buscan un mando clásico para mayores",
+      "signalType": "IR puro (sin Bluetooth)",
+      "compatibilityScope": "Todos los Apple TV (desde 2.ª gen hasta 4K actual) + TV y barras de sonido",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "30 € – 35 € / $29",
+      "keySpecs": [
+        "Botones físicos tradicionales sin panel táctil",
+        "Teclas dedicadas de Volumen, Mute, Encendido y Guía",
+        "Configuración en segundos para controlar el televisor por IR",
+        "Alcance infrarrojo de hasta 12 metros"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Siri Remote oficial",
+        "Curva de aprendizaje cero para personas acostumbradas al mando de toda la vida",
+        "No requiere recarga ni cables"
+      ],
+      "cons": [
+        "Requiere línea de visión directa hacia el Apple TV (al ser IR)",
+        "Sin micrófono para Siri ni Centro de Control con pulsación larga en algunas funciones"
+      ],
+      "analysis": "El Function101 Button Remote nació precisamente para resolver las quejas de quienes encontraban incómodo o frágil el panel táctil de Apple. Cambia el aluminio por un cuerpo plástico ligero con botones de goma grandes, cruceta clásica y teclas separadas para cambiar de entrada HDMI y controlar el volumen de la tele. Al funcionar por infrarrojos, es compatible incluso con los Apple TV más antiguos sin necesidad de emparejamiento Bluetooth, aunque exige que la cajita negra de Apple no esté escondida detrás del televisor.",
+      "queryES": "Function101 Button Remote Apple TV",
+      "queryUS": "Function101 Button Remote for Apple TV"
+    },
+    {
+      "name": "One For All Streamer URC7935",
+      "badge": "Mejor multi-dispositivo",
+      "bestFor": "Controlar Apple TV, televisor y barra de sonido desde un único mando retroiluminado",
+      "signalType": "IR gran angular",
+      "compatibilityScope": "Apple TV + TV + Barra de sonido o receptor AV",
+      "powerOrBattery": "4× AAA",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Retroiluminación LED automática con anillo de color",
+        "4 botones de acceso rápido programables",
+        "Modo aprendizaje IR para copiar cualquier botón",
+        "Control unificado de volumen hacia la barra de sonido"
+      ],
+      "pros": [
+        "Teclas iluminadas ideales para ver cine a oscuras",
+        "Unifica Apple TV, TV y sistema de sonido en un mando robusto",
+        "Precio muy contenido para su nivel de acabados"
+      ],
+      "cons": [
+        "Sin Siri ni gestos táctiles",
+        "El Apple TV debe estar a la vista del infrarrojo"
+      ],
+      "analysis": "Si tu Apple TV comparte mueble con un televisor y una barra de sonido que no se entienden bien por HDMI-CEC, el One For All Streamer URC7935 ofrece una alternativa muy práctica y retroiluminada al mando de Apple. Permite asignar el volumen permanentemente al equipo de audio mientras navegas por tvOS con su cruceta física.",
+      "queryES": "One For All Streamer URC7935",
+      "queryUS": "One For All Streamer Remote URC7935"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambios-usb-c-vs-2-generacion",
+      "heading": "Qué cambia exactamente frente al Siri Remote de 2.ª generación (Lightning)",
+      "level": 2,
+      "paragraphs": [
+        "A nivel de diseño exterior, botones, peso (66 gramos) y ergonomía, el Siri Remote de 3.ª generación lanzado junto al Apple TV 4K de finales de 2022 es idéntico al modelo de 2.ª generación de 2021. El único cambio físico está en la base inferior, donde el puerto Lightning da paso al conector USB-C.",
+        "Tampoco hay diferencias en la autonomía ni en la radio Bluetooth 5.0. Si ya tienes un Siri Remote de 2.ª generación en perfecto estado, no necesitas actualizar; pero si vas a comprar un repuesto nuevo hoy, asegúrate de elegir la versión USB-C (referencia MNC73ZM/A) para cargarlo con el mismo cable que el móvil, el iPad o el portátil."
+      ]
+    },
+    {
+      "id": "compatibilidad-apple-tv-antiguos",
+      "heading": "Compatibilidad real con Apple TV 4K y Apple TV HD antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente antes de pagar casi 70 euros por el mando oficial es si sirve para generaciones anteriores. La respuesta es sí: funciona tanto con el Apple TV 4K de 1.ª generación (2017) y 2.ª generación (2021) como con el Apple TV HD (4.ª generación de 2015).",
+        "El único requisito técnico es tener el reproductor actualizado a tvOS 14.5 o una versión posterior. Con los modelos antiguos Apple TV de 2.ª y 3.ª generación (los que venían con el mando finito plateado sin Siri) no es compatible porque carecen de receptor Bluetooth para accesorios."
+      ],
+      "bullets": [
+        "Para enlazarlo manualmente: apunta el mando a menos de 8 cm del Apple TV y mantén pulsados los botones Atrás (<) y Subir Volumen (+) durante 5 segundos.",
+        "El volumen funciona automáticamente por HDMI-CEC en televisores modernos o mediante aprendizaje IR en Ajustes > Mandos y dispositivos > Control de volumen."
+      ]
+    },
+    {
+      "id": "clickpad-tactil-y-experiencia",
+      "heading": "Diseño en aluminio, clickpad híbrido y fallo de localización",
+      "level": 2,
+      "paragraphs": [
+        "Sostener el Siri Remote USB-C transmite la solidez típica de un producto mecanizado en aluminio: los bordes planos facilitan distinguirlo al tacto sin mirar, aunque en invierno resulta frío en la mano y sigue siendo lo bastante fino como para deslizarse entre los cojines del sofá.",
+        "La posibilidad de desactivar la parte táctil en Ajustes (dejando solo clics mecánicos) convierte este mando en una opción apta incluso para quienes odiaban el antiguo mando negro de cristal. Su única ausencia incomprensible es la falta de altavoz o chip U1 para hacerlo sonar desde el iPhone; aunque tvOS incluye un radar Bluetooth aproximado en el Centro de Control del iPhone, no es tan preciso como un AirTag."
+      ],
+      "callout": {
+        "label": "Consejo contra pérdidas y golpes",
+        "text": "Una funda de silicona de 8 euros añade agarre, evita que el aluminio resbale por el sofá y protege la placa interna si el mando cae sobre suelo de baldosa."
+      }
+    },
+    {
+      "id": "cuando-conviene-alternativa",
+      "heading": "Cuándo te conviene el oficial y cuándo ahorrar con un reemplazo IR",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas búsquedas por voz con Siri, tienes el Apple TV oculto detrás del televisor o valoras el desplazamiento rápido por líneas de tiempo en Apple TV+, YouTube y Plex, el Siri Remote USB-C original no tiene rival directo.",
+        "En cambio, si buscas un segundo mando económico para la habitación de invitados, para personas mayores que solo pulsan flechas y OK, o para un Apple TV HD viejo que ya vale menos que el propio mando, opciones IR como Function101 o One For All Streamer resuelven el problema por la mitad de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tu repuesto para Apple TV",
+    "paragraphs": [
+      "Verifica primero qué modelo exacto de Apple TV tienes mirando la base o los ajustes del sistema: si es A1625 (HD), A1842 (4K 1.ª gen), A2169 (4K 2.ª gen) o A2737/A2843 (4K 3.ª gen), el Siri Remote USB-C te funcionará al 100 % nada más emparejarlo. Si tienes un iPhone actualizado a iOS 16 o posterior, recuerda que también puedes usar el mando virtual integrado en el Centro de Control como solución temporal gratuita mientras llega el nuevo.",
+      "Al comprarlo en tiendas online, revisa que la referencia sea MNC73ZM/A (3.ª gen USB-C) y no stock antiguo Lightning, ya que suelen costar exactamente lo mismo. Si el presupuesto manda y el Apple TV está a la vista frente al sofá, el Function101 Button Remote es el sustituto más sencillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Siri Remote de 3.ª generación USB-C trae cable en la caja?",
+      "answer": "No. Apple incluye únicamente el mando y la documentación. Puedes cargarlo con cualquier cable USB-C de teléfono o tablet conectado a un cargador estándar o a un puerto USB."
+    },
+    {
+      "question": "¿Cuántos mandos Siri Remote se pueden emparejar a la vez en un Apple TV?",
+      "answer": "Solo un Siri Remote Bluetooth puede estar vinculado activamente al mismo tiempo, aunque puedes seguir usando simultáneamente mandos infrarrojos adicionales o el mando del iPhone."
+    },
+    {
+      "question": "¿Se puede apagar la función táctil del clickpad si resulta muy sensible?",
+      "answer": "Sí. Entra en Ajustes > Mandos y dispositivos > Clickpad y cambia la opción de 'Clic y táctil' a 'Solo clic' para usar únicamente las pulsaciones físicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

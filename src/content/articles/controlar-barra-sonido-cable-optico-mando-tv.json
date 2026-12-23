@@ -1,0 +1,245 @@
+{
+  "id": 40,
+  "slug": "controlar-barra-sonido-cable-optico-mando-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Controlar una Barra de Sonido por Cable Óptico con el Mando TV",
+  "metaDescription": "El cable óptico Toslink no transmite comandos de volumen. Aprende a usar el modo aprendizaje IR de barras Yamaha, Bose, JBL y Sony o un mando universal puente.",
+  "primaryKeyword": "controlar barra sonido cable optico con mando tv",
+  "secondaryKeywords": [
+    "aprendizaje ir barra sonido toslink",
+    "subir volumen barra optica sin hdmi"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre controlar barra sonido cable optico con mando tv",
+  "amazonBrandsModels": [
+    "Yamaha FSR78 ZP80790",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (aprendizaje IR) / Mando universal",
+    "compatibility": "Barras Yamaha, Sony, JBL, Bose, LG, Samsung por Toslink",
+    "programming": "Modo aprendizaje en barra o código universal"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1721,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable óptico digital (Toslink) solo transporta audio PCM o Dolby y nunca transmite órdenes de control como HDMI-CEC. Para subir el volumen de una barra óptica con el mando del televisor tienes dos vías: activar la función de aprendizaje infrarrojo (IR Learning) en la propia barra para que reconozca el mando de tu tele, o usar un mando universal con bloqueo de volumen.",
+  "comparisonTable": {
+    "caption": "Opciones reales para controlar una barra de sonido conectada por cable óptico",
+    "headers": [
+      "Solución",
+      "Coste",
+      "Compatibilidad",
+      "Ventaja principal",
+      "Limitación"
+    ],
+    "rows": [
+      [
+        "Aprendizaje IR de la barra",
+        "0 € / $0",
+        "Yamaha, JBL, Polk, Denon, algunas Sony",
+        "Sigues usando el mando original de tu TV",
+        "El mando de la TV debe emitir volumen por IR (no Bluetooth)"
+      ],
+      [
+        "Mando universal con bloqueo de volumen",
+        "15 € – 30 € / $16 – $32",
+        "Cualquier TV y barra con receptor IR",
+        "Unifica tele, barra y TDT en un solo mando",
+        "Requiere sustituir el mando original de la pantalla"
+      ],
+      [
+        "Salida de auriculares / RCA variable",
+        "0 € / $0",
+        "Barras con entrada AUX 3.5 mm",
+        "El mando de la TV regula el nivel de salida",
+        "Menor calidad y posible ruido de fondo frente a Toslink"
+      ],
+      [
+        "Cambiar a conexión HDMI ARC",
+        "10 € / $12 (cable)",
+        "Solo si ambos equipos tienen puerto ARC",
+        "Control bidireccional nativo (CEC) sin configurar IR",
+        "Imposible en televisores antiguos sin HDMI ARC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Mejor mando puente",
+      "bestFor": "Unificar televisor y barra de sonido óptica cuando la barra no tiene aprendizaje IR",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Hasta 4 dispositivos: TV, barra de sonido, decodificador y Blu-ray",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Función dedicada Volume Lock para bloquear el volumen en la barra",
+        "Base de datos de más de 700 marcas de audio y televisores",
+        "Modo aprendizaje IR tecla a tecla para comandos especiales",
+        "Tecla Watch TV para encender pantalla y barra en una pulsación"
+      ],
+      "pros": [
+        "Resuelve el problema en barras antiguas o de gama básica sin IR Learning",
+        "Ángulo de emisión de 160 grados muy cómodo en el sofá",
+        "No depende de HDMI-CEC ni de configuraciones del televisor"
+      ],
+      "cons": [
+        "No incluye micrófono para búsquedas por voz en Smart TV",
+        "Requiere introducir códigos iniciales de TV y barra"
+      ],
+      "analysis": "Cuando tu televisor tiene un mando Bluetooth sin emisor IR para el volumen o tu barra de sonido óptica carece de modo aprendizaje, un mando universal con bloqueo de volumen es la solución más fiable. El One For All Evolve 4 permite asignar los canales y menús al televisor en el modo TV, pero redirige permanentemente los botones de Volumen +, Volumen - y Silencio hacia la barra de sonido. De este modo, no tienes que pulsar ningún botón selector cada vez que quieres ajustar el audio.",
+      "queryES": "one for all evolve 4 urc7145 mando universal",
+      "queryUS": "one for all universal remote soundbar tv"
+    },
+    {
+      "name": "Yamaha FSR78 ZP80790",
+      "badge": "Repuesto oficial barra",
+      "bestFor": "Propietarios de barras Yamaha YAS-105, YAS-107, YAS-207 o ATS que perdieron el mando",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Barras de sonido Yamaha serie YAS / ATS / SR",
+      "powerOrBattery": "1× CR2025 o 2× AAA según versión",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Acceso directo a entrada Optical, HDMI, Analog y Bluetooth",
+        "Controles independientes de Subwoofer y Clear Voice",
+        "Sin programación previa: funciona al instante",
+        "Necesario para activar o resetear funciones internas de la barra"
+      ],
+      "pros": [
+        "Permite volver a usar el modo aprendizaje IR si la barra lo soporta",
+        "Botones específicos para modos de sonido película, música o noche",
+        "Precio económico frente a un mando universal avanzado"
+      ],
+      "cons": [
+        "Solo controla la barra de sonido, no el televisor",
+        "Tamaño compacto fácil de extraviar"
+      ],
+      "analysis": "Muchas barras de sonido Yamaha, Sony o Bose requieren mantener pulsados botones físicos en la barra o en su mando original para entrar en el modo de aprendizaje infrarrojo. Si extraviaste el control remoto original de una barra Yamaha YAS o ATS, el repuesto FSR78 devuelve el acceso completo a los ajustes de graves, Clear Voice y cambio de entrada óptica sin depender de aplicaciones móviles que suelen desconectarse por Bluetooth.",
+      "queryES": "mando yamaha fsr78 barra sonido",
+      "queryUS": "yamaha fsr78 soundbar remote replacement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cable-optico-no-controla-volumen",
+      "heading": "Por qué el cable óptico Toslink nunca transmite el volumen",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una conexión HDMI ARC o eARC, que reserva un pin físico exclusivo para el bus de datos CEC (Consumer Electronics Control), el cable óptico Toslink funciona mediante pulsos de luz roja a través de fibra plástica en una sola dirección: desde el televisor hacia la barra de sonido. Es un enlace unidireccional diseñado en los años ochenta exclusivamente para transportar flujo de audio digital S/PDIF.",
+        "Cuando bajas el volumen en el televisor mientras está configurado en Salida Óptica, la mayoría de las pantallas dejan fija la señal digital al 100 % para preservar el rango dinámico. Por eso ves en pantalla el icono de volumen bloqueado o notas que el nivel de sonido en la barra no cambia en absoluto aunque pulses el mando de la tele."
+      ],
+      "callout": {
+        "label": "Paso previo obligatorio",
+        "text": "Antes de configurar el mando, entra en el menú de sonido de tu televisor y desactiva los altavoces internos (selecciona Altavoz externo o Salida de audio óptica). Así evitarás el efecto eco al sonar los dos sistemas a la vez."
+      }
+    },
+    {
+      "id": "activar-aprendizaje-ir-en-barra-sonido",
+      "heading": "Cómo usar el aprendizaje IR de tu barra de sonido paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Fabricantes como Yamaha, JBL, Polk Audio, Denon y algunos modelos de Sony incorporan un receptor de aprendizaje infrarrojo dentro de la propia barra. Este sistema permite que la barra memorice los códigos IR de Volumen +, Volumen -, Silencio y Encendido del mando de tu televisor.",
+        "El requisito técnico imprescindible es que el mando de tu televisor emita las órdenes de volumen por infrarrojos. Si tienes un Smart TV moderno con mando Bluetooth (como los Samsung Smart Control o LG Magic Remote), primero debes asegurarte de que la barra no tape el sensor de la tele o configurar el mando del televisor en modo universal IR para otro dispositivo."
+      ],
+      "table": {
+        "caption": "Secuencia de aprendizaje IR en las principales marcas de barras de sonido",
+        "headers": [
+          "Marca de barra",
+          "Cómo entrar en modo aprendizaje",
+          "Distancia al apuntar",
+          "Confirmación"
+        ],
+        "rows": [
+          [
+            "Yamaha (YAS / ATS / SR)",
+            "Mantén pulsado LEARN en la barra 3 s (o botón + y Mute)",
+            "10 a 30 cm frontal",
+            "LED parpadea en naranja / verde"
+          ],
+          [
+            "JBL (Bar 2.0 / 2.1 / 5.1)",
+            "Mantén pulsado Power y Vol+ en la barra 3 segundos",
+            "15 a 30 cm",
+            "Pantalla frontal muestra LEARNING"
+          ],
+          [
+            "Polk Audio (Signa / MagniFi)",
+            "Mantén pulsado el botón Learn trasero hasta oír pitido",
+            "15 cm",
+            "LED verde fijo tras cada tecla"
+          ],
+          [
+            "Bose (Solo 5 / TV Speaker)",
+            "Se configura desde su mando universal o app Bose Music",
+            "N/A (por código)",
+            "Luz blanca parpadea dos veces"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-mando-bluetooth-samsung-lg",
+      "heading": "Qué hacer si el mando de tu TV Samsung o LG es Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente ocurre con televisores Samsung (Tizen) y LG (webOS) recientes: al emparejar el mando por Bluetooth, el televisor asume que el volumen se controla internamente y bloquea la emisión IR cuando detecta la salida óptica, o bien la barra no logra copiar la señal porque el mando no emite ningún pulso infrarrojo al pulsar volumen.",
+        "La solución en televisores LG consiste en entrar en el menú de Configuración > General > Dispositivos > Dispositivos externos > Configuración de control universal, elegir Barra de sonido, seleccionar Salida óptica y buscar la marca de tu barra. El Magic Remote comenzará a disparar el código IR exacto de esa barra. En Samsung, el equivalente está en Fuente > Mando a distancia universal > Nuevo dispositivo > Sistema de cine en casa."
+      ],
+      "bullets": [
+        "Verifica con la cámara del móvil si el mando de tu televisor emite luz infrarroja al pulsar Volumen +.",
+        "Si ves un destello violeta en la pantalla del teléfono, tu barra con aprendizaje IR podrá copiarlo sin problemas.",
+        "Si no hay destello, activa la función de Mando Universal dentro del menú de tu Smart TV apuntando hacia la barra."
+      ]
+    },
+    {
+      "id": "cuando-usar-mando-universal-o-salida-aux",
+      "heading": "Alternativas si tu barra no tiene aprendizaje IR ni tu TV es compatible",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una barra de sonido económica de marcas como Trust, Energy Sistem, Xiaomi básica o modelos antiguos sin memoria IR, ni el mando del televisor ni el aprendizaje funcionarán directamente. En ese escenario tienes dos salidas limpias y definitivas.",
+        "La primera es sustituir ambos mandos por un mando universal con bloqueo de volumen (como el One For All Evolve 4 o un SofaBaton), programando la zona de canales para la tele y la zona de volumen para la barra. La segunda alternativa, si tu televisor conserva una toma de auriculares Jack de 3,5 mm y la barra tiene entrada AUX, es conectarlos por cable analógico: en muchos televisores antiguos esa salida sí es variable y responde al volumen del mando original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor solución según tu equipo",
+    "paragraphs": [
+      "Antes de gastar dinero, comprueba dos detalles en la parte trasera de tu televisor y de tu barra: si ambos puertos HDMI llevan la etiqueta ARC o eARC, un cable HDMI High Speed de menos de 10 euros resuelve el problema para siempre con control de encendido y volumen automático, además de ofrecer mejor calidad de sonido que el cable óptico.",
+      "Si tu televisor carece de HDMI ARC (muy habitual en pantallas de más de 8 años o monitores de PC) y la barra solo tiene entrada óptica, intenta primero el modo aprendizaje IR descrito arriba. Solo si tu mando es exclusivamente Bluetooth sin menú de control universal o tu barra carece de aprendizaje, invierte en un mando universal con función Volume Lock para manejar todo con un único control remoto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué aparece un icono de prohibido o altavoz tachado al subir el volumen con cable óptico?",
+      "answer": "Es un aviso normal del televisor indicando que los altavoces internos están desactivados y que la salida óptica envía audio a nivel fijo, por lo que debes controlar la ganancia directamente en la barra de sonido."
+    },
+    {
+      "question": "¿Funciona el aprendizaje IR con cualquier mando de televisión?",
+      "answer": "Solo funciona con mandos que emitan señal infrarroja en los botones de volumen. Si tu mando funciona exclusivamente por Bluetooth o radiofrecuencia y no tiene emisor IR secundario, la barra no detectará ninguna señal durante el aprendizaje."
+    },
+    {
+      "question": "¿Se puede usar el mando del Fire TV o Chromecast para controlar una barra óptica?",
+      "answer": "Sí. Tanto el Fire TV como el Chromecast con Google TV permiten añadir una barra de sonido en sus ajustes de Control de equipo para que sus botones de volumen emitan el código IR específico de la barra mientras el resto del mando sigue por Bluetooth."
+    },
+    {
+      "question": "¿Pierdo calidad de sonido si cambio del cable óptico al cable HDMI ARC?",
+      "answer": "Al contrario: HDMI ARC admite formatos con mayor ancho de banda como Dolby Digital Plus (usado por Netflix y Disney+) y Dolby Atmos comprimido, mientras que el cable óptico Toslink está limitado a Dolby Digital 5.1 básico o PCM estéreo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": 39,
+  "slug": "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Configurar el Mando del Fire TV para Controlar tu TV y Sonido",
+  "metaDescription": "Configura los perfiles infrarrojos en Control de Equipo del Fire TV Stick para subir el volumen y apagar tu televisor o barra de sonido con un solo mando.",
+  "primaryKeyword": "configurar mando fire tv volumen encender tv",
+  "secondaryKeywords": [
+    "perfiles ir control de equipo fire tv",
+    "controlar barra sonido con fire tv stick"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar mando fire tv volumen encender tv",
+  "amazonBrandsModels": [
+    "Amazon Alexa Voice Remote Pro",
+    "Sideclick Universal Remote Fire TV"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE (Fire TV) + IR 38 kHz (TV / Barra)",
+    "compatibility": "Televisores, barras de sonido y receptores AV con receptor IR",
+    "programming": "Asistente Control de Equipo + Perfiles IR"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1759,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar el volumen y el encendido de tu televisor o barra de sonido con el mando del Fire TV, entra en Configuración > Control de equipo > Gestionar equipo > TV (o Barra de sonido) y ejecuta el asistente de cambio de perfil infrarrojo. El mando enviará ráfagas IR de prueba hasta detectar el código exacto de tu pantalla o equipo de audio.",
+  "comparisonTable": {
+    "caption": "Diferencias entre los métodos de control del mando Fire TV",
+    "headers": [
+      "Método de control",
+      "Protocolo usado",
+      "Requiere línea de visión",
+      "Qué controla"
+    ],
+    "rows": [
+      [
+        "Navegación Fire OS",
+        "Bluetooth Low Energy",
+        "No (alcance hasta 10 m)",
+        "Menús, apps, búsqueda por voz Alexa"
+      ],
+      [
+        "Control de equipo (TV / Barra)",
+        "Infrarrojo (IR 38 kHz)",
+        "Sí (desde la punta del mando)",
+        "Encendido, volumen +, volumen -, silencio"
+      ],
+      [
+        "HDMI-CEC (1-Touch Play)",
+        "Bus HDMI bidireccional",
+        "No",
+        "Cambio de entrada HDMI y encendido conjunto"
+      ],
+      [
+        "Sideclick acoplado",
+        "IR programable por aprendizaje",
+        "Sí",
+        "Botones extra: entradas, canales TDT, submenús"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Mejor mando oficial",
+      "bestFor": "Quienes buscan botones retroiluminados, buscador de mando y dos accesos directos programables",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Fire TV Stick Lite, 4K, 4K Max, Fire TV Cube y pantallas con IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "34 € – 39 € / $34 – $35",
+      "keySpecs": [
+        "Retroiluminación activada por movimiento",
+        "Altavoz integrado para localizarlo con Alexa",
+        "Botones personalizables 1 y 2 + botón de auriculares Bluetooth",
+        "Emisor IR de amplio ángulo para TV y barras de sonido"
+      ],
+      "pros": [
+        "Excelente alcance del diodo IR incluso con ángulo abierto",
+        "Permite asignar rutinas de Alexa o apps directas a dos teclas",
+        "Construcción sólida con tacto superior al mando estándar"
+      ],
+      "cons": [
+        "No incluye batería recargable por USB-C",
+        "No es compatible con Fire TV Stick de 1.ª generación"
+      ],
+      "analysis": "El Alexa Voice Remote Pro resuelve el problema habitual de los mandos básicos del Fire TV: la falta de iluminación nocturna y la ausencia de botones dedicados para cambiar de entrada o lanzar perfiles rápidos. Su emisor infrarrojo frontal ofrece mayor potencia que el del mando estándar de 3.ª generación, lo que facilita controlar barras de sonido colocadas debajo de televisores grandes sin apuntar con precisión milimétrica. Al vincularlo en Control de equipo, hereda automáticamente la base de datos IR de Amazon, compatible con marcas como Samsung, LG, Sony, Hisense, TCL y Xiaomi.",
+      "queryES": "amazon alexa voice remote pro mando fire tv",
+      "queryUS": "amazon alexa voice remote pro fire tv"
+    },
+    {
+      "name": "Sideclick Universal Remote Fire TV",
+      "badge": "Complemento programable",
+      "bestFor": "Usuarios que necesitan controlar entradas HDMI, canales TDT o decodificadores además del volumen",
+      "signalType": "Infrarrojo (aprendizaje)",
+      "compatibilityScope": "Cualquier TV, barra de sonido o receptor AV con mando IR original",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "29 € – 35 € / $29 – $35",
+      "keySpecs": [
+        "Carcasa acoplable lateralmente al mando Fire TV",
+        "8 botones programables mediante aprendizaje IR directo",
+        "Memoria no volátil que conserva códigos al cambiar pilas",
+        "Compatible con televisores, proyectores y barras de sonido"
+      ],
+      "pros": [
+        "Añade botón físico de cambio de entrada (Input / Source)",
+        "Copia comandos de mandos poco comunes que no están en Fire OS",
+        "Mantiene todo en una sola pieza ergonómica"
+      ],
+      "cons": [
+        "Ensancha el mando original del Fire TV",
+        "Necesitas el mando original operativo para clonar los botones"
+      ],
+      "analysis": "Aunque el mando de voz de Alexa gestiona bien el encendido y el volumen, carece de botones físicos dedicados para cambiar la entrada HDMI, abrir el menú de imagen del televisor o subir de canal en la TDT. Sideclick soluciona esa carencia acoplándose al lateral del control remoto original mediante un clip rígido. Sus ocho teclas aprenden cualquier señal infrarroja en segundos enfrentando ambos mandos cabeza con cabeza, convirtiendo el conjunto en una solución real de mando único para salones con proyector o receptor AV antiguo.",
+      "queryES": "sideclick mando universal fire tv",
+      "queryUS": "sideclick universal remote attachment fire tv"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-control-equipo-fire-tv",
+      "heading": "Cómo funciona el mando híbrido del Fire TV (Bluetooth + IR)",
+      "level": 2,
+      "paragraphs": [
+        "El control remoto del Fire TV Stick y del Fire TV Cube utiliza dos tecnologías distintas dentro de la misma carcasa. La cruceta direccional, los botones de reproducción, Inicio, Atrás y el micrófono de Alexa se comunican por Bluetooth Low Energy directamente con el reproductor. Por eso puedes ocultar el Stick detrás del televisor y seguir navegando por los menús sin apuntar a ningún sitio.",
+        "En cambio, los botones de Encendido, Volumen (+ y -) y Silencio funcionan mediante un diodo emisor de infrarrojos (IR) situado en el borde superior del mando. Cuando pulsas cualquiera de esas teclas, el mando no envía la orden al Stick por Bluetooth, sino que dispara un pulso IR de 38 kHz directamente hacia el receptor del televisor o de la barra de sonido. Si el reproductor es un Fire TV Stick Lite antiguo con mando L5B83H sin botones de volumen, no dispone de emisor IR y no podrá controlar tu pantalla."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Si tapas la punta superior del mando con la mano y el botón de volumen deja de responder mientras la cruceta sigue funcionando, acabas de comprobar la separación física entre Bluetooth e infrarrojos."
+      }
+    },
+    {
+      "id": "pasos-configurar-televisor-fire-os",
+      "heading": "Pasos para configurar tu televisor en Control de equipo",
+      "level": 2,
+      "paragraphs": [
+        "Durante la instalación inicial del Fire TV el sistema intenta detectar la marca de la pantalla leyendo el identificador EDID a través del puerto HDMI. Sin embargo, muchos televisores antiguos o pantallas conectadas mediante adaptadores no entregan ese dato correctamente, dejando el volumen sin respuesta. Puedes forzar o corregir el perfil infrarrojo en menos de dos minutos desde los ajustes."
+      ],
+      "bullets": [
+        "Pulsa el botón Inicio y ve al icono de engranaje (Configuración) en el extremo derecho.",
+        "Selecciona Control de equipo > Gestionar equipo > TV > Cambiar TV.",
+        "Confirma que deseas cambiar el televisor y espera a que el sistema busque o te pida elegir la marca exacta (Samsung, LG, Sony, Philips, Hisense, TCL, Panasonic, etc.).",
+        "Cuando aparezca la prueba de encendido, apunta el mando hacia el televisor, pulsa el botón de encendido y espera 10 segundos antes de volver a pulsarlo.",
+        "Si la pantalla se apaga y vuelve a encenderse, selecciona Sí; si no reacciona, pulsa No para que Fire OS pruebe el siguiente grupo de códigos IR de esa marca."
+      ]
+    },
+    {
+      "id": "configurar-barra-sonido-receptor-av",
+      "heading": "Cómo añadir una barra de sonido o receptor AV al mando",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una barra de sonido conectada por cable óptico Toslink o por HDMI ARC, el volumen que debe subir y bajar el mando del Fire TV es el de la barra y no el de los altavoces internos del televisor. Para evitar que ambos equipos cambien el volumen a la vez o que aparezca el icono de audio bloqueado en pantalla, debes registrar la barra en un perfil independiente.",
+        "Dentro de Configuración > Control de equipo > Gestionar equipo, selecciona Añadir equipo y elige Barra de sonido (o Receptor AV). Tras elegir el fabricante, Fire OS ajustará automáticamente el enrutamiento para que las teclas de volumen y silencio disparen el código infrarrojo de la barra, mientras el botón de encendido envía en secuencia los pulsos IR de encendido del televisor y del equipo de sonido."
+      ],
+      "table": {
+        "caption": "Ajustes avanzados recomendados dentro de Opciones avanzadas de Control de equipo",
+        "headers": [
+          "Parámetro en Fire OS",
+          "Valor recomendado",
+          "Para qué sirve"
+        ],
+        "rows": [
+          [
+            "Incrementos de volumen",
+            "1 o 2 pasos",
+            "Evita que cada pulsación suba demasiado el volumen de la barra"
+          ],
+          [
+            "Temporización de infrarrojos",
+            "Aumentar si falla",
+            "Añade pausa entre ráfagas IR para teles lentas al encender"
+          ],
+          [
+            "Botón de encendido",
+            "Solo TV o TV + Barra",
+            "Evita que la barra quede apagada mientras la tele enciende"
+          ],
+          [
+            "Control HDMI-CEC",
+            "Activado",
+            "Permite cambiar a la entrada del Fire TV al pulsar Inicio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-problemas-frecuentes-ir",
+      "heading": "Qué hacer si el botón de encendido o volumen sigue sin funcionar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el asistente recorre varios grupos de códigos y ninguno responde, el problema suele estar en el modo de control o en una obstrucción física del receptor IR de la pantalla. Muchas barras de sonido modernas colocadas justo delante del marco inferior del televisor tapan el sensor infrarrojo de la tele, impidiendo que reciba la señal de encendido.",
+        "También conviene revisar la opción Control de equipo > Gestionar equipo > Opciones avanzadas > Control de volumen del dispositivo. Si está configurado en HDMI-CEC en lugar de Infrarrojo y tu televisor tiene CEC desactivado (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony), los botones de volumen no harán nada. Cambiar el método explícitamente a IR o activar HDMI-CEC en los ajustes del televisor resuelve la mayoría de estos bloqueos."
+      ],
+      "bullets": [
+        "Comprueba que las pilas AAA tengan buena carga: cuando bajan de 1,2 V el diodo IR pierde alcance antes que el Bluetooth.",
+        "Si tienes una barra de sonido delante del televisor, prueba a activar la función HDMI-CEC en ambos equipos para que la señal viaje por el cable.",
+        "Si tu marca blanca o modelo chino no aparece en la lista (TD Systems, Engel, Nevir, RCA), entra en Avanzado > Cambiar perfil de infrarrojos e introduce un código manual de Vestel o Hisense."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar o ampliar el mando de tu Fire TV",
+    "paragraphs": [
+      "Antes de comprar un reemplazo o un accesorio, verifica qué modelo exacto de mando tienes retirando la tapa trasera de las pilas. Si ves el código L5B83H sin botones de volumen ni encendido, perteneces al lote del Fire TV Stick Lite básico y la única forma de controlar el televisor es adquirir un Alexa Voice Remote de 3.ª generación o el modelo Pro, ambos con emisor IR integrado.",
+      "Para quienes ya tienen un mando con botones de volumen pero necesitan cambiar de entrada HDMI con frecuencia (por ejemplo, para alternar entre consola, TDT y Fire TV) o usan un proyector sin base de datos en Fire OS, un complemento por aprendizaje como Sideclick evita tener que usar dos mandos sobre la mesa. Por el contrario, si solo buscas mayor comodidad nocturna y no perder el control remoto entre los cojines, el Alexa Voice Remote Pro ofrece la mejor integración nativa sin añadir volumen lateral."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo controlar el televisor con el Fire TV Stick Lite?",
+      "answer": "Solo si activas HDMI-CEC en el televisor para que se encienda y cambie de entrada al pulsar el botón Inicio. El mando básico L5B83H del Fire TV Stick Lite no tiene botones de volumen ni emisor infrarrojo, aunque puedes emparejar un Alexa Voice Remote de 3.ª generación o Pro."
+    },
+    {
+      "question": "¿Cómo sé qué código IR usa mi televisor de marca blanca en Fire TV?",
+      "answer": "En Configuración > Control de equipo > Gestionar equipo > TV > Opciones avanzadas > Perfil de infrarrojos puedes introducir códigos numéricos de fabricantes matriz. Muchas marcas económicas en España y Latinoamérica comparten electrónica de Vestel, Changhong, TCL o Hisense."
+    },
+    {
+      "question": "¿Por qué el mando del Fire TV apaga la tele pero la barra de sonido queda encendida?",
+      "answer": "Ocurre cuando la barra solo recibe el comando por HDMI-CEC con retardo o cuando el perfil de encendido de Control de equipo no incluye ambos dispositivos. Entra en Gestionar equipo > Opciones avanzadas y revisa la secuencia del botón de encendido o aumenta la temporización IR."
+    },
+    {
+      "question": "¿Es posible controlar una barra de sonido conectada por Bluetooth con el mando Fire TV?",
+      "answer": "Sí. Si la barra o el altavoz están emparejados por Bluetooth con el propio Fire TV Stick, el sistema ajusta el volumen digital directamente por Bluetooth sin necesidad de configurar perfiles infrarrojos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "como-resetear-enlazar-mando-fire-tv-stick"
+  ]
+}

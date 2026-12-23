@@ -1,0 +1,267 @@
+{
+  "id": 173,
+  "slug": "moes-tuya-smart-wifi-ir-rf-hub",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "MOES Tuya Smart Wi-Fi IR+RF: Análisis para Smart Life",
+  "metaDescription": "Analizamos el controlador universal MOES Tuya Wi-Fi IR+RF (y versión Zigbee): integración con Smart Life, automatizaciones por temperatura y comparativa con BroadLink.",
+  "primaryKeyword": "moes tuya smart wifi ir rf",
+  "secondaryKeywords": [
+    "emisor infrarrojos smart life tuya",
+    "hub ir zigbee home assistant",
+    "mando inteligente economico"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de MOES Tuya WiFi IR+RF",
+  "amazonBrandsModels": [
+    "MOES Tuya WiFi IR+RF",
+    "MOES Zigbee IR Blaster",
+    "BroadLink RM4 Pro",
+    "BroadLink RM4 Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + RF 433 MHz / Wi-Fi 2.4 GHz",
+    "compatibility": "TV, aire acondicionado, ventiladores y cortinas RF código fijo",
+    "programming": "App Smart Life / Tuya Smart + aprendizaje DIY"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1812,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El MOES Tuya Smart Wi-Fi IR+RF es una de las opciones más económicas y versátiles para centralizar televisores, aires acondicionados y dispositivos de radiofrecuencia a 433 MHz dentro de la app Smart Life o Tuya. Frente a BroadLink, destaca por integrarse de forma nativa con millones de enchufes y sensores Tuya sin puentes intermedios, aunque su soporte de frecuencias RF es más limitado (solo 433 MHz fijo, sin 315 MHz ni rolling code).",
+  "comparisonTable": {
+    "caption": "MOES Tuya Wi-Fi IR+RF frente a sus rivales directos en domótica",
+    "headers": [
+      "Modelo",
+      "Señales soportadas",
+      "App nativa",
+      "Sensor clima",
+      "Home Assistant",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "MOES Tuya WiFi IR+RF",
+        "IR 38 kHz + RF 433 MHz",
+        "Smart Life / Tuya",
+        "No (vía escena con sensor Tuya)",
+        "Vía Tuya Cloud o LocalTuya",
+        "20 € – 28 €"
+      ],
+      [
+        "MOES Zigbee IR Blaster",
+        "Solo IR 38 kHz (requiere Hub Zigbee)",
+        "Smart Life / Tuya",
+        "No",
+        "Nativo con Zigbee2MQTT",
+        "18 € – 25 €"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "IR 38 kHz + RF 433/315 MHz",
+        "BroadLink",
+        "Opcional (cable HTS2)",
+        "Integración local nativa",
+        "38 € – 48 €"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "Solo IR 38 kHz",
+        "BroadLink",
+        "Opcional (cable HTS2)",
+        "Integración local nativa",
+        "22 € – 29 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MOES Tuya WiFi IR+RF",
+      "badge": "Análisis principal",
+      "bestFor": "Usuarios con ecosistema Smart Life / Tuya que quieren controlar IR y persianas o ventiladores RF 433 MHz al mejor precio",
+      "signalType": "IR 38 kHz + RF 433 MHz / Wi-Fi 2.4 GHz",
+      "compatibilityScope": "TV, decodificadores, aires acondicionados, ventiladores de techo RF y cortinas de código fijo",
+      "powerOrBattery": "Micro-USB 5V 1A (cable incluido)",
+      "priceRange": "20 € – 28 € / $22 – $29",
+      "keySpecs": [
+        "Emisión infrarroja 360° hasta 10 metros en línea de visión",
+        "Módulo RF 433 MHz integrado para aprendizaje de mandos simples",
+        "Ecosistema Smart Life / Tuya con rutinas por temperatura usando sensores externos",
+        "Compatible con Amazon Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Precio muy inferior al BroadLink RM4 Pro manteniendo emisión IR + RF 433 MHz",
+        "Integración inmediata con bombillas, enchufes y sensores de temperatura Tuya en una sola app",
+        "Aprendizaje manual DIY muy útil para mandos raros de ventiladores o tiras LED"
+      ],
+      "cons": [
+        "No clona mandos RF de 315 MHz ni sistemas rolling code de garaje",
+        "La integración con Home Assistant depende de la nube Tuya salvo flasheo o LocalTuya"
+      ],
+      "analysis": "El MOES Tuya Smart Wi-Fi IR+RF ocupa un hueco muy claro en el mercado: ofrecer control infrarrojo y radiofrecuencia de 433 MHz por poco más de veinte euros dentro de la aplicación más extendida de domótica económica, Smart Life. Su carcasa circular negra de acabado brillante oculta una corona de diodos IR de 360 grados con alcance sobrado para un salón medio de hasta ocho o diez metros. Donde realmente brilla es en las automatizaciones cruzadas: aunque no lleva sensor de temperatura en la propia caja, puedes vincularlo en dos toques con cualquier termómetro Wi-Fi o Zigbee de Tuya para que encienda el aire acondicionado automáticamente al superar los 27 °C. En el apartado RF, copia sin dificultad mandos de código fijo de 433 MHz como ventiladores de techo, pantallas de proyector motorizadas o enchufes antiguos, aunque no sirve para puertas de garaje con código evolutivo ni frecuencias de 315 MHz.",
+      "queryES": "moes tuya wifi ir rf mando inteligente",
+      "queryUS": "moes tuya smart wifi ir rf remote"
+    },
+    {
+      "name": "MOES Zigbee IR Blaster",
+      "badge": "Opción Zigbee local",
+      "bestFor": "Instalaciones avanzadas con Home Assistant (Zigbee2MQTT) o hub Tuya Zigbee",
+      "signalType": "IR 38 kHz / Zigbee 3.0",
+      "compatibilityScope": "Televisores, splits y equipos IR dentro de red Zigbee",
+      "powerOrBattery": "USB 5V o versión a pilas según revisión",
+      "priceRange": "18 € – 25 € / $19 – $27",
+      "keySpecs": [
+        "Protocolo Zigbee 3.0 sin saturar el router Wi-Fi",
+        "Compatible con Zigbee2MQTT en Home Assistant",
+        "Diseño ultracompacto fácil de esconder",
+        "Aprendizaje de códigos raw en formato Base64"
+      ],
+      "pros": [
+        "Control 100 % local en Home Assistant sin depender de servidores chinos",
+        "Consumo eléctrico mínimo y respuesta instantánea",
+        "No ocupa dirección IP en tu red Wi-Fi"
+      ],
+      "cons": [
+        "No tiene radiofrecuencia RF 433 MHz",
+        "Obliga a tener un coordinador o hub Zigbee previo"
+      ],
+      "analysis": "La variante MOES Zigbee IR Blaster es la alternativa lógica si tu prioridad es la domótica local sin nube. Al prescindir del chip Wi-Fi y comunicarse mediante Zigbee 3.0, reduce la latencia y funciona de maravilla dentro de Zigbee2MQTT para enviar códigos infrarrojos en bruto (raw). A cambio, renuncia al módulo de radiofrecuencia de 433 MHz y requiere contar previamente con un puente Zigbee Tuya o un dongle USB conectado a un servidor doméstico.",
+      "queryES": "moes zigbee ir blaster tuya",
+      "queryUS": "moes zigbee ir remote blaster"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Referencia en RF",
+      "bestFor": "Quienes necesitan tanto 433 MHz como 315 MHz y mejor soporte local en Home Assistant",
+      "signalType": "IR 38 kHz + RF 433/315 MHz / Wi-Fi",
+      "compatibilityScope": "TV, aire acondicionado, motores RF 433 y 315 MHz de código fijo",
+      "powerOrBattery": "Micro-USB 5V",
+      "priceRange": "38 € – 48 € / $39 – $49",
+      "keySpecs": [
+        "Doble banda RF (433 MHz y 315 MHz)",
+        "Integración oficial local en Home Assistant",
+        "Admite cable sensor HTS2 de temperatura y humedad",
+        "Base de datos IR muy pulida para marcas españolas y americanas"
+      ],
+      "pros": [
+        "Mayor estabilidad y alcance en radiofrecuencia",
+        "Funciona en red local sin depender de la nube con Home Assistant",
+        "Base de datos de aires acondicionados ligeramente más completa"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el MOES Wi-Fi IR+RF",
+        "Obliga a instalar la app de BroadLink si no usas Tuya"
+      ],
+      "analysis": "El BroadLink RM4 Pro sigue siendo la referencia técnica cuando la radiofrecuencia es crítica o cuando utilizas Home Assistant en red local. Sus ventajas frente al MOES son claras: soporta también la banda de 315 MHz usada en algunos ventiladores importados, acepta el cable sensor HTS2 directamente en el conector USB y dispone de una integración local muy madura sin depender de cuentas en la nube. Sin embargo, cuesta casi el doble, por lo que si todo tu hogar ya gira en torno a Smart Life y solo necesitas 433 MHz, el MOES resulta mucho más rentable.",
+      "queryES": "broadlink rm4 pro ir rf",
+      "queryUS": "broadlink rm4 pro universal remote"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Solo IR compacto",
+      "bestFor": "Controlar exclusivamente televisores y aires acondicionados por infrarrojos",
+      "signalType": "IR 38 kHz / Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Equipos por infrarrojos sin necesidad de radiofrecuencia",
+      "powerOrBattery": "Micro-USB 5V",
+      "priceRange": "22 € – 29 € / $23 – $29",
+      "keySpecs": [
+        "7 emisores IR omnidireccionales",
+        "Compatible con cable sensor HTS2",
+        "Integración directa con Alexa y Google Home",
+        "Tamaño muy reducido"
+      ],
+      "pros": [
+        "Mismo precio que el MOES pero con mejor base de datos IR pura",
+        "Integración local nativa en Home Assistant"
+      ],
+      "cons": [
+        "Carece por completo de receptor y emisor RF 433 MHz",
+        "No se integra en la app Smart Life"
+      ],
+      "analysis": "Por un precio prácticamente idéntico al del MOES Tuya Wi-Fi IR+RF, el BroadLink RM4 Mini prescinde de la radiofrecuencia pero ofrece una experiencia más refinada si solo vas a controlar un televisor y un aire acondicionado. Si en tu salón no hay persianas motorizadas ni ventiladores por radiofrecuencia de 433 MHz, la elección entre ambos se reduce a qué aplicación prefieres tener instalada en el móvil.",
+      "queryES": "broadlink rm4 mini wifi",
+      "queryUS": "broadlink rm4 mini ir blaster"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-cobertura-ir-rf",
+      "heading": "Diseño, alimentación y cobertura real de señal",
+      "level": 2,
+      "paragraphs": [
+        "El MOES Tuya Smart Wi-Fi IR+RF mide apenas 67 mm de diámetro y pesa menos de 80 gramos. Su plástico superior oscuro es translúcido al espectro infrarrojo de 940 nm, lo que permite emitir en 360 grados sin necesidad de apuntar el módulo hacia ningún equipo concreto. Necesita alimentación continua mediante un puerto Micro-USB de 5V y 1A; puedes enchufarlo a un cargador de móvil libre o al puerto USB trasero de un televisor que mantenga corriente en reposo.",
+        "En pruebas reales dentro de una habitación, el haz infrarrojo cubre sin problemas hasta 8 o 10 metros siempre que no existan puertas de armario cerradas ni muebles sólidos delante. La señal RF a 433 MHz sí atraviesa tabiques ligeros y puertas de madera, alcanzando unos 15 a 20 metros en interior para accionar ventiladores de techo o pantallas motorizadas."
+      ],
+      "bullets": [
+        "Requiere red Wi-Fi de 2,4 GHz durante el emparejamiento (no es compatible con redes exclusivas de 5 GHz).",
+        "El LED azul frontal parpadea rápido en modo configuración y se apaga en reposo para no molestar en dormitorios.",
+        "Conviene colocarlo sobre una mesa baja o estantería despejada, nunca dentro de un cajón cerrado."
+      ]
+    },
+    {
+      "id": "emparejamiento-smart-life-y-diy",
+      "heading": "Configuración en Smart Life y límites reales del RF 433 MHz",
+      "level": 2,
+      "paragraphs": [
+        "Al añadir el dispositivo en Smart Life o Tuya Smart, el proceso tarda menos de un minuto gracias al emparejamiento rápido por Bluetooth auxiliar (BLE) que incorporan las unidades recientes. Una vez dentro, puedes elegir entre miles de plantillas preconfiguradas por marca (Samsung, LG, Daikin, Mitsubishi, Midea) o usar el modo 'DIY' para grabar botón a botón cualquier mando infrarrojo desconocido.",
+        "Con la radiofrecuencia hay que tener una precaución técnica importante: el chip integrado escucha y repite códigos fijos a 433,92 MHz (como los chips EV1527 o PT2262 presentes en ventiladores, estores y timbres económicos). Si intentas clonar el mando de una puerta de garaje moderna o de una persiana Somfy RTS, no funcionará porque esos equipos utilizan código evolutivo (rolling code) cifrado o frecuencia de 868 MHz."
+      ],
+      "callout": {
+        "label": "Nota técnica RF",
+        "text": "Para saber si tu mando de ventilador o cortina es compatible, comprueba la frecuencia impresa en su etiqueta trasera: debe indicar 433 MHz o 433.92 MHz."
+      }
+    },
+    {
+      "id": "automatizaciones-alexa-google-home-assistant",
+      "heading": "Automatizaciones con sensores de temperatura, Alexa y Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el MOES Tuya Wi-Fi IR+RF no mide la temperatura por sí mismo, en Smart Life brilla al combinarse con sensores ambientales de la misma plataforma. Puedes crear una escena condicional en treinta segundos: si el sensor del salón supera los 26 °C entre las 14:00 y las 20:00, el MOES envía la orden de encender el split a 24 °C en modo frío.",
+        "En Alexa y Google Assistant, los televisores y aires acondicionados creados dentro del hub aparecen como dispositivos independientes para encender, apagar, cambiar canal o subir volumen con la voz. Si utilizas Home Assistant, la integración oficial de Tuya Cloud reconoce las escenas creadas en la app, aunque quienes buscan control 100 % local sin internet suelen preferir el MOES Zigbee IR Blaster con Zigbee2MQTT o el BroadLink RM4 Pro."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-moes-wifi-ir-rf",
+      "heading": "Veredicto: cuándo comprar el MOES y cuándo elegir BroadLink",
+      "level": 2,
+      "paragraphs": [
+        "El MOES Tuya Smart Wi-Fi IR+RF es la compra más equilibrada si ya utilizas Smart Life en tu casa y quieres sumar control por infrarrojos más algún ventilador o estor de 433 MHz gastando alrededor de veinte euros. Te evita instalar otra aplicación distinta y responde rápido desde la nube.",
+        "En cambio, si tu prioridad absoluta es Home Assistant en red local sin depender de servidores externos, o necesitas frecuencia de 315 MHz, el sobrecoste del BroadLink RM4 Pro está justificado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el hub MOES IR+RF",
+    "paragraphs": [
+      "Antes de añadirlo al carrito, verifica dos detalles en los mandos que quieres sustituir. Primero, confirma que funcionan por infrarrojos o por radiofrecuencia fija a 433 MHz; si tu ventilador o tele utiliza un mando Bluetooth puro sin diodo frontal (como muchos Android TV modernos), este hub no podrá emparejarse por Bluetooth con ellos.",
+      "Segundo, decide si necesitas control local sin internet. Para el 90 % de usuarios que manejan su casa desde Smart Life, Alexa o Google Home, la versión Wi-Fi IR+RF es la más completa y económica. Si gestionas un servidor doméstico con Home Assistant y Zigbee2MQTT, te conviene más la versión Zigbee siempre que no necesites 433 MHz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El MOES Tuya Wi-Fi IR+RF incluye sensor de temperatura y humedad?",
+      "answer": "No. Este modelo es únicamente emisor y receptor IR+RF. Para automatizar el aire acondicionado según la temperatura real, necesitas vincularlo en Smart Life con un sensor de temperatura Tuya independiente."
+    },
+    {
+      "question": "¿Sirve para abrir la puerta del garaje desde el móvil?",
+      "answer": "En la gran mayoría de garajes comunitarios o modernos no sirve, porque utilizan mandos de código evolutivo (rolling code) por seguridad. Solo funciona con receptores sencillos de código fijo a 433 MHz."
+    },
+    {
+      "question": "¿Puedo controlar varios aparatos en distintas habitaciones con un solo MOES?",
+      "answer": "Para equipos infrarrojos (TV o split), el hub debe estar en la misma habitación con visión directa porque la luz IR no atraviesa paredes. La señal RF 433 MHz sí puede cruzar tabiques cercanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

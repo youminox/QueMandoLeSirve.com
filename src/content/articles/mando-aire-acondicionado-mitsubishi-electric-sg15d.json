@@ -1,0 +1,298 @@
+{
+  "id": 95,
+  "slug": "mando-aire-acondicionado-mitsubishi-electric-sg15d",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando Mitsubishi Electric SG15D y KM09A: Análisis de Repuestos",
+  "metaDescription": "Todo sobre los mandos de repuesto para splits Mitsubishi Electric series MSZ-HR, MSZ-AP y MSZ-EF: SG15D, KM09A y diferencias frente a Mitsubishi Heavy.",
+  "primaryKeyword": "mando mitsubishi electric sg15d km09a",
+  "secondaryKeywords": [
+    "repuesto mando mitsubishi msz-hr msz-ap",
+    "control remoto mitsubishi electric original compatible"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Mitsubishi Electric SG15D",
+  "amazonBrandsModels": [
+    "Mitsubishi Electric SG15D",
+    "Mitsubishi Electric KM09A",
+    "Mitsubishi Electric MP04B",
+    "Chunghop KT-9018E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) 38 kHz / Protocolo Mitsubishi Electric",
+    "compatibility": "Splits Mitsubishi Electric MSZ-HR, MSZ-AP, MSZ-LN, MSZ-EF y MSZ-DM",
+    "programming": "Sin código (Plug & Play directo en equipos compatibles)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "11 min de lectura",
+  "wordCount": 2163,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando Mitsubishi Electric SG15D es el repuesto estándar para los splits residenciales más recientes de la marca, especialmente la serie MSZ-HR, mientras que el KM09A cubre gamas anteriores y equipos MSZ-DM o MSZ-HJ. Ambos funcionan por infrarrojos sin programación previa. Antes de comprar, verifica que tu equipo sea Mitsubishi Electric y no Mitsubishi Heavy Industries, ya que sus protocolos IR son incompatibles.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos de repuesto para aire acondicionado Mitsubishi Electric",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Series compatibles",
+      "Programación",
+      "Pantalla",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Mitsubishi Electric SG15D",
+        "Original / OEM",
+        "MSZ-HR, MSZ-AP, MSZ-DW",
+        "Directa sin códigos",
+        "LCD sin retroiluminación",
+        "18 € – 29 € / $20 – $32"
+      ],
+      [
+        "Mitsubishi Electric KM09A",
+        "Original / Repuesto directo",
+        "MSZ-HJ, MSZ-DM, MSZ-SF, MSZ-GE",
+        "Directa sin códigos",
+        "LCD compacta",
+        "14 € – 24 € / $16 – $26"
+      ],
+      [
+        "Mitsubishi Electric MP04B",
+        "Repuesto compatible dedicado",
+        "MSZ-GA, MSZ-FA, MSZ-HC, MSZ-GE",
+        "Directa sin códigos",
+        "LCD clásica con tapa",
+        "12 € – 19 € / $13 – $21"
+      ],
+      [
+        "Chunghop KT-9018E",
+        "Universal aire acondicionado",
+        "Mitsubishi Electric, Heavy y +1000 marcas",
+        "Código o búsqueda automática",
+        "LCD retroiluminada",
+        "9 € – 14 € / $10 – $15"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mitsubishi Electric SG15D",
+      "badge": "Repuesto Principal",
+      "bestFor": "Splits Mitsubishi Electric series MSZ-HR, MSZ-DW y unidades recientes",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados split Mitsubishi Electric (MSZ-HR25VF, HR35VF, HR50VF, MSZ-DW, etc.)",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "18 € – 29 € / $20 – $32",
+      "keySpecs": [
+        "Emisión IR dedicada a 38 kHz con alcance de hasta 8 metros",
+        "Selector directo de modos: Auto, Frío (Cool), Calor (Heat), Seco (Dry) y Ventilador",
+        "Control de temperatura en pasos de 1 °C (16 °C a 31 °C)",
+        "Botón Econo Cool para ahorro energético automático"
+      ],
+      "pros": [
+        "Funcionamiento inmediato tras insertar las pilas, sin introducir códigos",
+        "Incluye funciones nativas como Econo Cool y control preciso de lamas (Vane)",
+        "Tacto firme de botones y serigrafía resistente al desgaste diario"
+      ],
+      "cons": [
+        "La pantalla LCD no cuenta con retroiluminación nocturna",
+        "No incluye funciones avanzadas de programador semanal presentes en la gama MSZ-AP/LN"
+      ],
+      "analysis": "El Mitsubishi Electric SG15D es el control remoto más buscado para reemplazar el mando extraviado o dañado de los splits domésticos instalados en los últimos años, particularmente la popular gama MSZ-HR (25, 35, 42 y 50 VF). A diferencia de un mando universal genérico, el SG15D envía la trama infrarroja exacta que espera la unidad interior, garantizando que cada pulsación actualice tanto la temperatura como la posición real de la lama deflectora y la velocidad del ventilador. Su diseño prescinde de tapas deslizantes frágiles, apostando por una botonera expuesta con teclas diferenciadas por tamaño y función. Destaca especialmente el botón Econo Cool, una función patentada de Mitsubishi Electric que oscila el flujo de aire de forma inteligente para permitir subir la consigna en 2 °C sin pérdida de confort térmico. Al no requerir emparejamiento ni búsqueda de códigos, basta con colocar dos pilas alcalinas AAA para recuperar el control total del minisplit desde el primer segundo.",
+      "queryES": "mando aire acondicionado mitsubishi electric sg15d",
+      "queryUS": "mitsubishi electric sg15d remote control replacement"
+    },
+    {
+      "name": "Mitsubishi Electric KM09A",
+      "badge": "Gamas Anteriores",
+      "bestFor": "Splits Mitsubishi Electric series MSZ-HJ, MSZ-DM y MSZ-SF",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "MSZ-HJ25VA, MSZ-HJ35VA, MSZ-DM25VA, MSZ-SF y compatibles",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Código de referencia clásico KM09A / KM09D / KM09E",
+        "Teclas dedicadas de temporizador ON/OFF independientes",
+        "Ajuste de velocidad del ventilador en 4 niveles + Auto",
+        "Cuerpo compacto y ligero en plástico ABS blanco"
+      ],
+      "pros": [
+        "Compatibilidad probada con miles de instalaciones previas a la serie HR",
+        "Temporizador de encendido y apagado muy intuitivo de configurar",
+        "Precio habitualmente más bajo que el SG15D en versiones de repuesto"
+      ],
+      "cons": [
+        "Carece de programación semanal avanzada y control de lama horizontal en modelos básicos",
+        "Display de tamaño reducido si se compara con mandos de gama alta"
+      ],
+      "analysis": "El Mitsubishi Electric KM09A representa la generación inmediatamente anterior al SG15D y sigue siendo imprescindible para hogares con equipos MSZ-HJ o MSZ-DM que llevan entre cinco y diez años funcionando sin problemas. Aunque físicamente es algo más estrecho y compacto, comparte el mismo lenguaje infrarrojo base de Mitsubishi Electric para funciones esenciales como encendido, cambio de modo y ajuste de temperatura. En la práctica, muchos usuarios descubren que un SG15D puede encender un equipo antiguo, pero el KM09A mantiene la correspondencia exacta de los botones del temporizador y evita discrepancias en los pasos de ventilación o el modo silencioso.",
+      "queryES": "mando aire acondicionado mitsubishi electric km09a",
+      "queryUS": "mitsubishi electric km09a remote control"
+    },
+    {
+      "name": "Mitsubishi Electric MP04B",
+      "badge": "Alternativa Clásica",
+      "bestFor": "Equipos antiguos Mitsubishi Electric series MSZ-GA, FA, HC y GE",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits Mitsubishi Electric de primera década de los 2000 y serie GE",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "12 € – 19 € / $13 – $21",
+      "keySpecs": [
+        "Formato tradicional con tapa inferior deslizable o abatible según versión",
+        "Botón Reset empotrado para reinicio del controlador",
+        "Compatible con códigos de recepción antiguos (MP04A / MP04B / KP3B)",
+        "Incluye soporte de pared en la mayoría de kits de repuesto"
+      ],
+      "pros": [
+        "Rescata unidades antiguas que siguen enfriando bien tras perder el mando original",
+        "Botones principales grandes de uso cotidiano visibles con la tapa cerrada",
+        "Muy económico en variantes compatibles de alta calidad"
+      ],
+      "cons": [
+        "La tapa protectora puede aflojarse si sufre caídas frecuentes",
+        "No incorpora accesos directos modernos como Econo Cool en todas sus variantes"
+      ],
+      "analysis": "Si tu split Mitsubishi Electric tiene más de doce años, pertenece a familias como MSZ-GA o MSZ-HC y el mando original tenía una tapa deslizante en la parte inferior, el MP04B es la referencia más segura. Aunque Mitsubishi Electric mantiene una notable retrocompatibilidad en los comandos básicos de encendido y temperatura, las unidades antiguas a veces ignoran tramas modernas de ahorro energético o muestran errores de sincronización en el temporizador. El MP04B replica la distribución clásica de teclas y la frecuencia exacta de aquellos receptores.",
+      "queryES": "mando aire acondicionado mitsubishi mp04b",
+      "queryUS": "mitsubishi electric mp04b remote control"
+    },
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Universal de Emergencia",
+      "bestFor": "Usuarios con varios equipos o dudas entre Mitsubishi Electric y Heavy",
+      "signalType": "IR multibanda",
+      "compatibilityScope": "Más de 1000 marcas de aire acondicionado (incluye Mitsubishi Electric y Heavy)",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Base de datos con más de 4000 códigos IR pregrabados",
+        "Pantalla LCD con retroiluminación azul/ámbar y reloj integrado",
+        "Búsqueda automática de código mediante pulsación prolongada de SET",
+        "Botones rápidos de frío máximo y calefacción directa"
+      ],
+      "pros": [
+        "Funciona tanto en Mitsubishi Electric como en Mitsubishi Heavy Industries",
+        "Pantalla retroiluminada muy útil para ajustar el clima de noche",
+        "Precio muy accesible como mando secundario o de respaldo"
+      ],
+      "cons": [
+        "No replica funciones exclusivas como Econo Cool o sensores 3D i-See",
+        "Requiere configurar el código correcto la primera vez o tras un cambio lento de pilas"
+      ],
+      "analysis": "El Chunghop KT-9018E es la solución práctica cuando necesitas recuperar el control del aire acondicionado hoy mismo o cuando no estás seguro de la serie exacta de tu split. Su gran ventaja frente a los repuestos dedicados es que incluye códigos tanto para Mitsubishi Electric como para Mitsubishi Heavy Industries, eliminando el riesgo de comprar el protocolo equivocado. Además, su pantalla retroiluminada resuelve una de las carencias históricas del SG15D y KM09A originales. Como contrapartida, tendrás que conformarte con las funciones estándar (modos, temperatura, ventilador y oscilación básica de lama).",
+      "queryES": "mando universal aire acondicionado chunghop kt-9018e",
+      "queryUS": "chunghop kt-9018e universal ac remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sg15d-km09a-cual-elegir",
+      "heading": "SG15D frente a KM09A: diferencias reales y compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "La duda más habitual al buscar un repuesto para un split Mitsubishi Electric surge entre los códigos SG15D y KM09A. Ambos mandos utilizan transmisión por infrarrojos a 38 kHz y comparten la estructura principal de comandos de la marca, por lo que en muchos equipos básicos de solo frío o bomba de calor estándar pueden llegar a encender y cambiar la temperatura indistintamente.",
+        "Sin embargo, cada referencia está optimizada para una generación concreta de tarjetas receptoras. El SG15D es el controlador nativo de la serie MSZ-HR (y variantes MSZ-DW), donde integra el acceso directo a Econo Cool y la gestión simplificada de lamas verticales. Por su parte, el KM09A corresponde a las gamas MSZ-HJ, MSZ-DM y MSZ-SF, ofreciendo botones separados para temporizador de encendido y apagado. Si tu equipo es de gama alta como MSZ-AP, MSZ-EF o MSZ-LN con programador semanal, conviene buscar el mando específico de esa serie (como el SG162 o SG18J) si quieres conservar el calendario de encendido diario."
+      ],
+      "bullets": [
+        "Serie MSZ-HR y MSZ-DW: elige directamente el SG15D.",
+        "Serie MSZ-HJ, MSZ-DM y MSZ-SF: el KM09A ofrece la correspondencia exacta de teclas.",
+        "Serie MSZ-AP, MSZ-EF y MSZ-LN: el SG15D controla las funciones básicas, pero perderás el programador semanal si el original llevaba pantalla amplia con reloj."
+      ]
+    },
+    {
+      "id": "mitsubishi-electric-vs-mitsubishi-heavy",
+      "heading": "Cuidado crítico: Mitsubishi Electric no es Mitsubishi Heavy",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores que más devoluciones provoca en la compra de controles remotos de climatización es confundir Mitsubishi Electric con Mitsubishi Heavy Industries (MHI). Aunque comparten origen histórico y nombre comercial parcial, son fabricantes independientes con divisiones de climatización totalmente distintas y protocolos infrarrojos incompatibles entre sí.",
+        "Un mando SG15D o KM09A de Mitsubishi Electric no encenderá jamás un split Mitsubishi Heavy (series SRK o SRC), y viceversa. Antes de realizar el pedido, acércate a la unidad interior y revisa la etiqueta lateral o inferior donde figura el modelo exacto."
+      ],
+      "table": {
+        "caption": "Guía rápida para identificar tu fabricante por el código del split",
+        "headers": [
+          "Fabricante",
+          "Prefijos habituales en unidad interior",
+          "Mandos compatibles",
+          "Logotipo habitual"
+        ],
+        "rows": [
+          [
+            "Mitsubishi Electric",
+            "MSZ-HR, MSZ-AP, MSZ-HJ, MSZ-DM, MSZ-EF, MSZ-LN, MSZ-GE",
+            "SG15D, KM09A, MP04B, SG162",
+            "Tres rombos rojos + texto 'MITSUBISHI ELECTRIC'"
+          ],
+          [
+            "Mitsubishi Heavy Industries (MHI)",
+            "SRK25ZS, SRK35ZSP, SRK50ZR, SRC",
+            "RKN502A, RLA502A, RKT502A",
+            "Tres rombos rojos + texto 'MITSUBISHI HEAVY INDUSTRIES'"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "original-vs-compatible-clon",
+      "heading": "Mando original frente a repuesto compatible: qué cambia en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas online encontrarás tanto el mando original fabricado por Mitsubishi Electric como copias compatibles idénticas en apariencia por menos de la mitad de precio. Técnicamente, el repuesto compatible bien fabricado emite exactamente los mismos trenes de pulsos infrarrojos que el original y no requiere configuración alguna.",
+        "La diferencia real está en la calidad de los materiales y la respuesta de la membrana interna. El mando original utiliza plásticos ABS más densos, contactos de goma conductiva que soportan años de uso sin requerir presión excesiva y un diodo emisor IR con mayor ángulo de apertura. Un compatible económico cumple perfectamente como segundo mando o para una vivienda de alquiler, pero si usas el aire acondicionado todos los días del año, el original amortiza la diferencia de precio en durabilidad."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Comprueba siempre si el mando antiguo realmente está roto antes de sustituirlo: apunta el LED delantero hacia la cámara trasera de tu teléfono móvil y pulsa cualquier botón. Si ves un destello violeta o blanco en la pantalla del móvil al pulsar, el emisor IR funciona; el problema podría ser solo sulfatación en los resortes de las pilas o un fallo en el receptor de la unidad interior."
+      }
+    },
+    {
+      "id": "como-sincronizar-y-solucionar-fallos",
+      "heading": "Cómo usar el nuevo mando y solucionar fallos de respuesta",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos dedicados como el SG15D y el KM09A no utilizan emparejamiento por radiofrecuencia ni Bluetooth. A diferencia de los televisores Smart TV, el receptor del split simplemente escucha el paquete completo de estado que envía el mando cada vez que pulsas una tecla (modo, temperatura, ventilador y lama viajan juntos en cada ráfaga infrarroja).",
+        "Si tras insertar pilas nuevas el split no emite el pitido de confirmación, verifica primero que no hayas colocado pilas recargables NiMH de 1,2 V desgastadas; algunos mandos Mitsubishi muestran la pantalla tenue o reducen drásticamente el alcance por debajo de 2,5 V totales. Usa pilas alcalinas AAA nuevas de 1,5 V y apunta directamente al receptor derecho de la unidad interior a menos de 5 metros."
+      ],
+      "bullets": [
+        "Si la pantalla del mando muestra caracteres raros o se congela, pulsa el pequeño botón RESET con la punta de un clip durante 2 segundos.",
+        "Si el split recibe la señal (pita) pero no abre la lama o no arranca el compresor al instante, espera 3 minutos: la protección del compresor retarda el arranque tras cortes de corriente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu mando Mitsubishi Electric",
+    "paragraphs": [
+      "El primer paso obligatorio es leer la etiqueta técnica de tu unidad interior (situada normalmente en el lateral derecho o en la parte inferior de la carcasa) y confirmar que empieza por MSZ- (o MFZ-/MLZ- en consolas y cassettes). Si empieza por SRK-, necesitas un mando de Mitsubishi Heavy Industries y ninguno de los modelos SG15D o KM09A te servirá.",
+      "El segundo criterio es decidir entre repuesto dedicado o universal. Si tu equipo es de la serie MSZ-HR o MSZ-DW, el SG15D es la compra más limpia porque conserva el botón Econo Cool y no exige programación. Si buscas ahorrar al máximo o necesitas pantalla retroiluminada para el dormitorio, un universal como el Chunghop KT-9018E resuelve el problema por unos 10 euros, asumiendo que perderás las teclas especiales de la marca. Por último, evita mezclar pilas viejas con nuevas y retíralas si vas a pasar varios meses sin usar la climatización para evitar fugas de ácido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Mitsubishi Electric SG15D sirve para un split MSZ-AP o MSZ-LN?",
+      "answer": "Sí, permite encender, apagar, cambiar de modo, regular la temperatura y ajustar el ventilador en las series MSZ-AP, MSZ-EF y MSZ-LN. Sin embargo, no incluye botones para el programador semanal ni para funciones exclusivas como el sensor 3D i-See."
+    },
+    {
+      "question": "¿Hay que programar o meter códigos en el SG15D o KM09A?",
+      "answer": "No. Tanto los mandos originales como los repuestos dedicados SG15D y KM09A vienen listos para funcionar. Solo tienes que insertar dos pilas AAA nuevas y apuntar hacia el aire acondicionado."
+    },
+    {
+      "question": "¿Por qué mi split Mitsubishi Electric no pita cuando pulso el mando nuevo?",
+      "answer": "Las causas más frecuentes son pilas con carga baja, un obstáculo delante del receptor derecho del split o haber comprado por error un mando de Mitsubishi Heavy Industries para un equipo Mitsubishi Electric (o viceversa)."
+    },
+    {
+      "question": "¿Se puede usar un mando universal si no encuentro el código exacto del mío?",
+      "answer": "Sí, modelos como el Chunghop KT-9018E cuentan con búsqueda automática de códigos. Manteniendo pulsado el botón SET, el mando va probando distintas frecuencias hasta que el aire acondicionado emite un pitido de confirmación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

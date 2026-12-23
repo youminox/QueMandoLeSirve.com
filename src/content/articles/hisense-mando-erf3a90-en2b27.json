@@ -1,0 +1,297 @@
+{
+  "id": 87,
+  "slug": "hisense-mando-erf3a90-en2b27",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Hisense ERF3A90 y EN2B27: Análisis de Mandos VIDAA y Voz",
+  "metaDescription": "Descubre cuál sirve para tu televisor Hisense: comparativa técnica del ERF3A90 Bluetooth con voz frente al clásico EN2B27 infrarrojo directo.",
+  "primaryKeyword": "hisense erf3a90 en2b27 mando",
+  "secondaryKeywords": [
+    "repuesto mando hisense vidaa",
+    "control remoto voz hisense u7 u8",
+    "mando hisense smart tv"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Hisense ERF3A90",
+  "amazonBrandsModels": [
+    "Hisense ERF3A90",
+    "Hisense EN2B27",
+    "Hisense EN2A27",
+    "One For All URC4914"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "ERF3A90: IR 38 kHz + Bluetooth Voz | EN2B27: IR 38 kHz puro",
+    "compatibility": "Televisores Hisense VIDAA U4/U5/U6/U7, ULED U7/U8, A6/A7 y LED clásicos",
+    "programming": "IR directo sin códigos; ERF3A90 requiere emparejar Bluetooth para micrófono"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1931,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hisense ERF3A90 es el mando adecuado si tienes un televisor Hisense ULED o Smart TV con sistema VIDAA reciente (series U7, U8, A7, E7) y necesitas control por voz Bluetooth sin apuntar a la pantalla. Si tu televisor es un modelo Hisense LED o 4K básico sin receptor Bluetooth o buscas un reemplazo económico sin micrófono que funcione al instante con pilas, el Hisense EN2B27 infrarrojo cubre todas las funciones esenciales.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos Hisense ERF3A90 frente a EN2B27, EN2A27 y One For All",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Control por voz",
+      "Televisores Hisense compatibles",
+      "Botones streaming",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Hisense ERF3A90",
+        "IR 38 kHz + Bluetooth",
+        "Sí (VIDAA Voice / Alexa)",
+        "VIDAA U5/U6/U7 con Bluetooth (U7, U8, A7, E7)",
+        "Netflix, Prime Video, YouTube, Disney+, VIDAA",
+        "2× AAA"
+      ],
+      [
+        "Hisense EN2B27",
+        "IR 38 kHz puro",
+        "No",
+        "Casi toda la gama Hisense LED y Smart TV",
+        "Netflix, YouTube, Prime Video, Rakuten",
+        "2× AAA"
+      ],
+      [
+        "Hisense EN2A27",
+        "IR 38 kHz puro",
+        "No",
+        "Hisense Smart TV y LED (2016-2021)",
+        "Netflix, YouTube, Wuaki/Rakuten",
+        "2× AAA"
+      ],
+      [
+        "One For All URC4914",
+        "IR 38 kHz + Aprendizaje",
+        "No",
+        "Universal específico para Hisense TV",
+        "3 accesos directos programables",
+        "2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hisense ERF3A90",
+      "badge": "Original Bluetooth Voz",
+      "bestFor": "Televisores Hisense gama media-alta y ULED (U7, U8, A7G, E7HQ) con VIDAA",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Hisense ULED y Smart TV VIDAA con soporte Bluetooth",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Doble emisión: infrarrojo 38 kHz para encendido/apagado y Bluetooth para navegación y voz",
+        "Botón dedicado de micrófono compatible con VIDAA Voice y Alexa (según región)",
+        "Acabado con cuerpo ergonómico y teclas de acceso directo a 6 plataformas",
+        "Teclado numérico 0-9 integrado para TDT y canales por cable"
+      ],
+      "pros": [
+        "Permite controlar el televisor aunque haya una barra de sonido delante del sensor IR",
+        "Respuesta instantánea en menús de VIDAA sin apuntar hacia el marco inferior",
+        "Incluye teclas directas para imagen, sonido, subtítulos e información de canal"
+      ],
+      "cons": [
+        "El micrófono no funcionará si tu televisor Hisense carece de Bluetooth integrado",
+        "Precio superior al de los modelos puramente infrarrojos como el EN2B27"
+      ],
+      "analysis": "El Hisense ERF3A90 representa el salto de la marca desde los controles infrarrojos básicos hacia mandos híbridos con ergonomía cuidada. Su principal ventaja frente al EN2B27 no es solo el micrófono integrado para búsquedas por voz en YouTube o VIDAA Voice, sino la comodidad de la conexión Bluetooth en el uso diario: una vez emparejado manteniendo pulsado el botón de Menú (las tres líneas horizontales) durante unos segundos frente al televisor, puedes cambiar de canal o subir el volumen desde cualquier ángulo del sofá sin preocuparte por obstáculos en la mesa de centro. Mantiene además el bloque numérico completo, las teclas de colores para teletexto/HbbTV y botones dedicados para Netflix, Prime Video, YouTube y Disney+. Si tu televisor original traía un mando serie ERF3 (como ERF3B80H o ERF3D80H), el ERF3A90 ofrece plena compatibilidad funcional.",
+      "queryES": "mando hisense erf3a90 voz bluetooth original",
+      "queryUS": "hisense erf3a90 voice remote control"
+    },
+    {
+      "name": "Hisense EN2B27",
+      "badge": "Mejor relación precio-función",
+      "bestFor": "Televisores Hisense LED, 4K básicos y usuarios que no necesitan voz",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Gama Hisense Smart TV y LED (series A4, A6, B7100, B7500, H55, H65)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Infrarrojo directo sin emparejamiento ni códigos previos",
+        "Botones grandes de goma blanda con buena visibilidad de iconos",
+        "Teclas rápidas de Netflix, YouTube, Prime Video y navegador/media",
+        "Bajo consumo energético: las pilas superan fácilmente el año de uso"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el ERF3A90 y funciona en casi cualquier Hisense VIDAA",
+        "Cero problemas de desvinculación Bluetooth tras actualizaciones del televisor"
+      ],
+      "cons": [
+        "Requiere apuntar hacia el sensor del televisor para que registre la pulsación",
+        "Sin micrófono para dictado de búsquedas"
+      ],
+      "analysis": "El Hisense EN2B27 es el caballo de batalla de la marca en repuestos infrarrojos. Gracias a que Hisense mantiene una tabla de códigos IR muy consistente en sus televisores con sistema VIDAA y LED convencionales, este mando sirve tanto para reemplazar un EN2B27 dañado como para sustituir mandos de voz en televisores donde el usuario no utiliza el micrófono. Su diseño clásico rectangular prioriza botones bien espaciados y un tacto firme que resiste mejor los golpes que los mandos delgados de gama alta. Solo debes evitarlo si tu televisor es un modelo Hisense con Android TV o Google TV (habitual en Estados Unidos con series U6H/U7H/U8H de Norteamérica), ya que esas variantes utilizan códigos de Google TV distintos.",
+      "queryES": "mando hisense en2b27 original",
+      "queryUS": "hisense en2b27 remote control"
+    },
+    {
+      "name": "Hisense EN2A27",
+      "badge": "Repuesto generaciones previas",
+      "bestFor": "Televisores Hisense fabricados entre 2016 y 2020 (series N, M, A6100, B7100)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Hisense Smart TV VIDAA U2/U3 y modelos LED clásicos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $13",
+      "keySpecs": [
+        "Distribución clásica con botones dedicados de Picture y Sound",
+        "Emisión IR de amplio ángulo sin configuración",
+        "Accesos directos a Netflix, YouTube y Wuaki/Rakuten TV"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en stock en Amazon España y distribuidores de repuestos",
+        "Conserva las teclas dedicadas para cambiar modo de imagen sin entrar al menú"
+      ],
+      "cons": [
+        "El botón de Wuaki/Rakuten puede quedar sin uso según el país",
+        "Sin Bluetooth ni micrófono"
+      ],
+      "analysis": "El EN2A27 es el antecesor directo del EN2B27 y comparte con él la base de códigos infrarrojos principales de Hisense. Resulta especialmente útil en televisores Hisense de entre cuatro y ocho años porque incluye botones físicos independientes para Picture (modo de imagen) y Sound (modo de sonido), atajos que se fueron eliminando en mandos más modernos. Si tu televisor es de esa época, tanto el EN2A27 como el EN2B27 te servirán, aunque el EN2A27 replica con mayor fidelidad la distribución original.",
+      "queryES": "mando hisense en2a27",
+      "queryUS": "hisense en2a27 remote"
+    },
+    {
+      "name": "One For All URC4914",
+      "badge": "Universal específico Hisense",
+      "bestFor": "Quienes buscan mayor durabilidad de carcasa y aprendizaje para barra de sonido",
+      "signalType": "IR 38 kHz + Aprendizaje",
+      "compatibilityScope": "Todos los televisores Hisense LED, QLED, ULED y Smart TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 20 € / $18 – $24",
+      "keySpecs": [
+        "Preprogramado para Hisense: funciona nada más colocar las pilas",
+        "Función Learning para copiar el volumen de tu barra de sonido o receptor AV",
+        "Teclas retroiluminadas o de alto contraste según versión",
+        "3 botones de acceso directo configurables para aplicaciones"
+      ],
+      "pros": [
+        "Calidad de construcción y plástico superior a muchas réplicas genéricas chinas",
+        "Permite unificar TV Hisense y barra de sonido en un solo mando mediante aprendizaje IR"
+      ],
+      "cons": [
+        "No incluye función de voz por Bluetooth",
+        "Algo más grueso que el ERF3A90 original"
+      ],
+      "analysis": "El One For All URC4914 forma parte de la línea de mandos de reemplazo por marca del fabricante neerlandés. Viene preconfigurado de fábrica para televisores Hisense, por lo que no exige introducir códigos numéricos salvo en submodelos muy concretos. Su ventaja diferencial frente al EN2B27 es la función de aprendizaje infrarrojo: si tienes una barra de sonido conectada por cable óptico que no obedece al HDMI-CEC, puedes copiar los botones de volumen de la barra directamente sobre las teclas de volumen del URC4914.",
+      "queryES": "one for all urc4914 mando hisense",
+      "queryUS": "one for all urc4914 hisense replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-elegir-erf3a90-vs-en2b27",
+      "heading": "Cuándo elegir el Hisense ERF3A90 y cuándo basta el EN2B27",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre el ERF3A90 y el EN2B27 depende de dos factores técnicos de tu televisor: la presencia de receptor Bluetooth interno y la importancia que des al dictado por voz. En los televisores Hisense de gama media y alta (como las series U7, U8, E7 y A7 con VIDAA U5 en adelante), el sistema operativo está preparado para vincular mandos Bluetooth serie ERF3, aprovechando tanto el micrófono como la navegación sin línea de visión directa.",
+        "En cambio, en televisores Hisense de entrada (series A4, A6 básicas o modelos de hace cinco o más años), el televisor suele carecer de módulo Bluetooth para periféricos o bien el usuario nunca utiliza los comandos de voz. En ese escenario, pagar más por el ERF3A90 no aporta ventajas prácticas: funcionará por infrarrojos exactamente igual que el EN2B27, pero el botón del micrófono quedará inoperativo."
+      ],
+      "bullets": [
+        "Si tu mando original tenía un icono de micrófono en la parte superior central, elige el ERF3A90 para no perder esa función.",
+        "Si tu mando original no tenía micrófono y llevaba la referencia EN2B27, EN2A27 o EN2G27H pegada abajo, el EN2B27 o el One For All URC4914 son reemplazos directos."
+      ]
+    },
+    {
+      "id": "cuidado-vidaa-vs-google-tv-hisense",
+      "heading": "Atención al sistema operativo: Hisense VIDAA frente a Hisense Google TV",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confirmar la compra, es imprescindible comprobar qué sistema operativo lleva tu televisor Hisense, especialmente si compras desde México, Colombia, Argentina o Estados Unidos. En Europa (España), la inmensa mayoría de televisores Hisense ejecutan VIDAA, sistema para el que están diseñados tanto el ERF3A90 como el EN2B27.",
+        "Sin embargo, en América Hisense comercializa numerosas series (como U6G, U6H, U7H, U8H o A6H) con Android TV o Google TV, e incluso modelos puntuales con Roku TV. Los televisores Hisense con Google TV usan protocolos Bluetooth y códigos infrarrojos distintos a VIDAA (mandos serie ERF3M80H o ERF6N64H), por lo que un EN2B27 podría no reconocer todas las teclas de navegación o inicio."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad por sistema operativo Hisense",
+        "headers": [
+          "Sistema operativo del TV",
+          "Región habitual",
+          "Mando compatible",
+          "¿Voz operativa?"
+        ],
+        "rows": [
+          [
+            "Hisense VIDAA U5 / U6 / U7",
+            "España y Latinoamérica",
+            "Hisense ERF3A90",
+            "Sí (emparejando BT)"
+          ],
+          [
+            "Hisense VIDAA básico / LED",
+            "España y Latinoamérica",
+            "Hisense EN2B27 / One For All URC4914",
+            "No"
+          ],
+          [
+            "Hisense Google TV / Android TV",
+            "EE. UU. y parte de Latam",
+            "Serie ERF3M80H / ERF6N64H",
+            "Sí (Google Assistant)"
+          ],
+          [
+            "Hisense Roku TV",
+            "México y EE. UU.",
+            "Mando Hisense Roku IR",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-vincular-bluetooth-hisense-erf3a90",
+      "heading": "Cómo emparejar el Bluetooth del Hisense ERF3A90 correctamente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando insertes las dos pilas AAA en el ERF3A90, los botones básicos responderán de inmediato por infrarrojos, pero el micrófono no funcionará hasta completar la vinculación Bluetooth. Para hacerlo, enciende el televisor y colócate a menos de un metro y medio del marco inferior.",
+        "Mantén pulsado el botón de Menú (el icono con tres líneas horizontales o cuadrado de opciones según revisión) durante 3 a 5 segundos hasta que el LED indicador del mando parpadee y aparezca en pantalla el aviso de 'Emparejando mando a distancia'. En algunos modelos VIDAA recientes, el proceso también se inicia manteniendo pulsadas simultáneamente las teclas Back (Volver) y Home."
+      ],
+      "callout": {
+        "label": "Nota sobre pilas y alcance",
+        "text": "Si el aviso de emparejamiento aparece pero falla al completarse, desconecta el televisor de la toma eléctrica durante 30 segundos y asegúrate de usar pilas alcalinas nuevas de 1.5 V, ya que las recargables de 1.2 V a veces provocan caídas del enlace Bluetooth."
+      }
+    },
+    {
+      "id": "mantenimiento-y-diagnostico-hisense",
+      "heading": "Diagnóstico rápido si el mando Hisense falla o no obedece",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un mando Hisense deja de responder de forma intermitente, lo primero es comprobar si el emisor infrarrojo sigue enviando señal apuntando la punta del control remoto hacia la cámara de un smartphone y pulsando encendido. Si aparece un destello violeta en pantalla pero el televisor no reacciona, el problema suele estar en la obstrucción del receptor inferior por una barra de sonido o en un bloqueo temporal de VIDAA que se resuelve desenchufando la pantalla durante medio minuto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando Hisense",
+    "paragraphs": [
+      "Revisa primero la etiqueta blanca situada en la parte trasera de tu televisor Hisense para confirmar el modelo exacto (por ejemplo, 55U7KQ o 43A6BG) y recuerda si el mando anterior tenía botón de micrófono. Si vas a comprar el ERF3A90 en Amazon o tiendas de repuestos, lee con atención la descripción del producto para verificar que incluye chip Bluetooth real y no se trata de una copia barata solo infrarroja con el dibujo del micrófono pintado.",
+      "Si en casa ya habéis tenido problemas de roturas por caídas o niños pequeños y el dictado por voz no es imprescindible, el Hisense EN2B27 o el One For All URC4914 ofrecen una solución más económica, libre de desvinculaciones Bluetooth y con una autonomía de pilas notablemente mayor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Hisense ERF3A90 funciona en un televisor que traía el mando EN2B27?",
+      "answer": "En funciones infrarrojas (encendido, volumen, números, flechas y HDMI) funcionará desde el primer segundo. Sin embargo, la función de voz y el manejo sin apuntar por Bluetooth solo estarán disponibles si el televisor incorpora hardware Bluetooth en su placa."
+    },
+    {
+      "question": "¿Los botones de Netflix, YouTube o Prime Video requieren programación?",
+      "answer": "No. Tanto el ERF3A90 como el EN2B27 envían códigos directos de aplicación pregrabados para el sistema VIDAA de Hisense. Si el televisor tiene la aplicación instalada, se abrirá al instante al pulsar la tecla."
+    },
+    {
+      "question": "¿Qué hago si el mando Hisense solo funciona muy cerca de la pantalla?",
+      "answer": "Es el síntoma clásico de pilas agotadas o de un LED infrarrojo debilitado. Cambia ambas pilas AAA por unas alcalinas nuevas y limpia con un paño seco la pequeña ventana oscura inferior del televisor donde se aloja el receptor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "id": 1,
+  "slug": "alexa-voice-remote-pro-fire-tv",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Amazon Alexa Voice Remote Pro: Análisis Retroiluminado",
+  "metaDescription": "Probamos el Alexa Voice Remote Pro para Fire TV Stick y Cube: teclas retroiluminadas automáticas, pitido localizador «Alexa, busca mi mando» y botones 1 y 2.",
+  "primaryKeyword": "alexa voice remote pro fire tv",
+  "secondaryKeywords": [
+    "mando retroiluminado fire tv stick",
+    "buscador de mando perdido alexa",
+    "botones programables fire tv"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Amazon Alexa Voice Remote Pro",
+  "amazonBrandsModels": [
+    "Amazon Alexa Voice Remote Pro",
+    "Amazon Alexa Voice Remote 3rd Gen",
+    "Sideclick Fire TV",
+    "One For All Streamer URC7935"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 5.0 LE + IR 38 kHz",
+    "compatibility": "Fire TV Stick (2.ª gen en adelante), 4K, 4K Max, Lite y Cube",
+    "programming": "Emparejamiento automático BT + IR sin códigos para TV"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1619,
+  "requiresImage": true,
+  "image": "/images/articles/alexa-voice-remote-pro-fire-tv.webp",
+  "imageAlt": "Mando Amazon Alexa Voice Remote Pro negro con botones retroiluminados suaves apoyado sobre el reposabrazos de un sofá en salón oscuro",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Amazon Alexa Voice Remote Pro es la mejor actualización oficial para cualquier Fire TV Stick o Fire TV Cube compatible. Añade retroiluminación activada por movimiento, un altavoz interno para localizarlo diciendo «Alexa, busca mi mando», dos botones programables (1 y 2) y acceso directo a auriculares Bluetooth. No funciona con Fire TV Stick de primera generación ni con Smart TV Fire TV Edition antiguas.",
+  "comparisonTable": {
+    "caption": "Comparativa del Alexa Voice Remote Pro frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Retroiluminación",
+      "Buscador acústico",
+      "Botones extra",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Amazon Alexa Voice Remote Pro",
+        "Bluetooth + IR",
+        "Sí (sensor movimiento)",
+        "Sí (altavoz integrado)",
+        "Botones 1 y 2 + Auriculares",
+        "35 € – 40 €"
+      ],
+      [
+        "Amazon Alexa Voice Remote (3.ª Gen)",
+        "Bluetooth + IR",
+        "No",
+        "No",
+        "4 accesos directos fijos",
+        "25 € – 30 €"
+      ],
+      [
+        "Sideclick Fire TV (accesorio)",
+        "IR programable",
+        "No",
+        "No",
+        "8 botones IR acoplables",
+        "28 € – 35 €"
+      ],
+      [
+        "One For All Streamer URC7935",
+        "IR aprendizaje + BT",
+        "No",
+        "No",
+        "4 actividades + aprendiz IR",
+        "25 € – 32 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Análisis protagonista",
+      "bestFor": "Usuarios de Fire TV que ven contenido a oscuras o pierden el mando",
+      "signalType": "Bluetooth 5.0 LE / IR",
+      "compatibilityScope": "Fire TV Stick Lite, HD, 4K, 4K Max y Fire TV Cube (2.ª y 3.ª gen)",
+      "powerOrBattery": "2× AAA incluidas",
+      "priceRange": "35 € – 40 € / $34 – $39",
+      "keySpecs": [
+        "Retroiluminación blanca activada por acelerómetro",
+        "Altavoz piezoeléctrico para buscador por voz o app",
+        "Botones personalizables 1 y 2 (apps o rutinas Alexa)",
+        "Botón físico dedicado para emparejar auriculares Bluetooth"
+      ],
+      "pros": [
+        "Iluminación automática limpia sin deslumbrar en habitaciones oscuras",
+        "Pitido de localización audible incluso bajo cojines del sofá",
+        "Los botones 1 y 2 permiten abrir Kodi, Plex o activar rutinas de luces"
+      ],
+      "cons": [
+        "No es recargable por USB-C; sigue dependiendo de pilas AAA",
+        "Incompatible con Fire TV Stick de 1.ª generación y Fire TV Box antiguos"
+      ],
+      "analysis": "El Alexa Voice Remote Pro resuelve las tres quejas históricas de los mandos estándar de Amazon: la falta de luz por la noche, la facilidad con que se pierde entre cojines y la rigidez de los botones patrocinados. Su acelerómetro detecta el movimiento al levantarlo y enciende una retroiluminación blanca uniforme que se apaga al dejarlo en reposo. El buscador remoto funciona desde cualquier altavoz Echo o desde la app móvil Fire TV diciendo «Alexa, busca mi mando», activando un timbre agudo en su altavoz interno. Además, los botones programables 1 y 2 admiten apps instaladas o rutinas completas de Alexa, mientras su emisor IR controla encendido y volumen del televisor.",
+      "queryES": "Amazon Alexa Voice Remote Pro",
+      "queryUS": "Amazon Alexa Voice Remote Pro"
+    },
+    {
+      "name": "Amazon Alexa Voice Remote (3.ª Generación)",
+      "badge": "Repuesto estándar",
+      "bestFor": "Reemplazo económico cuando no necesitas luz ni buscador",
+      "signalType": "Bluetooth / IR",
+      "compatibilityScope": "Fire TV Stick (2.ª gen+), 4K, 4K Max, Lite y Cube",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "25 € – 30 € / $24 – $29",
+      "keySpecs": [
+        "Botón azul dedicado de Alexa",
+        "Controles IR de encendido, volumen y silencio para TV",
+        "Botón de guía de televisión en directo",
+        "4 botones de apps preasignados (Prime Video, Netflix, Disney+, Amazon Music)"
+      ],
+      "pros": [
+        "Más ligero y económico que la versión Pro",
+        "Misma ergonomía básica y respuesta inmediata por Bluetooth",
+        "Control IR de volumen compatible con miles de televisores y barras"
+      ],
+      "cons": [
+        "Sin retroiluminación ni altavoz localizador",
+        "No incluye botones personalizables ni acceso rápido a auriculares"
+      ],
+      "analysis": "El mando de tercera generación acompaña de serie a la mayoría de Fire TV Stick recientes. Mantiene el anillo direccional preciso, el micrófono para Alexa y el emisor infrarrojo para encender la pantalla y regular el volumen del televisor o barra de sonido. Sin embargo, carece de sensor de movimiento, retroiluminación y altavoz localizador, y no permite reasignar los cuatro botones inferiores. Solo compensa como repuesto básico con presupuesto ajustado.",
+      "queryES": "Mando por voz Alexa 3a generacion Fire TV",
+      "queryUS": "Alexa Voice Remote 3rd Gen"
+    },
+    {
+      "name": "Sideclick Remotes para Amazon Fire TV",
+      "badge": "Expansión IR acoplable",
+      "bestFor": "Quienes necesitan controlar amplificador AV o decodificador además del Fire TV",
+      "signalType": "Infrarrojos (aprendizaje IR)",
+      "compatibilityScope": "Se acopla al lateral de mandos Fire TV estándar",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 35 € / $25 – $30",
+      "keySpecs": [
+        "8 botones programables mediante aprendizaje IR directo",
+        "Clip de acople lateral sin añadir cables ni receptores USB",
+        "Compatible con receptores AV, barras de sonido y proyectores",
+        "Memoria no volátil al cambiar las pilas"
+      ],
+      "pros": [
+        "Permite cambiar de entrada HDMI y controlar un receptor AVR antiguo",
+        "Copia cualquier botón de un mando IR original en segundos"
+      ],
+      "cons": [
+        "Ensancha el conjunto y no encaja con la carcasa del modelo Pro",
+        "No aporta retroiluminación ni mejoras al propio Fire TV"
+      ],
+      "analysis": "Sideclick no sustituye al mando del Fire TV, sino que se acopla en su lateral mediante un clip rígido para añadir ocho teclas infrarrojas programables. Resulta útil si tienes un receptor AV antiguo, proyector o decodificador TDT que el emisor IR nativo de Amazon no gobierna por completo. Su clonado frente a frente copia cualquier orden en segundos, aunque añade volumen y solo encaja en el chasis del mando estándar de tercera generación, no en el Pro.",
+      "queryES": "Sideclick Fire TV mando acoplable",
+      "queryUS": "Sideclick Remote attachment for Amazon Fire TV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-retroiluminacion",
+      "heading": "Diseño, ergonomía y retroiluminación activada por movimiento",
+      "level": 2,
+      "paragraphs": [
+        "El Alexa Voice Remote Pro conserva la silueta estrecha de los mandos recientes de Fire TV con plástico negro mate texturizado. Su acelerómetro detecta cuando coges el mando y enciende automáticamente los LED blancos tras las teclas principales.",
+        "La intensidad lumínica es discreta para no romper el contraste de un televisor OLED a oscuras y se apaga tras unos segundos sin movimiento, optimizando las dos pilas AAA."
+      ],
+      "bullets": [
+        "Todas las teclas principales (dirección, reproducción, volumen, silencio y menú) quedan retroiluminadas.",
+        "Los cuatro botones patrocinados de aplicaciones inferiores mantienen texto serigrafiado sin iluminación directa.",
+        "El peso con dos pilas AAA instaladas ronda los 75 gramos, equilibrado hacia la mitad inferior."
+      ]
+    },
+    {
+      "id": "buscador-mando-y-auriculares",
+      "heading": "Buscador acústico «Alexa, busca mi mando» y botón de auriculares",
+      "level": 2,
+      "paragraphs": [
+        "El Pro integra un altavoz piezoeléctrico conectado por Bluetooth Low Energy al Fire TV. Si se pierde entre cojines, basta decir «Alexa, busca mi mando» a un Echo cercano o pulsar localizar en la app móvil Fire TV.",
+        "El timbre agudo suena dentro de un radio aproximado de 10 metros siempre que el Fire TV esté alimentado desde un enchufe de pared, no desde el puerto USB del televisor."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre el USB del televisor",
+        "text": "Si alimentas tu Fire TV Stick desde el puerto USB de la tele en lugar de usar el adaptador de pared incluido, al apagar el televisor el Stick perderá energía y el comando de búsqueda no podrá despertar al mando."
+      }
+    },
+    {
+      "id": "botones-programables-y-emparejamiento",
+      "heading": "Botones programables 1 y 2 y emparejamiento Bluetooth + IR",
+      "level": 2,
+      "paragraphs": [
+        "Las teclas 1 y 2 son el mayor acierto para usuarios avanzados: mantén pulsado cualquiera durante cinco segundos para asignar una app sin botón propio (YouTube, Plex, Kodi) o una rutina completa de Alexa.",
+        "Encima se sitúa el botón dedicado de auriculares Bluetooth, que abre al instante el menú de emparejamiento nocturno sin navegar por Ajustes."
+      ],
+      "bullets": [
+        "Emparejamiento inicial: mantén pulsado el botón Home (casita) durante 10 segundos cerca del Fire TV hasta que el LED parpadee en ámbar.",
+        "Control del televisor: el emisor IR frontal se configura automáticamente desde Ajustes > Control de equipo > Gestionar equipo > TV.",
+        "Permite controlar encendido, volumen y cambio de entrada HDMI en la gran mayoría de televisores Samsung, LG, Sony, Philips, TCL e Hisense."
+      ]
+    },
+    {
+      "id": "compatibilidad-y-durabilidad",
+      "heading": "Compatibilidad real por modelos y autonomía de las pilas",
+      "level": 2,
+      "paragraphs": [
+        "El Alexa Voice Remote Pro funciona con Fire TV Stick Lite, HD, 4K, 4K Max y Fire TV Cube (2.ª y 3.ª gen), además de televisores Fire TV Omni.",
+        "Es incompatible con el Fire TV Stick de 1.ª generación (2014) y antiguos Fire TV Box. Sus pilas AAA duran entre 4 y 6 meses con uso diario normal."
+      ],
+      "table": {
+        "caption": "Matriz rápida de compatibilidad del Alexa Voice Remote Pro",
+        "headers": [
+          "Dispositivo Amazon",
+          "¿Compatible?",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "Fire TV Stick 4K / 4K Max",
+            "Sí (todas las gen.)",
+            "Emparejamiento directo y soporte completo de botones 1 y 2"
+          ],
+          [
+            "Fire TV Stick HD / Lite (2020+)",
+            "Sí",
+            "Requiere alimentación continua para el buscador de mando"
+          ],
+          [
+            "Fire TV Cube (2.ª y 3.ª gen)",
+            "Sí",
+            "El buscador funciona directamente hablando al Cube"
+          ],
+          [
+            "Fire TV Stick 1.ª gen (2014)",
+            "No",
+            "Usa protocolo Wi-Fi Direct antiguo incompatible"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el Alexa Voice Remote Pro",
+    "paragraphs": [
+      "Valora si realmente necesitas las funciones Pro frente al repuesto estándar de tercera generación. Si sueles ver series con la luz apagada, compartes el sofá con familia que extravía el mando con frecuencia o utilizas aplicaciones de streaming distintas a Netflix y Prime Video, la inversión adicional de unos 10 euros se amortiza desde la primera semana gracias a la retroiluminación y a los botones 1 y 2.",
+      "Comprueba también tu configuración de energía y audio antes de completar la compra. Asegúrate de tener el Fire TV conectado a un enchufe de pared mediante su cargador original para que el pitido localizador responda cuando el televisor esté apagado. Si tienes un televisor antiguo sin HDMI-CEC o un equipo de sonido muy específico que requiere seleccionar múltiples entradas analógicas, ten presente que el emisor IR del mando de Amazon solo cubre las órdenes básicas de encendido, volumen y cambio de fuente del televisor y barra de sonido principal, sin sustituir a un mando universal avanzado para receptores AV complejos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Alexa Voice Remote Pro funciona con cualquier televisor sin Fire TV?",
+      "answer": "No. Aunque incluye un emisor infrarrojo para encender y subir el volumen del televisor o barra de sonido, el mando necesita estar emparejado por Bluetooth con un dispositivo Fire TV compatible para operar y recibir la configuración IR."
+    },
+    {
+      "question": "¿Cómo se programan los botones 1 y 2 en el Fire TV?",
+      "answer": "Con el televisor encendido y el Fire TV en la pantalla principal, mantén pulsado el botón 1 o el botón 2 durante 5 segundos. Aparecerá un menú lateral donde puedes elegir la aplicación reciente o la rutina de Alexa que deseas asignar."
+    },
+    {
+      "question": "¿Funciona el buscador «Alexa, busca mi mando» si no tengo un altavoz Echo?",
+      "answer": "Sí. Si no tienes un Echo en casa, puedes abrir la aplicación móvil Fire TV en tu teléfono Android o iPhone y pulsar el botón de localizar mando, o usar el icono de micrófono dentro de la propia app Alexa."
+    },
+    {
+      "question": "¿Cuánto duran las pilas con la retroiluminación activada?",
+      "answer": "Con pilas alcalinas AAA de buena calidad y un uso doméstico estándar, la autonomía media se sitúa entre 4 y 6 meses. Puedes usar pilas recargables NiMH de 1,2 V sin problemas, aunque el indicador en pantalla mostrará un porcentaje algo inferior por el voltaje nominal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

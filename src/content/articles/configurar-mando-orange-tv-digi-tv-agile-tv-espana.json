@@ -1,0 +1,212 @@
+{
+  "id": 169,
+  "slug": "configurar-mando-orange-tv-digi-tv-agile-tv-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Configurar el Mando de Orange TV, Digi TV y Agile TV con tu TV",
+  "metaDescription": "Aprende a enlazar por HDMI-CEC o código infrarrojo el mando de tu decodificador Orange TV, Agile TV (Yoigo/MásMóvil) o Digi TV para controlar el televisor.",
+  "primaryKeyword": "configurar mando orange tv digi tv agile tv",
+  "secondaryKeywords": [
+    "sincronizar mando android tv operadoras espana",
+    "hdmi cec deco orange agile"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar mando orange tv digi tv agile tv",
+  "amazonBrandsModels": [
+    "One For All Evolve 2 URC7125",
+    "One For All Streamer URC7935"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE + IR 38 kHz + HDMI-CEC",
+    "compatibility": "Decodificadores Android TV de Orange TV, Agile TV (Yoigo/MásMóvil) y Digi TV",
+    "programming": "Menú Ajustes de Android TV o combinación de teclas IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los decodificadores Android TV modernos de Orange TV (Kaon/Infinity), Agile TV (Yoigo y MásMóvil) y Digi TV permiten encender el televisor y subir su volumen desde un único mando combinando Bluetooth para el deco e infrarrojos o HDMI-CEC para la pantalla. Si el control por HDMI-CEC falla o cambia el volumen interno de Android en lugar del de tu tele, puedes forzar la programación infrarroja desde los ajustes del decodificador.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Streamer URC7935",
+      "badge": "Unificador recomendado",
+      "bestFor": "Sustituir y unificar el mando de tu TV, barra de sonido y decodificador IR",
+      "signalType": "IR 38 kHz + Aprendizaje IR",
+      "compatibilityScope": "Televisores, barras de sonido y decodificadores compatibles con infrarrojos",
+      "powerOrBattery": "4× AAA",
+      "priceRange": "24 € – 32 € / $25 – $34",
+      "keySpecs": [
+        "Control combinado de TV, barra de sonido y dispositivo de streaming",
+        "Anillo luminoso personalizable por dispositivo activo",
+        "Función Learning para copiar teclas del mando original",
+        "Configuración sencilla en menos de 30 segundos"
+      ],
+      "pros": [
+        "Elimina el lío de botones cuando el mando de la operadora falla",
+        "Permite controlar el volumen de una barra de sonido externa directamente",
+        "Construcción muy ergonómica y agradable al tacto"
+      ],
+      "cons": [
+        "Solo controla por infrarrojos, no sustituye funciones Bluetooth de voz",
+        "No incluye teclado numérico para marcar canales de TV tradicionales"
+      ],
+      "analysis": "Cuando el mando Bluetooth de la operadora se estropea o cuando quieres gobernar al mismo tiempo un televisor antiguo sin HDMI-CEC y una barra de sonido por cable óptico, el One For All Streamer URC7935 ofrece una solución limpia y sin menús complejos. Su gran ventaja frente a los mandos estándar de operadora es que separa de forma inteligente el control de volumen (que puedes fijar en tu barra de sonido o televisor) del control de navegación. Si tu decodificador Orange o Agile admite receptor infrarrojo además de Bluetooth, podrás manejar todo el conjunto desde este único mando.",
+      "queryES": "one for all streamer urc7935",
+      "queryUS": "one for all streamer remote urc7935"
+    },
+    {
+      "name": "One For All Evolve 2 URC7125",
+      "badge": "Alternativa con números",
+      "bestFor": "Personas que quieren teclado numérico completo para TV + decodificador",
+      "signalType": "IR 38 kHz + Aprendizaje IR",
+      "compatibilityScope": "1 televisor y 1 decodificador (TDT, satélite o cable IR)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 20 € / $16 – $22",
+      "keySpecs": [
+        "Teclado numérico completo para zapping rápido",
+        "Botón Watch TV para encender TV y deco a la vez",
+        "Función de aprendizaje IR tecla por tecla",
+        "Amplio ángulo de emisión infrarroja (160°)"
+      ],
+      "pros": [
+        "Muy fácil de usar para personas acostumbradas al zapping clásico",
+        "Barato y con excelente alcance IR",
+        "Botones grandes de volumen y cambio de canal"
+      ],
+      "cons": [
+        "No funciona con decodificadores que bloquean el receptor IR"
+      ],
+      "analysis": "Si en casa preferís marcar los números de canal de toda la vida y usar un mando robusto que controle tanto la televisión como un decodificador con receptor IR, el Evolve 2 URC7125 es más cómodo que los mandos minimalistas modernos y cuesta menos de 20 euros.",
+      "queryES": "one for all evolve 2 urc7125",
+      "queryUS": "one for all evolve 2 urc7125"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-mando-operadoras-espana",
+      "heading": "Bluetooth para el deco, HDMI-CEC o IR para tu televisor",
+      "level": 2,
+      "paragraphs": [
+        "Los decodificadores actuales de Orange TV (modelos Kaon o Infinity Home Box), Agile TV (utilizado por Yoigo, MásMóvil, Guuk o Euskaltel) y Digi TV están basados en Android TV. Sus mandos se comunican con la cajita por Bluetooth de bajo consumo para que no tengas que apuntar hacia el mueble y puedas usar el botón de micrófono.",
+        "Sin embargo, para encender el televisor o subir el volumen real de sus altavoces, el mando tiene que comunicarse con la pantalla. Esto se logra por dos vías: enviando órdenes por el cable HDMI mediante HDMI-CEC, o emitiendo una señal infrarroja directa desde la punta del mando hacia el televisor."
+      ],
+      "bullets": [
+        "Si el volumen sube de 0 a 100 con una barra azul de Android pero la tele apenas suena, el mando está controlando el volumen interno del deco y no el del televisor.",
+        "Lo ideal es dejar el volumen del decodificador Android al 100 % y configurar el mando para que controle el volumen físico de la tele."
+      ],
+      "callout": {
+        "label": "Paso previo obligatorio",
+        "text": "Antes de configurar nada en el mando, entra en los ajustes de tu televisor y activa HDMI-CEC (Samsung lo llama Anynet+, LG Simplink, Sony Bravia Sync y Philips EasyLink)."
+      },
+      "table": null
+    },
+    {
+      "id": "guia-por-operadora-orange-agile-digi",
+      "heading": "Configuración paso a paso en Orange TV, Agile TV y Digi TV",
+      "level": 2,
+      "paragraphs": [
+        "Cada operadora personaliza ligeramente los menús de Android TV, aunque el procedimiento de emparejamiento y control del televisor sigue una lógica muy parecida en las tres plataformas."
+      ],
+      "bullets": [],
+      "callout": null,
+      "table": {
+        "caption": "Rutas y combinaciones de teclas para configurar mandos de operadoras en España",
+        "headers": [
+          "Operadora / Deco",
+          "Emparejar mando Bluetooth",
+          "Configurar control de TV (IR / CEC)"
+        ],
+        "rows": [
+          [
+            "Orange TV (Kaon / Infinity)",
+            "Mantener pulsados OK + Vol- (o Menú + Vol-) 5 seg frente al deco",
+            "Ajustes > Preferencias del dispositivo > HDMI-CEC (activar todas las casillas)"
+          ],
+          [
+            "Agile TV (Yoigo / MásMóvil)",
+            "Mantener pulsados Atrás + Home 5 seg hasta que parpadee el LED",
+            "Ajustes > Mandos y accesorios > Configurar botones del mando > Añadir dispositivo (TV)"
+          ],
+          [
+            "Digi TV (Android TV Box)",
+            "Mantener pulsados OK + Atrás (o Vol-) 5 seg en el arranque",
+            "Ajustes > Preferencias del dispositivo > HDMI-CEC > Control de volumen y encendido"
+          ],
+          [
+            "Reiniciar / Desvincular mando",
+            "Quitar pilas 10 seg, pulsar una tecla para descargar y volver a poner",
+            "En Android TV: Ajustes > Mandos y accesorios > Desvincular y volver a enlazar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "activar-control-infrarrojo-en-agile-y-orange",
+      "heading": "Qué hacer si el HDMI-CEC falla o el mando no apaga la tele",
+      "level": 2,
+      "paragraphs": [
+        "Aunque HDMI-CEC funciona muy bien en televisores modernos, algunas marcas antiguas o cables HDMI de baja calidad provocan que el decodificador encienda la tele pero no pueda apagarla, o que el volumen responda con retardo.",
+        "En Agile TV y en los decodificadores Android TV recientes, entra en Ajustes > Mandos y accesorios > Configurar botones del mando. Selecciona 'Añadir dispositivo', elige 'TV' y busca la marca de tu televisor (Samsung, LG, Hisense, Sony, etc.). El sistema cargará los códigos infrarrojos directamente en la memoria del mando para que los botones de encendido y volumen funcionen por IR directo sin depender del cable HDMI."
+      ],
+      "bullets": [
+        "Si tu barra de sonido está conectada por cable óptico, puedes elegir la marca de la barra en 'Añadir dispositivo' para controlar su volumen desde el mando del deco.",
+        "En Orange TV, si el botón de encendido del mando solo suspende el deco y no la tele, revisa dentro de Ajustes > Pantalla y sonido > HDMI-CEC que 'Apagado automático del dispositivo' esté activado."
+      ],
+      "callout": null,
+      "table": null
+    },
+    {
+      "id": "fallos-comunes-mando-desincronizado",
+      "heading": "Soluciones cuando el mando de la operadora deja de responder",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando Bluetooth de Orange, Agile o Digi deja de mover los menús pero el LED rojo superior parpadea cuando pulsas un botón, significa que se ha desvinculado del decodificador y está enviando en modo infrarrojo básico o esperando emparejamiento.",
+        "Desenchufa el decodificador de la corriente durante 15 segundos para limpiar la caché Bluetooth de Android TV, vuelve a conectarlo y, cuando aparezca el menú principal, mantén pulsada la combinación de emparejamiento de tu operadora a menos de medio metro de la caja."
+      ],
+      "bullets": [
+        "Usa siempre pilas alcalinas nuevas: cuando bajan de 1,2 V el chip Bluetooth se desconecta antes de que falle el emisor IR."
+      ],
+      "callout": null,
+      "table": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene sustituir el mando de la operadora por uno universal",
+    "paragraphs": [
+      "Los mandos incluidos por las operadoras son funcionales, pero su plástico suele ser fino y carecen de botones dedicados si tienes un televisor antiguo sin HDMI-CEC conectado a una barra de sonido externa. Si el mando original se ha roto y la operadora te cobra por el reemplazo o tarda semanas en enviarlo, puedes recuperar el control por menos de 25 €.",
+      "Elige un modelo como el One For All Streamer URC7935 si quieres manejar el decodificador (vía IR), el televisor y una barra de sonido desde un solo mando minimalista, o el One For All Evolve 2 URC7125 si en casa preferís conservar los números del 0 al 9 para cambiar de canal rápidamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el mando de mi televisor Samsung o LG para manejar Orange TV, Agile TV o Digi TV?",
+      "answer": "Sí, de forma básica. Si activas HDMI-CEC en tu televisor y en el decodificador, podrás moverte por los menús de la operadora usando las flechas, el botón OK y el botón Atrás del mando de tu propio televisor, aunque perderás accesos directos como la guía rápida o el botón de micrófono."
+    },
+    {
+      "question": "¿Por qué al pulsar Volumen en el mando de Agile TV o Digi TV sube el volumen de Android pero no el de la tele?",
+      "answer": "Porque el mando está configurado para controlar el volumen interno del decodificador en lugar del televisor. Entra en Ajustes > Mandos y accesorios > Configurar botones del mando > Control de volumen y cámbialo a tu televisor (por IR o HDMI-CEC)."
+    },
+    {
+      "question": "¿Cómo se resetea el mando de Orange TV cuando el LED parpadea en rojo?",
+      "answer": "Retira las pilas durante 10 segundos, vuelve a colocarlas, acércate a 30 cm del decodificador y mantén pulsados los botones OK y Vol- (o Menú y Vol- según el modelo de mando) durante 5 segundos hasta que aparezca la confirmación de emparejamiento en pantalla."
+    },
+    {
+      "question": "¿El mando de Digi TV funciona si escondo el decodificador detrás del televisor?",
+      "answer": "Sí, porque la comunicación entre el mando y el decodificador de Digi TV es por Bluetooth. Sin embargo, si configuras el botón de encendido y volumen del televisor por infrarrojos, la punta del mando sí necesitará apuntar hacia el televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

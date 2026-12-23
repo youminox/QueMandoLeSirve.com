@@ -1,0 +1,202 @@
+{
+  "id": 164,
+  "slug": "pilas-sulfatadas-mando-distancia-limpieza-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Pilas Sulfatadas en el Mando: Cómo Limpiar el Óxido sin Dañarlo",
+  "metaDescription": "Procedimiento seguro con vinagre blanco y alcohol isopropílico para neutralizar el sulfato de pilas alcalinas en los resortes y salvar un mando oxidado.",
+  "primaryKeyword": "pilas sulfatadas mando a distancia como limpiar",
+  "secondaryKeywords": [
+    "limpiar acido oxido pilas control remoto",
+    "vinagre alcohol isopropilico muelles mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre pilas sulfatadas mando a distancia como limpiar",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Samsung SolarCell TM2360E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Mantenimiento eléctrico y limpieza de contactos",
+    "compatibility": "Cualquier mando IR, Bluetooth o RF con pilas AA / AAA",
+    "programming": "Neutralización alcalina (vinagre) + desplazamiento de humedad (alcohol 99%)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1299,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El polvo blanco o verdoso que sueltan las pilas alcalinas sulfatadas es hidróxido de potasio (una base alcalina corrosiva, no ácido). Para limpiarlo sin dañar el mando, retira las pilas con guantes, neutraliza los restos aplicando una gota de vinagre blanco o zumo de limón con un bastoncillo hasta que deje de burbujear, limpia después con alcohol isopropílico del 99 % para eliminar residuos y deja secar por completo antes de poner pilas nuevas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Repuesto rápido si la placa murió",
+      "bestFor": "Sustituir un mando de televisor cuyas pistas internas quedaron comidas por la corrosión",
+      "signalType": "Infrarrojos (IR multiprotocolo)",
+      "compatibilityScope": "Más de 700 marcas de televisores (Samsung, LG, Sony, Panasonic, Philips, TCL)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "10 € – 14 € / $11 – $15",
+      "keySpecs": [
+        "Memoria permanente que no pierde el código al retirar las pilas",
+        "Configuración rápida en menos de dos minutos",
+        "Botones grandes y chasis fácil de desmontar",
+        "Compatible con la mayoría de televisores del mercado"
+      ],
+      "pros": [
+        "Precio económico si el sulfato ya rompió el muelle o la placa PCB",
+        "Muy fiable para televisores secundarios y principales",
+        "Recambio inmediato sin esperar piezas electrónicas"
+      ],
+      "cons": [
+        "No incluye funciones Bluetooth ni micrófono de voz",
+        "Requiere introducir un código de marca inicial"
+      ],
+      "analysis": "Cuando las pilas llevan meses sulfatadas dentro del compartimento, el líquido alcalino suele colarse por el hueco del resorte y corroer las pistas de cobre de la placa base. Si tras neutralizar y limpiar los muelles el mando sigue sin emitir señal infrarroja, la reparación deja de ser rentable frente a un reemplazo nuevo como el One For All Contour URC1210.",
+      "queryES": "One For All Contour URC1210",
+      "queryUS": "One For All URC1210 universal TV remote"
+    },
+    {
+      "name": "Samsung SolarCell Smart Remote TM2360E",
+      "badge": "Alternativa sin pilas",
+      "bestFor": "Evitar para siempre fugas de pilas alcalinas en televisores Samsung compatibles",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Smart TV Samsung compatibles (2021–2025)",
+      "powerOrBattery": "Batería interna recargable (Panel solar + USB-C)",
+      "priceRange": "39 € – 52 € / $44 – $58",
+      "keySpecs": [
+        "Elimina por completo el uso de pilas AA o AAA desechables",
+        "Se recarga con luz interior o mediante cable USB-C",
+        "Construcción sellada sin compartimento de baterías expuesto",
+        "Emparejamiento automático con televisores Samsung"
+      ],
+      "pros": [
+        "Cero riesgo de sulfatación tras meses guardado en un cajón",
+        "Ahorro a largo plazo en baterías alcalinas",
+        "Peso muy ligero y cómodo"
+      ],
+      "cons": [
+        "Exclusivo para televisores Samsung",
+        "Coste superior a un mando infrarrojo estándar"
+      ],
+      "analysis": "Uno de los motivos por los que los fabricantes están abandonando las pilas desechables es precisamente la destrucción de mandos olvidados en segundas residencias. En el ecosistema Samsung, el SolarCell TM2360E sustituye las pilas AA/AAA por un condensador y batería recargable mediante luz ambiente y USB-C, erradicando el problema de raíz.",
+      "queryES": "Samsung SolarCell TM2360E",
+      "queryUS": "Samsung SolarCell Remote TM2360E"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-sulfato-de-las-pilas",
+      "heading": "Qué es ese polvo blanco y por qué corroe los muelles",
+      "level": 2,
+      "paragraphs": [
+        "Aunque popularmente se le llama ácido de la pila, las baterías AA y AAA domésticas modernas son alcalinas: su electrolito interno es hidróxido de potasio, una sustancia fuertemente básica (alcalina). Al agotarse o quedar guardadas meses dentro de un mando en lugares cálidos, la pila libera gas hidrógeno, revienta su sello y expulsa ese líquido que al contacto con el aire cristaliza en carbonato de potasio blanco o azul verdoso.",
+        "Si intentas limpiarlo con agua del grifo o simplemente raspándolo en seco, el resto alcalino invisible seguirá reaccionando con el revestimiento metálico de los muelles y devorando la soldadura hasta partir el resorte. La clave química es neutralizar primero esa base alcalina usando un ácido suave doméstico."
+      ],
+      "bullets": [
+        "No inhales el polvo seco ni te toques los ojos durante la limpieza.",
+        "Usa guantes de nitrilo o látex y trabaja sobre papel de cocina desechable.",
+        "Nunca sumerjas el mando entero en agua ni en vinagre: aplica el líquido solo con un bastoncillo humedecido."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpieza-segura",
+      "heading": "Procedimiento paso a paso para limpiar un mando sulfatado",
+      "level": 2,
+      "paragraphs": [
+        "El orden de los productos es fundamental para salvar el mando sin provocar un cortocircuito posterior. Primero se retira el polvo sólido en seco, después se neutraliza químicamente y por último se desplaza cualquier rastro de humedad con alcohol de alta pureza.",
+        "Si el muelle está muy ennegrecido tras la limpieza química, puedes frotar suavemente la zona de contacto con la punta de un lápiz con goma de borrar o una lija de grano muy fino (grano 600–1000) para devolver el brillo metálico que permite pasar la corriente hacia la placa."
+      ],
+      "table": {
+        "caption": "Materiales necesarios y función exacta en la limpieza",
+        "headers": [
+          "Paso",
+          "Material",
+          "Función técnica",
+          "Precaución"
+        ],
+        "rows": [
+          [
+            "1. Extracción",
+            "Guantes + cepillo dental seco",
+            "Retirar pilas viejas y polvo cristalizado",
+            "No soplar el polvo hacia la cara"
+          ],
+          [
+            "2. Neutralización",
+            "Vinagre blanco o zumo de limón",
+            "Neutralizar el hidróxido de potasio alcalino",
+            "Aplicar con bastoncillo; esperar fin del burbujeo"
+          ],
+          [
+            "3. Aclarado eléctrico",
+            "Alcohol isopropílico (99 %)",
+            "Retirar restos de vinagre y secar sin residuo",
+            "No usar alcohol sanitario de 70° (contiene agua)"
+          ],
+          [
+            "4. Pulido",
+            "Goma de borrar o lija fina",
+            "Eliminar óxido superficial en el contacto",
+            "Solo si el muelle sigue opaco o negro"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de secado obligatorio",
+        "text": "Tras pasar el bastoncillo con alcohol isopropílico, deja el compartimento abierto boca abajo durante al menos 30 minutos antes de insertar pilas nuevas."
+      }
+    },
+    {
+      "id": "cuando-desmontar-el-mando",
+      "heading": "Cuándo hay que abrir la carcasa para salvar la placa electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Si al limpiar los resortes exteriores y poner pilas nuevas el mando sigue sin responder (comprobando con la cámara del móvil que el LED infrarrojo no parpadea), es muy probable que el líquido haya penetrado por la base del muelle hacia el circuito impreso (PCB).",
+        "En ese caso, retira los tornillos del compartimento o abre con cuidado las pestañas de plástico usando una púa de guitarra o tarjeta vieja. Inspecciona la zona cercana a los bornes: si ves manchas verdes sobre las pistas de cobre, límpialas con el bastoncillo y vinagre seguido de alcohol isopropílico. Si una pista de cobre está literalmente cortada o un muelle se ha partido por la mitad, la reparación exige soldador de estaño o directamente comprar un mando nuevo."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-sulfatarse",
+      "heading": "Cómo evitar que las pilas vuelvan a sulfatarse",
+      "level": 2,
+      "paragraphs": [
+        "La prevención es mucho más barata que limpiar placas corroídas. El fallo más común ocurre al mezclar una pila nueva con una gastada o al dejar pilas alcalinas económicas dentro de mandos de aire acondicionado durante todo el invierno sin usarlos.",
+        "Para mandos estacionales (climatización en invierno, ventiladores, segunda vivienda), retira siempre las pilas al finalizar la temporada y guárdalas fuera del aparato. Otra alternativa definitiva para dispositivos de alto valor es utilizar pilas recargables NiMH de baja autodescarga (como Panasonic Eneloop) o pilas de litio desechables AA/AAA, cuya química prácticamente no sufre fugas corrosivas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena limpiar y cuándo conviene sustituir el mando",
+    "paragraphs": [
+      "Limpiar el sulfato merece la pena en el 80 % de los casos cuando la fuga es reciente y el muelle conserva su elasticidad y forma original. Con cinco minutos de trabajo, un poco de vinagre blanco y alcohol isopropílico recuperarás por completo el funcionamiento sin gastar dinero.",
+      "Por el contrario, da el mando por amortizado si el resorte metálico se deshace al tocarlo, si el líquido ha entrado en la pantalla LCD de un mando de aire acondicionado dejando manchas negras permanentes o si las pistas de cobre de la placa están levantadas. En esas situaciones, un reemplazo dedicado o un universal económico como el One For All Contour URC1210 te ahorrará horas de soldadura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 para limpiar el sulfato de las pilas en un mando?",
+      "answer": "No es recomendable usar WD-40 multiusos clásico porque deja una película aceitosa que atrae polvo y no neutraliza la base alcalina de la pila. Si usas un spray de taller, debe ser limpiador de contactos electrónicos de residuo cero después de haber neutralizado con vinagre."
+    },
+    {
+      "question": "¿Sirve el alcohol de farmacia normal (70°) en lugar de isopropílico?",
+      "answer": "Es preferible evitarlo. El alcohol sanitario de 70° contiene un 30 % de agua que tarda más en evaporar y puede favorecer nueva oxidación en los resortes metálicos; el alcohol isopropílico al 99 % se evapora en segundos sin dejar humedad."
+    },
+    {
+      "question": "¿Qué hago si el muelle del mando se ha partido por el óxido?",
+      "answer": "De forma temporal de emergencia puedes colocar una pequeña bolita de papel de aluminio doblado haciendo puente entre el polo de la pila y el resto sano del contacto, pero como solución definitiva conviene reemplazar el terminal soldado o cambiar el mando."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

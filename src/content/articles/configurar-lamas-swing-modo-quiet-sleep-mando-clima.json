@@ -1,0 +1,218 @@
+{
+  "id": 120,
+  "slug": "configurar-lamas-swing-modo-quiet-sleep-mando-clima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Lamas (Swing), Modo Sleep y Apagar el LED del Split desde el Mando",
+  "metaDescription": "Hacia dónde orientar las lamas en verano e invierno para enfriar o calentar antes, cómo activar el modo silencioso nocturno y cómo apagar las luces del display.",
+  "primaryKeyword": "configurar lamas swing modo sleep aire acondicionado",
+  "secondaryKeywords": [
+    "orientacion flujo aire frio calor",
+    "quitar pitido led display split noche"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar lamas swing modo sleep aire acondicionado",
+  "amazonBrandsModels": [
+    "One For All URC1035",
+    "Tado Smart AC Control V3+"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Tramas de estado completo",
+    "compatibility": "Splits e Inverter (Daikin, Mitsubishi, LG, Midea, Hisense)",
+    "programming": "Botones directos / Submenú Funciones avanzadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1819,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En modo frío (Cool) orienta las lamas en horizontal hacia el techo para que el aire denso caiga de forma uniforme sin darte chorro directo; en calor (Heat) bájalas hacia el suelo para contrarrestar la flotabilidad térmica. Activa Sleep para escalonar la temperatura nocturna y usa el botón LED o Light (o mantén pulsado Fan/Temp según marca) para apagar el display del split.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All URC1035",
+      "badge": "Repuesto universal completo",
+      "bestFor": "Sustituir mandos de split extraviados conservando Swing, Sleep y temporizador",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 600 modelos de aire acondicionado split y minisplit",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Tecla dedicada Swing para lamas verticales",
+        "Modos Sleep, Turbo y Timer ON/OFF",
+        "Pantalla LCD retroiluminada con lectura de consigna",
+        "Búsqueda automática y por código de 4 dígitos"
+      ],
+      "pros": [
+        "Incluye acceso directo a funciones de confort nocturno sin submenús complejos",
+        "Pantalla legible a oscuras para ajustar la temperatura sin encender la luz",
+        "Compatible con la gran mayoría de marcas europeas y latinoamericanas"
+      ],
+      "cons": [
+        "No siempre replica controles específicos de lamas horizontales motorizadas 3D",
+        "Carece de función directa para apagar el LED en algunos modelos chinos OEM"
+      ],
+      "analysis": "Cuando el mando original de un aire acondicionado split o minisplit deja de responder o se pierde, muchos reemplazos genéricos baratos omiten funciones críticas para dormir bien, como el ajuste fino del deflector (Swing) o el modo Sleep. El One For All URC1035 resuelve este problema integrando teclas físicas dedicadas para la oscilación de las lamas, la velocidad del ventilador y el temporizador nocturno en una carcasa ergonómica con pantalla retroiluminada. Su emisor infrarrojo de 38 kHz envía tramas de estado completas con buena potencia angular, lo que permite operar equipos instalados a gran altura sin apuntar milimétricamente al receptor. Aunque en splits muy avanzados con doble deflector independiente puede limitar la orientación lateral, cubre con solvencia el 95 % de los ajustes diarios de climatización.",
+      "queryES": "One For All URC1035 mando universal aire acondicionado",
+      "queryUS": "One For All AC universal remote URC1035"
+    },
+    {
+      "name": "Tado Smart AC Control V3+",
+      "badge": "Automatización inteligente",
+      "bestFor": "Programar curvas Sleep, apagar el split por geolocalización y controlar desde el móvil",
+      "signalType": "Wi-Fi + IR 38 kHz",
+      "compatibilityScope": "Splits, minisplits y unidades de ventana con mando infrarrojo con pantalla",
+      "powerOrBattery": "USB 5V (cable y adaptador incluidos)",
+      "priceRange": "89 € – 109 € / $95 – $115",
+      "keySpecs": [
+        "Reemplaza el mando IR mediante tramas clonadas en la nube",
+        "Programación horaria nocturna por bloques y temperatura",
+        "Sensores integrados de temperatura y humedad ambiente",
+        "Compatible con Alexa, Google Home y Apple HomeKit"
+      ],
+      "pros": [
+        "Permite crear rutinas Sleep mucho más precisas que las del mando original",
+        "No emite pitidos inesperados si configuras escenas silenciosas y evitas pulsar de noche",
+        "Ahorra energía apagando el equipo automáticamente al salir de casa"
+      ],
+      "cons": [
+        "Requiere toma de corriente cercana y conexión Wi-Fi estable de 2.4 GHz",
+        "La función de apagar el LED del split suele seguir dependiendo de una pulsación inicial"
+      ],
+      "analysis": "Si el modo Sleep integrado en tu minisplit resulta demasiado brusco o el mando infrarrojo original carece de programación horaria real, el Tado Smart AC Control V3+ sustituye por completo al control remoto tradicional. Se coloca a la vista del receptor IR de la unidad interior y aprende la señal exacta del equipo, permitiendo diseñar desde el teléfono curvas térmicas nocturnas personalizadas: por ejemplo, arrancar a 23 °C a las 23:00, subir a 25 °C a la 01:30 y detener el compresor a las 06:00. Sus sensores internos miden humedad y temperatura real en la estancia, evitando que el aire quede viciado o excesivamente frío durante la madrugada. Es la solución más limpia para olvidarse de buscar el mando a oscuras.",
+      "queryES": "Tado Smart AC Control V3+ aire acondicionado",
+      "queryUS": "tado Smart AC Control V3+"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-lamas-swing-verano-invierno",
+      "heading": "Hacia dónde orientar las lamas (Swing) en modo frío y calor",
+      "level": 2,
+      "paragraphs": [
+        "La física térmica determina por completo la eficacia de un aire acondicionado split o minisplit. El aire frío es más denso y pesado que el aire cálido, por lo que tiende a descender hacia el suelo de forma natural. Si en verano bajas la lama horizontal para que el chorro apunte directamente hacia la cama o el sofá, el aire frío caerá en picado creando una bolsa helada en la zona baja mientras el techo sigue caliente, además de provocar molestias cervicales o sequedad.",
+        "En modo frío (Cool), pulsa el botón Swing o Vane hasta fijar la lama prácticamente en horizontal, apuntando ligeramente hacia arriba. De este modo, el flujo recorre la parte superior de la habitación por efecto Coandă y desciende suavemente en cortina, homogeneizando la temperatura de toda la estancia con menor esfuerzo del compresor. En modo calor (Heat) ocurre lo contrario: el aire caliente tiende a subir y acumularse junto al techo. Orienta las lamas hacia abajo (ángulo de 45° a 60° respecto a la pared) para impulsar el calor hacia el suelo y forzar una convección natural ascendente."
+      ],
+      "bullets": [
+        "Verano (Cool): lama horizontal o ligeramente elevada; evita el ángulo vertical hacia abajo.",
+        "Invierno (Heat): lama inclinada hacia el suelo para evitar que el calor se quede atrapado arriba.",
+        "Oscilación continua (Auto Swing): útil solo los primeros 10 minutos para mezclar el aire al llegar a casa."
+      ],
+      "callout": {
+        "label": "Dato técnico de flujo",
+        "text": "En la mayoría de mandos de split, una pulsación corta en Swing activa el barrido automático continuo y una segunda pulsación fija la lama en el ángulo exacto que tenía en ese instante."
+      }
+    },
+    {
+      "id": "como-funciona-modo-sleep-quiet",
+      "heading": "Diferencia real entre modo Sleep y modo Quiet (Silencioso)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios confunden el botón Sleep (icono de luna o cama) con el botón Quiet o Silence, aunque cumplen funciones distintas dentro de la placa electrónica del inverter. El modo Quiet reduce exclusivamente las revoluciones del ventilador de la unidad interior —y en algunos modelos limita también la frecuencia del compresor exterior— para bajar la presión acústica por debajo de los 19–22 dB, manteniendo fija la temperatura que hayas marcado.",
+        "El modo Sleep, en cambio, altera la consigna térmica de forma progresiva para adaptarse al descenso metabólico del cuerpo humano durante el sueño. En refrigeración, tras activar Sleep, el equipo suele subir la temperatura objetivo 1 °C durante la primera hora y otro 1 °C en la segunda hora, manteniéndola estable hasta que se cumple el temporizador o amanece. En calefacción, reduce la consigna entre 1 °C y 2 °C de forma escalonada para evitar despertares por calor excesivo y recortar el consumo eléctrico nocturno."
+      ]
+    },
+    {
+      "id": "apagar-led-display-y-pitidos-noche",
+      "heading": "Cómo apagar el LED del display y quitar el pitido nocturno por marca",
+      "level": 2,
+      "paragraphs": [
+        "La pantalla LED blanca o azul que llevan muchos splits modernos bajo la carcasa puede iluminar todo un dormitorio a oscuras, y el pitido piezoeléctrico de confirmación al pulsar cualquier tecla despierta fácilmente a quien ya duerme. Dado que los mandos infrarrojos de climatización envían tramas completas de estado con cada pulsación, los fabricantes esconden el apagado del display en teclas secundarias o combinaciones mantenidas.",
+        "Si tu mando no tiene un botón rotulado explícitamente como LED, Light o Display, prueba las combinaciones específicas de cada fabricante antes de recurrir a cinta aislante opaca sobre el frontal."
+      ],
+      "table": {
+        "caption": "Comandos habituales para apagar el LED del split y silenciar pitidos según fabricante",
+        "headers": [
+          "Marca / Plataforma",
+          "Apagar pantalla LED del split",
+          "Silenciar pitido del mando / unidad",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Midea / Carrier / Mundoclima",
+            "Botón LED o Do Not Disturb",
+            "Mantener pulsado Fan + Swing 3 s (según serie)",
+            "Do Not Disturb apaga LED, baja ventilador y silencia buzzer"
+          ],
+          [
+            "Hisense / Haier / TCL",
+            "Botón Dimmer, Display o Light",
+            "Modo Quiet o Mute en modelos recientes",
+            "Pulsar Light de nuevo restaura el brillo normal"
+          ],
+          [
+            "LG Dual Inverter",
+            "Botón Light Off (o mantener Swing/Timer según modelo)",
+            "App LG ThinQ o función Comfort Sleep",
+            "El LED se reactiva brevemente al recibir una nueva orden IR"
+          ],
+          [
+            "Mitsubishi Electric",
+            "Sin botón directo en gamas básicas; LED tenue automático",
+            "Modo Silent / Night Mode en unidad exterior",
+            "Modelos MSZ-AP permiten atenuar LED mediante puente o app MELCloud"
+          ],
+          [
+            "Daikin",
+            "Botón Brightness o desde app Onecta",
+            "Botón Quiet (unidad interior / exterior)",
+            "Permite elegir entre brillo alto, bajo y apagado total"
+          ],
+          [
+            "Samsung WindFree",
+            "Botón Options > Display Off (o mantener Timer 3 s)",
+            "Botón Options > Beep Off",
+            "Las teclas se confirman en la pantalla LCD del mando"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-desconfiguran-lamas-y-led",
+      "heading": "Por qué vuelve a encenderse el LED o se mueven las lamas solas",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común apagar el LED del split por la noche y notar que vuelve a encenderse en cuanto cambias un grado la temperatura desde el mando. Esto ocurre porque muchos equipos de gama media encienden momentáneamente el display al recibir cualquier trama infrarroja nueva, o bien pierden el estado Display Off si se produce un microcorte eléctrico.",
+        "De igual modo, si notas que las lamas se cierran o cambian de ángulo sin que hayas tocado el botón Swing, comprueba que no esté activo el modo Auto (que reorienta el deflector si cambia de frío a ventilación) ni la función de desescarche en invierno, momento en el que el split detiene el ventilador interior y recoge las lamas para no expulsar aire frío mientras derrite la escarcha de la unidad exterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar si vas a comprar un mando de repuesto para tu split",
+    "paragraphs": [
+      "Antes de adquirir un mando universal o un controlador Wi-Fi para tu aire acondicionado, comprueba si necesitas conservar funciones propietarias como el apagado de pantalla LED, el modo WindFree o la oscilación horizontal motorizada. Los mandos universales económicos como el One For All URC1035 cubren con fiabilidad la temperatura, el modo, la velocidad del ventilador, el Swing vertical y el temporizador Sleep, pero las funciones exclusivas de cada fabricante (como Dimmer o Do Not Disturb) a veces solo responden con el mando OEM exacto o mediante un controlador inteligente por infrarrojos.",
+      "Si el equipo está en un dormitorio y buscas automatizar la curva nocturna sin depender de pantallas ni pitidos constantes, un puente IR con Wi-Fi como el Tado Smart AC Control V3+ aporta mayor precisión térmica y permite programar horarios semanales sin encender la luz ni despertar a nadie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El modo Sleep apaga el aire acondicionado solo?",
+      "answer": "En la mayoría de marcas (como LG, Hisense o Midea), el modo Sleep ajusta la temperatura durante las primeras 2 horas y suele apagar la unidad automáticamente tras 7 u 8 horas de funcionamiento, aunque algunos fabricantes mantienen el equipo encendido en consigna elevada hasta que lo apagas manualmente o programas el Timer OFF."
+    },
+    {
+      "question": "¿Puedo mover manualmente con la mano las lamas del split?",
+      "answer": "Nunca fuerces la lama horizontal motorizada con la mano mientras el equipo está encendido o apagado, ya que puedes romper los engranajes de plástico del motor paso a paso. Solo las rejillas interiores verticales de plástico sin motor están diseñadas para orientarse manualmente."
+    },
+    {
+      "question": "¿Cómo quito el pitido del aire acondicionado si mi mando no tiene botón Mute?",
+      "answer": "Si tu modelo no incluye botón Mute o Do Not Disturb, revisa si el mando permite apagar el sonido desde un menú Options o manteniendo pulsado el botón Fan durante 3 segundos. Como alternativa rápida al usar el mando de noche, orienta la orden hacia la esquina del receptor o utiliza un controlador Wi-Fi programado por horario."
+    },
+    {
+      "question": "¿Qué ángulo de lama consume menos electricidad en verano?",
+      "answer": "Mantener la lama en posición horizontal alta en modo frío, combinado con ventilador en velocidad media o Auto y una consigna de 24 °C a 25 °C, reparte el aire por toda la habitación y evita que el sensor de retorno de la unidad interior lea una temperatura falsa, reduciendo los ciclos del compresor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

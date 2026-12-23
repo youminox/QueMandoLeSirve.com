@@ -1,0 +1,238 @@
+{
+  "id": 47,
+  "slug": "one-for-all-samsung-urc4910",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "One For All URC4910 para TV Samsung: Análisis y Funciones",
+  "metaDescription": "Review completa del One For All URC4910 dedicado para televisores Samsung: teclas directas de apps, aprendizaje IR para barra de sonido y durabilidad.",
+  "primaryKeyword": "one for all urc4910 samsung",
+  "secondaryKeywords": [
+    "mando sustituto samsung one for all",
+    "control remoto compatible samsung con aprendizaje"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de One For All URC4910",
+  "amazonBrandsModels": [
+    "One For All URC4910",
+    "Samsung AA59-00741A",
+    "Samsung BN59-01312A",
+    "One For All Contour URC1210"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + Aprendizaje IR",
+    "compatibility": "100 % TV Samsung + barras de sonido por copia IR",
+    "programming": "Listo sin códigos (aprendizaje opcional)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El One For All URC4910 es el mejor sustituto infrarrojo de gama media para televisores Samsung si buscas algo más sólido y completo que las copias baratas. Funciona sin códigos desde el primer segundo, añade 3 botones de acceso directo a aplicaciones de streaming y permite clonar por infrarrojos el volumen y encendido de tu barra de sonido o receptor AV.",
+  "comparisonTable": {
+    "caption": "One For All URC4910 frente a mandos originales y universales alternativos",
+    "headers": [
+      "Modelo",
+      "Compatibilidad Samsung",
+      "Aprendizaje de barra sonido",
+      "Teclas de apps",
+      "Control por voz",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "One For All URC4910",
+        "Directa sin códigos (todos los Samsung IR)",
+        "Sí (cualquier botón)",
+        "3 teclas personalizables",
+        "No",
+        "18 € – 24 € / $20 – $26"
+      ],
+      [
+        "Samsung AA59-00741A / BN59-01199F",
+        "Directa sin códigos",
+        "No",
+        "Solo Smart Hub",
+        "No",
+        "8 € – 12 € / $9 – $14"
+      ],
+      [
+        "Samsung BN59-01312A",
+        "Bluetooth + IR (modelos recientes)",
+        "Solo vía HDMI-CEC",
+        "Netflix, Prime Video, Rakuten",
+        "Sí (Bixby / Alexa)",
+        "28 € – 42 € / $30 – $45"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC4910",
+      "badge": "Mejor sustituto dedicado Samsung",
+      "bestFor": "Televisores Samsung con barra de sonido por cable óptico o usuarios que buscan durabilidad",
+      "signalType": "IR 38 kHz con función Learning",
+      "compatibilityScope": "Todos los televisores Samsung LCD, LED, Plasma, Crystal UHD y QLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Preprogramado para Samsung sin necesidad de introducir códigos",
+        "Función Learning para copiar señales de barras de sonido o home cinema",
+        "3 teclas directas de acceso rápido a aplicaciones de streaming",
+        "Teclado numérico completo + botones Smart Hub, Tools, Info y Return"
+      ],
+      "pros": [
+        "Construcción robusta con tacto firme y buena resistencia a caídas",
+        "Permite unificar TV Samsung y barra de sonido en un solo mando",
+        "Incluye todas las teclas clásicas de Tizen y televisores Samsung antiguos"
+      ],
+      "cons": [
+        "No integra micrófono ni conectividad Bluetooth",
+        "El aprendizaje de volumen requiere tener operativo el mando de la barra de sonido"
+      ],
+      "analysis": "El One For All URC4910 ocupa un punto intermedio muy inteligente dentro del catálogo de repuestos para Samsung. Frente a los clones de 8 euros que imitan al AA59-00741A con plásticos endebles, One For All ofrece un chasis bien rematado, goma de alta densidad en la cruceta direccional y un diodo infrarrojo potente que responde incluso rebotando en paredes claras. Su función estrella es el aprendizaje IR (Learning): en menos de dos minutos puedes copiar las señales de subir volumen, bajar volumen y mute de una barra de sonido conectada por cable óptico, olvidándote para siempre de tener dos mandos sobre la mesa. Además, incorpora tres botones de acceso directo en la parte inferior para abrir tus plataformas de streaming favoritas con un solo toque, manteniendo los números del 0 al 9 para la TDT.",
+      "queryES": "One For All URC4910 mando Samsung",
+      "queryUS": "One For All URC4910 Samsung replacement remote"
+    },
+    {
+      "name": "Samsung AA59-00741A / BN59-01199F",
+      "badge": "Alternativa económica básica",
+      "bestFor": "Presupuesto ajustado o segundo mando sencillo sin barra de sonido",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores Samsung LCD, LED, Plasma y QLED con receptor IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Diseño clásico oficial Samsung de botones grandes",
+        "Acceso directo a Smart Hub y teclado numérico completo",
+        "Funcionamiento inmediato con dos pilas AAA",
+        "Peso ligero y distribución familiar"
+      ],
+      "pros": [
+        "Cuesta la mitad que el One For All URC4910",
+        "Disposición de botones idéntica al mando Samsung de toda la vida",
+        "Cero curvas de aprendizaje para personas mayores"
+      ],
+      "cons": [
+        "Sin función de aprendizaje para equipos de sonido externos",
+        "Calidad irregular en reemplazos genéricos económicos"
+      ],
+      "analysis": "Si tu televisor Samsung suena por sus propios altavoces o ya controla la barra de sonido automáticamente mediante cable HDMI ARC/eARC, el AA59-00741A o su equivalente BN59-01199F cumplen exactamente la misma función básica gastando la mitad. Pierdes los tres accesos directos personalizables a aplicaciones y la robustez extra de One For All, pero ganas la estética tradicional de Samsung por menos de 12 euros.",
+      "queryES": "mando Samsung AA59-00741A BN59-01199F",
+      "queryUS": "Samsung AA59-00741A replacement remote"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Opción original Bluetooth + Voz",
+      "bestFor": "Usuarios de Smart TV Samsung recientes que usan comandos de voz",
+      "signalType": "Bluetooth LE + IR",
+      "compatibilityScope": "Smart TV Samsung desde series RU/TU/AU/QLED en adelante",
+      "powerOrBattery": "2× AA / AAA",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "Conexión Bluetooth sin necesidad de apuntar al televisor",
+        "Micrófono integrado compatible con Bixby y Alexa",
+        "Botones dedicados de Netflix, Prime Video y Rakuten TV",
+        "Balancines de volumen y canal de alta precisión"
+      ],
+      "pros": [
+        "Funciona desde cualquier ángulo del salón, incluso tapando el marco",
+        "Mantiene intactas todas las funciones de voz de Tizen",
+        "Acabado original Samsung muy compacto"
+      ],
+      "cons": [
+        "Sin botones numéricos físicos para canales de TDT",
+        "Precio notablemente más elevado que el URC4910"
+      ],
+      "analysis": "El BN59-01312A juega en otra liga tecnológica al trabajar por Bluetooth. Si tu prioridad es hablarle al televisor para buscar series o cambiar el volumen sin apuntar hacia la pantalla, el URC4910 no puede igualar esa comodidad. En cambio, si detestas los mandos minimalistas sin números y valoras un diseño clásico completo, el One For All sigue siendo más práctico.",
+      "queryES": "mando original Samsung BN59-01312A",
+      "queryUS": "Samsung BN59-01312A original smart remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-calidad-construccion-urc4910",
+      "heading": "Diseño, ergonomía y calidad de teclas del URC4910",
+      "level": 2,
+      "paragraphs": [
+        "One For All ha diseñado el URC4910 siguiendo de cerca la silueta y el reparto de botones de los mandos Samsung clásicos, pero aplicando materiales de mayor densidad. El cuerpo en acabado negro mate disimula mucho mejor las huellas y pequeños arañazos que los plásticos brillantes.",
+        "La cruceta direccional central tiene un clic definido y silencioso, evitando las pulsaciones dobles accidentales al desplazarse rápido por menús de Netflix o Prime Video. Los números del 0 al 9 presentan un contraste blanco nítido sobre fondo oscuro, pensado para leerse bien con luz tenue."
+      ]
+    },
+    {
+      "id": "funcion-learning-barra-de-sonido",
+      "heading": "Cómo usar la función Learning para controlar tu barra de sonido",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conectan una barra de sonido al televisor mediante cable óptico digital, lo que impide usar HDMI-CEC para subir o bajar el volumen desde el mando de la tele. Aquí es donde el URC4910 marca la diferencia frente a cualquier reemplazo barato.",
+        "El procedimiento tarda menos de un minuto y permite copiar cualquier señal infrarroja de otro mando directamente sobre las teclas de volumen o silencio del URC4910:"
+      ],
+      "bullets": [
+        "Coloca el URC4910 y el mando de tu barra de sonido enfrentados sobre una mesa a unos 3–5 cm de distancia.",
+        "Mantén pulsadas simultáneamente las teclas Verde y Amarilla del URC4910 hasta que el LED parpadee dos veces.",
+        "Pulsa 9-7-5 (el LED parpadeará dos veces confirmando el modo aprendizaje).",
+        "Pulsa la tecla que quieres programar en el URC4910 (por ejemplo, Volumen +) y después pulsa el mismo botón en el mando de la barra de sonido hasta que el LED confirme con dos destellos.",
+        "Mantén pulsado OK durante 3 segundos para guardar los cambios."
+      ]
+    },
+    {
+      "id": "teclas-acceso-rapido-apps-tizen",
+      "heading": "Cómo funcionan sus 3 teclas directas de aplicaciones",
+      "level": 2,
+      "paragraphs": [
+        "En la zona inferior del mando encontrarás tres botones dedicados para abrir servicios de streaming. En los televisores Samsung más modernos con Tizen, estas teclas permiten lanzar plataformas como Netflix, Prime Video o YouTube sin pasar por el carrusel de Smart Hub.",
+        "Además, el fabricante permite reasignar estas teclas mediante pulsación combinada para que actúen como macros hacia la posición concreta de una app en tu barra inferior de favoritos, algo muy práctico si usas Disney+, Movistar+ o Max."
+      ],
+      "callout": {
+        "label": "Compatibilidad con televisores antiguos",
+        "text": "Si conectas el URC4910 a un televisor Samsung LCD anterior a 2013 sin Smart TV o sin apps modernas, las teclas de streaming no tendrán efecto, pero el resto del mando funcionará al 100 %."
+      }
+    },
+    {
+      "id": "alcance-senal-limitaciones",
+      "heading": "Alcance infrarrojo y qué debes tener en cuenta antes de elegirlo",
+      "level": 2,
+      "paragraphs": [
+        "Al operar exclusivamente por infrarrojos a 38 kHz, el URC4910 necesita visibilidad hacia el receptor del televisor. Su emisor dual ofrece un alcance real de hasta 10 metros en línea recta y tolera ángulos abiertos de sofá sin obligarte a apuntar con precisión milimétrica.",
+        "Su única limitación real frente al mando original moderno de Samsung es la ausencia de micrófono Bluetooth. Si utilizas habitualmente comandos de voz para buscar vídeos o cambiar de entrada, este modelo no sustituye esa función."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena pagar el One For All URC4910",
+    "paragraphs": [
+      "El One For All URC4910 es la compra más equilibrada si tu mando original Samsung ha muerto y buscas un repuesto que dure varios años sin sufrir teclas hundidas ni fallos de contacto. Su construcción y tacto están claramente un escalón por encima de los mandos genéricos de 9 euros.",
+      "Resulta especialmente recomendable si tienes una barra de sonido, un amplificador estéreo o un decodificador antiguo que quieras integrar en los botones de volumen gracias a su aprendizaje IR. Si por el contrario tu televisor ya controla el audio por HDMI y solo quieres gastar lo mínimo posible, el Samsung AA59-00741A te dará el mismo servicio básico por la mitad de dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El One For All URC4910 funciona con cualquier televisor Samsung sin configurar nada?",
+      "answer": "Sí. Viene preprogramado de fábrica con el juego completo de códigos infrarrojos de Samsung. Basta con insertar dos pilas AAA y empezar a usarlo en modelos LCD, LED, Plasma, Crystal UHD o QLED."
+    },
+    {
+      "question": "¿Puedo encender la barra de sonido y la tele a la vez con este mando?",
+      "answer": "Puedes asignar la señal de encendido de tu barra de sonido a una tecla libre mediante aprendizaje IR, o bien programar el volumen de la barra directamente sobre las teclas de volumen del mando."
+    },
+    {
+      "question": "¿Sirve si mi Samsung traía de fábrica un mando solar o Bluetooth sin números?",
+      "answer": "Sí. Todos los televisores Samsung actuales conservan el receptor infrarrojo en el marco inferior, por lo que el URC4910 funciona perfectamente como reemplazo o segundo mando con números."
+    },
+    {
+      "question": "¿Tiene garantía si alguna tecla no responde en mi modelo concreto?",
+      "answer": "One For All respalda su línea dedicada para marcas (Dedicated Replacement) con soporte de compatibilidad directa para todos los modelos de la marca y garantía europea estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

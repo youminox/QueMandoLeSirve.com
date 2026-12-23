@@ -1,0 +1,264 @@
+{
+  "id": 117,
+  "slug": "sensibo-sky-controlador-wifi-aire-acondicionado",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Sensibo Sky: Análisis del Controlador Wi-Fi para Aire Split",
+  "metaDescription": "Prueba real del Sensibo Sky para convertir cualquier aire acondicionado con mando IR en inteligente: app, sensores de temperatura/humedad, Alexa y geofencing.",
+  "primaryKeyword": "sensibo sky analisis opiniones",
+  "secondaryKeywords": [
+    "domotizar aire acondicionado antiguo wifi",
+    "sensibo air pro homekit",
+    "control clima movil alexa"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Sensibo Sky",
+  "amazonBrandsModels": [
+    "Sensibo Sky",
+    "Sensibo Air PRO",
+    "Tado Smart AC Control V3+",
+    "BroadLink RM4 Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz + Emisor/Receptor IR",
+    "compatibility": "Aires split, minisplit y ventana con mando IR",
+    "programming": "Detección automática apuntando el mando original"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1855,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sensibo Sky es uno de los controladores Wi-Fi más fiables para domotizar cualquier aire acondicionado split o minisplit antiguo que utilice mando a distancia por infrarrojos. Incluye sensores propios de temperatura y humedad, modo Climate React para evitar consumos innecesarios, geolocalización y compatibilidad nativa con Alexa y Google Home, aunque requiere enchufe USB cercano y no ofrece soporte para Apple HomeKit.",
+  "comparisonTable": {
+    "caption": "Comparativa de Sensibo Sky frente a otros controladores Wi-Fi para aire acondicionado",
+    "headers": [
+      "Modelo",
+      "Sensores integrados",
+      "Ecosistema inteligente",
+      "Alimentación",
+      "Suscripción",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Sensibo Sky",
+        "Temperatura y humedad",
+        "Alexa, Google Home, Siri Shortcuts",
+        "Cable micro-USB + adaptador",
+        "No (Plus opcional)",
+        "89 € – 109 € / $89 – $99"
+      ],
+      [
+        "Sensibo Air PRO",
+        "Temp., humedad, CO2/TVOC",
+        "Alexa, Google, Apple HomeKit",
+        "Cable micro-USB + adaptador",
+        "No (Plus opcional)",
+        "139 € – 169 € / $139 – $169"
+      ],
+      [
+        "Tado Smart AC Control V3+",
+        "Temperatura, humedad, pantalla LED",
+        "Alexa, Google, Apple HomeKit",
+        "Cable micro-USB + adaptador",
+        "Auto-Assist opcional",
+        "89 € – 109 € / $89 – $109"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "Ninguno (sensor en cable aparte)",
+        "Alexa, Google Home",
+        "Cable micro-USB (sin enchufe)",
+        "No",
+        "24 € – 32 € / $23 – $29"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sensibo Sky",
+      "badge": "Análisis principal",
+      "bestFor": "Domotizar un split o minisplit antiguo con control real de temperatura desde el móvil",
+      "signalType": "Wi-Fi 2.4 GHz + IR bidireccional",
+      "compatibilityScope": "Más de 10.000 modelos de aire acondicionado (Daikin, Mitsubishi, LG, Samsung, Fujitsu, Gree, Midea)",
+      "powerOrBattery": "Adaptador de corriente USB 5V incluido (sin batería)",
+      "priceRange": "89 € – 109 € / $89 – $99",
+      "keySpecs": [
+        "Sensores internos de temperatura (±0,3 °C) y humedad relativa",
+        "Receptor IR integrado para sincronizar estado si usas el mando físico",
+        "Automatización Climate React por temperatura objetivo o sensación térmica",
+        "Geolocalización por GPS del móvil para encender o apagar al salir de casa"
+      ],
+      "pros": [
+        "Configuración en menos de 3 minutos apuntando con el mando original",
+        "Sincronización bidireccional si alguien sigue usando el control remoto físico",
+        "Funciones esenciales (horarios, geofencing, Alexa) sin cuotas mensuales obligatorias"
+      ],
+      "cons": [
+        "Sin compatibilidad nativa con Apple HomeKit (solo Siri Shortcuts)",
+        "Carece de pantalla física para cambiar grados desde la pared"
+      ],
+      "analysis": "El Sensibo Sky destaca porque no se limita a emitir señales infrarrojas a ciegas como un puente universal barato, sino que actúa como un termostato real para tu equipo split o minisplit. Al colocarlo en una mesa o pared con línea de visión hacia la unidad interior, mide constantemente la temperatura y la humedad de la habitación para decidir cuándo encender, cambiar a modo ventilador o apagar el compresor mediante su algoritmo Climate React. Otro punto fuerte frente a emisores genéricos es su receptor infrarrojo integrado: si otra persona en casa coge el mando a distancia tradicional y baja la temperatura a 22 °C, el Sensibo Sky capta esa señal y actualiza el estado en la aplicación móvil al instante. Se conecta exclusivamente a redes Wi-Fi de 2,4 GHz y necesita estar enchufado a la corriente mediante el cable y adaptador incluidos. Su única carencia relevante para usuarios de iPhone es la falta de certificación Apple HomeKit nativa, reservada para su hermano mayor, el Sensibo Air PRO.",
+      "queryES": "Sensibo Sky controlador WiFi aire acondicionado",
+      "queryUS": "Sensibo Sky smart AC controller"
+    },
+    {
+      "name": "Sensibo Air PRO",
+      "badge": "Con HomeKit y calidad del aire",
+      "bestFor": "Usuarios de Apple HomeKit que además quieran medir CO2 y compuestos volátiles (TVOC)",
+      "signalType": "Wi-Fi 2.4 GHz + IR + BLE",
+      "compatibilityScope": "Aires acondicionados split, portátiles y de ventana con mando IR",
+      "powerOrBattery": "Adaptador USB 5V incluido",
+      "priceRange": "139 € – 169 € / $139 – $169",
+      "keySpecs": [
+        "Certificación oficial Apple HomeKit para control desde la app Casa",
+        "Sensor de calidad del aire integrado (eCO2 y TVOC)",
+        "Compatible con sensor de movimiento externo Sensibo Room Sensor",
+        "Misma base de códigos IR de más de 10.000 equipos"
+      ],
+      "pros": [
+        "Integración directa en Apple HomeKit y automatizaciones de iOS",
+        "Alertas útiles cuando la habitación necesita ventilación por exceso de CO2"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al Sensibo Sky",
+        "Sigue necesitando alimentación continua por cable USB"
+      ],
+      "analysis": "El Sensibo Air PRO toma toda la base de funcionamiento del Sensibo Sky y añade dos mejoras concretas para hogares más avanzados: compatibilidad oficial con Apple HomeKit y un sensor de calidad del aire capaz de estimar niveles de CO2 y compuestos orgánicos volátiles. Si utilizas iPhone, HomePod o Apple TV como centro de domótica, este modelo evita depender de atajos o puentes externos. Si usas Alexa o Google Home y no necesitas medir la calidad del aire, el Sky ofrece exactamente la misma precisión climática por bastante menos dinero.",
+      "queryES": "Sensibo Air PRO HomeKit aire acondicionado",
+      "queryUS": "Sensibo Air PRO HomeKit smart AC"
+    },
+    {
+      "name": "Tado Smart AC Control V3+",
+      "badge": "Con pantalla táctil en pared",
+      "bestFor": "Quienes prefieren ver la temperatura y ajustarla físicamente sin abrir el móvil",
+      "signalType": "Wi-Fi 2.4 GHz + IR",
+      "compatibilityScope": "Aires split y bombas de calor aire-aire con mando IR con pantalla",
+      "powerOrBattery": "Cable USB + adaptador incluidos",
+      "priceRange": "89 € – 109 € / $89 – $109",
+      "keySpecs": [
+        "Matriz LED táctil frontal integrada en el chasis blanco",
+        "Compatible con Apple HomeKit, Alexa y Google Assistant",
+        "Detección de ventanas abiertas mediante caída brusca de temperatura",
+        "Estadísticas detalladas de humedad y confort ambiental"
+      ],
+      "pros": [
+        "Permite subir o bajar grados tocando directamente la pared",
+        "Incluye Apple HomeKit en el mismo rango de precio que el Sensibo Sky"
+      ],
+      "cons": [
+        "La automatización total de geolocalización y ventanas abiertas exige suscripción Auto-Assist",
+        "Diseño algo más voluminoso sobre una mesilla"
+      ],
+      "analysis": "El Tado Smart AC Control V3+ es el rival más directo del Sensibo Sky en precio y prestaciones. Su gran ventaja física es la pantalla LED táctil oculta tras el plástico blanco mate, que permite ajustar la temperatura sin buscar el teléfono ni el mando original, además de integrar Apple HomeKit de serie. Sin embargo, Tado restringe la automatización automática de la geolocalización y la detección de ventanas abiertas tras una suscripción mensual económica (Auto-Assist), mientras que Sensibo incluye el geofencing básico sin coste adicional.",
+      "queryES": "Tado Smart AC Control V3+ aire acondicionado",
+      "queryUS": "Tado Smart AC Control V3+"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Opción económica multipropósito",
+      "bestFor": "Presupuestos ajustados que también quieren controlar el televisor o ventiladores",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360°",
+      "compatibilityScope": "Aires acondicionados, TV, barras de sonido y receptores IR",
+      "powerOrBattery": "Cable micro-USB (sin adaptador de pared)",
+      "priceRange": "24 € – 32 € / $23 – $29",
+      "keySpecs": [
+        "Emisión infrarroja omnidireccional de 360 grados",
+        "Controla decenas de aparatos distintos de la misma habitación",
+        "Compatible con Alexa y Google Home",
+        "Admite cable accesorio HTS2 para medir temperatura y humedad"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que un controlador dedicado de climatización",
+        "Muy compacto y capaz de manejar la TV del dormitorio al mismo tiempo"
+      ],
+      "cons": [
+        "De serie no mide temperatura ni humedad (requiere comprar el cable HTS2 aparte)",
+        "No detecta si alguien cambia el aire con el mando físico original"
+      ],
+      "analysis": "Si solo buscas encender el aire acondicionado desde la calle diez minutos antes de llegar a casa y apagarlo con Alexa por la noche, el BroadLink RM4 Mini cumple por una fracción del precio. Sin embargo, al no incluir sensores climáticos en la caja base ni receptor activo para sincronizar cambios hechos desde el mando de mano, su aplicación funciona más como un duplicado digital de botones que como un termostato inteligente.",
+      "queryES": "BroadLink RM4 Mini controlador IR WiFi",
+      "queryUS": "BroadLink RM4 Mini IR blaster"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sensibo-sky-con-split",
+      "heading": "Cómo convierte cualquier split o minisplit antiguo en un equipo Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Los módulos Wi-Fi oficiales de marcas como Daikin, Mitsubishi Electric o Fujitsu suelen costar entre 80 y 150 euros por unidad interior y, en muchos equipos de hace más de seis años, ni siquiera existen conectores internos disponibles. Sensibo Sky evita desmontar la carcasa del split imitando exactamente las tramas infrarrojas de tu mando a distancia original.",
+        "A diferencia de un mando de televisor que envía un código corto por cada pulsación, los mandos de aire acondicionado envían el paquete completo de estado en cada clic (modo frío/calor, temperatura exacta, velocidad del ventilador y posición de las lamas). Durante la configuración inicial en la app de Sensibo, apuntas con tu mando original hacia el dispositivo y pulsas un botón; el servidor identifica el protocolo exacto en segundos."
+      ]
+    },
+    {
+      "id": "requisito-imprescindible-mando-con-pantalla",
+      "heading": "Requisito clave de compatibilidad: el mando original",
+      "level": 2,
+      "paragraphs": [
+        "Sensibo Sky es compatible con más de 10.000 modelos de aires acondicionados split, minisplit inverter, de ventana y portátiles, pero existe una condición técnica importante: tu equipo debe controlarse mediante un mando a distancia infrarrojo que tenga pantalla propia (LCD).",
+        "Los equipos antiguos o portátiles básicos cuyo mando no tiene pantalla —y que funcionan alternando un único botón de encendido/apagado o subiendo grados sin mostrar el estado completo— pueden desincronizarse con facilidad. Tampoco sirve para sistemas centralizados por conductos que únicamente usan un termostato cableado en la pared sin receptor infrarrojo."
+      ],
+      "callout": {
+        "label": "Ubicación recomendada",
+        "text": "Aunque el emisor IR de Sensibo Sky tiene buen alcance (hasta unos 6-8 metros en interiores), colócalo en una pared lateral o sobre un mueble desde donde tenga visión directa hacia el receptor frontal de la unidad interior del aire."
+      }
+    },
+    {
+      "id": "climate-react-y-geofencing",
+      "heading": "Climate React y geolocalización: ahorro real sin cuotas obligatorias",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones mejor resueltas de la app de Sensibo es Climate React. En lugar de dejar el aire acondicionado funcionando toda la tarde a 23 °C, puedes establecer dos umbrales: por ejemplo, que encienda el modo frío si la habitación supera los 26 °C y cambie a modo ventilador o se apague en cuanto descienda a 23,5 °C.",
+        "También incluye programación horaria semanal y geolocalización (geofencing) gratuita basada en la ubicación de tu teléfono móvil para apagar el split cuando el último habitante abandona la vivienda. La marca ofrece un plan opcional llamado Sensibo Plus con historial climático extendido y alertas de limpieza de filtros, pero todas las funciones esenciales de control remoto, voz y automatización básica funcionan gratis de por vida."
+      ]
+    },
+    {
+      "id": "integracion-alexa-google-y-homekit",
+      "heading": "Integración con Alexa, Google Home y ecosistema Apple",
+      "level": 2,
+      "paragraphs": [
+        "Una vez enlazado a tu red Wi-Fi de 2,4 GHz (no soporta redes de 5 GHz), Sensibo Sky aparece como un termostato estándar dentro de Amazon Alexa y Google Home. Esto permite dar órdenes naturales como 'Alexa, pon el aire del salón a 24 grados' o incluir el apagado del clima dentro de rutinas nocturnas.",
+        "Si tu hogar gira en torno a Apple HomeKit y quieres ver el aire acondicionado directamente en la app Casa del iPhone sin crear atajos manuales de Siri, tendrás que dar el salto al Sensibo Air PRO o al Tado Smart AC Control V3+."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir tu controlador Wi-Fi para aire acondicionado",
+    "paragraphs": [
+      "Antes de comprar el Sensibo Sky, comprueba que tienes un enchufe libre a menos de 1,5 metros del lugar donde quieres fijarlo, ya que no funciona con pilas y depende de alimentación constante por micro-USB. Verifica también que el router de casa emite una red Wi-Fi de 2,4 GHz activa en esa habitación; en viviendas grandes con muros gruesos, una señal débil provocará desconexiones intermitentes en la aplicación.",
+      "En cuanto a la elección entre modelos: quédate con el Sensibo Sky si buscas la mejor experiencia automática con Alexa o Google Home sin suscripciones obligatorias para el geofencing. Elige el Sensibo Air PRO únicamente si necesitas Apple HomeKit nativo o medición de CO2, decántate por el Tado V3+ si valoras una pantalla táctil en la pared, y opta por el BroadLink RM4 Mini solo cuando tu prioridad sea gastar lo mínimo y no te importe prescindir de termostato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona Sensibo Sky si he perdido el mando original del aire acondicionado?",
+      "answer": "En muchos casos sí, siempre que conozcas la marca y el modelo exacto del equipo para seleccionarlo manualmente desde la base de datos de la app Sensibo, aunque la detección automática es mucho más rápida cuando conservas el mando original."
+    },
+    {
+      "question": "¿Necesito un Sensibo Sky por cada split que tenga en casa?",
+      "answer": "Sí. Como la comunicación con el aire acondicionado es por infrarrojos (requiere estar en la misma habitación y con línea de visión), necesitas un controlador por cada unidad interior que quieras controlar de forma independiente."
+    },
+    {
+      "question": "¿Puedo seguir usando el mando físico tradicional después de instalar Sensibo?",
+      "answer": "Sí. Sensibo Sky incorpora un receptor IR que escucha las señales de tu mando tradicional cuando apuntas hacia el aire acondicionado en la misma habitación, actualizando la temperatura y el estado en la aplicación móvil."
+    },
+    {
+      "question": "¿Es compatible con redes Wi-Fi de 5 GHz o Wi-Fi 6?",
+      "answer": "El dispositivo se conecta exclusivamente a la banda de 2,4 GHz. Si tu router Wi-Fi 6 combina ambas bandas bajo un mismo nombre, asegúrate de que la red de 2,4 GHz esté habilitada durante el emparejamiento inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

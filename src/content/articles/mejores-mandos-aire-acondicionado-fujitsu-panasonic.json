@@ -1,0 +1,300 @@
+{
+  "id": 162,
+  "slug": "mejores-mandos-aire-acondicionado-fujitsu-panasonic",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mejores Mandos para Aire Fujitsu, General y Panasonic",
+  "metaDescription": "Comparativa de mandos de sustitución compatibles sin código para equipos de aire acondicionado Fujitsu, General, Hiyasu y Panasonic Etherea Inverter.",
+  "primaryKeyword": "mejores mandos aire acondicionado fujitsu panasonic",
+  "secondaryKeywords": [
+    "repuesto mando general hiyasu fujitsu",
+    "mando panasonic etherea a75c3716"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos aire acondicionado fujitsu panasonic",
+  "amazonBrandsModels": [
+    "Fujitsu AR-REB1E",
+    "Fujitsu AR-RY12",
+    "Panasonic A75C3716",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz específico HVAC (trama completa)",
+    "compatibility": "Fujitsu, General, Fuji Electric, Hiyasu, Panasonic Etherea y Inverter",
+    "programming": "Sin códigos en repuestos dedicados / Búsqueda automática en universal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 1952,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para equipos Fujitsu, General, Fuji Electric y Hiyasu (que comparten exactamente la misma electrónica), la opción más segura es el mando dedicado Fujitsu AR-REB1E para modelos Inverter recientes o el AR-RY12 para series veteranas. Si tu split es Panasonic (como la gama Etherea), elige el repuesto dedicado Panasonic A75C3716, o el universal One For All URC1035 si necesitas controlar varias marcas distintas.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos para aire acondicionado Fujitsu, General, Hiyasu y Panasonic",
+    "headers": [
+      "Modelo",
+      "Marcas compatibles",
+      "Configuración",
+      "Funciones clave",
+      "Alimentación",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Fujitsu AR-REB1E",
+        "Fujitsu, General, Fuji Electric, Hiyasu",
+        "Sin código",
+        "10°C Heat, Economy, Powerful, Timer",
+        "2× AAA",
+        "Splits Inverter modernos (2012–actual)"
+      ],
+      [
+        "Fujitsu AR-RY12 / AR-RY13",
+        "Fujitsu, General, Fuji Electric, Hiyasu",
+        "Sin código",
+        "Tapa deslizante, Swing, Timer semanal",
+        "2× AAA",
+        "Splits y conductos clásicos (2004–2014)"
+      ],
+      [
+        "Panasonic A75C3716",
+        "Panasonic Inverter / Etherea",
+        "Sin código",
+        "Econavi, Nanoe-G, Quiet, Powerful",
+        "2× AAA",
+        "Splits Panasonic Etherea y gama media"
+      ],
+      [
+        "One For All URC1035",
+        "Fujitsu, Panasonic y +500 marcas",
+        "Código o auto-búsqueda",
+        "Pantalla retroiluminada, reloj, timer",
+        "2× AAA",
+        "Viviendas con splits de distintas marcas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mando Compatible Fujitsu AR-REB1E",
+      "badge": "Top ventas Fujitsu/General",
+      "bestFor": "Splits Inverter Fujitsu, General, Fuji Electric y Hiyasu modernos",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Series ASYG, ASY, ASHA y equivalentes de General, Fuji Electric y Hiyasu",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "11 € – 16 € / $12 – $17",
+      "keySpecs": [
+        "No requiere introducción de códigos: funciona al insertar las pilas",
+        "Teclas dedicadas Powerful, Economy y función antiheladas 10°C Heat",
+        "Pantalla LCD clara con indicación de modo, ventilador y lamas",
+        "Compatible con referencias hermanas AR-REF1E, AR-REG1E y AR-REM1E"
+      ],
+      "pros": [
+        "Cubre cuatro marcas distintas del grupo Fujitsu General sin tocar ajustes",
+        "Conserva modos específicos como Low Noise de unidad exterior",
+        "Muy fácil de usar sin botones ocultos bajo tapas frágiles"
+      ],
+      "cons": [
+        "No tiene retroiluminación nocturna en la pantalla LCD",
+        "Las versiones compatibles económicas usan plástico más ligero que el original"
+      ],
+      "analysis": "El Fujitsu AR-REB1E es el estándar de facto para sustituir el mando de cualquier split moderno del grupo Fujitsu General (lo que incluye equipos comercializados en España y Latinoamérica bajo las marcas Fujitsu, General, Fuji Electric y Hiyasu). A diferencia de un mando universal genérico, que suele omitir funciones propias del fabricante, el AR-REB1E envía la trama completa con accesos directos a Economy, Powerful y el modo 10°C Heat. Incluso si tu mando original tenía una referencia ligeramente distinta dentro de la misma familia (como AR-REF1E, AR-REM1E o AR-REA1E), el protocolo de infrarrojos es idéntico para los comandos de climatización, lamas horizontales y temporizadores de encendido y apagado.",
+      "queryES": "mando aire acondicionado Fujitsu AR-REB1E",
+      "queryUS": "Fujitsu AR-REB1E AC remote replacement"
+    },
+    {
+      "name": "Mando Compatible Fujitsu AR-RY12 (AR-RY13 / AR-RY3)",
+      "badge": "Ideal equipos veteranos",
+      "bestFor": "Aires acondicionados Fujitsu, General y Hiyasu con más de 10 años",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Series antiguas Fujitsu General (AR-RY3, AR-RY4, AR-RY12, AR-RY13, AR-JW2)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Formato clásico con tapa frontal deslizante para ocultar botones de reloj y timer",
+        "Compatible directo sin programación previa",
+        "Botones Master Control, Fan Control y Air Flow separados",
+        "Pantalla LCD de dígitos grandes muy legible"
+      ],
+      "pros": [
+        "Conserva el diseño y distribución exactos de los Fujitsu clásicos",
+        "Evita pulsaciones accidentales de temporizador gracias a la tapa inferior",
+        "Funciona en equipos antiguos donde algunos universales fallan al activar calor"
+      ],
+      "cons": [
+        "La tapa deslizante puede aflojarse si se cae repetidamente al suelo",
+        "Algo más voluminoso que los mandos modernos sin tapa"
+      ],
+      "analysis": "Muchos splits de Fujitsu, General e Hiyasu instalados entre 2004 y 2014 siguen funcionando sin problemas mecánicos, pero sus mandos originales acaban con la pantalla LCD negra o los contactos sulfatados. El repuesto AR-RY12 replica la familia completa de aquella generación (AR-RY3, AR-RY11, AR-RY13, AR-RY14). Su principal ventaja es la separación clara de funciones: los botones básicos de encendido, subida y bajada de temperatura quedan siempre visibles, mientras que el ajuste del reloj, la programación horaria semanal y el botón Reset permanecen protegidos bajo la tapa deslizante. No exige ningún código de emparejamiento.",
+      "queryES": "mando aire acondicionado Fujitsu AR-RY12",
+      "queryUS": "Fujitsu AR-RY12 AC remote control"
+    },
+    {
+      "name": "Mando Compatible Panasonic A75C3716 (Etherea / Inverter)",
+      "badge": "Mejor para Panasonic",
+      "bestFor": "Splits Panasonic Inverter y gama Etherea",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Panasonic series CS/CU, Etherea y modelos con A75C3716, A75C3706 o A75C4185",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Sustitución directa sin códigos para splits Panasonic Inverter",
+        "Incluye teclas específicas Quiet, Powerful, Air Swing y Timer",
+        "Lectura directa de temperatura en grados Celsius",
+        "Compatible con la mayoría de referencias A75Cxxxx"
+      ],
+      "pros": [
+        "Mantiene la lógica de menús propia de Panasonic (Mode, Temp, Fan Speed, Air Swing)",
+        "Incluye teclas dedicadas para modo silencioso nocturno y potencia rápida",
+        "Listo para usar nada más colocar dos pilas AAA"
+      ],
+      "cons": [
+        "Algunas funciones exclusivas como Econavi o Nanoe-G solo actúan si el split físico las equipa",
+        "Sin retroiluminación en la pantalla"
+      ],
+      "analysis": "Los equipos Panasonic de climatización utilizan un protocolo infrarrojo propio bastante estricto que algunos mandos universales baratos traducen a medias, dejando inoperativo el modo silencioso (Quiet) o el barrido vertical de lamas. El repuesto A75C3716 soluciona ese inconveniente porque reproduce exactamente la tabla de códigos de Panasonic Inverter y Etherea. Si tu unidad interior dispone de purificador Nanoe-G o sensor Econavi, el mando permite activarlos o desactivarlos con su tecla dedicada; en unidades más básicas sin esos extras, el resto de funciones climáticas (frío, calor, deshumidificador, ventilación y temporizador) operan con total normalidad.",
+      "queryES": "mando aire acondicionado Panasonic A75C3716",
+      "queryUS": "Panasonic A75C3716 air conditioner remote"
+    },
+    {
+      "name": "One For All URC1035 (Universal Aire Acondicionado)",
+      "badge": "Mejor universal multimarca",
+      "bestFor": "Hogares u oficinas con splits Fujitsu, Panasonic y otras marcas mezcladas",
+      "signalType": "Infrarrojos (IR multiprotocolo)",
+      "compatibilityScope": "Más de 500 marcas de aire acondicionado (Fujitsu, General, Panasonic, Daikin, Mitsubishi, LG)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "19 € – 26 € / $21 – $28",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada para ajustar temperatura a oscuras",
+        "Teclas rápidas de enfriamiento rápido y calefacción directa",
+        "Búsqueda automática por marca si desconoces el modelo exacto del split",
+        "Carcasa robusta con memoria no volátil al cambiar las pilas"
+      ],
+      "pros": [
+        "Pantalla iluminada en azul/blanco muy útil en dormitorios",
+        "Sirve tanto para Fujitsu/General como para Panasonic o cualquier futuro equipo",
+        "Calidad de botones superior a la de los mandos universales genéricos de 8 euros"
+      ],
+      "cons": [
+        "Requiere un proceso inicial de búsqueda de código de 1 a 2 minutos",
+        "No incluye funciones ultra específicas como Nanoe-G de Panasonic o 10°C Heat de Fujitsu"
+      ],
+      "analysis": "Cuando tienes un piso con un split Fujitsu en el salón y un Panasonic en el dormitorio —o si no logras localizar la referencia exacta de tu aparato porque la pegatina está borrada—, el One For All URC1035 aporta tranquilidad. Su base de datos interna incluye múltiples perfiles tanto para Fujitsu/General como para Panasonic, permitiéndote elegir el código que mejor mapea el control de lamas y velocidades. Además, añade un detalle que los mandos originales suelen escatimar: retroiluminación en la pantalla LCD para cambiar los grados de noche sin encender la luz del cuarto.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All URC1035 universal AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fujitsu-general-hiyasu-son-iguales",
+      "heading": "Por qué Fujitsu, General, Fuji Electric e Hiyasu comparten el mismo mando",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más frecuentes al buscar repuesto es comprobar que en el frontal de tu máquina pone General, Hiyasu o Fuji Electric, mientras que en Amazon casi todos los mandos aparecen anunciados como Fujitsu. Todas estas enseñas pertenecen históricamente al mismo grupo fabricante o comercializador (Fujitsu General Limited y su distribución ibérica) y montan idénticas placas electrónicas y receptores infrarrojos.",
+        "Por ello, un mando AR-REB1E o AR-RY12 vendido bajo etiqueta Fujitsu encenderá y controlará sin ninguna configuración adicional un equipo General, Fuji Electric o Hiyasu de la misma generación. Basta con fijarse en si tu unidad es de la serie clásica (anteriores a 2012, normalmente de carcasa más cuadrada) o de la serie Inverter moderna."
+      ],
+      "bullets": [
+        "Fujitsu / General / Fuji Electric / Hiyasu: compatibilidad cruzada del 100 % dentro de la misma generación.",
+        "Panasonic: utiliza su propio protocolo (familias A75Cxxxx), totalmente incompatible con los códigos de Fujitsu.",
+        "Si tu equipo es de conductos con mando de pared cableado y sin receptor IR en el techo, ninguno de estos mandos inalámbricos funcionará."
+      ],
+      "callout": {
+        "label": "Cómo comprobar si tu split admite mando inalámbrico",
+        "text": "Mira la parte derecha o inferior de la unidad interior en busca de una pequeña ventana oscura translúcida junto a los LEDs de encendido y timer. Ese es el ojo receptor infrarrojo."
+      }
+    },
+    {
+      "id": "como-saber-codigo-mando-panasonic-fujitsu",
+      "heading": "Cómo identificar la referencia exacta si perdiste el mando original",
+      "level": 2,
+      "paragraphs": [
+        "Si conservas el mando estropeado, dale la vuelta y busca la referencia serigrafiada o grabada en el plástico trasero (por ejemplo, AR-REB1E en Fujitsu o A75C3716 en Panasonic). Si lo extraviaste por completo, deberás mirar la etiqueta técnica plateada o blanca pegada en el lateral derecho o en la parte inferior de la unidad interior colgada en la pared.",
+        "En equipos Fujitsu y General, los códigos de unidad interior que empiezan por ASYG, ASY o ASH suelen trabajar perfectamente con el AR-REB1E si son modelos Inverter modernos, o con el AR-RY12 si superan la década de antigüedad. En Panasonic, las series CS-E, CS-UE, CS-RE y CS-Z (Etherea) son compatibles con la familia A75C3716."
+      ],
+      "table": {
+        "caption": "Equivalencia rápida entre referencias originales y repuestos recomendados",
+        "headers": [
+          "Marca del split",
+          "Referencias originales habituales",
+          "Repuesto recomendado",
+          "Alternativa universal"
+        ],
+        "rows": [
+          [
+            "Fujitsu / General / Hiyasu",
+            "AR-REB1E, AR-REF1E, AR-REG1E, AR-REM1E",
+            "Fujitsu AR-REB1E",
+            "One For All URC1035"
+          ],
+          [
+            "Fujitsu / General / Fuji Electric",
+            "AR-RY3, AR-RY11, AR-RY12, AR-RY13, AR-JW2",
+            "Fujitsu AR-RY12",
+            "One For All URC1035"
+          ],
+          [
+            "Panasonic Inverter / Etherea",
+            "A75C3716, A75C3706, A75C4185, A75C3297",
+            "Panasonic A75C3716",
+            "One For All URC1035"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-protocolo-ir-aire-vs-tv",
+      "heading": "Por qué los mandos de aire acondicionado no funcionan como los de TV",
+      "level": 2,
+      "paragraphs": [
+        "En un televisor, cada botón envía una orden aislada (por ejemplo, subir volumen un punto). En un aire acondicionado, cada vez que pulsas una tecla el mando transmite una trama larga con el estado completo: modo seleccionado (frío, calor, seco), temperatura exacta, velocidad del ventilador y posición de las lamas.",
+        "Por ese motivo, los mandos universales mal calibrados pueden encender el split pero dejarlo bloqueado en modo ventilador o impedir que cambie a bomba de calor. Elegir un repuesto dedicado por marca (como el AR-REB1E o el A75C3716) evita por completo este fallo porque envía exactamente la estructura de paquete binario que espera el microcontrolador del split."
+      ]
+    },
+    {
+      "id": "cambio-fahrenheit-a-celsius",
+      "heading": "Qué hacer si el mando nuevo marca la temperatura en grados Fahrenheit (°F)",
+      "level": 2,
+      "paragraphs": [
+        "Algunos lotes de repuestos compatibles llegan configurados de fábrica para el mercado norteamericano mostrando la temperatura en grados Fahrenheit (por ejemplo, 72 °F en lugar de 22 °C). No es un defecto ni requiere devolución.",
+        "En los mandos tipo Fujitsu AR-REB1E y AR-RY12, mantén pulsadas simultáneamente las teclas de subir y bajar temperatura (Temp ▲ y ▼) durante unos 3 a 5 segundos hasta que la pantalla cambie a °C. En mandos Panasonic A75C, suele lograrse manteniendo pulsada la tecla de flecha abajo del temporizador durante 10 segundos o pulsando el orificio Reset con un clip según la revisión de placa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con tu repuesto a la primera",
+    "paragraphs": [
+      "La regla de oro al comprar un mando de climatización es priorizar un repuesto dedicado de la misma familia antes que un mando universal barato. Por un precio similar (entre 11 y 18 euros), un dedicado como el Fujitsu AR-REB1E o el Panasonic A75C3716 no necesita configuración, respeta las funciones de ahorro energético y evita que el equipo responda en grados erróneos o sin control de lamas.",
+      "Reserva el mando universal One For All URC1035 únicamente para dos situaciones: cuando necesites controlar equipos de marcas diferentes con un solo mando de repuesto o cuando necesites imprescindiblemente pantalla retroiluminada para ajustar el aire acondicionado durante la noche sin encender la luz del dormitorio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un mando Fujitsu AR-REB1E sirve para un aire acondicionado General o Hiyasu?",
+      "answer": "Sí. Fujitsu, General, Fuji Electric e Hiyasu utilizan el mismo hardware y códigos infrarrojos en sus unidades split. El AR-REB1E funciona sin códigos en los modelos Inverter de las cuatro marcas."
+    },
+    {
+      "question": "¿Cómo sé si mi Fujitsu antiguo necesita el AR-RY12 o el AR-REB1E?",
+      "answer": "Si tu split se instaló antes de 2012 o su mando original llevaba una tapa frontal deslizante que cubría los botones del reloj y temporizador, pide el AR-RY12. Si es un equipo Inverter más reciente con el botón azul/blanco de 10°C Heat o Economy a la vista, elige el AR-REB1E."
+    },
+    {
+      "question": "¿El mando Panasonic A75C3716 funciona en modelos Etherea?",
+      "answer": "Sí, es compatible con la gran mayoría de splits Panasonic Inverter y gama Etherea para todas las funciones climáticas básicas, modo Quiet, Powerful y orientación de lamas."
+    },
+    {
+      "question": "¿Por qué mi aire acondicionado no pita cuando pulso el mando nuevo?",
+      "answer": "Comprueba primero que las pilas sean alcalinas nuevas y estén en la polaridad correcta. Si el mando emite luz infrarroja al mirarlo con la cámara del móvil pero el split no pita, es probable que estés usando un código de otra serie o que el receptor IR de la unidad interior esté averiado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

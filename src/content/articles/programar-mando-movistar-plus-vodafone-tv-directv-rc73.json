@@ -1,0 +1,178 @@
+{
+  "id": 143,
+  "slug": "programar-mando-movistar-plus-vodafone-tv-directv-rc73",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Programar el Mando de Movistar Plus+, Vodafone TV y DirecTV",
+  "metaDescription": "Unifica encendido y volumen de tu televisor en el mando del decodificador de Movistar (mando vocal y clásico), Vodafone TV y DirecTV RC73 en pocos segundos.",
+  "primaryKeyword": "programar mando movistar plus vodafone tv directv rc73",
+  "secondaryKeywords": [
+    "enlazar mando deco con televisor",
+    "codigos directv rc73 volumen tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre programar mando movistar plus vodafone tv directv rc73",
+  "amazonBrandsModels": [
+    "One For All Evolve 2 URC7125",
+    "One For All Smart Control 5 URC7955"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR + Bluetooth (Movistar Vocal / Vodafone) o RF + IR (DirecTV RC73)",
+    "compatibility": "Decodificadores UHD/4K y televisores Samsung, LG, Sony, Philips, Hisense",
+    "programming": "Búsqueda automática por menú en pantalla o códigos de 3/4/5 dígitos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar el volumen y encendido de tu televisor desde el mando de tu operadora: en Movistar Plus+ (mando vocal) entra en Ajustes > Mando a distancia del deco UHD; en Vodafone TV 4K ve a Configuración > Mando a distancia; y en DirecTV RC73 mantén pulsados MUTE + SELECT hasta que el LED verde parpadee dos veces y sigue el menú en pantalla o introduce el código de 5 dígitos.",
+  "products": [
+    {
+      "name": "One For All Evolve 2 URC7125",
+      "badge": "Repuesto universal recomendado",
+      "bestFor": "Sustituir un mando de decodificador perdido o dañado manteniendo control de TV",
+      "signalType": "Infrarrojo (IR) con aprendizaje directo",
+      "compatibilityScope": "Televisores + Decodificadores de TV por satélite, cable o IPTV con receptor IR",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "17 € – 24 € / $18 – $25",
+      "keySpecs": [
+        "Control combinado para 2 dispositivos (TV + Decodificador) sin cambiar de modo",
+        "Botón dedicado 'Watch TV' para encender ambos a la vez",
+        "Aprendizaje IR para copiar teclas específicas de menú o guía",
+        "Teclas de acceso rápido de televisión y teletexto/subtítulos"
+      ],
+      "pros": [
+        "Evita tener que pagar un reemplazo caro a la operadora si el deco admite infrarrojos",
+        "Incluye modo sencillo SimpleSet en menos de 30 segundos"
+      ],
+      "cons": [
+        "No sustituye la función de voz Bluetooth de los mandos modernos de Movistar o Vodafone"
+      ],
+      "analysis": "Cuando el mando original de la operadora deja de funcionar o se rompe la tapa de las pilas, un mando de 2 dispositivos como el One For All Evolve 2 URC7125 permite unificar televisor y decodificador clásico de forma limpia. Su función Watch TV permite encender tanto la pantalla como el deco con una sola pulsación, manteniendo el volumen asignado al televisor y los canales al receptor.",
+      "queryES": "one for all evolve 2 urc7125",
+      "queryUS": "one for all evolve 2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "programar-mando-movistar-plus-vocal-y-clasico",
+      "heading": "Cómo enlazar el mando de Movistar Plus+ (Mando Vocal y Clásico)",
+      "level": 2,
+      "paragraphs": [
+        "En España, Movistar Plus+ utiliza principalmente dos mandos: el Mando Vocal Bluetooth/IR (para el Descodificador UHD) y el mando clásico infrarrojo negro/azul. En el Mando Vocal, la configuración del televisor ya no requiere buscar códigos en papel, sino que se realiza desde el propio menú del descodificador.",
+        "Entra en el menú principal de Movistar Plus+ > Ajustes (icono de engranaje) > Mando a distancia > Configurar control de TV. El sistema detectará automáticamente la marca del televisor conectado por HDMI o te pedirá elegirla de una lista. Después hará una prueba de volumen; si sube y baja en tu tele, pulsa Confirmar."
+      ],
+      "bullets": [
+        "Mando clásico Movistar (sin voz): mantén pulsado el botón TV/AV (arriba a la izquierda) junto con el botón OK durante 3 segundos hasta que el LED parpadee.",
+        "Introduce el código de 3 o 4 dígitos de tu marca de televisor y pulsa OK para guardar.",
+        "Si necesitas resetear el Mando Vocal Movistar por fallo Bluetooth: mantén pulsados los botones 7 y 9 durante 3 segundos hasta que parpadee la luz roja."
+      ]
+    },
+    {
+      "id": "programar-mando-vodafone-tv-4k",
+      "heading": "Cómo emparejar el mando de Vodafone TV 4K con tu televisor",
+      "level": 2,
+      "paragraphs": [
+        "El mando de Vodafone TV funciona por Bluetooth con el decodificador (permitiendo ocultarlo detrás del televisor) y por infrarrojos hacia la pantalla para controlar encendido, silencio y volumen. Si al instalarlo no controla el volumen del televisor, accede a Configuración (rueda dentada) > Sistema > Mando a distancia > Emparejar con TV.",
+        "Sigue el asistente en pantalla seleccionando el fabricante de tu televisor y apuntando el mando hacia el sensor de la tele cuando te indique probar el botón de volumen o silencio. En caso de que el mando se haya desemparejado del propio decodificador Vodafone, mantén pulsados los botones 'Atrás' y 'Home' (casa) durante 5 segundos cerca del deco."
+      ]
+    },
+    {
+      "id": "programar-mando-directv-rc73-latinoamerica",
+      "heading": "Programar el mando DirecTV RC73 (Genie) en Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En Latinoamérica y Estados Unidos, el mando blanco ergonómico DirecTV RC73 ('Genie Remote') puede trabajar en modo RF (sin apuntar) hacia el decodificador y en modo IR hacia el televisor o barra de sonido. El método más rápido es pulsar MENU en el mando > Configuración > Control Remoto > Programar Control Remoto.",
+        "Si prefieres hacerlo de forma manual sin usar los menús en pantalla, puedes introducir el código de 5 dígitos de tu televisor directamente desde el teclado numérico del RC73."
+      ],
+      "table": {
+        "caption": "Códigos de programación rápida más usados para DirecTV RC73 y mandos de operadora",
+        "headers": [
+          "Marca de TV",
+          "Código principal DirecTV RC73",
+          "Código alternativo RC73",
+          "Método rápido manual"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "12051",
+            "10812 / 10060",
+            "MUTE + SELECT (2 parpadeos) -> código"
+          ],
+          [
+            "LG",
+            "11423",
+            "12731 / 10178",
+            "MUTE + SELECT (2 parpadeos) -> código"
+          ],
+          [
+            "Sony",
+            "10000",
+            "10810 / 11685",
+            "MUTE + SELECT (2 parpadeos) -> código"
+          ],
+          [
+            "Hisense / TCL",
+            "13519 (Hisense) / 12434 (TCL)",
+            "12098 / 11756",
+            "MUTE + SELECT (2 parpadeos) -> código"
+          ],
+          [
+            "Philips",
+            "11867",
+            "11454 / 10054",
+            "MUTE + SELECT (2 parpadeos) -> código"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Paso previo obligatorio en RC73",
+        "text": "Para introducir códigos manuales en el DirecTV RC73, mantén pulsados MUTE y SELECT a la vez hasta que el LED verde superior parpadee dos veces. Luego marca los 5 dígitos: si el código es válido, el LED volverá a parpadear dos veces."
+      }
+    },
+    {
+      "id": "solucion-si-controla-volumen-deco-y-no-tv",
+      "heading": "Qué hacer si el mando solo sube el volumen interno del decodificador",
+      "level": 2,
+      "paragraphs": [
+        "Un síntoma muy común tras programar estos mandos es notar que la barra de volumen aparece en la interfaz del decodificador pero los altavoces del televisor apenas cambian. Esto ocurre cuando el mando sigue enviando la orden de volumen al deco en lugar de a la tele, o cuando el volumen del decodificador se quedó muy bajo.",
+        "Para corregirlo, sube el volumen del decodificador al 100 % antes de activar el control de TV, o entra en los ajustes de audio del deco y activa la salida de audio fija / Passthrough (Dolby Digital). De ese modo, las teclas de volumen del mando actuarán exclusivamente sobre el televisor o tu barra de sonido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene mantener el mando de la operadora y cuándo usar un universal",
+    "paragraphs": [
+      "Si utilizas a diario las funciones de grabación en la nube, guía de canales numérica y búsqueda por voz en Movistar Plus+, Vodafone TV o DirecTV, el mando original de tu operadora programado para encender y subir el volumen de la tele es la opción más cómoda y económica.",
+      "Solo te compensará dar el salto a un mando universal externo (como el One For All Evolve 2 o un SofaBaton) si además del decodificador necesitas manejar un Fire TV, una barra de sonido óptica y un reproductor Blu-ray sin cambiar de mando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo reseteo de fábrica un mando DirecTV RC73?",
+      "answer": "Mantén pulsados MUTE y SELECT hasta que el LED verde parpadee dos veces, luego marca 9-8-1 en el teclado numérico. El LED parpadeará cuatro veces confirmando el borrado de programación previa."
+    },
+    {
+      "question": "¿El mando vocal de Movistar Plus+ puede controlar mi barra de sonido?",
+      "answer": "De forma indirecta sí: si conectas la barra de sonido al puerto HDMI-ARC del televisor y activas HDMI-CEC (Simplink, Anynet+ o Bravia Sync), al subir el volumen de la tele con el mando de Movistar la barra subirá automáticamente."
+    },
+    {
+      "question": "¿Por qué mi mando de Vodafone TV dejó de funcionar tras cambiar las pilas?",
+      "answer": "A veces pierde el enlace Bluetooth con el decodificador. Acércalo a menos de medio metro del deco y mantén pulsados los botones Home (casa) y Atrás durante 5 segundos hasta que vuelva a responder."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

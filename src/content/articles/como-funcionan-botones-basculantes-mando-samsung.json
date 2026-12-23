@@ -1,0 +1,210 @@
+{
+  "id": 163,
+  "slug": "como-funcionan-botones-basculantes-mando-samsung",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Guía del Mando Minimalista de Samsung: Teclas Basculantes y Números",
+  "metaDescription": "Domina el mando One Remote sin teclado numérico de Samsung: empujar arriba/abajo frente a pulsar para silenciar, abrir guía de canales y menú de accesibilidad.",
+  "primaryKeyword": "como funcionan botones volumen canal mando samsung",
+  "secondaryKeywords": [
+    "usar mando minimalista samsung sin numeros",
+    "pulsar vs empujar teclas one remote"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como funcionan botones volumen canal mando samsung",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "One For All URC4910"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR 38 kHz (encendido)",
+    "compatibility": "Samsung Smart TV Tizen (One Remote / SolarCell 2016–2026)",
+    "programming": "Emparejamiento automático BT + gestos basculantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el mando minimalista Samsung One Remote o SolarCell, las teclas alargadas de Volumen (VOL) y Canal (CH) no solo se pulsan hacia abajo: son interruptores basculantes de tres acciones. Debes empujarlas hacia arriba o hacia abajo con el pulgar para subir o bajar nivel, mientras que presionarlas verticalmente hacia dentro silencia el televisor (en VOL) o abre la Guía de canales (en CH).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Samsung SolarCell Smart Remote TM2360E (BN59-01432A)",
+      "badge": "Mando oficial actual",
+      "bestFor": "Reponer el mando minimalista original con carga solar y USB-C",
+      "signalType": "Bluetooth + Infrarrojos (Power)",
+      "compatibilityScope": "Smart TV Samsung QLED, OLED, Neo QLED y Crystal UHD (2021–2025)",
+      "powerOrBattery": "Batería interna recargable (panel solar + USB-C)",
+      "priceRange": "39 € – 52 € / $44 – $58",
+      "keySpecs": [
+        "Teclas basculantes de volumen y canal de alta precisión",
+        "Sin pilas desechables: panel fotovoltaico trasero y puerto USB-C",
+        "Botón 123/Colores integrado para teclado numérico en pantalla",
+        "Micrófono para Bixby y Alexa"
+      ],
+      "pros": [
+        "Olvidas cambiar pilas para siempre",
+        "Control sin necesidad de apuntar gracias al enlace Bluetooth",
+        "Tacto firme y tamaño muy compacto"
+      ],
+      "cons": [
+        "Curva de aprendizaje inicial si vienes de un mando tradicional con números",
+        "Precio superior al de un mando infrarrojo clásico"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E perfecciona el diseño minimalista One Remote que Samsung estrenó hace varias generaciones. Su principal característica física son los dos balancines centrales para volumen y cambio de canal, pensados para manejarse a ciegas con el dedo pulgar. Además de las acciones de empujar y pulsar, incorpora la tecla 123 dedicada que despliega al instante un teclado numérico virtual y los cuatro botones de colores HbbTV en la parte inferior del televisor.",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell Remote TM2360E BN59-01432A"
+    },
+    {
+      "name": "One For All URC4910 (Reemplazo Samsung con teclado numérico)",
+      "badge": "Alternativa con botones físicos",
+      "bestFor": "Quienes prefieren teclas numéricas reales y botones clásicos en lugar de basculantes",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Todos los televisores Samsung LED, QLED, OLED y Crystal UHD",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "17 € – 23 € / $19 – $25",
+      "keySpecs": [
+        "Teclado numérico completo del 0 al 9 para cambiar de canal directamente",
+        "Botones clásicos separados para Volumen +/- y Canal +/-",
+        "Funciona sin códigos desde el primer segundo",
+        "Función de aprendizaje IR para barras de sonido"
+      ],
+      "pros": [
+        "Elimina la frustración de empujar teclas basculantes o usar números en pantalla",
+        "Ideal para personas mayores o uso intensivo de TDT",
+        "Muy resistente a caídas"
+      ],
+      "cons": [
+        "Funciona por infrarrojos (hay que apuntar al televisor)",
+        "No incluye micrófono para comandos de voz"
+      ],
+      "analysis": "Si tras probar los gestos del mando minimalista de Samsung sigues prefiriendo pulsar directamente el canal 24 o bajar el volumen con teclas convencionales, no estás obligado a usar el One Remote. Todos los televisores Samsung modernos conservan el receptor infrarrojo compatible con el mapa clásico, por lo que el One For All URC4910 ofrece acceso inmediato a números físicos, botones de volumen tradicionales y accesos directos de Smart TV sin perder compatibilidad.",
+      "queryES": "One For All URC4910 mando samsung",
+      "queryUS": "One For All URC4910 Samsung replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-teclas-basculantes-samsung",
+      "heading": "Empujar frente a pulsar: la mecánica de las teclas VOL y CH",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al coger por primera vez un mando Samsung One Remote o SolarCell es intentar apretar la parte superior o inferior de las barras de Volumen y Canal como si fueran botones planos. Al hacerlo hacia abajo, el mando interpreta una pulsación vertical central: silencia el audio o abre la Guía de programación (EPG), dejando al usuario confundido.",
+        "La mecánica correcta consiste en apoyar la yema del pulgar en el centro de la barra y bascularla (empujarla) suavemente hacia arriba para subir el volumen o avanzar de canal, y hacia abajo para bajar el volumen o retroceder. Es un movimiento en palanca similar al joystick de un mando de consola, diseñado para diferenciar dos acciones físicas en un solo componente."
+      ],
+      "bullets": [
+        "Empujar barra VOL arriba / abajo: sube o baja el volumen.",
+        "Pulsar barra VOL hacia dentro (clic vertical): activa o desactiva el silencio (Mute).",
+        "Mantener pulsada barra VOL hacia dentro (2 segundos): abre el menú rápido de Accesibilidad.",
+        "Empujar barra CH arriba / abajo: cambia al canal siguiente o anterior.",
+        "Pulsar barra CH hacia dentro (clic vertical): abre la Guía de canales de TDT / cable."
+      ],
+      "callout": {
+        "label": "Atajo útil de Accesibilidad",
+        "text": "Si mantienes pulsado el botón de volumen hacia dentro durante un par de segundos, Samsung abre directamente los ajustes de Audio Descripción, Subtítulos, Alto Contraste y Escala de Grises."
+      }
+    },
+    {
+      "id": "marcar-numeros-de-canal-sin-teclado",
+      "heading": "Cómo marcar números de canal (24, 105...) sin teclado numérico físico",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el chasis minimalista prescinde de los diez botones numéricos del 0 al 9, no tienes que pasar cincuenta canales uno por uno para llegar a un canal concreto. En la parte superior izquierda (justo debajo del botón de encendido en la mayoría de generaciones) encontrarás la tecla marcada como 123 o 123/Colores (un icono con cuatro puntos de colores y números).",
+        "Al pulsar esa tecla una vez, aparece en la parte inferior de la pantalla una banda virtual con los números del 0 al 9 y los cuatro botones de colores (rojo, verde, amarillo, azul) para servicios interactivos. Solo tienes que moverte con la cruceta circular y pulsar el botón central para marcar el canal deseado o acceder al menú HbbTV de las cadenas."
+      ],
+      "table": {
+        "caption": "Mapa rápido de gestos y atajos ocultos en mandos Samsung One Remote / SolarCell",
+        "headers": [
+          "Botón físico",
+          "Pulsación corta",
+          "Empujar arriba / abajo",
+          "Pulsación larga (2–3 seg)"
+        ],
+        "rows": [
+          [
+            "VOL (Barra izquierda)",
+            "Silencio (Mute)",
+            "Subir / Bajar volumen",
+            "Menú rápido de Accesibilidad"
+          ],
+          [
+            "CH (Barra derecha)",
+            "Guía de canales (EPG)",
+            "Canal siguiente / anterior",
+            "Lista rápida de canales"
+          ],
+          [
+            "123 / Colores",
+            "Teclado numérico en pantalla",
+            "No aplica",
+            "Activa teclado numérico (según modelo)"
+          ],
+          [
+            "Play / Pause",
+            "Reproducir o pausar",
+            "No aplica",
+            "En TDT abre grabación/Timeshift"
+          ],
+          [
+            "Volver (Flecha curva)",
+            "Paso atrás en menú",
+            "No aplica",
+            "Cierra por completo la app abierta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-falla-el-basculante-o-no-responde",
+      "heading": "Qué hacer si las teclas basculantes solo funcionan en una dirección",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los años o tras una caída, es relativamente frecuente que el balancín de volumen suba bien pero no baje, o que al empujarlo hacia arriba dispare el silencio sin querer. En el 70 % de los casos esto ocurre porque uno de los dos microinterruptores soldados bajo la palanca se ha desalineado o acumulado suciedad.",
+        "Antes de dar el mando por perdido, comprueba primero que no sea un desajuste temporal de Bluetooth: mantén pulsados a la vez los botones Volver y Play/Pause durante 5 segundos apuntando al televisor para volver a emparejarlo. Si el fallo es mecánico al bascular y la palanca está blanda o hundida de un lado, lo más práctico es sustituir el mando por un SolarCell nuevo o pasar a un modelo de botones clásicos como el One For All URC4910."
+      ]
+    },
+    {
+      "id": "atajos-adicionales-tizen",
+      "heading": "Trucos extra: cerrar aplicaciones colgadas y reiniciar el Smart Hub",
+      "level": 2,
+      "paragraphs": [
+        "El mando minimalista guarda dos gestos muy útiles cuando una aplicación como Netflix, YouTube o Prime Video se queda congelada en tu televisor Samsung. En lugar de desenchufar el televisor de la corriente, mantén pulsado el botón Volver (flecha curva) durante 3 segundos seguidos: Tizen forzará el cierre completo de la aplicación en primer plano.",
+        "Si el sistema completo va lento o no responde ningún menú, apunta el mando hacia el LED inferior del televisor y mantén pulsado el botón rojo de encendido (Power) sin soltar durante unos 5 segundos hasta que la pantalla se apague y vuelva a mostrar el logotipo de Samsung (cold boot o reinicio en frío)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre seguir con el One Remote o cambiar a mando clásico",
+    "paragraphs": [
+      "Una vez asimilas que las barras de volumen y canal se empujan como palancas y se pulsan solo para silenciar o abrir la guía, el One Remote resulta sumamente cómodo porque no necesitas bajar la vista de la pantalla para manejarlo. Si tu mando actual se ha averiado y ya estabas acostumbrado a este sistema, el reemplazo natural es el Samsung SolarCell TM2360E con carga solar y USB-C.",
+      "Sin embargo, en hogares compartidos con personas mayores o usuarios que ven principalmente canales de TDT numerados por encima del 20, el teclado virtual de la tecla 123 añade pasos innecesarios. En ese escenario, añadir un mando de botones físicos tradicionales como el One For All URC4910 conviviendo en la mesa del salón suele ser la solución más práctica, ya que ambos pueden usarse indistintamente sobre el mismo televisor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué al intentar subir el volumen en mi Samsung se silencia la tele?",
+      "answer": "Porque estás presionando el botón verticalmente hacia dentro en lugar de empujarlo hacia arriba. Apoya el pulgar y desliza o bascula la palanca hacia la parte superior del mando para subir el volumen."
+    },
+    {
+      "question": "¿Cómo se ponen los botones de colores (rojo, verde, amarillo, azul) en el mando Samsung?",
+      "answer": "Pulsa una vez la tecla 123 (situada arriba a la izquierda) para que aparezca la barra flotante en pantalla; junto a los números del 0 al 9 verás los cuatro círculos de colores interactivos."
+    },
+    {
+      "question": "¿Puedo usar un mando Samsung antiguo con números en un televisor QLED o OLED nuevo?",
+      "answer": "Sí. Todos los televisores Samsung actuales siguen integrando receptor infrarrojo compatible con los mandos clásicos de Samsung y con reemplazos universales como el One For All URC4910, aunque perderás el micrófono de voz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

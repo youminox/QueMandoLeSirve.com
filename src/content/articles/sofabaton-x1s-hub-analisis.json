@@ -1,0 +1,245 @@
+{
+  "id": 62,
+  "slug": "sofabaton-x1s-hub-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-universales",
+  "title": "SofaBaton X1S con Hub Wi-Fi: Análisis del Sucesor de Harmony",
+  "metaDescription": "Analizamos el SofaBaton X1S con Hub Wi-Fi, emisores IR externos, Bluetooth, Alexa/Google y actividades de un clic para cine en casa complejo.",
+  "primaryKeyword": "sofabaton x1s hub analisis",
+  "secondaryKeywords": [
+    "mando universal con hub wifi",
+    "controlar equipos en mueble cerrado",
+    "sucesor logitech harmony elite"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de SofaBaton X1S",
+  "amazonBrandsModels": [
+    "SofaBaton X1S",
+    "SofaBaton U2",
+    "SwitchBot Universal Remote",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "RF (al Hub) + IR 360° + Bluetooth + Wi-Fi",
+    "compatibility": "Hasta 60 dispositivos (TV, AVR, Shield, Apple TV, PS5)",
+    "programming": "App iOS/Android con base cloud y Actividades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1779,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SofaBaton X1S es el reemplazo más completo del extinto Logitech Harmony Elite para salones con cine en casa complejo. Gracias a su Hub Wi-Fi con emisores infrarrojos externos, el mando envía órdenes por radiofrecuencia sin necesidad de apuntar al televisor y controla hasta 60 equipos por IR, Bluetooth o red local mediante actividades de un clic.",
+  "comparisonTable": {
+    "caption": "SofaBaton X1S frente a sus principales alternativas con y sin Hub",
+    "headers": [
+      "Modelo",
+      "Hub Wi-Fi y control en mueble cerrado",
+      "Protocolos soportados",
+      "Límite de dispositivos",
+      "Batería",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "SofaBaton X1S",
+        "Sí (Hub RF + 2 blasters IR incluidos)",
+        "IR, Bluetooth, Wi-Fi (Sonos/Roku), Alexa/Google",
+        "Hasta 60 equipos + Actividades",
+        "Recargable USB-C (1,000 mAh)",
+        "179 € – 199 € / $189 – $199"
+      ],
+      [
+        "SofaBaton U2",
+        "No (línea de visión directa)",
+        "IR + Bluetooth (sin Wi-Fi ni voz)",
+        "Hasta 15 equipos (sin actividades)",
+        "2× AA",
+        "49 € – 59 € / $49 – $59"
+      ],
+      [
+        "SwitchBot Universal Remote",
+        "Opcional (requiere Hub SwitchBot aparte)",
+        "IR + Bluetooth + Matter (Apple TV/Fire TV)",
+        "Hasta 25 equipos",
+        "Recargable USB-C (2,000 mAh)",
+        "69 € – 89 € (con Hub) / $59 – $89"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "Solo Hub (control desde el móvil)",
+        "IR + RF 433 MHz + Wi-Fi",
+        "Ilimitados en app (sin mando físico)",
+        "Alimentación USB 5V",
+        "39 € – 49 € / $44 – $49"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SofaBaton X1S (Mando + Hub Wi-Fi + 2 Emisores IR)",
+      "badge": "Sucesor de Harmony",
+      "bestFor": "Salones con receptor AV, proyector, equipos en mueble cerrado y actividades complejas",
+      "signalType": "RF (mando a Hub) / IR + Bluetooth + Wi-Fi (Hub a equipos)",
+      "compatibilityScope": "Más de 500,000 modelos (TV, AVR Denon/Yamaha, Apple TV, Nvidia Shield, Sonos)",
+      "powerOrBattery": "Batería interna recargable USB-C",
+      "priceRange": "179 € – 199 € / $189 – $199",
+      "keySpecs": [
+        "Pantalla a color con rueda giratoria de selección",
+        "Hub con alcance IR de 360 grados y 2 cables extensores IR",
+        "Creación de Actividades (ej. Ver Cine enciende TV, AVR y Apple TV)",
+        "Compatible con Alexa y Google Home para rutinas por voz"
+      ],
+      "pros": [
+        "No requiere apuntar hacia los aparatos gracias a la conexión RF con el Hub",
+        "Permite controlar reproductores dentro de muebles cerrados usando los blasters IR",
+        "Base de datos en la nube actualizada y macros personalizables paso a paso"
+      ],
+      "cons": [
+        "Carece de teclado numérico físico (los números van en pantalla)",
+        "La pantalla no es táctil; se navega mediante la rueda lateral y botones laterales"
+      ],
+      "analysis": "El SofaBaton X1S corrige los fallos de juventud del X1 original, mejorando la estabilidad del enlace por radiofrecuencia y la velocidad al despertar de reposo. Su gran ventaja frente a cualquier mando tradicional radica en la arquitectura dividida: el mando en tu mano se comunica por RF con el Hub, y es el Hub —colocado cerca de tus equipos o dentro del mueble— quien dispara las órdenes por infrarrojos, Bluetooth o Wi-Fi. Esto permite encender un proyector en el techo, bajar una pantalla o cambiar la entrada HDMI de un receptor AV Denon con un solo toque en la actividad 'Ver Cine'. Aunque su pantalla de 2 pulgadas no es táctil como en el viejo Harmony Elite, la rueda de desplazamiento superior resulta ágil tras un par de días de uso y la batería USB-C ofrece alrededor de tres a cuatro semanas de autonomía real.",
+      "queryES": "SofaBaton X1S mando universal hub",
+      "queryUS": "SofaBaton X1S universal remote hub"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Hermano sin Hub",
+      "bestFor": "Quienes tienen los equipos a la vista y buscan ahorrar sin sacrificar Bluetooth",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Hasta 15 dispositivos (TV, Fire TV, Apple TV, barras de sonido)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "49 € – 59 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED pequeña para cambiar entre dispositivos",
+        "Rueda lateral física para seleccionar equipo y hacer scroll",
+        "Incluye teclas numéricas físicas completas",
+        "Programación desde app móvil por Bluetooth"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que el X1S",
+        "Sí incorpora teclado numérico físico para TDT o TV por cable",
+        "Configuración muy rápida para televisores y reproductores Bluetooth"
+      ],
+      "cons": [
+        "Exige apuntar directamente a los dispositivos por infrarrojos",
+        "No admite Actividades inteligentes con seguimiento de estado ni integración Alexa"
+      ],
+      "analysis": "Si todos tus aparatos están a la vista y no necesitas esconder un decodificador o receptor AV dentro de un armario, el SofaBaton U2 ofrece la misma comodidad de programación desde el móvil a un precio mucho más contenido. Pierde el Hub Wi-Fi y la automatización de Actividades multi-equipo, pero conserva la compatibilidad Bluetooth para Apple TV o Nvidia Shield y añade botones numéricos físicos.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    },
+    {
+      "name": "SwitchBot Universal Remote",
+      "badge": "Alternativa Matter",
+      "bestFor": "Usuarios de Apple Home, domótica SwitchBot y setups minimalistas",
+      "signalType": "IR + Bluetooth + Matter (vía Hub SwitchBot)",
+      "compatibilityScope": "TV, Apple TV, Fire TV, aire acondicionado y escenas SwitchBot",
+      "powerOrBattery": "Batería recargable USB-C (2,000 mAh)",
+      "priceRange": "69 € – 89 € / $59 – $89",
+      "keySpecs": [
+        "Pantalla a color de 2.4 pulgadas con rueda táctil (Touch Wheel)",
+        "Autonomía sobresaliente de hasta 150 días por carga",
+        "Integración nativa con Matter al vincularlo a un Hub 2 o Hub Mini",
+        "Control directo de electrodomésticos y cortinas SwitchBot"
+      ],
+      "pros": [
+        "Batería de larguísima duración frente a rivales con pantalla",
+        "Acabado muy limpio con botones retroiluminados",
+        "Precio competitivo incluso comprándolo en paquete con Hub"
+      ],
+      "cons": [
+        "Base de datos de receptores AV y proyectores menos extensa que SofaBaton",
+        "Dependiente del ecosistema SwitchBot para funciones en la nube"
+      ],
+      "analysis": "El SwitchBot Universal Remote es la alternativa más seria al X1S si tu salón gira en torno a la domótica Matter, Apple TV y un televisor estándar, más que a un equipo de cine en casa complejo con múltiples amplificadores. Su rueda táctil y la enorme batería de 2,000 mAh brillan en ergonomía, aunque SofaBaton sigue por delante en comandos discretos para receptores AV.",
+      "queryES": "SwitchBot Universal Remote mando",
+      "queryUS": "SwitchBot Universal Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-hub-muebles-cerrados",
+      "heading": "Arquitectura con Hub Wi-Fi: adiós a apuntar el mando",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre un mando universal convencional y el SofaBaton X1S está en el Hub cilíndrico incluido en la caja. El mando físico que tienes en el sofá no dispara infrarrojos hacia el televisor, sino que transmite órdenes por radiofrecuencia (RF) directamente al Hub.",
+        "El Hub incorpora siete emisores infrarrojos distribuidos en 360 grados y dos puertos jack de 2.5 mm traseros donde puedes conectar los dos cables emisores IR incluidos. Si guardas la consola, el receptor AV o el decodificador de fibra dentro de un mueble cerrado con puertas de madera, basta con colocar el Hub fuera para el televisor y pasar uno de los pequeños emisores por dentro del mueble para controlar todo sin abrir las puertas."
+      ],
+      "bullets": [
+        "Alcance RF entre el mando y el Hub superior a 12 metros incluso atravesando paredes.",
+        "El Hub se alimenta por USB-C (adaptador incluido) y se conecta a tu red Wi-Fi de 2.4 GHz.",
+        "Los dos emisores IR externos tienen cables largos para llegar a estantes inferiores."
+      ]
+    },
+    {
+      "id": "actividades-un-clic-y-macros",
+      "heading": "Actividades de un clic y control por Bluetooth o IP",
+      "level": 2,
+      "paragraphs": [
+        "Quienes migraron desde un Logitech Harmony valoran por encima de todo el concepto de Actividades. En lugar de cambiar manualmente de dispositivo para encender la tele, luego el amplificador y finalmente el reproductor, en el SofaBaton X1S creas una actividad llamada 'Ver Película' o 'Jugar'. Al seleccionarla, el Hub ejecuta la secuencia completa de encendido y conmuta las entradas HDMI exactas.",
+        "Además de infrarrojos, el Hub integra Bluetooth para emparejarse con reproductores modernos que ya no tienen sensor IR, como Apple TV 4K, Nvidia Shield TV, Fire TV Stick o PlayStation 5 (con limitaciones propias de Sony en el encendido por Bluetooth). También controla por red Wi-Fi dispositivos como Sonos o Roku, y permite mapear cada botón del mando físico según la actividad activa: por ejemplo, que las teclas de volumen actúen siempre sobre el receptor AV mientras las flechas manejan el Apple TV."
+      ],
+      "callout": {
+        "label": "Diferencia clave frente al X1 anterior",
+        "text": "En el X1S, SofaBaton mejoró el algoritmo de despertar por movimiento (Raise to Wake) y permitió vincular comandos de encendido/apagado de actividades directamente con Alexa y Google Assistant mediante un enlace en la nube mucho más estable."
+      }
+    },
+    {
+      "id": "ergonomia-pantalla-y-teclado",
+      "heading": "Diseño, pantalla OLED, retroiluminación y ausencia de números",
+      "level": 2,
+      "paragraphs": [
+        "En la mano, el SofaBaton X1S resulta ligero (alrededor de 135 gramos) y cómodo, con un recubrimiento mate que evita huellas y botones retroiluminados en blanco que se activan automáticamente al levantar el mando gracias al acelerómetro interno. La navegación por la pantalla superior de 2 pulgadas se realiza mediante la rueda giratoria clicable, flanqueada por dos botones físicos de selección.",
+        "El principal punto que debes evaluar antes de comprarlo es la ausencia de teclado numérico físico (0–9). Si ves mucha televisión TDT tradicional o canales por cable tecleando números constantemente, tendrás que entrar en el submenú de la pantalla o usar la guía de canales. En cambio, para quienes consumen streaming vía Apple TV, Plex, Kodi o Netflix, la distribución limpia de botones de reproducción y cruceta es mucho más cómoda."
+      ]
+    },
+    {
+      "id": "limites-reales-y-configuracion",
+      "heading": "Curva de configuración y qué esperar en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Toda la configuración inicial se realiza desde la aplicación móvil SofaBaton (iOS y Android), que sincroniza los códigos con el Hub. Si tienes cuatro o cinco equipos, dedicarás entre 20 y 40 minutos a descargar los perfiles, probar los comandos discretos (Power On y Power Off separados en lugar de un único botón Power Toggle) y ajustar los retardos de encendido.",
+        "Una ventaja notable respecto a la competencia es la capacidad de aprendizaje IR directo desde el Hub: si tienes un ventilador de techo, un proyector poco conocido o un decodificador local que no aparece en la base de datos de 500,000 modelos, puedes apuntar el mando original hacia el Hub y grabar cada tecla manualmente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena el SofaBaton X1S (y para quién no)",
+    "paragraphs": [
+      "El SofaBaton X1S es una inversión de casi 200 euros que solo se justifica si tienes un salón con al menos tres o cuatro equipos combinados (por ejemplo, televisor OLED, receptor AV o barra de sonido avanzada, Apple TV/Shield y proyector o consola) o si guardas los aparatos dentro de un mueble cerrado donde los infrarrojos convencionales no llegan. En ese escenario, sustituye sin fisuras a los antiguos Logitech Harmony y simplifica el uso del cine en casa para toda la familia.",
+      "Por el contrario, si solo manejas un televisor y una barra de sonido conectados por HDMI-CEC y colocados a la vista, gastar esta cifra es excesivo. En ese caso, el propio SofaBaton U2 por un tercio del precio o un mando universal One For All tradicional resolverán el problema sin necesidad de instalar un Hub adicional ni configurar actividades complejas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SofaBaton X1S funciona si tengo los equipos dentro de un mueble cerrado?",
+      "answer": "Sí. El mando se comunica por radiofrecuencia con el Hub y el Hub incluye dos cables emisores IR externos que puedes introducir por la parte trasera del mueble para controlar amplificadores, decodificadores o consolas con las puertas cerradas."
+    },
+    {
+      "question": "¿Puedo importar mi configuración de Logitech Harmony al SofaBaton X1S?",
+      "answer": "No existe una importación automática de archivos desde la cuenta de Logitech Harmony. Tendrás que añadir tus dispositivos y crear las actividades desde cero en la app de SofaBaton, aunque su base de datos cubre prácticamente los mismos modelos."
+    },
+    {
+      "question": "¿Controla el Apple TV, Nvidia Shield y Fire TV por Bluetooth?",
+      "answer": "Sí. El Hub del SofaBaton X1S se empareja directamente por Bluetooth con estos reproductores, ofreciendo navegación instantánea sin retardos ni necesidad de apuntar al televisor."
+    },
+    {
+      "question": "¿Cuánto dura la batería del mando SofaBaton X1S?",
+      "answer": "Con un uso diario normal y el sensor de encendido por movimiento activado, la batería interna de 1,000 mAh dura entre 3 y 4 semanas antes de necesitar una recarga mediante su puerto USB-C."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

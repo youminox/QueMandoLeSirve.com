@@ -1,0 +1,197 @@
+{
+  "id": 82,
+  "slug": "resetear-mando-aire-acondicionado-pantalla-blanco-borrosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Pantalla en Blanco o Borrosa en el Mando del Aire: Reset y Arreglo",
+  "metaDescription": "Qué hacer si el LCD de tu mando de aire acondicionado muestra símbolos raros, números cortados o se queda en blanco: botón ACL/Reset, voltaje de pilas y banda cebra.",
+  "primaryKeyword": "mando aire acondicionado pantalla en blanco o borrosa",
+  "secondaryKeywords": [
+    "boton reset con clip control clima",
+    "reparar lcd mando split"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre mando aire acondicionado pantalla en blanco o borrosa",
+  "amazonBrandsModels": [
+    "Chunghop KT-9018E",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + LCD pasivo sin retroiluminación",
+    "compatibility": "Splits Fujitsu, Daikin, Mitsubishi, LG, Samsung, Midea, Gree",
+    "programming": "Botón ACL/Reset físico o reemplazo universal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la pantalla LCD del mando de tu aire acondicionado se queda en blanco, tenue o con dígitos cortados, el 80% de las veces se soluciona cambiando las pilas por alcalinas nuevas de 1,5 V y presionando el botón oculto RESET o ACL con un clip. Si los números siguen incompletos al presionar la carcasa, el fallo está en la tira conductora (banda cebra) del display.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Chunghop KT-9018E (Mando Universal A/A)",
+      "badge": "Repuesto universal económico",
+      "bestFor": "Sustituir un mando de split con pantalla LCD rota, manchada o placa sulfatada",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Más de 4.000 códigos de aires acondicionados (Daikin, Mitsubishi, Fujitsu, Midea, Gree, LG, Samsung)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Pantalla LCD grande con lectura clara de temperatura y modo",
+        "Búsqueda automática rápida manteniendo SET",
+        "Incluye funciones de frío, calor, deshumidificador y swing",
+        "Memoria interna tras cambio de pilas"
+      ],
+      "pros": [
+        "Mucho más barato que un mando original de marca",
+        "Compatible con la gran mayoría de splits inverter y antiguos",
+        "Se configura en menos de dos minutos sin código previo"
+      ],
+      "cons": [
+        "No incluye funciones propietarias muy específicas (como sensores de presencia 3D)",
+        "Carcasa plástica básica sin retroiluminación en varios lotes"
+      ],
+      "analysis": "Si tras probar el reset con clip y limpiar los contactos la pantalla de tu mando original sigue ilegible o sufrió derrame de líquido negro en el cristal LCD, repararlo no suele compensar frente a un reemplazo universal. El Chunghop KT-9018E cubre la práctica totalidad de splits domésticos y permite localizar la frecuencia exacta de tu máquina mediante escaneo automático. Es una solución directa para recuperar el control de temperatura, velocidad del ventilador y lamas sin pagar los 45 a 70 euros que piden muchos servicios técnicos por el repuesto original.",
+      "queryES": "Chunghop KT-9018E mando aire acondicionado",
+      "queryUS": "Chunghop KT-9018E universal AC remote"
+    },
+    {
+      "name": "One For All URC1035 (Control Universal A/C)",
+      "badge": "Mayor calidad de acabados",
+      "bestFor": "Usuarios que buscan un reemplazo duradero con pantalla retroiluminada",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Principales marcas de climatización residencial y comercial ligera",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "19 € – 26 € / $21 – $28",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Botones de silicona de gran durabilidad",
+        "Soporte oficial en español y base de códigos extensa",
+        "Función de temporizador programable"
+      ],
+      "pros": [
+        "Se lee perfectamente de noche gracias a la luz de fondo",
+        "Construcción más sólida que los mandos universales genéricos",
+        "Manual claro y fácil emparejamiento"
+      ],
+      "cons": [
+        "Precio superior al de modelos genéricos como Chunghop",
+        "Tamaño ligeramente más voluminoso"
+      ],
+      "analysis": "Para dormitorios donde necesitas ajustar la temperatura a oscuras, el One For All URC1035 aporta una pantalla retroiluminada muy superior en contraste y durabilidad respecto a los mandos genéricos de bajo coste. Resulta especialmente recomendable si tu mando original murió por sulfatación de pilas y quieres un control que aguante varios veranos sin fallos en el display.",
+      "queryES": "One For All URC1035 aire acondicionado",
+      "queryUS": "One For All URC1035 AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-voltaje-pilas-recalibracion",
+      "heading": "1. Caída de voltaje, pilas recargables y condensadores descargados",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos de aire acondicionado mantienen la pantalla LCD encendida de forma permanente las 24 horas del día, incluso cuando el split está apagado. A diferencia de un mando de televisor que solo consume al pulsar un botón, el microcontrolador del mando del clima alimenta el cristal líquido continuamente.",
+        "Cuando las pilas alcalinas bajan de 1,25 V por celda, o si colocas pilas recargables NiMH (que parten de un voltaje nominal de 1,2 V), el contraste de la pantalla cae en picado: los números se ven borrosos, parpadean al pulsar una tecla o desaparecen por completo. Sustituye siempre ambas baterías por pilas alcalinas nuevas de 1,5 V de la misma marca y fecha."
+      ],
+      "callout": {
+        "label": "Truco rápido de descarga",
+        "text": "Si al poner pilas nuevas la pantalla sigue congelada o en blanco, retira las pilas, mantén pulsado el botón de encendido durante 10 segundos para vaciar los condensadores de la placa y vuelve a insertarlas."
+      }
+    },
+    {
+      "id": "causa-2-boton-reset-acl-clip",
+      "heading": "2. Cómo usar el botón oculto RESET o ACL con un clip",
+      "level": 2,
+      "paragraphs": [
+        "Muchos mandos de marcas como Fujitsu, Daikin, Mitsubishi Electric, Midea o Gree sufren bloqueos lógicos tras un pico de estática o al cambiar las pilas lentamente. Esto se manifiesta con todos los iconos encendidos a la vez (88 °C, sol, copo de nieve y ventilador simultáneos) o con la pantalla totalmente en blanco aunque las pilas tengan carga.",
+        "Busca un pequeño orificio hundido en la parte frontal (debajo de la tapa deslizante) o en el compartimento de las pilas etiquetado como ACL (All Clear) o RESET. Desdobla un clip metálico o usa la herramienta de tarjeta SIM de un móvil y presiona suavemente en su interior durante 3 segundos hasta sentir un ligero clic o ver que toda la pantalla se reinicia."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el síntoma de la pantalla LCD",
+        "headers": [
+          "Síntoma en la pantalla",
+          "Causa técnica más probable",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Pantalla totalmente en blanco",
+            "Pilas agotadas, contactos sulfatados o microcontrolador colgado",
+            "Limpiar bornes con alcohol isopropílico, poner pilas 1,5 V y pulsar ACL/Reset"
+          ],
+          [
+            "Números muy tenues o desaparecen al pulsar",
+            "Voltaje insuficiente (pilas gastadas o NiMH de 1,2 V)",
+            "Cambiar a pilas alcalinas AAA nuevas de 1,5 V"
+          ],
+          [
+            "Dígitos cortados (faltan rayas del 8)",
+            "Fallo de presión en la banda cebra conductora del LCD",
+            "Abrir carcasa, limpiar contactos de goma y placa con alcohol"
+          ],
+          [
+            "Todos los iconos encendidos o símbolos raros",
+            "Error de memoria RAM del chip tras cambio de pilas",
+            "Pulsar botón RESET/ACL con un clip durante 3 segundos"
+          ],
+          [
+            "Mancha negra o arcoíris en el cristal",
+            "Rotura física del panel LCD tras caída o golpe",
+            "Irreparable; sustituir por mando original o universal (ej. KT-9018E)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-3-banda-cebra-contactos",
+      "heading": "3. Números cortados y reparación de la banda cebra del LCD",
+      "level": 2,
+      "paragraphs": [
+        "Si ves que la temperatura marca fragmentos incompletos (por ejemplo, un 24 parece un 11 porque faltan segmentos horizontales), haz una prueba sencilla: presiona suavemente con el pulgar justo debajo del marco de la pantalla. Si los segmentos reaparecen mientras haces fuerza, el problema no es electrónico sino mecánico.",
+        "El cristal LCD se conecta a la placa base mediante una tira de goma con láminas conductoras llamada banda cebra o conector elastomérico. Con el calor del verano y la humedad, la carcasa se dilata o acumula grasa ambiental en los contactos. Si te animas a abrir los tornillos traseros del mando, limpia los pads dorados de la placa y la goma de la banda cebra con un bastoncillo humedecido en alcohol isopropílico, deja secar 5 minutos y vuelve a atornillar firmemente."
+      ]
+    },
+    {
+      "id": "causa-4-corrosion-pilas-reemplazo",
+      "heading": "4. Sulfatación por pilas sulfatadas y cuándo comprar un reemplazo",
+      "level": 2,
+      "paragraphs": [
+        "Dejar el mando guardado en un cajón durante el invierno con pilas baratas suele provocar fugas de electrolito alcalino (polvo blanco o verdoso en los muelles). Si el ácido ha trepado por los muelles hasta la placa verde, puede cortar las pistas de cobre que alimentan la pantalla.",
+        "Puedes neutralizar el sulfato superficial con un bastoncillo y unas gotas de vinagre blanco o limpiacontactos, raspando suavemente el óxido del muelle. Sin embargo, si tras limpiar y pulsar RESET la pantalla sigue sin responder o el cristal tiene una mancha negra interna, la opción más rápida y económica es adquirir un mando universal de aire acondicionado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que la pantalla de tu mando vuelva a fallar",
+    "paragraphs": [
+      "El peor enemigo de los mandos de aire acondicionado es la combinación de pilas descargadas dejadas dentro durante meses y la exposición directa al sol sobre mesas junto a ventanas. Los rayos UV degradan los cristales líquidos pasivos hasta volverlos oscuros e ilegibles de forma irreversible.",
+      "Si vas a estar varios meses sin usar el equipo de climatización, retira las pilas del mando y guárdalo en un lugar fresco. En caso de necesitar un repuesto nuevo, verifica que el modelo universal seleccionado (como el Chunghop KT-9018E o el One For All URC1035) soporte la función específica de bomba de calor si usas tu split también en invierno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando no tiene botón RESET ni ACL visible?",
+      "answer": "En algunos modelos antiguos de marcas como Carrier o Samsung, el reseteo se realiza manteniendo pulsadas simultáneamente las teclas de subir y bajar temperatura (+ y -) durante 5 segundos, o quitando las pilas y manteniendo pulsado Power durante 15 segundos."
+    },
+    {
+      "question": "¿El aire acondicionado sigue funcionando si la pantalla del mando está borrosa?",
+      "answer": "Sí, muchas veces el emisor infrarrojo sigue enviando la señal aunque el LCD no muestre los números. Puedes comprobar si el mando emite luz infrarroja apuntando la punta del mando hacia la cámara de tu móvil y pulsando un botón: verás un destello violeta en la pantalla del teléfono."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables en el mando del aire acondicionado?",
+      "answer": "No es recomendable. Su voltaje de 1,2 V suele provocar pantallas tenues o borrosas desde el primer día en mandos diseñados para operar a 3,0 V (dos pilas alcalinas de 1,5 V)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": 57,
+  "slug": "one-for-all-smart-control-5-urc7955",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-universales",
+  "title": "One For All Smart Control 5 URC7955: Análisis y Actividades",
+  "metaDescription": "Análisis del One For All Smart Control 5 URC7955 con configuración por app Bluetooth, 3 actividades programables y control simultáneo de hasta 5 equipos.",
+  "primaryKeyword": "one for all smart control 5 urc7955",
+  "secondaryKeywords": [
+    "one for all urc7966 pro",
+    "mando universal actividades app bluetooth",
+    "mando 5 dispositivos"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de One For All Smart Control 5 URC7955",
+  "amazonBrandsModels": [
+    "One For All Smart Control 5 URC7955",
+    "One For All Smart Control Pro URC7966",
+    "One For All Streamer URC7935",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Emisión IR hacia equipos + BLE para configuración en app",
+    "compatibility": "Hasta 5 equipos: TV, Decodificador, Audio/AV, Blu-ray y Media Player IR",
+    "programming": "App móvil My Nevo (Bluetooth) / Aprendizaje IR / Códigos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1667,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El One For All Smart Control 5 URC7955 es la alternativa más práctica al antiguo Logitech Harmony si quieres controlar hasta 5 equipos infrarrojos mediante 3 actividades automáticas (ver TV, ver película o escuchar música) sin pelearte con códigos impresos en papel. Se configura en minutos desde la app móvil por Bluetooth y permite aprendizaje tecla a tecla, aunque no controla sticks Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comparativa del One For All Smart Control 5 URC7955 frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Equipos",
+      "Configuración",
+      "Actividades / Macros",
+      "Retroiluminación",
+      "Control directo BT a TV/Stick"
+    ],
+    "rows": [
+      [
+        "One For All Smart Control 5 URC7955",
+        "5 dispositivos",
+        "App móvil BLE + Aprendizaje",
+        "3 actividades (Watch TV, Movie, Music)",
+        "No (solo LED indicador)",
+        "No (emisión IR)"
+      ],
+      [
+        "One For All Smart Control Pro URC7966",
+        "6 dispositivos",
+        "App móvil BLE + Aprendizaje",
+        "3 actividades + botones favoritos",
+        "No",
+        "No (emisión IR)"
+      ],
+      [
+        "SofaBaton U2",
+        "15+ dispositivos",
+        "App móvil BLE + Pantalla OLED",
+        "Macros personalizables",
+        "Sí (pantalla + teclas)",
+        "Sí (emisión IR + Bluetooth)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Smart Control 5 URC7955",
+      "badge": "Protagonista · Mejor por Actividades",
+      "bestFor": "Salones con hasta 5 equipos infrarrojos que necesitan encendido y manejo por actividades",
+      "signalType": "Infrarrojo (IR) para equipos + Bluetooth Low Energy solo para app de ajuste",
+      "compatibilityScope": "Smart TV, decodificadores TDT/satélite/cable, receptores AV, barras de sonido, Blu-ray y Apple TV IR",
+      "powerOrBattery": "4 pilas AAA",
+      "priceRange": "29 € – 36 € / $32 – $40",
+      "keySpecs": [
+        "Control para 5 equipos distintos desde un único cuerpo ergonómico",
+        "3 teclas de Actividad: Watch TV, Watch Movie y Listen to Music",
+        "Programación asistida mediante la app gratuita My Nevo (iOS y Android)",
+        "Función de aprendizaje infrarrojo y tecla NetTV de acceso directo"
+      ],
+      "pros": [
+        "Configuración comodísima desde el teléfono sin buscar listas de códigos",
+        "Permite crear macros de encendido simultáneo para no usar dos mandos",
+        "Excelente relación entre precio, capacidad para 5 equipos y robustez"
+      ],
+      "cons": [
+        "No dispone de teclado retroiluminado",
+        "Su chip Bluetooth no sirve para controlar Fire TV Stick ni consolas"
+      ],
+      "analysis": "El One For All Smart Control 5 URC7955 ocupa un punto muy atractivo para quienes perdieron o desean jubilar varios mandos en el salón sin gastar lo que cuesta un mando con hub de gama alta. Su mayor acierto está en la aplicación My Nevo: conectas el mando por Bluetooth Low Energy al móvil, eliges las marcas y modelos exactos de tus cinco aparatos y la app descarga los perfiles infrarrojos en segundos. A partir de ahí, las tres actividades superiores (Watch TV, Watch Movie y Listen to Music) coordinan qué aparato recibe la orden de volumen, qué dispositivo cambia de canal o pista y cuáles deben encenderse a la vez con una sola pulsación. Aunque utiliza cuatro pilas AAA y carece de retroiluminación, la respuesta de sus botones de goma y su base plana para apoyarlo sobre la mesa lo convierten en un caballo de batalla muy fiable.",
+      "queryES": "One For All Smart Control 5 URC7955",
+      "queryUS": "One For All Smart Control 5 URC7955 universal remote"
+    },
+    {
+      "name": "One For All Smart Control Pro URC7966",
+      "badge": "Hermano mayor 6 en 1",
+      "bestFor": "Quien necesita controlar 6 aparatos y botones de acceso directo a canales favoritos",
+      "signalType": "Infrarrojo (IR) + BLE para configuración",
+      "compatibilityScope": "Hasta 6 dispositivos (TV, STB, Audio, Blu-ray, Media, Aux)",
+      "powerOrBattery": "4 pilas AAA",
+      "priceRange": "36 € – 45 € / $39 – $49",
+      "keySpecs": [
+        "Capacidad ampliada hasta 6 equipos en memoria",
+        "Botones físicos adicionales para favoritos o entradas directas",
+        "Compatible con la misma app de configuración por Bluetooth",
+        "Aprendizaje IR y macros de encendido por actividad"
+      ],
+      "pros": [
+        "Un sexto perfil adicional para consolas con receptor IR o proyectores",
+        "Más flexibilidad en botones personalizables",
+        "Construcción sólida con buen tacto en la cruceta"
+      ],
+      "cons": [
+        "Algo más caro sin añadir retroiluminación ni Bluetooth hacia equipos",
+        "Para la mayoría de salones sobra el sexto dispositivo"
+      ],
+      "analysis": "El One For All Smart Control Pro URC7966 evoluciona directamente sobre la base del URC7955 añadiendo soporte para un sexto dispositivo y mayor margen para botones de acceso rápido. En la práctica, ambos comparten filosofía de uso, aplicación móvil y sistema de actividades combinadas. Solo merece la pena pagar el sobrecoste del URC7966 si en tu mueble conviven televisor, proyector, receptor AV, decodificador, reproductor Blu-ray y un reproductor multimedia infrarrojo adicional.",
+      "queryES": "One For All Smart Control Pro URC7966",
+      "queryUS": "One For All URC7966 universal remote"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Alternativa híbrida IR + Bluetooth",
+      "bestFor": "Quien combina televisor con Fire TV Stick, Apple TV reciente o Nvidia Shield",
+      "signalType": "Infrarrojo (IR) + Bluetooth real hacia dispositivos",
+      "compatibilityScope": "Más de 15 dispositivos entre IR y Bluetooth (TV, AV, Fire TV, Apple TV, Shield)",
+      "powerOrBattery": "2 pilas AA",
+      "priceRange": "55 € – 69 € / $59 – $69",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda selectora para cambiar de equipo",
+        "Emisión real por Bluetooth para sticks sin receptor infrarrojo",
+        "Teclas retroiluminadas con sensor de movimiento",
+        "Base de datos en la nube y macros configurables desde app"
+      ],
+      "pros": [
+        "Sí controla Amazon Fire TV Stick, Chromecast con Google TV y Apple TV por Bluetooth",
+        "Pantalla OLED y retroiluminación muy cómodas de noche",
+        "Soporta más de 15 dispositivos distintos"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el One For All URC7955",
+        "La rueda lateral requiere un periodo corto de adaptación"
+      ],
+      "analysis": "Si tu duda está entre el One For All Smart Control 5 URC7955 y el SofaBaton U2, la respuesta depende de un único factor: el Bluetooth. Mientras el One For All usa el Bluetooth únicamente para recibir la programación desde tu teléfono móvil, el SofaBaton U2 empareja por Bluetooth directamente con sticks de streaming y consolas modernos. Si además ves cine a oscuras con frecuencia, su retroiluminación y pantalla OLED justifican la diferencia de precio.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-actividades-urc7955",
+      "heading": "Cómo funcionan las 3 actividades del Smart Control 5 URC7955",
+      "level": 2,
+      "paragraphs": [
+        "El concepto de Actividades es lo que distingue a un mando universal básico de uno verdaderamente cómodo para toda la familia. En un mando tradicional, si estás viendo una película en Blu-ray con sonido por receptor AV y quieres subir el volumen, primero debes pulsar el botón Audio, ajustar el volumen y volver a pulsar Blu-ray para pausar la reproducción.",
+        "Con el Smart Control 5 URC7955 seleccionas una de las tres actividades superiores —Watch TV, Watch Movie o Listen to Music— y el mando reasigna cada grupo de teclas automáticamente. En Watch TV, por ejemplo, las teclas de canal manejan el decodificador, el volumen controla la barra de sonido y el botón de menú abre las opciones de la pantalla. Además, puedes programar una macro de encendido para que al pulsar la actividad durante dos segundos se enciendan los tres aparatos y el televisor salte al HDMI correcto."
+      ],
+      "bullets": [
+        "Watch TV: ideal para combinar Smart TV + decodificador de operador + barra de sonido.",
+        "Watch Movie: pensado para reproductor Blu-ray o Apple TV infrarrojo + televisor + receptor AV.",
+        "Listen to Music: permite apagar la pantalla del televisor y controlar solo el amplificador y el reproductor de audio."
+      ]
+    },
+    {
+      "id": "app-my-nevo-programacion",
+      "heading": "Configuración por Bluetooth con la app My Nevo: ventajas y trucos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la serie Evolve, donde la programación depende de códigos impresos y combinaciones con la tecla Magic, el URC7955 incorpora un módulo Bluetooth Low Energy dedicado exclusivamente a comunicarse con la aplicación My Nevo (disponible en iOS y Android).",
+        "Al abrir la aplicación, seleccionas el tipo de equipo, escribes la marca y el modelo exacto y pruebas los botones en pantalla. Cuando el aparato responde, la app transfiere el perfil completo al mando en apenas tres segundos. Esto es especialmente útil con receptores AV de Denon, Yamaha u Onkyo, donde las entradas HDMI discretas (HDMI 1, HDMI 2, Óptico) no suelen venir en los códigos genéricos de 4 dígitos."
+      ],
+      "callout": {
+        "label": "Truco de configuración",
+        "text": "Si tu modelo exacto de televisor o barra de sonido no aparece en el buscador de My Nevo, elige un modelo de la misma marca y año aproximado; el 95 % de los códigos infrarrojos se mantienen intactos entre generaciones."
+      }
+    },
+    {
+      "id": "ergonomia-autonomia-construccion",
+      "heading": "Ergonomía, distribución de teclas y consumo de pilas",
+      "level": 2,
+      "paragraphs": [
+        "El URC7955 presenta una trasera ligeramente curvada y un frontal negro mate muy resistente a las huellas. Al requerir cuatro pilas AAA en lugar de dos, resulta un poco más pesado que el Evolve 4, pero esa masa extra transmite sensación de solidez y permite incluir un diodo infrarrojo con potencia sobrada para salones amplios.",
+        "La autonomía ronda entre 8 y 12 meses de uso diario porque el módulo Bluetooth permanece dormido mientras no pulses la combinación de emparejamiento con la app. Como punto mejorable, la ausencia de retroiluminación obliga a memorizar la posición de la cruceta y el volumen si sueles apagar todas las luces del salón."
+      ]
+    },
+    {
+      "id": "bluetooth-aclaracion-tecnica",
+      "heading": "Aclaración importante: el Bluetooth del URC7955 no controla Fire TV ni PS5",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más habituales al comprar este modelo surge por leer Bluetooth en la caja. El One For All Smart Control 5 URC7955 NO es un mando Bluetooth para dispositivos de streaming. Su chip BLE sirve únicamente como puente de programación con tu smartphone.",
+        "Hacia el televisor, el decodificador o el equipo de sonido, el mando transmite exclusivamente señales infrarrojas (IR). Si tienes un Amazon Fire TV Stick o un Chromecast con Google TV, podrás manejar lo básico solo si tu televisor tiene activado el protocolo HDMI-CEC (Anynet+, Simplink, Bravia Sync), enviando la orden por infrarrojos al televisor para que este la reenvíe por el cable HDMI al stick."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir el One For All Smart Control 5 URC7955",
+    "paragraphs": [
+      "El Smart Control 5 URC7955 es la compra más inteligente dentro de la gama media si tienes entre tres y cinco equipos infrarrojos en el salón y valoras encender todo el conjunto con una sola actividad. Frente al Evolve 4 URC7145, aporta un quinto dispositivo, tres actividades diferenciadas y la comodidad inmensa de configurar macros y entradas HDMI desde el móvil sin memorizar secuencias de teclas.",
+      "Solo deberías mirar hacia otra parte en dos escenarios concretos: si necesitas teclas retroiluminadas para ver cine completamente a oscuras (donde el One For All Streamer URC7935 o el SofaBaton U2 ganan con claridad) o si tus fuentes principales son sticks HDMI sin sensor infrarrojo y quieres prescindir del HDMI-CEC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito tener el móvil cerca cada vez que uso el mando?",
+      "answer": "No. La aplicación My Nevo solo se utiliza el primer día para descargar los códigos y crear las actividades. Después, el mando funciona de forma 100 % autónoma."
+    },
+    {
+      "question": "¿Funciona el One For All URC7955 con televisores Samsung o LG cuyos mandos originales son Bluetooth?",
+      "answer": "Sí. Aunque los mandos originales Smart Remote de Samsung o Magic Remote de LG usan Bluetooth para la voz y el puntero, prácticamente todos los televisores siguen integrando un receptor infrarrojo compatible con este mando."
+    },
+    {
+      "question": "¿Se pueden copiar botones que falten desde el mando original?",
+      "answer": "Sí. Además de la programación desde la app, el URC7955 admite aprendizaje infrarrojo directo tecla a tecla colocando ambos mandos frente a frente."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el URC7955 y el URC7966 Pro?",
+      "answer": "El URC7955 controla 5 dispositivos y el URC7966 Pro amplía la memoria a 6 dispositivos e incorpora botones adicionales para accesos directos o favoritos."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

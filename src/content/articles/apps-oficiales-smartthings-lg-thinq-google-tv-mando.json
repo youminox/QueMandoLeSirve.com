@@ -1,0 +1,203 @@
+{
+  "id": 181,
+  "slug": "apps-oficiales-smartthings-lg-thinq-google-tv-mando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "SmartThings, LG ThinQ y Google TV: Guía de Apps Oficiales como Mando",
+  "metaDescription": "Configura el mando virtual oficial de Samsung, LG y Google TV en tu teléfono para escribir contraseñas rápido, usar touchpad y controlar el volumen por Wi-Fi.",
+  "primaryKeyword": "usar smartthings lg thinq google tv como mando",
+  "secondaryKeywords": [
+    "app oficial controlar smart tv desde iphone android",
+    "teclado touchpad movil tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre usar smartthings lg thinq google tv como mando",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "LG Magic Remote MR24GA"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi Local (mDNS / UPnP / TLS) + Bluetooth BLE de descubrimiento",
+    "compatibility": "Smart TV Samsung Tizen, LG webOS y televisores/cajas Google TV o Android TV",
+    "programming": "Misma red Wi-Fi y código PIN de 4 a 6 dígitos en pantalla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1325,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las aplicaciones oficiales SmartThings (Samsung), LG ThinQ y Google TV convierten cualquier teléfono Android o iPhone en un mando Wi-Fi con teclado completo, panel táctil y control de volumen sin apuntar al televisor. El único requisito técnico es conectar el móvil y la tele a la misma red Wi-Fi local y aceptar el código PIN de vinculación en pantalla.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Físico Complementario",
+      "bestFor": "Televisores Samsung QLED, OLED y Crystal UHD recientes",
+      "signalType": "Bluetooth + IR de encendido",
+      "compatibilityScope": "Samsung Smart TV Tizen (series CU, DU, QN, S90/S95)",
+      "powerOrBattery": "Batería interna recargable por panel solar y USB-C",
+      "priceRange": "32 € – 45 € / $35 – $49",
+      "keySpecs": [
+        "Carga solar trasera y puerto USB-C sin pilas desechables",
+        "Botón de micrófono para Bixby y Alexa",
+        "Emparejamiento Bluetooth automático con Play/Pause + Back",
+        "Diseño minimalista sin teclado numérico completo"
+      ],
+      "pros": [
+        "Olvidas para siempre comprar pilas AAA",
+        "Encendido y cambio de canales instantáneo sin abrir apps",
+        "Integración nativa con el ecosistema SmartThings"
+      ],
+      "cons": [
+        "Escribir contraseñas largas sigue siendo lento sin SmartThings",
+        "No incluye botones numéricos para TDT clásica"
+      ],
+      "analysis": "Aunque la app SmartThings resuelve con soltura la escritura de contraseñas y el control de emergencia, depender solo del teléfono resulta incómodo para subir el volumen a ciegas o encender el televisor tras un corte eléctrico. El Samsung SolarCell TM2360E es el complemento físico natural para televisores Tizen modernos: combina la respuesta inmediata de botones físicos con carga por luz ambiental y puerto USB-C, evitando los retrasos de reconexión Wi-Fi de las aplicaciones móviles.",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell Remote TM2360E"
+    },
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Puntero Aéreo Original",
+      "bestFor": "Televisores LG webOS 2021–2025 que pierden el puntero",
+      "signalType": "Bluetooth + IR + NFC",
+      "compatibilityScope": "LG OLED, QNED, NanoCell y UHD con webOS",
+      "powerOrBattery": "2× AA",
+      "priceRange": "34 € – 48 € / $36 – $50",
+      "keySpecs": [
+        "Puntero giroscópico Air Mouse con rueda de scroll central",
+        "Micrófono integrado para comandos en webOS",
+        "Chip NFC Magic Tap para compartir pantalla con el móvil",
+        "Teclas numéricas físicas y accesos directos de streaming"
+      ],
+      "pros": [
+        "Mucho más rápido y preciso que el touchpad de la app LG ThinQ",
+        "Rueda física ideal para desplazarse por menús largos",
+        "Compatible con control universal HDMI-CEC de barras de sonido"
+      ],
+      "cons": [
+        "Requiere dos pilas AA más pesadas que las AAA",
+        "Acabado brillante propenso a arañazos si cae al suelo"
+      ],
+      "analysis": "La aplicación LG ThinQ ofrece un panel táctil funcional en pantalla, pero no iguala la velocidad del giroscopio físico del Magic Remote MR24GA. Este mando original permite mover el cursor en webOS con un leve giro de muñeca y confirmar con la rueda central, además de activar la función Magic Tap acercando el teléfono al logotipo NFC del mando. Es la opción recomendada cuando necesitas un control físico principal y quieres dejar la app ThinQ solo para introducir textos largos.",
+      "queryES": "LG Magic Remote MR24GA original",
+      "queryUS": "LG Magic Remote MR24GA official"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-apps-oficiales",
+      "heading": "Diferencias entre SmartThings, LG ThinQ y Google TV",
+      "level": 2,
+      "paragraphs": [
+        "Evita instalar aplicaciones genéricas de terceros repletas de anuncios o suscripciones semanales. Los tres grandes ecosistemas de Smart TV ofrecen aplicaciones gratuitas, oficiales y sin publicidad que se comunican por red local mediante protocolos cifrados.",
+        "Cada app destaca en un apartado distinto: mientras SmartThings y LG ThinQ permiten encender el televisor en reposo mediante Wake-on-LAN (WoL) o Bluetooth de bajo consumo, la app de Google TV destaca por abrir automáticamente el teclado del móvil cada vez que seleccionas un cuadro de búsqueda en la pantalla."
+      ],
+      "table": {
+        "caption": "Capacidades técnicas de las aplicaciones oficiales de mando TV",
+        "headers": [
+          "Aplicación oficial",
+          "Sistemas compatibles",
+          "Teclado móvil",
+          "Encender TV apagada",
+          "Control táctil / Puntero"
+        ],
+        "rows": [
+          [
+            "Samsung SmartThings",
+            "Samsung Tizen (2016 en adelante)",
+            "Sí, automático al enfocar texto",
+            "Sí (vía Wi-Fi WoL / BT)",
+            "Panel táctil (Touchpad) y D-Pad"
+          ],
+          [
+            "LG ThinQ",
+            "LG webOS (2018 en adelante)",
+            "Sí, desde icono de teclado",
+            "Sí (requiere Encendido Móvil activo)",
+            "Touchpad deslizante estilo ratón"
+          ],
+          [
+            "Google TV (Android / iOS)",
+            "Android TV y Google TV (Sony, TCL, Xiaomi, Shield)",
+            "Sí, sincronización instantánea",
+            "Limitado (depende de HDMI-CEC o WoL)",
+            "Panel deslizante (Swipe) y D-Pad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-smartthings-samsung",
+      "heading": "Cómo configurar Samsung SmartThings paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Descarga SmartThings desde Google Play o App Store e inicia sesión con la misma cuenta Samsung que configuraste en el televisor. Al abrir la pestaña Dispositivos, la app escaneará la red local mediante Bluetooth y Wi-Fi; si tu televisor está encendido, aparecerá de inmediato.",
+        "Pulsa sobre el televisor y selecciona el icono del mando a distancia en la esquina inferior derecha. El televisor mostrará un código PIN numérico o un aviso de permiso que deberás aceptar (si no tienes mando físico, en muchos modelos Samsung puedes pulsar el botón físico bajo el marco del televisor o usar un teclado USB para aceptar el primer permiso)."
+      ],
+      "bullets": [
+        "Activa la opción 'Encender con móvil' en Ajustes > General > Red > Ajustes expertos de tu Samsung TV para poder despertarla desde la cama.",
+        "Usa el botón de teclado superior en la app para pegar contraseñas largas desde tu gestor de claves."
+      ]
+    },
+    {
+      "id": "configurar-lg-thinq-webos",
+      "heading": "Configurar LG ThinQ y activar el encendido remoto",
+      "level": 2,
+      "paragraphs": [
+        "En televisores LG con webOS, instala LG ThinQ y pulsa el botón '+' para añadir dispositivo > TV. La aplicación detectará el modelo por red local y te pedirá introducir en el móvil el código de 8 dígitos que aparece en la esquina superior de la pantalla del televisor.",
+        "Un detalle importante en LG: para que la app pueda encender la tele cuando está en standby, entra en los ajustes del televisor > General > Dispositivos > Dispositivos externos > TV Encendida con Móvil y activa tanto 'Encender vía Wi-Fi' como 'Encender vía Bluetooth'."
+      ],
+      "callout": {
+        "label": "Nota sobre redes Wi-Fi aisladas",
+        "text": "Si tu móvil está conectado al Wi-Fi de invitados o usas una VPN activa en el teléfono, ninguna app oficial encontrará el televisor. Desactiva la VPN y asegúrate de que ambos equipos compartan la misma subred (por ejemplo, 192.168.1.x)."
+      }
+    },
+    {
+      "id": "google-tv-teclado-android-ios",
+      "heading": "Usar la app Google TV en Sony, TCL, Xiaomi y Chromecast",
+      "level": 2,
+      "paragraphs": [
+        "La antigua app Android TV Remote Control fue reemplazada directamente por la aplicación oficial Google TV (disponible tanto en Android como en iPhone/iPad). Su mayor ventaja es que funciona de forma idéntica en televisores Sony Bravia, TCL, Philips, Hisense con Google TV, Chromecast y Nvidia Shield.",
+        "Abre la app Google TV y toca el icono flotante 'Conectar TV' en la esquina inferior derecha. Selecciona tu reproductor, introduce el código hexadecimal de 6 caracteres que aparece en el televisor y pulsa Emparejar. Desde ese momento puedes alternar entre navegación por cruceta (D-Pad) o gestos deslizantes, además de dictar búsquedas por voz usando el micrófono del teléfono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo basta con la app y cuándo conviene comprar un mando físico",
+    "paragraphs": [
+      "Las aplicaciones oficiales son imbatibles para escribir correos electrónicos, contraseñas complejas de Netflix o búsquedas en YouTube desde el sofá. También salvan la situación cuando se agotan las pilas del mando principal o este desaparece entre los cojines.",
+      "Sin embargo, usar el teléfono como mando único termina generando fricción diaria: debes desbloquear la pantalla, esperar dos segundos a que el móvil reconecte al Wi-Fi y mirar la pantalla táctil para acertar con el botón de volumen o silencio. Si tu mando original está roto, la estrategia óptima es adquirir un reemplazo físico fiable (como el Samsung SolarCell o el LG Magic Remote) para el uso cotidiano y reservar la app oficial para introducir texto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué SmartThings o Google TV no encuentran mi televisor en la misma red Wi-Fi?",
+      "answer": "Suele ocurrir si tienes activada una VPN en el móvil, si el router tiene habilitado el aislamiento de clientes (AP Isolation) o si el televisor está conectado a una red de invitados. Desactiva la VPN y verifica que el protocolo UPnP/mDNS no esté bloqueado en el router."
+    },
+    {
+      "question": "¿Puedo aceptar el código PIN de la app si perdí por completo el mando físico?",
+      "answer": "En la mayoría de televisores Samsung, LG y Android TV puedes conectar un ratón o teclado USB estándar al puerto trasero del televisor para pulsar 'Aceptar' o 'Permitir' en la ventana emergente de vinculación."
+    },
+    {
+      "question": "¿Necesita mi móvil tener emisor infrarrojo (IR Blaster) para usar estas apps?",
+      "answer": "No. SmartThings, LG ThinQ y Google TV funcionan íntegramente a través de la red Wi-Fi local y Bluetooth, por lo que son compatibles con cualquier iPhone o Android moderno aunque no tengan sensor infrarrojo."
+    },
+    {
+      "question": "¿Funciona la app Google TV si mi televisor no tiene Wi-Fi y está por cable Ethernet?",
+      "answer": "Sí, siempre que el cable Ethernet del televisor vaya conectado al mismo router o switch que emite la red Wi-Fi a la que está conectado tu teléfono móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

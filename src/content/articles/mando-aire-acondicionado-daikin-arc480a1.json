@@ -1,0 +1,270 @@
+{
+  "id": 71,
+  "slug": "mando-aire-acondicionado-daikin-arc480a1",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando Daikin ARC480A1 y ARC433A1: Análisis y Equivalencias",
+  "metaDescription": "Guía de compra del repuesto directo Daikin ARC480A1 y ARC433A1: compatibilidad con gamas Sensira, Comfora y Perfera, botón Powerful/Econo y modo test.",
+  "primaryKeyword": "mando daikin arc480a1 arc433a1",
+  "secondaryKeywords": [
+    "repuesto mando aire acondicionado daikin",
+    "control remoto daikin inverter compatible"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Daikin ARC480A1",
+  "amazonBrandsModels": [
+    "Daikin ARC480A1",
+    "Daikin ARC433A1",
+    "Daikin ARC470A1",
+    "Chunghop KT-9018E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario Daikin (trama completa)",
+    "compatibility": "Splits Daikin Sensira, Comfora, Perfera y series FTXF / FTXM / FTXP",
+    "programming": "Sin código (plug & play directo en ARC480A1)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1838,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Daikin ARC480A1 es el repuesto directo más recomendable para splits Daikin modernos de las gamas Sensira, Comfora y Perfera, ya que funciona nada más colocar las pilas sin introducir códigos y conserva los botones Econo, Powerful, Quiet y programación semanal. Si tu equipo es anterior a 2015, la alternativa exacta suele ser el ARC433A1 o el ARC470A1; un universal como el Chunghop KT-9018E solo conviene como solución de emergencia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Daikin ARC480A1 frente a sus equivalentes y alternativa universal",
+    "headers": [
+      "Modelo",
+      "Tipo de repuesto",
+      "Gamas Daikin compatibles",
+      "Funciones avanzadas",
+      "Programación",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Daikin ARC480A1",
+        "Repuesto directo (OEM / compatible 1:1)",
+        "Sensira (FTXF), Comfora (FTXP), Perfera (FTXM)",
+        "Powerful, Econo, Quiet, Comfort, Timer semanal",
+        "Ninguna (poner pilas y usar)",
+        "14 € – 24 € / $16 – $26"
+      ],
+      [
+        "Daikin ARC433A1",
+        "Repuesto directo serie clásica",
+        "Series FTXS, FTXG, FTXN y splits Inverter 2008-2016",
+        "Powerful, Econo, Swing vertical/horizontal, Sensor",
+        "Ninguna (poner pilas y usar)",
+        "13 € – 22 € / $15 – $25"
+      ],
+      [
+        "Daikin ARC470A1",
+        "Repuesto directo gama intermedia",
+        "Series FTXB-C, FTXV y splits R-410A / R-32",
+        "Powerful, Econo, Modo sueño, Temporizador ON/OFF",
+        "Ninguna (poner pilas y usar)",
+        "12 € – 19 € / $14 – $21"
+      ],
+      [
+        "Chunghop KT-9018E",
+        "Universal multimarca",
+        "Mayoría de splits Daikin (códigos 0740-0759)",
+        "Solo básicos: Temp, Modo, Fan, Swing básico",
+        "Manual por código o búsqueda auto",
+        "8 € – 13 € / $9 – $15"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Daikin ARC480A1",
+      "badge": "Repuesto recomendado",
+      "bestFor": "Splits Daikin modernos (Sensira, Comfora, Perfera) con gas R-32",
+      "signalType": "IR 38 kHz propietario Daikin",
+      "compatibilityScope": "Series FTXF-A/B/C/D, FTXP-K/L/M, FTXM-M/N/R y ARC480A1..A53",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Encendido inmediato sin código ni emparejamiento previo",
+        "Acceso directo a modos Econo, Powerful, Quiet y Comfort",
+        "Pantalla LCD nítida con indicador de temporizador On/Off",
+        "Soporte para lectura de códigos de avería (modo Test)"
+      ],
+      "pros": [
+        "Mantiene el 100 % de las funciones del mando original de fábrica",
+        "Compatible con toda la familia ARC480A1 hasta ARC480A53",
+        "Permite consultar códigos de error en la unidad interior"
+      ],
+      "cons": [
+        "La pantalla LCD no dispone de retroiluminación nocturna",
+        "No sirve para unidades Daikin de conductos con termostato cableado"
+      ],
+      "analysis": "El Daikin ARC480A1 se ha consolidado como el estándar de reemplazo para los equipos split y minisplit domésticos de Daikin lanzados en los últimos ocho años. Su principal ventaja frente a un mando universal genérico es la fidelidad total de su trama infrarroja: cada pulsación envía el paquete completo de estado (temperatura, velocidad del ventilador, posición de las lamas, modo Econo o Powerful) exactamente como espera la placa receptora de las gamas Sensira, Comfora y Perfera. No requiere buscar códigos ni arriesgarse a perder funciones críticas como el modo silencioso nocturno de la unidad exterior o el ajuste de flujo Comfort que evita corrientes directas sobre la cama. Además, conserva la combinación de teclas para entrar en el modo de diagnóstico de averías, algo imprescindible si el split parpadea y necesitas leer el código de fallo antes de llamar al técnico. En mano resulta ligero, con botones de goma bien espaciados y tapa inferior sólida para el compartimento de las dos pilas AAA.",
+      "queryES": "mando aire acondicionado Daikin ARC480A1",
+      "queryUS": "Daikin ARC480A1 remote control"
+    },
+    {
+      "name": "Daikin ARC433A1",
+      "badge": "Alternativa serie clásica",
+      "bestFor": "Splits Daikin fabricados entre 2008 y 2016 (FTXS, FTXN, FTXG)",
+      "signalType": "IR 38 kHz propietario Daikin",
+      "compatibilityScope": "Familia ARC433A1..A87, series FTXS, FTXG, FTXD y FTXN",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 22 € / $15 – $25",
+      "keySpecs": [
+        "Tapa deslizante inferior para botones secundarios",
+        "Control independiente de oscilación vertical y horizontal",
+        "Botón Sensor para modelos con ojo inteligente de presencia",
+        "Lectura completa de códigos de error mediante tecla Cancel"
+      ],
+      "pros": [
+        "Cubre decenas de variantes ARC433A1 a ARC433B70 sin programar",
+        "Incluye funciones de sensor de movimiento en gamas altas antiguas",
+        "Construcción muy resistente con cubierta protectora"
+      ],
+      "cons": [
+        "Diseño más largo y voluminoso que el ARC480A1",
+        "Algunas copias económicas tienen tapa deslizante algo holgada"
+      ],
+      "analysis": "Si tu unidad interior Daikin tiene más de diez años o pertenece a las populares series FTXS o FTXN con gas R-410A, el ARC433A1 suele ser el repuesto exacto que sustituye al original. Destaca por incorporar la clásica tapa corredera que protege los ajustes de reloj, programación horaria y borrado, además del botón específico para el sensor de presencia en modelos Emura y Ururu de generaciones anteriores.",
+      "queryES": "mando aire acondicionado Daikin ARC433A1",
+      "queryUS": "Daikin ARC433A1 remote control"
+    },
+    {
+      "name": "Daikin ARC470A1",
+      "badge": "Alternativa gama FTXB",
+      "bestFor": "Splits Daikin de entrada series FTXB-C y FTXV",
+      "signalType": "IR 38 kHz propietario Daikin",
+      "compatibilityScope": "ARC470A1, ARC470A11, ARC470A16 y series FTXB20/25/35/50C",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $14 – $21",
+      "keySpecs": [
+        "Diseño compacto sin tapa deslizante",
+        "Botón directo Powerful y modo Econo",
+        "Temporizador simplificado de encendido y apagado",
+        "Compatibilidad directa con splits FTXB"
+      ],
+      "pros": [
+        "Muy sencillo e intuitivo para usuarios que no quieren submenús",
+        "Precio ligeramente inferior al ARC480A1 y ARC433A1",
+        "Funciona al instante sin configuración"
+      ],
+      "cons": [
+        "Carece de programación semanal avanzada",
+        "No incluye control de lamas horizontales motorizadas"
+      ],
+      "analysis": "El Daikin ARC470A1 es el compañero específico de la serie FTXB-C, una de las más instaladas en viviendas de España y Latinoamérica por su excelente relación calidad-precio. Aunque muchos comandos básicos coinciden con el ARC480A1, elegir el ARC470A1 asegura que los códigos de temporizador y modo sueño respondan sin desajustes en esa placa concreta.",
+      "queryES": "mando aire acondicionado Daikin ARC470A1",
+      "queryUS": "Daikin ARC470A1 remote control"
+    },
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Universal de emergencia",
+      "bestFor": "Uso temporal o viviendas de alquiler con varios aires distintos",
+      "signalType": "IR 38 kHz multimarca",
+      "compatibilityScope": "Más de 1000 códigos, incluyendo Daikin (0740–0759)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $15",
+      "keySpecs": [
+        "Pantalla retroiluminada con temperatura y modo",
+        "Búsqueda automática y manual de código para Daikin",
+        "Teclas rápidas de frío máximo y calefacción",
+        "Compatible con Mitsubishi, Fujitsu, LG y Samsung"
+      ],
+      "pros": [
+        "Precio muy bajo y fácil de encontrar con envío rápido",
+        "Sirve como mando comodín si tienes splits de distintas marcas en casa"
+      ],
+      "cons": [
+        "Pierde botones exclusivos como Powerful, Quiet, Comfort o lectura de errores",
+        "Requiere buscar e introducir el código manualmente"
+      ],
+      "analysis": "El Chunghop KT-9018E resuelve la urgencia cuando necesitas encender el aire acondicionado hoy mismo y no quieres esperar o pagar por el repuesto específico. Con los códigos Daikin (habitualmente en el rango 0740 a 0759) controla temperatura, modo frío/calor, velocidad del ventilador y oscilación básica, pero sacrifica los modos de ahorro y diagnóstico propios de Daikin.",
+      "queryES": "Chunghop KT-9018E mando aire acondicionado",
+      "queryUS": "Chunghop KT-9018E universal AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-arc480a1-arc433a1-y-arc470a1",
+      "heading": "Cómo saber si tu Daikin necesita el ARC480A1, el ARC433A1 o el ARC470A1",
+      "level": 2,
+      "paragraphs": [
+        "Daikin utiliza el prefijo ARC seguido de tres cifras para identificar el protocolo infrarrojo de cada generación de splits. Aunque muchos comandos de encendido y temperatura coinciden entre familias, elegir el modelo exacto evita que se queden sin efecto botones como la oscilación horizontal o el modo silencioso.",
+        "La forma más rápida de acertar consiste en mirar la parte trasera del mando viejo (donde suele venir impreso el código ARC480A1, ARC480A53, ARC433A87, etc.) o consultar la etiqueta lateral de la unidad interior instalada en la pared. Si empieza por FTXF, FTXP o FTXM, tu repuesto natural es el ARC480A1. Si empieza por FTXB, corresponde al ARC470A1. Y si es una unidad más veterana de la serie FTXS o FTXN, el ARC433A1 es el que mantiene todas las teclas operativas."
+      ],
+      "bullets": [
+        "ARC480A1 (y variantes A1 a A53): gamas Sensira, Comfora y Perfera con gas R-32.",
+        "ARC470A1 (y variantes A11, A16): serie económica FTXB-C sin tapa deslizante.",
+        "ARC433A1 (y variantes A1 a A87, B70): series FTXS, FTXG y FTXN con tapa inferior corredera."
+      ],
+      "callout": {
+        "label": "Dato clave de compatibilidad",
+        "text": "Los últimos dígitos tras la letra A (por ejemplo ARC480A1 frente a ARC480A36 o ARC480A53) suelen indicar revisiones menores o presencia de función bomba de calor/solo frío, pero comparten el mismo lenguaje IR principal."
+      }
+    },
+    {
+      "id": "funciones-exclusivas-powerful-econo-quiet-y-modo-test",
+      "heading": "Funciones que solo conservas con el repuesto específico Daikin",
+      "level": 2,
+      "paragraphs": [
+        "Quien sustituye un mando Daikin por un universal barato suele notar que el equipo enfría, pero echa en falta el control fino del compresor y del nivel sonoro. El ARC480A1 conserva cuatro funciones clave que marcan la diferencia en el consumo eléctrico y el confort nocturno.",
+        "La tecla Powerful lleva el compresor inverter al máximo durante 20 minutos para climatizar rápido una habitación al llegar de la calle, volviendo después al punto previo sin intervención manual. Por el contrario, el modo Econo limita el pico de corriente máxima para evitar que salte el limitador eléctrico cuando coinciden horno, lavadora y aire acondicionado. A ello se suma el botón Quiet para reducir el ruido de la unidad exterior por la noche y la función Test mediante pulsación prolongada de Cancel, que muestra en pantalla el código alfanumérico de avería (como U4, L5 o A6) si el split deja de enfriar."
+      ]
+    },
+    {
+      "id": "configuracion-celsius-y-solucion-fallos-recepcion",
+      "heading": "Cambio de °F a °C y solución si el split no responde",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente al recibir un mando Daikin compatible nuevo es que la pantalla muestre la temperatura en grados Fahrenheit (°F) en lugar de Celsius (°C). En el ARC480A1 basta con mantener pulsados simultáneamente los botones de subir y bajar temperatura (Temp ▲ y Temp ▼) durante cinco segundos hasta que la pantalla cambie de escala.",
+        "Si tras colocar pilas nuevas el split no emite el pitido de confirmación al pulsar ON/OFF, realiza dos comprobaciones antes de devolver el mando. Primero, apunta el emisor infrarrojo hacia la cámara trasera de tu teléfono móvil mientras pulsas cualquier tecla: deberías ver un destello violeta en la pantalla del móvil. Segundo, verifica que la unidad interior no esté bloqueada en modo de emergencia o con el receptor IR obstruido por suciedad, y prueba a cortar la corriente térmica en el cuadro eléctrico durante dos minutos para reiniciar la placa receptora."
+      ]
+    },
+    {
+      "id": "original-vs-compatible-1-a-1-que-conviene-comprar",
+      "heading": "Mando original Daikin frente a compatible 1:1: qué merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "El mando original suministrado por el servicio técnico oficial de Daikin suele rondar entre 45 € y 70 € según distribuidor, mientras que un repuesto directo compatible 1:1 para ARC480A1 cuesta entre 14 € y 24 € en Amazon. A nivel de electrónica interna y protocolo infrarrojo, ambos envían exactamente los mismos códigos binarios al split.",
+        "La diferencia real está en el tacto de los botones de goma y en el contraste del plástico ABS. Para una vivienda habitual o segunda residencia, un repuesto compatible 1:1 bien valorado cumple perfectamente durante años y conserva el 100 % de las funciones, incluyendo la lectura de averías. Solo compensa pagar el recambio oficial de fábrica si buscas exactamente el mismo acabado plástico del primer día o si el equipo está en garantía de instalación comercial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu mando Daikin",
+    "paragraphs": [
+      "Antes de añadir el Daikin ARC480A1 al carrito, confirma el código exacto de tu unidad interior en la pegatina lateral derecha o inferior del split. Si ves referencias como FTXF25A, FTXF35D, FTXP25M o FTXM35R, el ARC480A1 es el repuesto directo adecuado y no tendrás que programar nada.",
+      "Evita comprar mandos universales genéricos salvo que necesites controlar varios aires de marcas distintas con un único control. Por apenas unos euros más, el repuesto dedicado ARC480A1 (o ARC433A1 en equipos anteriores a 2016) te garantiza funcionamiento inmediato, acceso completo a modos Econo y Powerful, y capacidad de diagnóstico de errores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Daikin ARC480A1 sirve si mi mando antiguo era ARC480A53 o ARC480A36?",
+      "answer": "Sí. Toda la familia ARC480A (desde ARC480A1 hasta ARC480A53) comparte el mismo protocolo infrarrojo base de Daikin para encendido, temperatura, ventilador, Econo y Powerful."
+    },
+    {
+      "question": "¿Hay que programar algún código en el ARC480A1 o ARC433A1?",
+      "answer": "No. Son repuestos dedicados que vienen preprogramados de fábrica con la trama infrarroja de Daikin; basta con insertar dos pilas AAA alcalinas y apuntar al split."
+    },
+    {
+      "question": "¿Cómo cambio la temperatura de Fahrenheit a Celsius en el Daikin ARC480A1?",
+      "answer": "Mantén pulsados al mismo tiempo los botones de subir y bajar temperatura durante unos 5 segundos hasta que el símbolo °F cambie a °C en la pantalla LCD."
+    },
+    {
+      "question": "¿Puedo usar un ARC480A1 en un aire Daikin antiguo de la serie FTXS?",
+      "answer": "Para encender y cambiar temperatura suele funcionar, pero funciones específicas como la oscilación horizontal o el sensor inteligente pueden fallar. En series FTXS es mejor comprar directamente el ARC433A1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

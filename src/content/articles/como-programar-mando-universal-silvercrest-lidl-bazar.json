@@ -1,0 +1,217 @@
+{
+  "id": 110,
+  "slug": "como-programar-mando-universal-silvercrest-lidl-bazar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar Mandos Universales SilverCrest (Lidl) y de Bazar",
+  "metaDescription": "Soluciona la pérdida del folleto en mandos SilverCrest SFB 10.1, Chunghop RM-L1130X y genéricos RM-014S+ usando búsqueda automática y teclas rápidas de marca.",
+  "primaryKeyword": "como programar mando universal silvercrest lidl",
+  "secondaryKeywords": [
+    "configurar mando universal bazar rm-014s",
+    "chunghop rm-l1130x sin manual"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal silvercrest lidl",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Chunghop RM-L1130X"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) 38 kHz",
+    "compatibility": "Televisores, TDT, DVD y decodificadores antiguos",
+    "programming": "Código 3–4 dígitos, búsqueda automática y tecla rápida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si perdiste el folleto de códigos de tu mando SilverCrest (SFB 10.1, KH 2159) o de un control genérico de bazar (RM-014S+, Chunghop RM-L1130X), puedes sincronizarlo en dos minutos mediante búsqueda automática: enciende el televisor manualmente, mantén pulsada la tecla SET (o S) junto con POWER (o la tecla de dispositivo TV) hasta que el LED quede fijo o parpadee, y pulsa POWER o CH+ repetidamente apuntando a la pantalla hasta que se apague o cambie de canal.",
+  "products": [
+    {
+      "name": "Chunghop RM-L1130X",
+      "badge": "Estándar de bazar",
+      "bestFor": "Televisores LCD/LED antiguos y pantallas de marcas blancas",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL y marcas genéricas",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "7 € – 12 € / $8 – $13",
+      "keySpecs": [
+        "Teclas de acceso rápido por marca en la botonera numérica",
+        "Búsqueda automática sin necesidad de manual impreso",
+        "Memoria no volátil que conserva el código al cambiar pilas",
+        "Alcance infrarrojo efectivo de hasta 8 metros"
+      ],
+      "pros": [
+        "Muy económico y fácil de encontrar como repuesto de emergencia",
+        "Incluye teclas directas para Samsung, LG, Sony y Philips"
+      ],
+      "cons": [
+        "No controla funciones Bluetooth ni comandos de voz",
+        "Plástico ligero y botones de goma con tacto básico"
+      ],
+      "analysis": "El Chunghop RM-L1130X es la base sobre la que se fabrican decenas de mandos vendidos en bazares y tiendas de barrio bajo distintos nombres. Su mayor ventaja técnica frente a un mando genérico sin marca es que integra una memoria ROM amplia con protocolos NEC, RC5 y Sony SIRC de televisores fabricados entre 2005 y 2023. Si extraviaste el papel con los códigos, su combinación de tecla SET + tecla numérica de marca resuelve el 80 % de los televisores más populares en menos de diez segundos.",
+      "queryES": "Chunghop RM-L1130X mando universal tv",
+      "queryUS": "Chunghop RM-L1130X universal tv remote"
+    },
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Alternativa fiable",
+      "bestFor": "Quienes buscan durabilidad superior y aprendizaje IR",
+      "signalType": "IR 38 kHz con aprendizaje",
+      "compatibilityScope": "Cualquier televisor con receptor infrarrojo (Smart TV y convencionales)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 16 € / $13 – $18",
+      "keySpecs": [
+        "Función de aprendizaje tecla a tecla (Learning)",
+        "Base de datos oficial One For All con soporte online",
+        "Soporte para televisores OLED, QLED y LED actuales",
+        "Construcción robusta con LED indicador de envío de señal"
+      ],
+      "pros": [
+        "Manuales y códigos siempre disponibles en la web oficial",
+        "Permite copiar botones concretos de Smart TV si aún funciona parte del original"
+      ],
+      "cons": [
+        "Cuesta ligeramente más que un mando básico de bazar",
+        "Tampoco incluye micrófono ni conectividad Bluetooth"
+      ],
+      "analysis": "Cuando un mando de bazar o un SilverCrest antiguo no logra mapear el botón de Home, Netflix o la entrada HDMI correcta en una pantalla moderna, el One For All Contour TV URC1210 marca una diferencia clara. Además de ofrecer códigos más actualizados que los chips genéricos, incorpora diodo receptor para clonar comandos individuales desde otro control, evitando el problema típico de quedarse sin acceso al menú de configuración.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All Contour TV URC1210"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-silvercrest-y-mandos-bazar",
+      "heading": "Cómo identificar tu mando SilverCrest o de bazar antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos universales vendidos en supermercados Lidl bajo la marca SilverCrest (como los populares SFB 10.1 A1, SFB 10.1 B2, SFB 10.1 C3 o los antiguos KH 2159) comparten una arquitectura de programación muy distinta a la de los mandos chinos de bazar como el RM-014S+, RM-L1130X o URC-11C. Aunque todos emiten impulsos infrarrojos estándar de 38 kHz, la tecla maestra que abre el modo de programación cambia según el fabricante OEM que diseñó la placa.",
+        "Antes de pulsar botones al azar, revisa la parte trasera o el interior de la tapa de las pilas. Los modelos SilverCrest suelen tener un botón dedicado llamado S o SETUP en la zona superior o central, acompañado de teclas de dispositivo (TV, VCR, DVD, SAT/CBL, AUX). En cambio, los mandos de bazar simplificados suelen usar una tecla roja o gris marcada como SET junto al botón de encendido POWER, y prescinden del selector de varios equipos porque están dedicados exclusivamente al televisor."
+      ],
+      "bullets": [
+        "SilverCrest SFB 10.1 (Lidl): utiliza la tecla S (mantener 3 segundos) y dispone de pantalla LCD en los modelos avanzados o LED rojo en los compactos.",
+        "Chunghop RM-L1130X / RM-L919: emplea la combinación SET + POWER o pulsación directa sobre la marca impresa en el teclado numérico.",
+        "Genéricos RM-014S+ / Huayu: funcionan manteniendo SET + TV (o SET durante 5 segundos) hasta que el indicador rojo empieza a parpadear de forma rítmica."
+      ]
+    },
+    {
+      "id": "metodo-busqueda-automatica-sin-manual",
+      "heading": "Método 1: Búsqueda automática de código (si perdiste el folleto)",
+      "level": 2,
+      "paragraphs": [
+        "La búsqueda automática recorre de forma secuencial toda la memoria interna del mando enviando una ráfaga de apagado (o cambio de canal) de cada marca registrada. Es el recurso definitivo cuando no tienes el papel con las tablas de 3 o 4 dígitos y tampoco conoces el fabricante real de una pantalla de marca blanca.",
+        "Enciende el televisor desde su botón físico lateral o inferior y coloca el mando a un metro y medio apuntando directamente al sensor infrarrojo del marco inferior. En mandos SilverCrest, pulsa primero la tecla del aparato (TV) y después mantén presionada la tecla S durante tres segundos hasta que el LED quede encendido de forma continua. A continuación, pulsa POWER una vez y espera un segundo; si el televisor no se apaga, vuelve a pulsar POWER (o CH+ en algunos lotes) paso a paso hasta que la pantalla responda.",
+        "En modelos de bazar como el RM-014S+, mantén pulsada la tecla SET durante 5 o 6 segundos sin soltarla mientras apuntas al televisor. Verás aparecer el icono de volumen en pantalla en cuanto el chip acierte con la frecuencia correcta. En ese instante exacto debes soltar el botón SET y confirmar con OK o SET de nuevo para fijar el código en la memoria."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si pasas de largo el código correcto durante la búsqueda manual paso a paso, muchos mandos SilverCrest permiten retroceder pulsando CH- o VOL- antes de guardar con la tecla S o OK."
+      }
+    },
+    {
+      "id": "teclas-rapidas-y-codigos-frecuentes",
+      "heading": "Método 2: Teclas rápidas de marca y tabla de códigos base",
+      "level": 2,
+      "paragraphs": [
+        "Muchos mandos de bazar recientes (como la serie Chunghop RM-L1130X y sus clones) imprimen nombres de marcas debajo de los números del 1 al 9. Para activar esa vía rápida, mantén pulsado el botón POWER o SET al mismo tiempo que el número correspondiente a tu televisor durante 3 segundos hasta que el LED parpadee dos veces.",
+        "Si tu mando SilverCrest o genérico exige introducir un código numérico tras mantener pulsada la tecla S o SET, prueba primero los códigos maestros más extendidos para cada protocolo antes de recurrir al escaneo lento."
+      ],
+      "table": {
+        "caption": "Códigos de inicio rápido y teclas de marca habituales en mandos SilverCrest y bazar",
+        "headers": [
+          "Marca de televisor",
+          "Códigos SilverCrest (4 dígitos)",
+          "Códigos Bazar (3 dígitos)",
+          "Tecla rápida habitual (Chunghop)"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "0051, 0060, 0178, 0618",
+            "004, 009, 039, 102",
+            "SET + Tecla 1"
+          ],
+          [
+            "LG",
+            "0055, 0178, 0556, 1148",
+            "005, 012, 040, 105",
+            "SET + Tecla 2"
+          ],
+          [
+            "Sony",
+            "0000, 0011, 0505, 1505",
+            "001, 014, 043, 108",
+            "SET + Tecla 3"
+          ],
+          [
+            "Philips",
+            "0054, 0187, 0556, 1506",
+            "002, 015, 045, 112",
+            "SET + Tecla 4"
+          ],
+          [
+            "Hisense / TCL",
+            "0208, 0508, 1314, 2183",
+            "073, 088, 142, 165",
+            "SET + Tecla 7 u 8"
+          ],
+          [
+            "Panasonic",
+            "0051, 0226, 0650, 1650",
+            "003, 016, 048, 115",
+            "SET + Tecla 5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-fallos-comunes-programacion",
+      "heading": "Qué hacer si el televisor enciende pero fallan las teclas de menú o HDMI",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual que tras una búsqueda automática el mando consiga encender, apagar y subir el volumen, pero al pulsar MENU se abra la guía de canales o el botón SOURCE no cambie de puerto HDMI. Esto ocurre porque varios modelos de una misma marca comparten el código de encendido, pero cambian el mapa secundario de teclas entre generaciones.",
+        "La solución consiste en no conformarse con el primer código que apague la pantalla: anota el comportamiento, vuelve a lanzar la búsqueda automática y sigue avanzando hasta encontrar el siguiente código de la misma familia que sí responda correctamente en MENU, OK y las flechas de dirección."
+      ],
+      "bullets": [
+        "Comprueba siempre las pilas: por debajo de 2,4 V en conjunto, el diodo IR pierde alcance y el mando abandona el modo programación a mitad del proceso.",
+        "Verifica que tu pantalla no sea exclusivamente Bluetooth en el mando original: algunas Smart TV recientes de Xiaomi, Sony o Samsung requieren activar la recepción IR en los ajustes o apuntar sin obstáculos al receptor inferior.",
+        "Si el LED del mando SilverCrest parpadea 5 veces rápido al pulsar cualquier botón, indica bloqueo de batería baja o bloqueo de dispositivo infantil activo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene reemplazar un mando de bazar por uno superior",
+    "paragraphs": [
+      "Un mando universal económico de supermercado o bazar cumple perfectamente para televisores secundarios de dormitorio, cocina o segundas residencias donde solo necesitas encender, cambiar canales de TDT y ajustar el volumen. Sin embargo, su memoria limitada suele quedar desactualizada frente a televisores Smart TV recientes con interfaces complejas.",
+      "Si utilizas a diario plataformas como Netflix, YouTube o necesitas alternar entre barra de sonido y decodificador, te compensa dar el salto a un mando con función de aprendizaje infrarrojo o base de datos actualizable como One For All o SofaBaton. Así evitarás pelearte con códigos incompletos cada vez que cambies de equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo saber qué código quedó guardado en mi mando SilverCrest?",
+      "answer": "En la mayoría de modelos SilverCrest sin pantalla LCD, pulsa la tecla del dispositivo (por ejemplo TV), mantén pulsada la tecla S y presiona la tecla 1, 2, 3 y 4 sucesivamente contando cuántos parpadeos emite el LED rojo en cada número. Diez parpadeos suelen equivaler al dígito 0."
+    },
+    {
+      "question": "¿Sirve un mando SilverCrest de Lidl para un aire acondicionado?",
+      "answer": "No. Los mandos universales SilverCrest para TV/Audio operan con tablas de códigos de entretenimiento doméstico. Los equipos de aire acondicionado utilizan tramas infrarrojas largas con estado completo (temperatura, modo, ventilador) y requieren un mando universal específico para climatización."
+    },
+    {
+      "question": "¿Por qué se desprograma mi mando universal al cambiar las pilas?",
+      "answer": "Los modelos muy antiguos o los clones de bazar más baratos carecen de memoria EEPROM no volátil o solo retienen el código durante unos 20 a 30 segundos mediante un condensador. Cambia las pilas una a una con rapidez o anota el código válido con rotulador dentro de la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

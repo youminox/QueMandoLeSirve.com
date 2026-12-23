@@ -1,0 +1,273 @@
+{
+  "id": 2,
+  "slug": "broadlink-rm4-mini-vs-rm4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "BroadLink RM4 Mini vs RM4 Pro: ¿Solo IR o También RF 433 MHz?",
+  "metaDescription": "Comparativa técnica definitiva entre BroadLink RM4 Mini y BroadLink RM4 Pro: alcance infrarrojo, compatibilidad RF 433 MHz, sensor HTS2 y cuál elegir.",
+  "primaryKeyword": "broadlink rm4 mini vs rm4 pro",
+  "secondaryKeywords": [
+    "diferencia broadlink mini y pro",
+    "necesito radiofrecuencia 433 mhz"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: broadlink rm4 mini vs rm4 pro",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "BroadLink RM4 Pro",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz a IR 38 kHz / RF 433 MHz",
+    "compatibility": "Aires acondicionados, TV, audio IR y persianas/ventiladores RF fijos",
+    "programming": "App BroadLink + aprendizaje de señal + Alexa / Google Home"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": true,
+  "image": "/images/articles/broadlink-rm4-mini-vs-rm4-pro.webp",
+  "imageAlt": "Dos controladores inteligentes BroadLink RM4 Mini y RM4 Pro colocados lado a lado sobre una estantería clara junto a equipos de audio",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El BroadLink RM4 Mini controla únicamente dispositivos infrarrojos (televisores, aires acondicionados split y barras de sonido) en una sola habitación por unos 25 €. El BroadLink RM4 Pro añade radiofrecuencia RF 433 MHz para gobernar ventiladores de techo, persianas motorizadas, interruptores inalámbricos y tiras LED RF que no usan código variable (rolling code), costando alrededor de 45 €.",
+  "comparisonTable": {
+    "caption": "BroadLink RM4 Mini vs BroadLink RM4 Pro cara a cara",
+    "headers": [
+      "Especificación",
+      "BroadLink RM4 Mini",
+      "BroadLink RM4 Pro",
+      "SwitchBot Hub 2 (alternativa)"
+    ],
+    "rows": [
+      [
+        "Emisión Infrarroja (IR 38 kHz)",
+        "Sí (360°, hasta 8 metros)",
+        "Sí (360°, hasta 10 metros)",
+        "Sí (IR + Matter integrado)"
+      ],
+      [
+        "Radiofrecuencia (RF 433 MHz)",
+        "No",
+        "Sí (RF 433 MHz fijo, 315 MHz en US)",
+        "No"
+      ],
+      [
+        "Sensor Temperatura/Humedad",
+        "Opcional (cable HTS2 aparte)",
+        "Opcional (cable HTS2 aparte)",
+        "Integrado en pantalla frontal"
+      ],
+      [
+        "Alimentación",
+        "Micro-USB 5V (cable incluido)",
+        "Micro-USB 5V (cable incluido)",
+        "USB-C 5V + adaptador"
+      ],
+      [
+        "Compatibilidad Home Assistant",
+        "Sí (integración nativa local)",
+        "Sí (integración nativa local)",
+        "Sí (Matter / Bluetooth / nube)"
+      ],
+      [
+        "Precio habitual",
+        "22 € – 28 €",
+        "42 € – 52 €",
+        "69 € – 79 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Mejor relación precio/IR",
+      "bestFor": "Automatizar TV, aire acondicionado split y equipos de salón por IR",
+      "signalType": "Wi-Fi 2.4 GHz + Infrarrojos 38 kHz",
+      "compatibilityScope": "Más de 50.000 dispositivos IR (TV, minisplit, proyectores, audio)",
+      "powerOrBattery": "Micro-USB 5V 1A (sin adaptador de pared)",
+      "priceRange": "22 € – 28 € / $24 – $29",
+      "keySpecs": [
+        "Cobertura IR omnidireccional de 360 grados hasta 8 metros",
+        "Base de datos en nube + modo aprendizaje manual de botones",
+        "Compatible con cable sensor externo BroadLink HTS2",
+        "Integración oficial con Alexa, Google Assistant y Siri Shortcuts"
+      ],
+      "pros": [
+        "Tamaño diminuto fácil de ocultar en cualquier mueble o estantería",
+        "Funciona en red local con Home Assistant sin depender de la nube",
+        "Muy fiable enviando tramas complejas de aire acondicionado"
+      ],
+      "cons": [
+        "No soporta radiofrecuencia RF para persianas o ventiladores",
+        "No incluye cargador USB de pared en la caja"
+      ],
+      "analysis": "El BroadLink RM4 Mini es la vía más económica para conectar un televisor, proyector o aire acondicionado split al móvil y asistentes de voz. Sus siete diodos IR cubren 360 grados hasta 8 metros en línea directa o por rebote. Si un equipo no figura en su base de datos, el modo aprendizaje copia el mando original botón a botón. Admite el cable sensor externo HTS2 para automatizar por temperatura y funciona en red local con Home Assistant.",
+      "queryES": "BroadLink RM4 Mini",
+      "queryUS": "BroadLink RM4 Mini"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Más versátil (IR + RF)",
+      "bestFor": "Salones con ventiladores de techo, persianas o luces RF 433 MHz",
+      "signalType": "Wi-Fi 2.4 GHz + IR 38 kHz + RF 433 MHz",
+      "compatibilityScope": "Equipos IR + dispositivos RF de código fijo (433 MHz en EU / 315 MHz US)",
+      "powerOrBattery": "Micro-USB 5V 1A (incluye soporte de pared)",
+      "priceRange": "42 € – 52 € / $44 – $49",
+      "keySpecs": [
+        "Doble radio: infrarrojos 38 kHz y radiofrecuencia 433 MHz",
+        "Capaz de atravesar paredes y muebles en comandos RF",
+        "Compatible con sensor HTS2 de temperatura y humedad",
+        "Soporte local completo en Home Assistant para IR y RF"
+      ],
+      "pros": [
+        "Centraliza en un solo aparato la tele, el aire y el ventilador de techo",
+        "La señal RF no necesita línea de visión directa",
+        "Mayor potencia de emisión IR (hasta 10 metros en espacios abiertos)"
+      ],
+      "cons": [
+        "No sirve para mandos de garaje con código evolutivo (rolling code)",
+        "Incompatible con RF 868 MHz o sistemas propietarios Zigbee/Somfy RTS"
+      ],
+      "analysis": "El BroadLink RM4 Pro duplica el tamaño del Mini para integrar una antena de radiofrecuencia de 433 MHz y una matriz IR más potente de hasta 10 metros. Permite controlar ventiladores de techo, estores básicos y pantallas de proyector motorizadas incluso atravesando tabiques ligeros. Eso sí, solo clona códigos RF fijos: no sirve para mandos de garaje con código evolutivo (rolling code) ni para protocolos cifrados como Somfy RTS.",
+      "queryES": "BroadLink RM4 Pro",
+      "queryUS": "BroadLink RM4 Pro"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Alternativa con Matter",
+      "bestFor": "Ecosistemas Apple HomeKit / Matter que buscan sensor integrado",
+      "signalType": "Wi-Fi 2.4 GHz + IR + Matter",
+      "compatibilityScope": "Equipos IR estándar + dispositivos Bluetooth SwitchBot",
+      "powerOrBattery": "USB-C (incluye cable con sensor y adaptador)",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Puente Matter oficial compatible con Apple Home, Alexa y Google",
+        "Pantalla LED frontal con temperatura, humedad y sensor de luz",
+        "Dos botones táctiles programables en el frontal",
+        "Conector USB-C moderno con adaptador de corriente incluido"
+      ],
+      "pros": [
+        "Expone el aire acondicionado IR directamente en Apple Home mediante Matter",
+        "No requiere comprar sensor externo aparte ni cargador de pared"
+      ],
+      "cons": [
+        "Casi el triple de caro que el BroadLink RM4 Mini",
+        "No incluye radiofrecuencia RF 433 MHz"
+      ],
+      "analysis": "Si buscas integrar un aire acondicionado split en Apple HomeKit sin servidores intermedios, el SwitchBot Hub 2 ofrece soporte nativo con Matter. Incluye sensor de temperatura y humedad en su cable USB-C, adaptador de corriente y pantalla frontal. Su potencia IR equivale a la del RM4 Mini, aunque carece de radiofrecuencia RF 433 MHz y cuesta bastante más.",
+      "queryES": "SwitchBot Hub 2",
+      "queryUS": "SwitchBot Hub 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ir-vs-rf",
+      "heading": "La diferencia clave: solo infrarrojos (IR) o también radiofrecuencia (RF 433 MHz)",
+      "level": 2,
+      "paragraphs": [
+        "Apunta el mando original hacia la cámara del móvil y pulsa cualquier tecla: si ves una luz violeta parpadeando en el diodo frontal, es infrarrojo y te basta el RM4 Mini.",
+        "Si no hay destello y el mando funciona incluso tapando el frontal, usa radiofrecuencia y necesitas el RM4 Pro (siempre que trabaje a 433 MHz con código fijo)."
+      ],
+      "bullets": [
+        "Equipos casi siempre IR: televisores, aires acondicionados split, barras de sonido, proyectores y decodificadores TDT.",
+        "Equipos frecuentemente RF 433 MHz: ventiladores de techo, pantallas motorizadas de proyector, estores eléctricos básicos y tiras LED con mando sin diodo visible."
+      ]
+    },
+    {
+      "id": "alcance-y-ubicacion",
+      "heading": "Alcance real, línea de visión y ubicación en la estancia",
+      "level": 2,
+      "paragraphs": [
+        "La señal IR no atraviesa muebles ni paredes; colócalo en una mesa abierta para cubrir televisor y split (hasta 8 m en Mini y 10 m en Pro).",
+        "La señal RF 433 MHz del RM4 Pro sí atraviesa tabiques ligeros hasta 15-20 metros para controlar ventiladores de techo o estores."
+      ],
+      "callout": {
+        "label": "Cuidado con el mueble de la tele",
+        "text": "Nunca metas un BroadLink RM4 Mini dentro de un mueble cerrado con cristal opaco o madera para ocultarlo: bloquearás por completo los comandos IR hacia el aire acondicionado y la pantalla."
+      }
+    },
+    {
+      "id": "cable-sensor-hts2-y-alimentacion",
+      "heading": "El sensor de temperatura HTS2 y qué incluye exactamente la caja",
+      "level": 2,
+      "paragraphs": [
+        "Un punto que genera devoluciones frecuentes es pensar que ambos modelos miden la temperatura de serie. Ninguno de los dos lleva termómetro interno en la carcasa base. Para ver los grados y la humedad en la app de BroadLink o en Alexa, debes adquirir la versión que incluye el cable USB HTS2 (un pequeño módulo blanco intercalado en el cable Micro-USB).",
+        "También debes saber que ni el RM4 Mini ni el RM4 Pro incluyen el adaptador de enchufe a la pared en la mayoría de lotes europeos y americanos, solo el cable USB. Cualquier cargador antiguo de teléfono de 5V y 1A sirve, pero evita alimentarlos desde el puerto USB de servicio de un televisor si quieres que el controlador siga conectado cuando apagas la pantalla."
+      ]
+    },
+    {
+      "id": "app-alexa-google-y-home-assistant",
+      "heading": "Integración con Alexa, Google Home y Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "Una vez enlazado a tu red Wi-Fi de 2.4 GHz (no son compatibles con redes de 5 GHz puras), los dispositivos configurados en la app BroadLink se exportan automáticamente a Alexa y Google Home mediante sus respectivas skills. Así puedes pedir «Alexa, pon el aire a 24 grados» o «Ok Google, apaga la tele».",
+        "Para usuarios de domótica avanzada, ambos modelos brillan en Home Assistant. Tras realizar el emparejamiento inicial Wi-Fi, puedes bloquearles el acceso a internet en el router y enviar paquetes IR o RF aprendidos de forma 100 % local y sin latencia."
+      ],
+      "table": {
+        "caption": "Qué mandos RF puede y no puede clonar el BroadLink RM4 Pro",
+        "headers": [
+          "Tipo de mando RF",
+          "Frecuencia habitual",
+          "¿Compatible con RM4 Pro?"
+        ],
+        "rows": [
+          [
+            "Ventilador de techo estándar",
+            "433.92 MHz código fijo",
+            "Sí, clonado directo en la app"
+          ],
+          [
+            "Enchufe inalámbrico económico",
+            "433.92 MHz EV1527",
+            "Sí, alta tasa de éxito"
+          ],
+          [
+            "Puerta de garaje comunitaria",
+            "433 / 868 MHz Rolling Code",
+            "No, por seguridad cambia el código cada pulsación"
+          ],
+          [
+            "Persianas Somfy RTS",
+            "433.42 MHz cifrado",
+            "No, usa frecuencia y cifrado propietarios"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto y criterios antes de elegir entre RM4 Mini y RM4 Pro",
+    "paragraphs": [
+      "Elige el BroadLink RM4 Mini si tu único objetivo es controlar el aire acondicionado split, el televisor, el proyector o el equipo de música de una habitación concreta. Pagarás la mitad que por el Pro, ocupará menos espacio sobre la consola y tendrás exactamente la misma fiabilidad infrarroja y compatibilidad con Alexa, Google Home y Home Assistant.",
+      "Da el salto al BroadLink RM4 Pro únicamente si tienes dispositivos confirmados por radiofrecuencia de 433 MHz de código fijo en casa —como un ventilador de techo, una pantalla de proyección motorizada o interruptores RF— o si necesitas un alcance IR ligeramente mayor en un salón diáfano muy amplio. Antes de comprar el Pro para persianas o puertas, verifica en la etiqueta trasera del mando original que trabaja a 433 MHz y que no es un sistema de código variable (rolling code), ya que en ese escenario tampoco te servirá."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo controlar dos habitaciones distintas con un solo BroadLink RM4 Mini?",
+      "answer": "No para equipos infrarrojos. La señal IR necesita visión directa dentro de la misma estancia y no atraviesa paredes. Necesitarás un RM4 Mini por cada habitación donde tengas un aire acondicionado o televisor."
+    },
+    {
+      "question": "¿El BroadLink RM4 Pro sirve para abrir la puerta del garaje?",
+      "answer": "En la inmensa mayoría de garajes modernos, no. Los mandos de garaje actuales usan códigos evolutivos (rolling code) que cambian en cada pulsación por seguridad y no pueden clonarse en el RM4 Pro."
+    },
+    {
+      "question": "¿Funcionan con redes Wi-Fi de 5 GHz o routers de doble banda?",
+      "answer": "Solo operan en la banda de 2.4 GHz. Si tu router unifica 2.4 GHz y 5 GHz bajo el mismo nombre (Band Steering), conviene separar temporalmente las bandas o acercar el móvil durante la configuración inicial."
+    },
+    {
+      "question": "¿Se puede usar el RM4 Mini sin el cable sensor HTS2?",
+      "answer": "Sí, el cable HTS2 es un accesorio opcional. Sin él puedes encender, apagar y cambiar temperatura del aire acondicionado normalmente, pero no verás la temperatura ambiente actual en la aplicación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

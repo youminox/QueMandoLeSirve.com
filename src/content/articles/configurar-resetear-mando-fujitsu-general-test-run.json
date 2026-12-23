@@ -1,0 +1,192 @@
+{
+  "id": 142,
+  "slug": "configurar-resetear-mando-fujitsu-general-test-run",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Guía del Mando Fujitsu y General: Reset, Código de Señal A/B y Funciones",
+  "metaDescription": "Soluciona interferencias entre dos splits Fujitsu cambiando el canal A/B/C/D en el mando, usa el botón Reset con clip y configura el modo 10°C Heat.",
+  "primaryKeyword": "resetear configurar mando aire acondicionado fujitsu",
+  "secondaryKeywords": [
+    "boton reset acl fujitsu general",
+    "mando fujitsu ar-reb1e codigo señal"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre resetear configurar mando aire acondicionado fujitsu",
+  "amazonBrandsModels": [
+    "Fujitsu AR-REB1E",
+    "Fujitsu AR-RY12"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) con selector de código A / B / C / D",
+    "compatibility": "Splits y multisplits Fujitsu, General y Fuji Electric",
+    "programming": "Reset ACL con clip + combinación física de botones para código"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resetear un mando Fujitsu o General, introduce la punta de un clip en el pequeño orificio hundido marcado como RESET o ACL hasta que aparezcan todos los iconos en pantalla. Si un mando enciende dos equipos a la vez, cambia el código de señal (A, B, C o D) manteniendo pulsado TEMP + MODE o el botón SET/CLOCK según el modelo, y confirma apuntando al split.",
+  "products": [
+    {
+      "name": "Fujitsu AR-REB1E",
+      "badge": "Repuesto oficial moderno",
+      "bestFor": "Splits Fujitsu y General de series actuales (ASY / ASHG) con modo 10°C Heat",
+      "signalType": "IR con soporte de códigos A/B/C/D",
+      "compatibilityScope": "Aires acondicionados Fujitsu, General y Fuji Electric compatibles",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "18 € – 26 € / $19 – $28",
+      "keySpecs": [
+        "Incluye botón físico dedicado para función 10°C Heat y Low Noise",
+        "Selector de código de señal A/B/C/D para evitar interferencias",
+        "Orificio RESET frontal accesible con un clip",
+        "Pantalla LCD de alto contraste con reloj y programador semanal"
+      ],
+      "pros": [
+        "Acceso directo a todas las funciones avanzadas de fábrica sin menús ocultos",
+        "Calidad de botones y alcance infrarrojo idénticos al equipo original"
+      ],
+      "cons": [
+        "No incluye retroiluminación en la pantalla LCD"
+      ],
+      "analysis": "El Fujitsu AR-REB1E es uno de los mandos más extendidos en instalaciones domésticas y de oficina de Fujitsu y General. A diferencia de los mandos universales genéricos que solo permiten subir o bajar temperatura y encender el compresor, el AR-REB1E conserva las funciones de bajo ruido exterior, el modo Economy y el ajuste de lamas verticales/horizontales, además de permitir la conmutación de canales A/B/C/D cuando hay dos unidades interiores en una misma estancia.",
+      "queryES": "mando aire acondicionado fujitsu ar-reb1e",
+      "queryUS": "fujitsu ar-reb1e remote control"
+    },
+    {
+      "name": "Fujitsu AR-RY12",
+      "badge": "Serie clásica",
+      "bestFor": "Sustitución de mandos antiguos Fujitsu y General con tapa deslizante",
+      "signalType": "IR estándar",
+      "compatibilityScope": "Equipos Fujitsu / General de generaciones anteriores",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "15 € – 22 € / $17 – $24",
+      "keySpecs": [
+        "Botones empotrados ACL y TEST RUN bajo tapa",
+        "Compatible con múltiples referencias AR-RY (AR-RY3, AR-RY12, AR-RY13)",
+        "Modo Sleep y temporizador On/Off sencillo"
+      ],
+      "pros": [
+        "Muy intuitivo para usuarios que prefieren controles básicos sin exceso de iconos",
+        "Económico y fácil de encontrar en versiones de reemplazo directo"
+      ],
+      "cons": [
+        "En algunos modelos de reemplazo genérico no funciona el cambio de código A/B/C/D"
+      ],
+      "analysis": "Para equipos Fujitsu o General con más años de servicio, la serie AR-RY12 ofrece un reemplazo directo sin necesidad de introducir códigos universales. Basta con colocar dos pilas AAA nuevas para recuperar el control del split, incluyendo las funciones de temporizador y oscilación de lamas.",
+      "queryES": "mando fujitsu ar-ry12",
+      "queryUS": "fujitsu ar-ry12 remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-hacer-reset-acl-mando-fujitsu",
+      "heading": "Cómo usar el botón RESET / ACL paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pantalla del mando Fujitsu se queda congelada, muestra símbolos incoherentes tras un cambio de pilas o el split deja de responder aunque la pila tenga carga, el reinicio físico mediante el botón ACL (All Clear) o RESET devuelve el microcontrolador del mando a su estado de fábrica.",
+        "Este botón siempre está hundido al ras de la carcasa para evitar pulsaciones accidentales. En los modelos modernos como el AR-REB1E suele ubicarse debajo de la tapa de las teclas secundarias o junto al compartimento de las pilas; en los antiguos está junto al botón TEST RUN."
+      ],
+      "bullets": [
+        "Retira las pilas durante 30 segundos y vuelve a colocar pilas alcalinas nuevas.",
+        "Con un clip o palillo, presiona suavemente el orificio RESET / ACL durante 2 segundos.",
+        "Verás que la pantalla LCD enciende todos sus segmentos durante un instante y luego vuelve a mostrar la hora parpadeando.",
+        "Ajusta la hora con los botones de reloj (CLOCK ADJUST) y pulsa SEND o SET para confirmar."
+      ],
+      "callout": {
+        "label": "Precaución con el botón TEST RUN",
+        "text": "Justo al lado del orificio RESET suele encontrarse otro botón hundido llamado TEST RUN. No lo pulses en uso normal: sirve únicamente para que el técnico fuerce el compresor al máximo durante la instalación o revisión de carga de gas."
+      }
+    },
+    {
+      "id": "cambiar-codigo-senal-abcd-dos-splits",
+      "heading": "Cómo cambiar el código de señal A/B/C/D cuando hay dos splits juntos",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente en salones grandes u oficinas es tener dos unidades interiores Fujitsu o General instaladas en la misma sala: al pulsar encender en un mando, ambos splits pitan y cambian de temperatura a la vez. Para evitarlo, estos equipos admiten hasta cuatro canales infrarrojos independientes (A, B, C y D).",
+        "De fábrica, tanto los mandos como las unidades interiores vienen configurados en el código A. Para separar su control, debes cambiar el código en uno de los mandos y transmitir la orden a la unidad interior correspondiente mientras el equipo está conectado a la corriente."
+      ],
+      "table": {
+        "caption": "Secuencia habitual para cambiar el código de señal en mandos Fujitsu / General",
+        "headers": [
+          "Paso",
+          "Acción en el mando (AR-REB1E / similares)",
+          "Respuesta esperada"
+        ],
+        "rows": [
+          [
+            "1",
+            "Apaga el otro split o desconéctalo temporalmente del cuadro eléctrico",
+            "Evita que ambos equipos reciban el nuevo código"
+          ],
+          [
+            "2",
+            "Mantén pulsado MODE durante 5 segundos",
+            "Parpadea la letra de código (A, B, C o D) en la pantalla"
+          ],
+          [
+            "3",
+            "Pulsa TEMP ▲ o ▼ para elegir B (o C/D)",
+            "Cambia el canal mostrado en el LCD"
+          ],
+          [
+            "4",
+            "Pulsa MODE de nuevo o apunta al split y pulsa START/STOP",
+            "El split emite un pitido largo confirmando el nuevo canal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funcion-10-grados-heat-y-bloqueo-infantil",
+      "heading": "Qué es el modo 10°C Heat y cómo quitar el bloqueo de teclas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos mandos Fujitsu incluyen un botón dedicado llamado '10°C HEAT'. Esta función no es una avería ni un límite de temperatura mínima: está pensada para segundas residencias o habitaciones vacías en invierno. Mantiene la estancia exactamente a 10 °C para evitar que la temperatura baje de cero y se congelen tuberías o aparezca humedad extrema, consumiendo muy poca energía.",
+        "Si ves el icono de un candado o llave en la pantalla y los botones no responden, el bloqueo infantil está activado. En la mayoría de mandos Fujitsu y General se activa y desactiva manteniendo pulsados simultáneamente los botones TEMP ▲ y TEMP ▼ durante 3 segundos, o manteniendo pulsado el botón MODE/FAN según la serigrafía del modelo."
+      ]
+    },
+    {
+      "id": "comprobar-emisor-ir-con-camara-movil",
+      "heading": "Cómo comprobar si el mando emite señal antes de comprar repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de asumir que el receptor del aire acondicionado está estropeado o comprar un mando nuevo, realiza la prueba de la cámara. Abre la aplicación de cámara de tu teléfono móvil (en iPhone usa la cámara frontal para evitar el filtro infrarrojo de la trasera; en Android suele funcionar cualquiera) y apunta el LED frontal del mando hacia la lente.",
+        "Al pulsar cualquier botón en el mando Fujitsu, deberías ver un destello violeta o blanco parpadeante en la pantalla del móvil. Si no hay luz, revisa los muelles del portapilas por si hay sulfatación; si hay luz pero el split no pita, comprueba si el mando se cambió por error al código B, C o D."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un mando de repuesto Fujitsu sin perder funciones",
+    "paragraphs": [
+      "Si el mando original sufrió una caída o la pantalla LCD tiene manchas negras, busca siempre la referencia exacta impresa en la parte trasera (por ejemplo, AR-REB1E, AR-RY12 o AR-RAE1E). Los mandos compatibles específicos para Fujitsu no requieren introducir códigos: funcionan nada más insertar las pilas.",
+      "Evita los mandos universales genéricos de supermercado si utilizas el programador semanal, el modo 10°C Heat o necesitas separar dos splits mediante códigos A/B/C/D, ya que los universales económicos solo emiten en el canal A estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi aire Fujitsu no responde aunque el mando enciende la pantalla?",
+      "answer": "Las dos causas más habituales son que el mando haya cambiado accidentalmente de canal A/B/C/D (y el split siga esperando señal en el canal A) o que las pilas tengan suficiente voltaje para el LCD pero no para el diodo infrarrojo. Realiza un Reset ACL con pilas nuevas."
+    },
+    {
+      "question": "¿Sirve un mando Fujitsu para un aire acondicionado General o Fuji Electric?",
+      "answer": "Sí, en la gran mayoría de modelos residenciales. Fujitsu General fabrica bajo las tres marcas compartiendo exactamente los mismos receptores y códigos infrarrojos en sus gamas equivalentes."
+    },
+    {
+      "question": "¿Cómo desactivo el modo 10°C Heat si se quedó activado?",
+      "answer": "Pulsa el botón START/STOP para detener la función o vuelve a pulsar el botón 10°C HEAT / MODE para regresar al modo de calefacción o refrigeración normal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": 16,
+  "slug": "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Sensibo Sky vs Tado° V3+: ¿Cuál Domotiza Mejor tu Aire?",
+  "metaDescription": "Duelo directo entre Sensibo Sky y Tado° Smart AC Control V3+: instalación, pantalla física, Apple HomeKit, suscripciones, geolocalización y ahorro energético.",
+  "primaryKeyword": "sensibo sky vs tado v3+",
+  "secondaryKeywords": [
+    "mejor controlador wifi aire acondicionado",
+    "sensibo o tado homekit suscripcion"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: sensibo sky vs tado v3+",
+  "amazonBrandsModels": [
+    "Sensibo Sky",
+    "Tado Smart AC Control V3+",
+    "Sensibo Air PRO"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz + Emisor IR 38 kHz",
+    "compatibility": "Cualquier aire acondicionado split o portátil con mando IR",
+    "programming": "App iOS/Android con detección automática de mando"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1701,
+  "requiresImage": true,
+  "image": "/images/articles/sensibo-sky-vs-tado-v3-control-aire-acondicionado.webp",
+  "imageAlt": "Dos controladores inteligentes blancos minimalistas para aire acondicionado instalados sobre pared clara junto a un split moderno",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Tado° Smart AC Control V3+ gana para la mayoría de hogares gracias a su pantalla táctil LED en la pared, su integración nativa con Apple HomeKit sin puentes extra y su compatibilidad con sistemas de calefacción Tado°. Sensibo Sky es mejor si buscas un módulo más compacto y económico con geofencing gratuito sin suscripción mensual obligatoria, aunque si necesitas HomeKit en Sensibo deberás subir al Sensibo Air PRO.",
+  "comparisonTable": {
+    "caption": "Duelo cara a cara: Sensibo Sky vs Tado° Smart AC Control V3+ vs Sensibo Air PRO",
+    "headers": [
+      "Característica",
+      "Sensibo Sky",
+      "Tado° Smart AC Control V3+",
+      "Sensibo Air PRO"
+    ],
+    "rows": [
+      [
+        "Pantalla y control físico",
+        "No (solo app y voz)",
+        "Sí (matriz LED táctil en pared)",
+        "No (solo app y voz)"
+      ],
+      [
+        "Apple HomeKit nativo",
+        "No",
+        "Sí",
+        "Sí"
+      ],
+      [
+        "Alexa y Google Home",
+        "Sí",
+        "Sí",
+        "Sí"
+      ],
+      [
+        "Geolocalización (Geofencing)",
+        "Gratis en app básica",
+        "Requiere Auto-Assist (suscripción)",
+        "Gratis en app básica"
+      ],
+      [
+        "Sensores integrados",
+        "Temperatura y humedad",
+        "Temperatura y humedad",
+        "Temp., humedad + CO2/TVOC"
+      ],
+      [
+        "Alimentación",
+        "Micro-USB 5V",
+        "Micro-USB 5V",
+        "USB-C 5V"
+      ],
+      [
+        "Precio aprox.",
+        "79 € – 99 € / $85 – $105",
+        "89 € – 109 € / $95 – $119",
+        "129 € – 149 € / $139 – $159"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tado° Smart AC Control V3+",
+      "badge": "Ganador global HomeKit y pared",
+      "bestFor": "Hogares con Apple HomeKit, invitados que prefieren botones en pared o ecosistemas Tado°",
+      "signalType": "Wi-Fi 2.4 GHz + Emisor IR 360°",
+      "compatibilityScope": "Splits, unidades de ventana y portátiles con mando IR con pantalla",
+      "powerOrBattery": "Cable USB 5V con adaptador de pared incluido",
+      "priceRange": "89 € – 109 € / $95 – $119",
+      "keySpecs": [
+        "Matriz LED táctil blanca oculta tras plástico mate",
+        "Compatible nativo con Apple HomeKit, Google Assistant y Alexa",
+        "Sensores precisos de temperatura y humedad relativa",
+        "Informes de clima y confort ambiental en la app"
+      ],
+      "pros": [
+        "Permite subir o bajar grados tocando la pared sin abrir el móvil",
+        "Integración impecable en la app Casa de Apple (HomeKit)",
+        "Si ya usas termostatos Tado° de caldera o radiadores, todo convive en una sola app"
+      ],
+      "cons": [
+        "La automatización automática por ubicación y ventana abierta exige suscripción Auto-Assist",
+        "Requiere cable USB enchufado cerca del dispositivo"
+      ],
+      "analysis": "El Tado° Smart AC Control V3+ destaca desde el primer vistazo por su diseño industrial: parece un termostato de pared minimalista gracias a su matriz de LEDs blancos que se ilumina únicamente al tocar el frontal capacitivo. Esa pantalla física marca una diferencia enorme en la convivencia diaria: si entra alguien sin la aplicación instalada en su teléfono, puede encender el split o cambiar la temperatura tocando el panel como un termostato tradicional. Además, añade compatibilidad directa con Apple HomeKit sin necesidad de hubs adicionales, permitiendo crear escenas en Siri o automatizaciones locales si tienes un HomePod o Apple TV. Su punto débil es comercial: funciones como el apagado totalmente automático al salir de casa (sin confirmación manual) o la detección automática de ventana abierta forman parte del plan de pago Auto-Assist, aunque la app gratuita permite enviar notificaciones para confirmar con un toque.",
+      "queryES": "Tado Smart AC Control V3+ climatizacion",
+      "queryUS": "Tado Smart AC Control V3+"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Mejor sin suscripción para geofencing",
+      "bestFor": "Usuarios Android/Alexa/Google que buscan automatización gratuita sin pantalla física",
+      "signalType": "Wi-Fi 2.4 GHz + Emisor IR multidireccional",
+      "compatibilityScope": "Más de 10.000 modelos de aire acondicionado con mando infrarrojo",
+      "powerOrBattery": "Cable Micro-USB 5V con adaptador incluido",
+      "priceRange": "79 € – 99 € / $85 – $105",
+      "keySpecs": [
+        "Tamaño ultracompacto discreto sobre mesa o pared",
+        "Programación horaria ilimitada y Climate React",
+        "Geolocalización por usuario incluida sin pagar cuota mensual",
+        "Integración con Alexa, Google Home, SmartThings e IFTTT"
+      ],
+      "pros": [
+        "Geofencing automático gratuito al entrar o salir de casa",
+        "Modo Climate React que enciende o apaga según umbrales de humedad o calor",
+        "Instalación guiada en menos de dos minutos leyendo tu mando viejo"
+      ],
+      "cons": [
+        "Sin Apple HomeKit nativo (exclusivo del Sensibo Air)",
+        "Carece de pantalla o botones físicos para control local rápido"
+      ],
+      "analysis": "El Sensibo Sky es la propuesta más directa y sin rodeos para convertir un split tradicional en un equipo conectado. Es más pequeño que el Tado° y prescinde de pantalla física, lo cual lo hace muy discreto si lo colocas sobre una estantería o mesita de noche apuntando hacia la unidad interior. Su gran ventaja frente a su rival alemán radica en la política de funciones gratuitas: la geolocalización automática (encender el aire cuando te acercas a casa y apagarlo al salir) y las programaciones semanales funcionan sin pagar suscripción mensual. Su función Climate React también resulta muy útil en zonas húmedas, ya que permite activar el modo deshumidificador automáticamente si la estancia supera cierto porcentaje de humedad o temperatura. Solo debes descartarlo si dependes de Apple HomeKit.",
+      "queryES": "Sensibo Sky controlador WiFi aire acondicionado",
+      "queryUS": "Sensibo Sky smart AC controller"
+    },
+    {
+      "name": "Sensibo Air PRO",
+      "badge": "Alternativa con calidad del aire + HomeKit",
+      "bestFor": "Quienes quieren HomeKit y geofencing gratis junto a sensor de CO2",
+      "signalType": "Wi-Fi + IR + Bluetooth LE",
+      "compatibilityScope": "Cualquier split o minisplit con mando IR",
+      "powerOrBattery": "USB-C 5V",
+      "priceRange": "129 € – 149 € / $139 – $159",
+      "keySpecs": [
+        "Soporte oficial Apple HomeKit",
+        "Sensor integrado de CO2 y compuestos orgánicos volátiles (TVOC)",
+        "Conector USB-C moderno",
+        "Compatible con sensor de habitación externo opcional"
+      ],
+      "pros": [
+        "Combina HomeKit con alertas reales de ventilación por CO2",
+        "Mantiene geofencing gratuito sin suscripción obligatoria"
+      ],
+      "cons": [
+        "Precio un 40% superior al Sensibo Sky y al Tado° V3+",
+        "Tampoco incorpora pantalla física en el módulo"
+      ],
+      "analysis": "Si te atrae la app de Sensibo pero necesitas compatibilidad con Apple HomeKit, el Sensibo Air PRO cubre ese hueco añadiendo además sensores de calidad de aire interior (CO2 y TVOC). Resulta especialmente interesante en dormitorios cerrados donde el nivel de CO2 sube durante la noche, aunque por su precio elevado solo compensa si realmente vas a aprovechar la monitorización ambiental o el ecosistema Apple.",
+      "queryES": "Sensibo Air PRO HomeKit",
+      "queryUS": "Sensibo Air PRO HomeKit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-hardware-y-diseno",
+      "heading": "Diseño, pantalla física e instalación en el salón",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Sensibo Sky como Tado° V3+ funcionan bajo el mismo principio físico: sustituyen a tu mando a distancia emitiendo las mismas órdenes infrarrojas (IR) hacia el split, pero conectados por Wi-Fi a internet. Eso obliga a que ambos dispositivos tengan línea de visión directa hacia la unidad interior y permanezcan enchufados a la corriente mediante cable USB.",
+        "La diferencia visual y práctica en el día a día es notable. Tado° V3+ está pensado para atornillarse o pegarse en la pared como un termostato clásico y permite ajustar grados o apagar el aparato tocando su panel LED frontal. Sensibo Sky es una pequeña caja blanca sin botones útiles de control (solo un LED de estado) que obliga a usar siempre el teléfono, la voz o el mando original."
+      ],
+      "bullets": [
+        "Si usas el mando físico original tras instalar Sensibo o Tado, la app puede desincronizarse hasta el siguiente cambio.",
+        "Ambos incluyen soportes de pared y adhesivos 3M, además de poder apoyarse sobre un mueble frente al aire."
+      ]
+    },
+    {
+      "id": "suscripciones-y-costes-ocultos",
+      "heading": "Suscripciones y funciones de pago: la gran diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde ambos fabricantes toman caminos opuestos. Tado° cobra una cuota mensual o anual económica por su paquete Auto-Assist, necesario si quieres que el aire se apague o encienda de forma completamente autónoma por geolocalización o cuando detecta una caída brusca de temperatura por ventana abierta. Sin pagar, recibes una notificación push para confirmar manualmente.",
+        "Sensibo Sky incluye el geofencing automático y los horarios semanales de forma gratuita de por vida. Su suscripción opcional (Sensibo Plus) añade únicamente estadísticas históricas avanzadas de ahorro, recordatorios de limpieza de filtros y ciertas automatizaciones de clima avanzadas que la mayoría de usuarios domésticos no necesita."
+      ],
+      "table": {
+        "caption": "Qué funciones son gratis y cuáles son de pago en cada plataforma",
+        "headers": [
+          "Función",
+          "Sensibo Sky",
+          "Tado° V3+"
+        ],
+        "rows": [
+          [
+            "Control remoto desde fuera de casa",
+            "Gratis",
+            "Gratis"
+          ],
+          [
+            "Programación horaria semanal",
+            "Gratis",
+            "Gratis"
+          ],
+          [
+            "Geofencing automático (sin tocar móvil)",
+            "Gratis",
+            "De pago (Auto-Assist)"
+          ],
+          [
+            "Detección de ventana abierta automática",
+            "No nativo (por caída térmica en Plus)",
+            "De pago (Auto-Assist)"
+          ],
+          [
+            "Integración Alexa / Google Home",
+            "Gratis",
+            "Gratis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-homekit-alexa-google",
+      "heading": "Ecosistemas: Apple HomeKit, Alexa y Google Home",
+      "level": 2,
+      "paragraphs": [
+        "Si tu casa gira en torno a iPhone, iPad, Siri y la app Casa de Apple, Tado° V3+ gana sin discusión al Sensibo Sky: ofrece certificación nativa HomeKit desde la caja. En Sensibo Sky necesitarías montar un servidor doméstico con Homebridge para verlo en la app Casa, o pagar más por el modelo Sensibo Air PRO.",
+        "En cambio, si utilizas altavoces Amazon Echo (Alexa) o Google Nest, tanto Sensibo Sky como Tado° V3+ responden con idéntica soltura para encender el salón por voz o preguntar la temperatura actual de la habitación."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Ambos controladores utilizan exclusivamente redes Wi-Fi de 2,4 GHz. Si tienes un router moderno con red unificada 2,4/5 GHz y falla el emparejamiento inicial, separa temporalmente la banda de 2,4 GHz."
+      }
+    },
+    {
+      "id": "veredicto-sensibo-vs-tado",
+      "heading": "Veredicto final: cuál comprar según tu casa",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Tado° Smart AC Control V3+ si valoras poder controlar la temperatura directamente desde la pared sin depender siempre del móvil, si usas Apple HomeKit o si ya tienes válvulas termostáticas Tado° en la calefacción y quieres unificar invierno y verano en la misma aplicación.",
+        "Elige el Sensibo Sky si quieres ahorrar unos euros en la compra inicial, no necesitas Apple HomeKit y te interesa activar el encendido y apagado automático por geolocalización sin pagar cuotas mensuales recurrentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de domotizar tu aire acondicionado",
+    "paragraphs": [
+      "Antes de comprar cualquiera de los dos controladores Wi-Fi, realiza una comprobación física imprescindible: tu aire acondicionado debe tener un mando a distancia infrarrojo con pantalla que muestre los grados y el modo. Ninguno de los dos es compatible con unidades centralizadas por conductos que solo cuentan con un termostato cableado en la pared, ni con splits antiguos cuyo mando carezca de pantalla digital.",
+      "Planifica también dónde enchufarás el equipo. A diferencia de un mando a distancia con pilas, tanto Sensibo Sky como Tado° V3+ requieren alimentación continua por USB (incluyen cable largo blanco y adaptador de corriente) y deben quedar dentro del rango infrarrojo del receptor del split, idealmente a menos de cinco metros y sin cortinas o estanterías bloqueando la señal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito suscripción mensual para usar Tado° V3+ desde el móvil fuera de casa?",
+      "answer": "No. Encender, apagar, cambiar la temperatura desde el trabajo y configurar horarios semanales en la app de Tado° es completamente gratuito. La suscripción Auto-Assist solo es necesaria para automatizar sin confirmación el geofencing y la detección de ventana abierta."
+    },
+    {
+      "question": "¿Sensibo Sky y Tado° V3+ funcionan si mi aire acondicionado es antiguo?",
+      "answer": "Sí, siempre que el equipo disponga de un mando a distancia infrarrojo convencional. Durante la configuración inicial apuntas tu mando viejo al dispositivo Wi-Fi y la app identifica automáticamente el protocolo de tu marca en pocos segundos."
+    },
+    {
+      "question": "¿Puedo controlar varios splits de la casa con un solo Sensibo o Tado°?",
+      "answer": "No. Al funcionar por infrarrojos, necesitas un módulo Sensibo o Tado° en cada habitación donde haya una unidad split independiente, salvo que dos equipos idénticos estén en la misma estancia abierta y apuntando al mismo ángulo."
+    },
+    {
+      "question": "¿Qué ocurre si se va el Wi-Fi o internet en casa?",
+      "answer": "Con Sensibo Sky pierdes el control remoto hasta que vuelve el router y deberás usar tu mando original de pilas. Con Tado° V3+ sigues pudiendo encender, apagar y cambiar la temperatura físicamente desde su pantalla táctil de pared (aunque sin acceso desde fuera de casa)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

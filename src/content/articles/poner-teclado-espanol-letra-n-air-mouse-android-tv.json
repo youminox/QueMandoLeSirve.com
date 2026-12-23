@@ -1,0 +1,201 @@
+{
+  "id": 132,
+  "slug": "poner-teclado-espanol-letra-n-air-mouse-android-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Configurar el Teclado en Español (Letra Ñ) en un Air Mouse",
+  "metaDescription": "Corrige el mapa de teclas desordenado en miniteclados Rii o Air Mouse conectados a Android TV y Google TV usando External Keyboard Helper o ajustes del sistema.",
+  "primaryKeyword": "poner teclado espanol letra n air mouse android tv",
+  "secondaryKeywords": [
+    "configurar idioma rii i4 i8 android tv",
+    "arreglar simbolos cambiados miniteclado tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre poner teclado espanol letra n air mouse android tv",
+  "amazonBrandsModels": [
+    "Rii i4 Mini Bluetooth",
+    "WeChip G20S Pro BT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth / RF 2.4 GHz (USB HID)",
+    "compatibility": "Android TV, Google TV, TV Box y Fire TV",
+    "programming": "Configuración de teclado físico en ajustes del sistema"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para activar la letra Ñ y arreglar los símbolos cambiados en un Air Mouse o miniteclado Rii conectado a Android TV, entra en Ajustes > Preferencias del dispositivo > Teclado, selecciona «Teclado físico» y cambia la distribución de «Inglés (EE. UU.)» a «Español». Si tu televisor oculta esta opción en el menú simplificado, instala External Keyboard Helper o Keyboard Layout Switcher para forzar el mapa español.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Miniteclado dual BT + 2.4 GHz",
+      "bestFor": "Escribir búsquedas rápidas en Android TV, Kodi y navegadores",
+      "signalType": "Bluetooth 4.0 + Receptor USB 2.4 GHz",
+      "compatibilityScope": "Android TV, Google TV, Windows, Smart TV y TV Box",
+      "powerOrBattery": "Batería recargable 700 mAh",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Teclado QWERTY completo retroiluminado con versión Ñ española",
+        "Touchpad multitáctil integrado con rueda de desplazamiento",
+        "Conmutación rápida entre Bluetooth y receptor USB",
+        "Batería interna recargable por cable USB"
+      ],
+      "pros": [
+        "Disponible con serigrafía física española (incluye tecla Ñ dedicada)",
+        "Funciona sin ocupar puertos USB cuando se enlaza por Bluetooth",
+        "Retroiluminación práctica para escribir con la luz apagada"
+      ],
+      "cons": [
+        "Android TV lo reconoce por defecto en inglés hasta ajustar el idioma",
+        "Tamaño compacto pensado para usar con ambos pulgares"
+      ],
+      "analysis": "El Rii i4 Mini Bluetooth es uno de los miniteclados más utilizados en televisores con Android TV y TV Box porque combina conectividad Bluetooth directa con un dongle USB de respaldo. Aunque compres la versión física con la tecla Ñ serigrafiada a la derecha de la L, el sistema operativo del televisor aplica inicialmente el mapa de teclado estadounidense (US-ANSI) al detectar un dispositivo HID genérico. Una vez cambias la distribución lógica a Español dentro de Android TV, todas las teclas —incluidas tildes, interrogaciones y la Ñ— coinciden con lo impreso en la goma.",
+      "queryES": "rii i4 mini teclado bluetooth espanol n",
+      "queryUS": "rii i4 mini bluetooth keyboard backlit"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Air Mouse giroscópico con voz",
+      "bestFor": "Navegación por puntero aéreo y dictado por voz en Google TV",
+      "signalType": "Bluetooth 5.0 + Receptor USB 2.4 GHz + IR Power",
+      "compatibilityScope": "TV Box Android, Nvidia Shield, Xiaomi TV Box y proyectores",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $17 – $24",
+      "keySpecs": [
+        "Giroscopio de 6 ejes para mover el cursor moviendo la muñeca",
+        "Micrófono integrado para búsqueda por voz en Google Assistant",
+        "Retroiluminación completa de botones principales",
+        "Botón de encendido con aprendizaje IR para apagar la TV"
+      ],
+      "pros": [
+        "Muy cómodo para manejar con una sola mano sin teclado voluminoso",
+        "Doble modo Bluetooth y USB 2.4 GHz sin retardo apreciable",
+        "El botón de encendido se puede clonar del mando original de la TV"
+      ],
+      "cons": [
+        "No incluye teclado alfabético físico completo",
+        "En algunos TV Box requiere desactivar el modo ratón para desplazarse en menús"
+      ],
+      "analysis": "Si prefieres no escribir letra a letra en un miniteclado y optas por un Air Mouse tradicional como el WeChip G20S Pro BT, el problema de la letra Ñ desaparece al usar su micrófono integrado o el teclado virtual en pantalla (Gboard). No obstante, su sensor giroscópico facilita muchísimo hacer clic en letras pequeñas o menús diseñados para ratón de ordenador que un mando estándar de cruceta no alcanza.",
+      "queryES": "wechip g20s pro bt air mouse android tv",
+      "queryUS": "wechip g20s pro bt air mouse remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sale-la-ene-android-tv",
+      "heading": "Por qué aparece punto y coma en lugar de la Ñ en Android TV",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas un miniteclado Rii i4, Rii i8 o un Air Mouse con teclado trasero al puerto USB o al Bluetooth de un televisor, el dispositivo envía códigos de posición estándar (scancodes), no letras dibujadas. Es el sistema operativo del televisor quien traduce cada código según la distribución de idioma activa.",
+        "El inconveniente de Android TV y Google TV es que, al detectar cualquier teclado físico externo, asignan automáticamente el layout «Inglés (EE. UU.)». Por eso, al pulsar la tecla Ñ física aparece un punto y coma (;), la arroba sale en el número 2 en vez de AltGr+2 y las tildes o signos de interrogación quedan intercambiados."
+      ]
+    },
+    {
+      "id": "pasos-ajustes-sistema-android-tv",
+      "heading": "Método 1: Cambiar la distribución desde los ajustes de Android TV / Google TV",
+      "level": 2,
+      "paragraphs": [
+        "En modelos recientes con Android TV 10, 11, 12 o Google TV (como televisores Sony, TCL, Philips, Chromecast o Xiaomi TV Box), puedes corregir el mapa de teclas sin instalar aplicaciones externas si el fabricante no ha recortado el menú:"
+      ],
+      "bullets": [
+        "Conecta primero el receptor USB del Air Mouse o emparéjalo por Bluetooth para que el televisor lo detecte activo.",
+        "Ve a Ajustes (icono de engranaje) > Preferencias del dispositivo (o Sistema) > Teclado.",
+        "Entra en «Teclado físico» y selecciona el nombre de tu dispositivo (por ejemplo, «2.4G Composite Device» o «Rii i4»).",
+        "Pulsa en «Configurar diseños de teclado» y marca únicamente «Español» (desmarca Inglés EE. UU. si aparece activado).",
+        "Abre YouTube o el navegador y prueba a pulsar la tecla Ñ y los símbolos de puntuación."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "Si tu miniteclado es una versión inglesa sin tecla Ñ física impresa, al activar el diseño Español en Android TV la letra Ñ funcionará igualmente pulsando la tecla de punto y coma (;), situada justo a la derecha de la L."
+      }
+    },
+    {
+      "id": "solucion-si-no-aparece-teclado-fisico",
+      "heading": "Método 2: Qué hacer si Android TV oculta la opción «Teclado físico»",
+      "level": 2,
+      "paragraphs": [
+        "Muchos televisores y reproductores TV Box económicos recortan el menú de Android TV y omiten la sección de teclado físico. En ese caso, cambiar el idioma del teclado virtual (Gboard) no afecta al miniteclado externo. La solución definitiva consiste en instalar una utilidad ligera desde Google Play Store o mediante archivo APK.",
+        "La herramienta más estable es Keyboard Layout Switcher (o External Keyboard Helper Pro). Una vez instalada, solo debes activarla como método de entrada predeterminado en Ajustes > Teclado > Teclado actual y elegir la distribución «Spanish (Spain)» o «Spanish (Latin America)» según la serigrafía exacta de tu mando."
+      ]
+    },
+    {
+      "id": "tabla-atajos-simbolos-teclado-espanol",
+      "heading": "Equivalencia rápida de símbolos si el teclado físico es americano",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste por error un Air Mouse o miniteclado con distribución física en inglés pero configuraste el sistema en Español para poder escribir la letra Ñ y los acentos, esta tabla te ayudará a localizar los símbolos más buscados sin adivinar:"
+      ],
+      "table": {
+        "caption": "Mapa de teclas al usar layout Español sobre un miniteclado físico US",
+        "headers": [
+          "Carácter que quieres escribir",
+          "Tecla impresa en teclado inglés (US)",
+          "Combinación necesaria"
+        ],
+        "rows": [
+          [
+            "ñ / Ñ",
+            "; : (a la derecha de la L)",
+            "Pulsación directa (o Shift + ;)"
+          ],
+          [
+            "Tilde aguda (á, é, í, ó, ú)",
+            "' \" (a la derecha de ;)",
+            "Pulsar primero ' y luego la vocal"
+          ],
+          [
+            "Arroba (@)",
+            "Número 2",
+            "AltGr + 2 (o Ctrl + Alt + 2)"
+          ],
+          [
+            "Signo de interrogación (?)",
+            "- _ (junto al 0)",
+            "Shift + tecla - _"
+          ],
+          [
+            "Barra inclinada (/)",
+            "Número 7",
+            "Shift + 7"
+          ],
+          [
+            "Guion (-) y guion bajo (_)",
+            "/ ? (junto a Shift derecho)",
+            "Directo para -, Shift para _"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona la tecla AltGr en algunos miniteclados Rii en Android TV?",
+      "answer": "Algunos firmwares de Android TV no mapean correctamente la tecla Alt derecha como AltGr. Si no puedes escribir el símbolo @ con AltGr + 2, prueba la combinación Ctrl + Alt + 2 o utiliza el teclado virtual en pantalla únicamente para introducir el correo electrónico."
+    },
+    {
+      "question": "¿Sirve esta configuración para un Amazon Fire TV Stick con teclado Bluetooth?",
+      "answer": "Fire OS también aplica por defecto el diseño en inglés a los teclados Bluetooth o USB conectados mediante cable OTG. En Fire TV no aparece el selector nativo de teclado físico, por lo que es necesario instalar una app como External Keyboard Helper para obtener la letra Ñ."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el layout Español de España y el de Latinoamérica?",
+      "answer": "Ambos incluyen la letra Ñ en el mismo lugar, pero cambian la posición de la arroba (AltGr + 2 en España frente a AltGr + Q en muchos teclados latinoamericanos) y el orden de algunos corchetes o llaves. Elige en ajustes el que coincida con lo dibujado en tu teclado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 130,
+  "slug": "consultar-codigos-error-daikin-desde-mando-arc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Consultar Códigos de Error Daikin desde el Mando (Botón Cancel)",
+  "metaDescription": "Usa el modo diagnóstico oculto de los mandos Daikin ARC (pulsando Cancel 5 segundos) para leer el código exacto de fallo (U4, L5, A6, F3) por pitido largo.",
+  "primaryKeyword": "ver codigos error daikin con el mando",
+  "secondaryKeywords": [
+    "mantener cancel 5 segundos mando daikin",
+    "diagnostico averias daikin arc480"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre ver codigos error daikin con el mando",
+  "amazonBrandsModels": [
+    "Daikin ARC480A1",
+    "Daikin ARC433A1"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz específico Daikin ARC",
+    "compatibility": "Equipos Daikin Split y Multisplit domésticos",
+    "programming": "Sin códigos (acceso directo con botón Cancel)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver los códigos de error en un aire acondicionado Daikin, apunta el mando hacia la unidad interior y mantén pulsado el botón CANCEL durante 5 segundos hasta que la pantalla muestre «00». Luego pulsa CANCEL repetidamente paso a paso; cuando el split emita un pitido largo continuo, el código que aparece en el display del mando corresponde a la avería exacta.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Daikin ARC480A1",
+      "badge": "Mando original serie moderna",
+      "bestFor": "Splits Daikin Sensira, Comfora y Perfera con función diagnóstico",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados Daikin FTXF, FTXC, FTXM y equivalentes",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "24 € – 38 € / $26 – $42",
+      "keySpecs": [
+        "Botón CANCEL dedicado para diagnóstico de averías",
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Control de flujo 3D, modo Econo y temporizador semanal",
+        "Protocolo infrarrojo propietario Daikin de trama larga"
+      ],
+      "pros": [
+        "Acceso inmediato al menú de diagnóstico sin desmontar la carcasa",
+        "Botones firmes con serigrafía resistente al desgaste",
+        "Compatible directo sin programación previa"
+      ],
+      "cons": [
+        "Precio superior frente a mandos genéricos compatibles",
+        "No incluye soporte magnético de pared en todos los packs"
+      ],
+      "analysis": "El Daikin ARC480A1 es el transmisor infrarrojo original que acompaña a la mayoría de unidades domésticas recientes de la marca. A diferencia de los controles universales baratos que solo envían órdenes básicas de encendido y temperatura, este mando incorpora la tabla interna de verificación de errores. Su tecla CANCEL ejecuta un barrido secuencial por los registros de memoria de la placa electrónica interior y exterior, permitiendo identificar fallos de comunicación, falta de refrigerante o bloqueos de ventilador antes de llamar al servicio técnico.",
+      "queryES": "mando aire acondicionado daikin arc480a1 original",
+      "queryUS": "daikin arc480a1 remote control replacement"
+    },
+    {
+      "name": "Daikin ARC433A1",
+      "badge": "Clásico con tapa deslizante",
+      "bestFor": "Equipos Daikin de generaciones anteriores (ARC433)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Series FTXS, ATXS y modelos multisplit compatibles",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 29 € / $20 – $32",
+      "keySpecs": [
+        "Acceso al modo test mediante pulsación prolongada de CANCEL",
+        "Tapa protectora para teclas secundarias de programación",
+        "Indicador acústico sincronizado con el receptor del split",
+        "Alcance efectivo de 7 a 8 metros en línea directa"
+      ],
+      "pros": [
+        "Muy sencillo de operar para leer códigos en equipos antiguos",
+        "Carcasa robusta con protección contra pulsaciones accidentales",
+        "Amplia disponibilidad de repuestos compatibles e originales"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación en la versión estándar",
+        "Requiere abrir la tapa inferior para acceder a ajustes avanzados"
+      ],
+      "analysis": "En instalaciones con más de ocho o diez años, la serie ARC433A1 sigue siendo la referencia más habitual. Aunque su diseño con tapa inferior resulta más clásico que el del ARC480A1, conserva intacto el protocolo de diagnóstico de Daikin. Al mantener presionado CANCEL bajo la tapa o en el frontal según la variante, el display pasa al modo de inspección «00» y permite recorrer toda la lista alfanumérica de averías hasta escuchar la confirmación sonora del split.",
+      "queryES": "mando daikin arc433a1 repuesto aire acondicionado",
+      "queryUS": "daikin arc433a1 air conditioner remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-entrar-modo-diagnostico-cancel",
+      "heading": "Pasos exactos para entrar en el modo diagnóstico con el botón Cancel",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un aire acondicionado o minisplit Daikin detiene el compresor y deja parpadeando el LED verde de funcionamiento en la unidad interior, la placa electrónica ya ha guardado el motivo del bloqueo en su memoria volátil. No necesitas abrir el equipo ni usar un polímetro para saber qué ocurre: la propia serie de mandos ARC integra una rutina de consulta por infrarrojos.",
+        "Para iniciar la lectura, colócate frente al receptor del split a una distancia de entre uno y tres metros, sin obstáculos de por medio, y sigue esta secuencia con precisión:"
+      ],
+      "bullets": [
+        "Mantén pulsado el botón CANCEL durante unos 5 segundos seguidos sin soltarlo.",
+        "Observa la pantalla del mando: la temperatura desaparecerá y en la zona del temporizador aparecerá el indicador «00» parpadeando.",
+        "Suelta el botón CANCEL. Ya estás dentro del modo de comprobación de códigos.",
+        "Pulsa CANCEL una sola vez de forma breve para avanzar al primer código de la lista y espera un segundo a que el equipo responda.",
+        "Repite pulsaciones cortas en CANCEL. Un pitido corto significa que ese código no está activo; dos pitidos cortos indican coincidencia parcial de categoría; un pitido largo continuo de unos 3 segundos confirma el código exacto de la avería.",
+        "Para salir del modo diagnóstico, mantén pulsado CANCEL otros 5 segundos o deja el mando inactivo durante un minuto."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si desconectas el disyuntor o enchufe del aire acondicionado antes de hacer la prueba, es muy probable que la memoria de error se borre temporalmente y el split no emita el pitido largo hasta que el fallo vuelva a producirse."
+      }
+    },
+    {
+      "id": "significado-pitidos-unidad-interior",
+      "heading": "Cómo interpretar los pitidos de la unidad interior",
+      "level": 2,
+      "paragraphs": [
+        "El intercambio entre el mando Daikin y la unidad interior es unidireccional en el plano visual: el split no envía datos de vuelta al LCD del mando, sino que responde mediante su zumbador interno cada vez que recibe una trama infrarroja con un código concreto. Por ese motivo conviene realizar la prueba en una habitación silenciosa.",
+        "Cada código que envías desde el mando va acompañado de una respuesta acústica inmediata si el receptor IR ha captado bien la señal. Si pulsas CANCEL demasiado rápido, el procesador del split puede saltarse un código o no emitir el tono a tiempo, generando confusión sobre cuál fue la última referencia enviada."
+      ],
+      "bullets": [
+        "Un pitido corto (bip): el sistema funciona bien respecto a ese parámetro o el fallo no corresponde a ese código.",
+        "Dos pitidos cortos (bip-bip): coincide la familia de error (por ejemplo, la primera letra U, L, A o F), pero no el dígito secundario.",
+        "Un pitido largo continuo (biiiip): coincidencia total. El código visible en la pantalla del mando en ese instante es la avería registrada.",
+        "Silencio total tras pulsar: el mando está fuera de ángulo, tiene pilas bajas o el receptor IR del split está bloqueado."
+      ]
+    },
+    {
+      "id": "tabla-codigos-error-daikin-frecuentes",
+      "heading": "Tabla de códigos de error Daikin más frecuentes (U4, L5, A6, F3 y otros)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez obtienes el pitido largo y anotas la pareja de letra y número que figura en el mando, puedes acotar rápidamente si se trata de un problema eléctrico menor, falta de mantenimiento o una avería seria en el compresor Inverter o la válvula de expansión."
+      ],
+      "table": {
+        "caption": "Códigos de diagnóstico Daikin habituales y su causa probable",
+        "headers": [
+          "Código",
+          "Componente afectado",
+          "Causa habitual",
+          "Primera comprobación"
+        ],
+        "rows": [
+          [
+            "00",
+            "Sistema general",
+            "Sin fallos registrados en memoria",
+            "Verificar modo de operación y consigna"
+          ],
+          [
+            "U4",
+            "Comunicación interior-exterior",
+            "Cable de interconexión flojo o placa exterior sin tensión",
+            "Revisar magnetotérmico y bornero de señal"
+          ],
+          [
+            "U0",
+            "Circuito frigorífico",
+            "Falta de gas refrigerante o fuga en tubería",
+            "Inspeccionar tuercas abocardadas y escarcha"
+          ],
+          [
+            "L5",
+            "Módulo Inverter / Compresor",
+            "Sobrecorriente en IPM o compresor bloqueado",
+            "Descartar atasco mecánico y medir bobinado"
+          ],
+          [
+            "A6",
+            "Ventilador interior",
+            "Motor turbina dañado o placa interior defectuosa",
+            "Comprobar si la turbina gira libremente"
+          ],
+          [
+            "F3",
+            "Sonda de descarga",
+            "Temperatura de descarga excesiva por poco gas o suciedad",
+            "Limpiar batería exterior y revisar carga"
+          ],
+          [
+            "E7",
+            "Ventilador exterior",
+            "Motor bloqueado por suciedad o fallo en placa exterior",
+            "Verificar aspas libres de obstrucciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-funciona-con-mandos-universales",
+      "heading": "Por qué muchos mandos universales no sirven para consultar errores",
+      "level": 2,
+      "paragraphs": [
+        "Si perdiste el mando original y compraste un mando universal económico tipo 1000-en-1 para tu Daikin, descubrirás que la mayoría carece de función de diagnóstico o que su botón Cancel únicamente cancela el temporizador. Esto ocurre porque las bases de datos genéricas copian los comandos básicos de climatización (encender, modo frío, calor, ventilador y temperatura), pero omiten las tramas de servicio técnico.",
+        "Para leer averías mediante pulsación prolongada de 5 segundos necesitas un mando original de la familia ARC (como el ARC480A1, ARC470A1 o ARC433A1) o un reemplazo dedicado 1:1 que haya clonado la memoria completa de servicio de Daikin. Si sospechas que tu mando actual no transmite bien, puedes comprobar si su diodo LED infrarrojo emite luz apuntándolo hacia la cámara trasera de tu teléfono móvil mientras pulsas cualquier tecla."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué hago si pulso Cancel 5 segundos y no aparece «00» en el mando Daikin?",
+      "answer": "Comprueba primero que las pilas AAA tengan carga suficiente y que estás pulsando el botón marcado como CANCEL (en algunos modelos antiguos está bajo la tapa deslizante). Si usas un mando universal multimarca, es probable que no soporte el modo diagnóstico de Daikin."
+    },
+    {
+      "question": "¿Puedo borrar el código de error desde el mando después de verlo?",
+      "answer": "No existe un comando directo de borrado definitivo si la avería física persiste. Al cortar la corriente eléctrica desde el cuadro general durante 3 minutos se reinicia la placa y desaparece el parpadeo, pero si el sensor o componente sigue fallando, el código volverá a saltar al arrancar el compresor."
+    },
+    {
+      "question": "¿Sirve el mando ARC480A1 para un Daikin antiguo que traía el ARC433A1?",
+      "answer": "En la gran mayoría de splits domésticos de Daikin la frecuencia base IR es compatible entre generaciones ARC para funciones básicas y lectura de errores, aunque siempre conviene verificar la referencia exacta de la unidad interior para no perder funciones específicas como el sensor de presencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

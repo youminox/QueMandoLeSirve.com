@@ -1,0 +1,199 @@
+{
+  "id": 76,
+  "slug": "como-sincronizar-mando-bluetooth-xiaomi-tv-mi-box",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Sincronizar el Mando Bluetooth de Xiaomi TV, Mi Box y Stick",
+  "metaDescription": "Aprende a enlazar desde cero el mando de Xiaomi TV, Mi Box S y Mi TV Stick (combinación Mi + Home a 20 cm) y qué hacer si el televisor no detecta el Bluetooth.",
+  "primaryKeyword": "como sincronizar mando bluetooth xiaomi tv mi box",
+  "secondaryKeywords": [
+    "emparejar mando mi tv stick",
+    "mando xiaomi no conecta bluetooth"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como sincronizar mando bluetooth xiaomi tv mi box",
+  "amazonBrandsModels": [
+    "Xiaomi XMRM-006",
+    "Xiaomi XMRM-019"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy 4.2/5.0 (y emisor IR únicamente en botón Power en modelos antiguos)",
+    "compatibility": "Xiaomi Mi TV P1/Q1/A2, Mi Box S (1ª y 2ª Gen), Mi TV Stick y TV Stick 4K",
+    "programming": "Pulsación simultánea botón Mi (o Apps) + botón Home (círculo) a 20 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar el mando Bluetooth de una Xiaomi TV, Mi Box S o Mi TV Stick, colócate a menos de 20 centímetros del dispositivo o del televisor y mantén pulsados a la vez el botón Mi (izquierda, arriba de la cruceta o botón Apps) y el botón Home (círculo, derecha) durante 5 a 10 segundos hasta escuchar un pitido o ver el aviso de conexión.",
+  "comparisonTable": {
+    "caption": "Combinación de botones según generación de mando Xiaomi",
+    "headers": [
+      "Dispositivo / Mando",
+      "Botón izquierdo",
+      "Botón derecho",
+      "Distancia recomendada"
+    ],
+    "rows": [
+      [
+        "Xiaomi Mi Box S / Mi TV Stick (XMRM-006)",
+        "Botón Mi (logo naranja o blanco)",
+        "Botón Home (círculo)",
+        "Menos de 20 cm del receptor"
+      ],
+      [
+        "Xiaomi TV P1 / A2 / Stick 4K (XMRM-019)",
+        "Botón PatchWall / Apps (cuadrados)",
+        "Botón Home (círculo)",
+        "Menos de 20 cm de la esquina inferior"
+      ],
+      [
+        "Xiaomi Mi Box 3 (modelo antiguo)",
+        "Botón Atrás (flecha)",
+        "Botón Home (círculo)",
+        "Menos de 20 cm frontal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi XMRM-006",
+      "badge": "Estándar Mi Box S y Stick",
+      "bestFor": "Mi Box S, Mi TV Stick HD y televisores Xiaomi Mi TV 4S",
+      "signalType": "Bluetooth Voz + IR encendido",
+      "compatibilityScope": "Xiaomi Mi Box S (MDZ-22-AB), Mi TV Stick (MDZ-24-AA), Mi TV 4A/4S",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "12 botones minimalistas con acceso directo a Netflix y Prime Video",
+        "Micrófono integrado para Google Assistant por Bluetooth",
+        "Emparejamiento por proximidad con botones Mi + Home",
+        "Cuerpo ligero de policarbonato mate"
+      ],
+      "pros": [
+        "Económico y fácil de conseguir como repuesto exacto",
+        "Respuesta rápida en Android TV sin necesidad de apuntar al stick",
+        "Botón de encendido compatible con IR en modelos Mi TV"
+      ],
+      "cons": [
+        "Tapa de pilas algo frágil tras muchas caídas",
+        "Sin teclado numérico para usuarios acostumbrados a TDT clásica"
+      ],
+      "analysis": "El Xiaomi XMRM-006 es el control remoto Bluetooth más extendido del ecosistema Xiaomi para reproductores HDMI y televisores de la serie 4S. Como casi toda su operación depende exclusivamente de radiofrecuencia Bluetooth (salvo el botón de encendido que emite un pulso infrarrojo en ciertos modelos), resulta imprescindible que el emparejamiento se complete correctamente o el stick quedará inutilizable hasta conectarle un ratón USB o la app del móvil.",
+      "queryES": "Xiaomi XMRM-006 mando original",
+      "queryUS": "Xiaomi XMRM-006 Mi Box S remote"
+    },
+    {
+      "name": "Xiaomi XMRM-019",
+      "badge": "Modelo 360° con teclado numérico",
+      "bestFor": "Televisores Xiaomi TV P1, Q1, A2 y F2",
+      "signalType": "Bluetooth 360°",
+      "compatibilityScope": "Xiaomi Smart TV P1 (32/43/55), Q1, A2, Mi TV Stick 4K",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 22 € / $15 – $23",
+      "keySpecs": [
+        "Incluye teclado numérico completo 0-9 para canales TDT",
+        "Botones directos para Netflix, Prime Video y PatchWall",
+        "Micrófono integrado de alta sensibilidad",
+        "Alcance Bluetooth de 360 grados hasta 10 metros"
+      ],
+      "pros": [
+        "Mucho más cómodo para alternar entre streaming y televisión en directo",
+        "No requiere apuntar al televisor gracias al Bluetooth 360°",
+        "Construcción sólida y ergonómica"
+      ],
+      "cons": [
+        "Ligeramente más largo que el XMRM-006",
+        "Algunas variantes de Xiaomi TV A2 cambian el botón Mi por el icono de Apps"
+      ],
+      "analysis": "Diseñado para la gama de televisores Xiaomi TV P1, Q1 y A2, el XMRM-019 soluciona la mayor carencia del mando minimalista de las Mi Box: incorpora botones numéricos del 0 al 9 y teclas de salto de canal para usar el sintonizador TDT o decodificadores externos. Utiliza Bluetooth 360° para todas sus funciones, así que incluso si el televisor está colgado en la pared o el Stick escondido detrás del panel, la señal atraviesa sin problemas.",
+      "queryES": "Xiaomi XMRM-019 mando original P1",
+      "queryUS": "Xiaomi XMRM-019 Bluetooth remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-proximidad-mando-xiaomi",
+      "heading": "Por qué debes acercar el mando a 20 centímetros para emparejarlo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los televisores tradicionales que usan infrarrojos desde el primer segundo, los reproductores Mi Box S, Mi TV Stick y la mayoría de Xiaomi Smart TV dependen de un enlace Bluetooth Low Energy (BLE) para casi todas las teclas. Durante el modo de emparejamiento, Xiaomi aplica un filtro de proximidad por intensidad de señal (RSSI) para evitar que tu mando se conecte por accidente al televisor de un vecino o a otro reproductor cercano.",
+        "Si intentas sincronizar el mando desde el sofá a tres metros de distancia, el receptor Bluetooth del Xiaomi TV Stick —que suele quedar oculto detrás del televisor entre cables HDMI y blindaje metálico— recibirá una señal demasiado débil y abortará la vinculación."
+      ],
+      "bullets": [
+        "En Mi TV Stick o Mi Box S, apunta y acerca el mando directamente detrás o al lado del dispositivo HDMI.",
+        "En televisores Xiaomi TV P1/A2, acerca el mando a menos de 20 cm del marco inferior central donde se aloja la antena Bluetooth."
+      ]
+    },
+    {
+      "id": "procedimiento-sincronizacion-mi-home",
+      "heading": "Pasos exactos para sincronizar el mando Xiaomi (Mi + Home)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, asegúrate de que el televisor o la Mi Box esté completamente encendido y mostrando la pantalla de inicio de Android TV o Google TV (o la pantalla de bienvenida inicial que pide pulsar ambos botones). Coloca pilas alcalinas AAA nuevas, ya que unas pilas con carga baja permiten encender la luz pero cortan la radio Bluetooth en pleno enlace.",
+        "Sigue esta secuencia sin prisas para completar el registro:"
+      ],
+      "bullets": [
+        "Sitúa el mando a unos 15-20 cm del Mi TV Stick, Mi Box o marco inferior de la Xiaomi TV.",
+        "Localiza el botón izquierdo bajo la fila superior o sobre la cruceta (lleva las letras 'Mi' o un icono de cuadrados/PatchWall) y el botón derecho con un círculo (Home).",
+        "Pulsa ambos botones al mismo tiempo y mantenlos presionados durante 5 a 10 segundos.",
+        "Cuando escuches un pitido acústico en los altavoces de la tele o veas el mensaje 'Conectando...' y luego 'Conectado', suelta los botones."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu Mi TV Stick está conectado a un puerto HDMI trasero muy pegado a la pared, usa el cable extensor HDMI que viene en la caja para sacarlo unos centímetros y mejorar drásticamente la recepción Bluetooth y Wi-Fi."
+      }
+    },
+    {
+      "id": "que-hacer-si-no-conecta-o-perdiste-control",
+      "heading": "Qué hacer si el televisor no detecta el mando o no puedes navegar",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando antiguo dejó de responder y estás atrapado en el menú sin poder entrar en Ajustes, no necesitas comprar otro dispositivo de inmediato. Tanto las Xiaomi TV como la Mi Box S tienen un puerto USB o soporte de red local que te permite tomar el control temporalmente para limpiar la memoria Bluetooth.",
+        "Conecta un ratón USB con cable (o inalámbrico con receptor USB) al puerto USB de la Mi Box o del televisor Xiaomi. Con el ratón podrás entrar en Ajustes > Mandos y accesorios, borrar cualquier 'Xiaomi RC' que aparezca como desconectado, reiniciar el equipo desenchufándolo de la corriente 30 segundos y volver a emparejar el mando limpio. Si usas un Mi TV Stick sin puerto USB libre, instala la app Google TV en tu teléfono móvil (conectado al mismo Wi-Fi) para usarla como teclado y ratón virtual y acceder al menú de accesorios."
+      ]
+    },
+    {
+      "id": "reseteo-electrico-mando-xiaomi",
+      "heading": "Reseteo eléctrico del mando ante bloqueos tras caídas",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos XMRM-006 y XMRM-019 pueden quedarse colgados en un estado de suspensión profunda tras un golpe o al agotar las pilas. Para reiniciar el microcontrolador interno del mando, retira ambas pilas AAA, mantén pulsado el botón de encendido durante 10 segundos para drenar cualquier carga residual, espera medio minuto e inserta pilas alcalinas nuevas. En el 90 % de los casos, el mando vuelve a emitir la baliza Bluetooth al primer intento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar un mando de repuesto para Xiaomi",
+    "paragraphs": [
+      "Al buscar un reemplazo en Amazon o tiendas especializadas, comprueba si el modelo es original Bluetooth con micrófono o una copia infrarroja barata. Las copias solo IR son más económicas, pero no funcionan en absoluto con el Mi TV Stick ni con la Mi Box S porque estos reproductores carecen de receptor infrarrojo compatible para navegación completa, y tampoco permiten usar el asistente de voz.",
+      "Verifica la referencia impresa en la tapa trasera o junto a las pilas: XMRM-006 para Mi Box S y Stick HD, o XMRM-019 / XMRM-M6 para televisores Xiaomi P1, Q1, A2 y Stick 4K. Muchos mandos de generaciones nuevas son retrocompatibles siempre que sean Bluetooth originales, pero revisar el código exacto evita diferencias en los botones de acceso directo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que mantener pulsados los botones Mi y Home?",
+      "answer": "Entre 5 y 10 segundos a menos de 20 cm del televisor o Mi Box, hasta que aparezca la confirmación en pantalla o suene un pitido."
+    },
+    {
+      "question": "¿Por qué mi mando Xiaomi se desempareja solo cada pocos días?",
+      "answer": "Suele deberse a pilas de baja calidad, pilas recargables de 1,2 V con voltaje insuficiente para el chip Bluetooth o interferencias fuertes de un router Wi-Fi en 2,4 GHz pegado al Mi TV Stick."
+    },
+    {
+      "question": "¿Puedo usar el mando de una Xiaomi TV en una Mi Box S?",
+      "answer": "Sí, en la mayoría de los casos los mandos Bluetooth XMRM-006 y XMRM-019 pueden emparejarse entre sí mediante la misma combinación de botón izquierdo (Mi o Apps) y botón Home."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

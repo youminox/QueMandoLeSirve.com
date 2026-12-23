@@ -1,0 +1,197 @@
+{
+  "id": 32,
+  "slug": "como-enlazar-mando-smart-remote-samsung-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Enlazar el Mando Smart Remote de Samsung (Paso a Paso)",
+  "metaDescription": "Guía práctica para sincronizar por Bluetooth el mando Smart Remote o SolarCell de tu TV Samsung y qué hacer cuando la luz roja parpadea sin conectar.",
+  "primaryKeyword": "como enlazar mando smart remote samsung",
+  "secondaryKeywords": [
+    "sincronizar mando samsung luz roja parpadea",
+    "emparejar control remoto samsung bluetooth"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como enlazar mando smart remote samsung",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "Samsung BN59-01312A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR de encendido",
+    "compatibility": "Smart TV Samsung QLED, Crystal UHD, Neo QLED y OLED",
+    "programming": "Combinación Volver + Reproducir/Pausa (3 seg)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para enlazar un mando Smart Remote o SolarCell de Samsung con tu televisor, enciende la pantalla, apunta el mando hacia el sensor inferior del marco y mantén pulsados simultáneamente los botones Volver (flecha curva) y Reproducir/Pausa durante al menos 3 segundos. En pantalla aparecerá el icono de emparejamiento Bluetooth y, tras unos instantes, quedará sincronizado.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el comportamiento de la luz LED del mando Samsung",
+    "headers": [
+      "Estado de la luz roja",
+      "Qué significa técnicamente",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Parpadea rápido al pulsar cualquier botón",
+        "Mando desvinculado; transmite solo por infrarrojos básicos",
+        "Mantener Volver + Play/Pausa 3–5 segundos frente al TV"
+      ],
+      [
+        "Parpadea lento o tenue y se apaga",
+        "Pilas agotadas o batería SolarCell descargada",
+        "Cambiar pilas AA/AAA o cargar por USB-C durante 30 minutos"
+      ],
+      [
+        "Enciende fija al pulsar pero el TV no responde",
+        "Bloqueo del módulo Bluetooth del televisor o interferencia",
+        "Desenchufar la tele de la corriente 60 segundos y reintentar"
+      ],
+      [
+        "No enciende ninguna luz al pulsar Power",
+        "Batería totalmente muerta o fallo físico de placa",
+        "Comprobar con cámara del móvil si el LED IR emite al pulsar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Repuesto oficial actual",
+      "bestFor": "Reemplazar mandos Bluetooth Samsung recientes sin usar pilas",
+      "signalType": "Bluetooth + Infrarrojo (encendido) + Micrófono",
+      "compatibilityScope": "Smart TV Samsung series 2021 a 2025 (Crystal UHD, QLED, OLED)",
+      "powerOrBattery": "Batería interna recargable por panel solar trasero o USB-C",
+      "priceRange": "35 € – 49 € / $39 – $55",
+      "keySpecs": [
+        "Carga solar ambiental y carga rápida por puerto USB-C",
+        "Emparejamiento Bluetooth automático al pulsar Volver + Play/Pausa",
+        "Micrófono integrado para Bixby y Alexa",
+        "Accesos directos a Netflix, Prime Video y Disney+"
+      ],
+      "pros": [
+        "Elimina el gasto y los fallos de contacto de las pilas desechables",
+        "Permite manejar la tele sin apuntar al marco inferior",
+        "Acabado original compacto y ligero"
+      ],
+      "cons": [
+        "Precio superior al de un mando infrarrojo genérico",
+        "No incluye cable USB-C en la caja"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E es el repuesto oficial de última generación para televisores Samsung con soporte Bluetooth. Sustituye a las antiguas referencias con pilas manteniendo exactamente la misma lógica de enlace mediante los botones Volver y Reproducir/Pausa. Al no depender de pilas alcalinas, evita el típico problema de sulfatación y la pérdida repentina de sincronización por caída de voltaje.",
+      "queryES": "Samsung SolarCell mando TM2360E",
+      "queryUS": "Samsung SolarCell remote TM2360E"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Clásico con pilas",
+      "bestFor": "Televisores Samsung QLED y RU/TU de 2019 a 2022",
+      "signalType": "Bluetooth + Infrarrojo",
+      "compatibilityScope": "Smart TV Samsung compatibles con Smart Remote con voz",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "22 € – 34 € / $24 – $36",
+      "keySpecs": [
+        "Botones físicos dedicados de volumen y cambio de canal tipo palanca",
+        "Micrófono integrado para comandos de voz",
+        "Emparejamiento Bluetooth estándar de Samsung",
+        "Carcasa ergonómica curvada"
+      ],
+      "pros": [
+        "Muy fácil de manejar sin mirar los botones",
+        "Más económico que la versión SolarCell",
+        "Compatible con decenas de series QLED y Crystal UHD"
+      ],
+      "cons": [
+        "Requiere pilas AA de buena calidad para mantener estable el Bluetooth",
+        "Algunas réplicas baratas sin Bluetooth engañan en tiendas online"
+      ],
+      "analysis": "El modelo BN59-01312A sigue siendo uno de los mandos Bluetooth de Samsung más buscados como reemplazo. Si vas a comprarlo por internet, verifica siempre que la ficha del producto especifica explícitamente función Bluetooth y micrófono activo, ya que circulan copias económicas que solo funcionan por infrarrojos y no permiten enlazar el control por voz.",
+      "queryES": "mando Samsung BN59-01312A original",
+      "queryUS": "Samsung BN59-01312A smart remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-enlazar-smart-remote",
+      "heading": "Pasos exactos para sincronizar el Smart Remote de Samsung",
+      "level": 2,
+      "paragraphs": [
+        "El mando Smart Remote de Samsung combina dos tecnologías: el botón de encendido funciona por infrarrojos tradicionales (por eso debes apuntar a la tele al encenderla), mientras que el resto de botones, la navegación rápida y el micrófono operan por Bluetooth para no tener que apuntar al televisor.",
+        "Si acabas de cambiar las pilas o el mando se ha desvinculado tras un corte de luz, sigue este procedimiento a una distancia máxima de 30 centímetros del receptor inferior del televisor:"
+      ],
+      "bullets": [
+        "Enciende el televisor con el botón físico oculto bajo el marco inferior o con el botón Power del mando.",
+        "Apunta el mando hacia el piloto rojo del televisor y pulsa a la vez el botón Volver (flecha curvada hacia la izquierda) y el botón Reproducir/Pausa.",
+        "Mantén ambos botones presionados durante 3 a 5 segundos sin soltar.",
+        "Espera a que aparezca en la pantalla el mensaje 'Conectando' seguido de 'Emparejamiento completado'."
+      ]
+    },
+    {
+      "id": "por-que-parpadea-luz-roja",
+      "heading": "Qué hacer cuando la luz roja parpadea y no enlaza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el LED rojo superior del mando parpadea de forma intermitente al pulsar botones pero el televisor no obedece (o solo funciona el encendido), significa que el enlace Bluetooth se ha corrompido o que el módulo inalámbrico de la tele se ha quedado bloqueado.",
+        "El primer paso es descartar un problema de voltaje. Aunque el mando tenga suficiente energía para encender el LED rojo por infrarrojos, el chip Bluetooth necesita más corriente para anunciar el emparejamiento. Cambia las dos pilas por unas alcalinas nuevas (evita recargables de 1,2 V) o conecta el SolarCell a un cargador USB-C durante media hora."
+      ],
+      "callout": {
+        "label": "Reinicio eléctrico del TV",
+        "text": "Si tras cambiar las pilas sigue sin aparecer el aviso en pantalla, desenchufa el televisor de la toma de corriente durante 60 segundos completos. Apagarlo con el mando solo lo deja en modo espera y no reinicia la tarjeta Bluetooth."
+      }
+    },
+    {
+      "id": "comprobar-si-el-mando-emite",
+      "heading": "Truco de la cámara del móvil para comprobar si el mando está roto",
+      "level": 2,
+      "paragraphs": [
+        "Si el televisor no reacciona en absoluto ni siquiera al pulsar el botón de encendido, puedes comprobar en diez segundos si el mando está vivo usando la cámara trasera de tu teléfono móvil (en algunos iPhone conviene usar la cámara frontal de selfis, ya que la trasera lleva filtro IR más restrictivo).",
+        "Apunta la punta frontal del mando hacia la lente de la cámara y pulsa el botón Power. Si ves un destello violeta o blanco en la pantalla del teléfono, el emisor infrarrojo funciona correctamente y el problema está en el enlace Bluetooth o en el receptor de la tele. Si no ves ningún destello con pilas nuevas, el mando ha sufrido una avería física."
+      ]
+    },
+    {
+      "id": "compatibilidad-entre-modelos-samsung",
+      "heading": "Cómo saber si un Smart Remote es compatible con tu tele Samsung",
+      "level": 2,
+      "paragraphs": [
+        "No todos los televisores Samsung económicos incluyen receptor Bluetooth para Smart Remote. Los modelos básicos de entrada con sistemas antiguos o series específicas sin Bluetooth solo admiten mandos infrarrojos clásicos con teclado numérico completo.",
+        "Si tu televisor traía de fábrica un mando con botón de micrófono, cualquier Smart Remote Bluetooth oficial como el BN59-01312A o el SolarCell TM2360E podrá enlazarse siguiendo la misma combinación de Volver + Reproducir/Pausa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando de repuesto Samsung",
+    "paragraphs": [
+      "Fíjate bien en la descripción del vendedor antes de pagar: muchos mandos idénticos por fuera al BN59-01312A son copias chinas que carecen de chip Bluetooth y micrófono. Funcionan por infrarrojos nada más sacarlos de la caja, pero obligan a apuntar recto al televisor y el botón de voz nunca responderá.",
+      "Si tu televisor es de 2021 o posterior, el Samsung SolarCell TM2360E es la opción más cómoda a largo plazo al olvidarte para siempre de comprar pilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un mando Samsung clásico con números en una tele que traía Smart Remote?",
+      "answer": "Sí. Todos los televisores Smart TV de Samsung mantienen el receptor infrarrojo clásico activo para botones básicos como encendido, volumen, canales y menús, por lo que un mando infrarrojo estándar funciona sin necesidad de emparejar nada."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse un mando Samsung SolarCell por USB-C?",
+      "answer": "Con un cargador estándar de 5V tarda alrededor de 1 hora y media en alcanzar el 100 % de batería, aunque con 15 minutos de carga ya tendrás autonomía suficiente para enlazarlo y usarlo varias semanas."
+    },
+    {
+      "question": "¿Por qué no aparece el icono de emparejamiento al pulsar Volver y Play/Pausa?",
+      "answer": "Asegúrate de mantener ambos botones apretados de forma continua durante al menos 3 segundos, apuntando a menos de 30 cm del receptor inferior del televisor y con pilas alcalinas nuevas o carga USB-C suficiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

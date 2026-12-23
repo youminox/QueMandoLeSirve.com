@@ -1,0 +1,200 @@
+{
+  "id": 128,
+  "slug": "como-programar-bloquear-flipper-big-button-mayores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar y Bloquear el Mando Flipper para Personas Mayores",
+  "metaDescription": "Configura TV + decodificador, guarda hasta 30 canales favoritos y activa el bloqueo de código en el Flipper Big Button para evitar desconfiguraciones.",
+  "primaryKeyword": "como programar bloquear flipper big button",
+  "secondaryKeywords": [
+    "configurar canales favoritos flipper mayores",
+    "bloquear mando tv abuelos"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar bloquear flipper big button",
+  "amazonBrandsModels": [
+    "Flipper Big Button Remote",
+    "One For All Zapper+ URC6820"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) — Base de códigos + Aprendizaje IR",
+    "compatibility": "Televisores (TV) + Decodificadores TDT/Cable/Satélite (STB)",
+    "programming": "Código de 4 dígitos o búsqueda automática + bloqueo con cubierta deslizante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1348,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar el mando Flipper Big Button debes deslizar la tapa inferior que oculta los botones de configuración, vincular primero el televisor y opcionalmente el decodificador mediante código de marca o búsqueda automática, grabar hasta 30 canales favoritos con la tecla FAV y, por último, activar el interruptor de bloqueo (Lock/Unlock) para que una pulsación accidental no borre la programación.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Flipper Big Button Remote (v9)",
+      "badge": "Estándar para mayores",
+      "bestFor": "Personas mayores o con deterioro cognitivo que usan TV y decodificador externo",
+      "signalType": "Infrarrojo (IR) con aprendizaje",
+      "compatibilityScope": "Casi todos los televisores y decodificadores TDT, Movistar, cable y satélite por IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "34 € – 44 € / $34 – $42",
+      "keySpecs": [
+        "Solo 6 botones visibles al cerrar la tapa: Power, Mute, Vol+/- y Canal+/-",
+        "Memoria para hasta 30 canales favoritos con salto secuencial",
+        "Interruptor físico de bloqueo contra cambios accidentales",
+        "Modo Dual para encender TV y decodificador con un solo botón"
+      ],
+      "pros": [
+        "Elimina entradas HDMI y menús complejos ocultando el teclado numérico bajo una tapa deslizante",
+        "Permite recorrer únicamente los canales que la persona ve de verdad"
+      ],
+      "cons": [
+        "No controla decodificadores que funcionen exclusivamente por Bluetooth o RF sin sensor IR",
+        "Precio superior a un mando universal básico"
+      ],
+      "analysis": "El Flipper Big Button está diseñado específicamente para evitar la frustración de pulsar por error el botón Source/HDMI y perder la señal de televisión. Toda la configuración avanzada queda oculta bajo una compuerta deslizante en la mitad inferior del mando, dejando a la vista únicamente botones grandes de colores bien contrastados. Su función de bloqueo de código impide que el equipo se desprograme si alguien mantiene pulsado un botón durante varios segundos.",
+      "queryES": "Flipper Big Button mando personas mayores",
+      "queryUS": "Flipper Big Button remote seniors"
+    },
+    {
+      "name": "One For All Zapper+ URC6820",
+      "badge": "Alternativa económica",
+      "bestFor": "Mayores que necesitan teclas grandes con agarre de muñeca y sin lista compleja de favoritos",
+      "signalType": "Infrarrojo (IR) con aprendizaje",
+      "compatibilityScope": "TV, decodificador y barra de sonido",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Botones extragrandes con leyenda clara y correa de sujeción incluida",
+        "Control combinado de hasta 3 dispositivos (TV + STB + Audio)",
+        "Aprendizaje IR botón a botón para copiar funciones exactas",
+        "Construcción robusta con bordes de goma"
+      ],
+      "pros": [
+        "Más económico y fácil de sujetar gracias a la correa anticaídas",
+        "Permite aprender cualquier botón directamente del mando original"
+      ],
+      "cons": [
+        "No incluye tapa oculta para el teclado ni lista cíclica de 30 favoritos",
+        "Mayor número de botones visibles frente al Flipper"
+      ],
+      "analysis": "Si buscas una opción más asequible y la persona mayor sabe manejarse sin cambiar de entrada por error, el One For All Zapper+ URC6820 destaca por sus teclas sobredimensionadas y la función de clonado por infrarrojos. No ofrece el bloqueo total con tapa oculta del Flipper, pero simplifica enormemente el día a día frente a los mandos originales llenos de botones diminutos.",
+      "queryES": "One For All Zapper+ URC6820",
+      "queryUS": "One For All URC6820 Zapper"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-modo-dual-tv-decodificador",
+      "heading": "Preparación inicial: solo TV frente a TV + Decodificador",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, desliza hacia abajo la tapa trasera o inferior del Flipper para dejar al descubierto el teclado numérico y los botones ocultos (TV, STB, ADD, DEL, L/U). Coloca dos pilas AAA nuevas observando la polaridad.",
+        "El Flipper permite trabajar en dos configuraciones: modo TV único (si los canales se sintonizan directamente en el televisor) o modo Dual TV + STB (cuando el usuario tiene un decodificador de operador o TDT externo). En modo Dual, al pulsar el botón rojo de encendido se encienden ambos aparatos a la vez, el volumen controla siempre el televisor y el cambio de canal actúa directamente sobre el decodificador."
+      ],
+      "bullets": [
+        "Si usas solo televisor: programa únicamente el botón TV y deja STB sin código.",
+        "Si usas decodificador externo: programa primero TV y después STB siguiendo el mismo método.",
+        "Comprueba que la entrada HDMI del televisor quede fijada en el puerto del decodificador antes de cerrar la tapa."
+      ]
+    },
+    {
+      "id": "programar-por-codigo-o-busqueda-automatica",
+      "heading": "Cómo programar el Flipper por código de marca o búsqueda automática",
+      "level": 2,
+      "paragraphs": [
+        "Para vincular el televisor por código directo, enciende la TV manualmente y apunta el Flipper hacia ella. Mantén pulsado el botón TV durante 4 segundos hasta que la luz roja quede fija. Introduce el código de 4 dígitos de tu marca (consulta el cuadernillo incluido) y la luz se apagará; prueba inmediatamente si funcionan Power y Volumen.",
+        "Si ninguno de los códigos de la lista responde, utiliza la búsqueda automática: mantén pulsado TV hasta que la luz quede fija, pulsa una vez el botón ON/OFF (la luz empezará a parpadear rápido) y luego pulsa repetidamente Canal+ (CH+) cada 2 segundos hasta que el televisor se apague solo. En ese instante, pulsa una vez el botón TV para guardar el código encontrado."
+      ],
+      "table": {
+        "caption": "Resumen rápido de teclas ocultas y secuencias del Flipper Big Button",
+        "headers": [
+          "Objetivo",
+          "Botón / Secuencia",
+          "Confirmación LED",
+          "Nota práctica"
+        ],
+        "rows": [
+          [
+            "Programar TV",
+            "Mantener TV 4 seg -> Código 4 dígitos",
+            "Luz fija -> Se apaga al aceptar",
+            "Probar Vol+ y Power tras guardar"
+          ],
+          [
+            "Programar Decodificador",
+            "Mantener STB 4 seg -> Código 4 dígitos",
+            "Luz fija -> Se apaga al aceptar",
+            "Canal+ pasa a controlar el deco"
+          ],
+          [
+            "Modo Dual (1 botón)",
+            "Mantener TV + STB juntos hasta parpadeo",
+            "Parpadeo doble de confirmación",
+            "Enciende TV y deco al unísono"
+          ],
+          [
+            "Bloquear programación",
+            "Mantener ADD + DEL (o L/U según versión)",
+            "Luz parpadea y queda bloqueado",
+            "Impide cambios accidentales de código"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-hasta-30-canales-favoritos",
+      "heading": "Cómo guardar los canales favoritos y evitar canales de relleno",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones más útiles del Flipper es su lista cerrada de hasta 30 canales favoritos. En lugar de que la persona mayor tenga que pasar por decenas de canales de teletienda o emisoras repetidas, las teclas CH+ y CH- recorrerán exclusivamente los números que tú hayas guardado.",
+        "Con la tapa abierta, mantén pulsado el botón ADD hasta que la luz roja quede encendida. Teclea el número exacto del primer canal (por ejemplo, 1 o 001 si tu decodificador usa tres cifras) y pulsa ADD para confirmarlo. Repite el proceso con cada canal deseado (La 1, Antena 3, canales autonómicos, noticias) y, al terminar, pulsa TV o STB para salir del modo de grabación."
+      ],
+      "callout": {
+        "label": "Truco para decodificadores lentos",
+        "text": "Si tu televisor o TDT necesita tres dígitos para cambiar rápido sin esperar (por ejemplo 005 en lugar de 5), graba los favoritos en el Flipper con los ceros delante o pulsa OK después del número si tu modelo lo requiere."
+      }
+    },
+    {
+      "id": "activar-bloqueo-para-que-no-se-desconfigure",
+      "heading": "Cómo activar el bloqueo de código (Lock) y cerrar la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el teclado de programación queda oculto bajo la tapa inferior, es recomendable activar el bloqueo interno (Lock) para evitar que alguien abra la compuerta por curiosidad o que el mando pierda su configuración al cambiar pilas.",
+        "En las versiones actuales del Flipper (v8 y v9), mantén pulsados los botones ADD y DEL simultáneamente (o pulsa el botón dedicado L/U en versiones anteriores) hasta que el indicador LED parpadee dos veces. A partir de ese momento quedan bloqueados los favoritos y los códigos de dispositivo. Desliza la tapa hacia arriba hasta escuchar el clic de cierre: el usuario final solo verá seis botones grandes y claros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de elegir un mando simplificado para personas mayores",
+    "paragraphs": [
+      "El error más habitual al comprar un mando para adultos mayores es adquirir un modelo universal que conserva botones de menú, configuración o selección de fuente HDMI a la vista. Basta una pulsación involuntaria en 'Source' para dejar la pantalla en negro y generar angustia en casa.",
+      "Por eso el Flipper Big Button funciona tan bien: separa físicamente los botones de uso diario (encendido, silencio, volumen y cambio de canal) de los botones técnicos ocultos bajo la tapa. Antes de comprarlo, asegúrate únicamente de que tu decodificador externo tiene receptor infrarrojo; si usas un dongle HDMI oculto detrás del televisor que solo funciona por Bluetooth (como un Fire TV Stick), ningún mando infrarrojo puro podrá controlarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borran los códigos y favoritos al cambiar las pilas del Flipper?",
+      "answer": "No. El Flipper cuenta con memoria no volátil que conserva tanto los códigos de TV/decodificador como la lista de favoritos mientras cambias las pilas."
+    },
+    {
+      "question": "¿Qué hago si un botón específico no funciona con el código de mi marca?",
+      "answer": "El Flipper incluye función de aprendizaje por infrarrojos (IR Learning). Puedes enfrentar el mando original y el Flipper cabeza con cabeza y copiar la señal exacta del botón rebelde (como encendido o volumen) siguiendo el modo Learning del manual."
+    },
+    {
+      "question": "¿Cómo desactivo el bloqueo si necesito añadir un canal nuevo?",
+      "answer": "Desliza la tapa inferior, mantén pulsados de nuevo los botones ADD y DEL durante unos 3 segundos hasta que la luz LED parpadee y ya podrás agregar o eliminar canales con ADD y DEL."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

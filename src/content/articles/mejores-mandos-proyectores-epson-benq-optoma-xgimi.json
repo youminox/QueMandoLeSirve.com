@@ -1,0 +1,267 @@
+{
+  "id": 194,
+  "slug": "mejores-mandos-proyectores-epson-benq-optoma-xgimi",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mejores Mandos para Proyectores Epson, BenQ, Optoma y XGIMI",
+  "metaDescription": "Comparamos mandos de repuesto específicos y universales para proyectores de salón y portátiles: Epson, BenQ, Optoma, ViewSonic, XGIMI y Magcubic HY300.",
+  "primaryKeyword": "mejores mandos proyectores epson benq optoma xgimi",
+  "secondaryKeywords": [
+    "repuesto control remoto proyector portatil hy300",
+    "mando proyector bluetooth infrarrojo"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos proyectores epson benq optoma xgimi",
+  "amazonBrandsModels": [
+    "Epson 219863500",
+    "BenQ RC02",
+    "Optoma BR-3075W",
+    "XGIMI Bluetooth Voice Remote"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth (XGIMI y Android TV)",
+    "compatibility": "Proyectores Epson 3LCD, BenQ DLP, Optoma, XGIMI y portátiles",
+    "programming": "Directo sin código (específicos) / Emparejamiento BT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1666,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con el mando de un proyector debes elegir un repuesto específico de su misma marca y arquitectura: Epson (como el 219863500) y Optoma (BR-3075W) emplean códigos infrarrojos dedicados con accesos de Keystone y Source; BenQ utiliza mandos con ajuste de imagen y modo ecológico (RC02), mientras que los proyectores inteligentes como XGIMI requieren un mando Bluetooth con micrófono para mantener el enfoque automático y Google Assistant.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos de repuesto por marca de proyector",
+    "headers": [
+      "Modelo",
+      "Marca compatible",
+      "Protocolo",
+      "Funciones clave",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Epson 219863500",
+        "Epson (EB / EH-TW)",
+        "IR 38 kHz",
+        "Split Screen, A/V Mute, Source Search, Keystone",
+        "2× AA",
+        "14 € – 24 € / $15 – $25"
+      ],
+      [
+        "BenQ RC02",
+        "BenQ (TH / W / TK)",
+        "IR 38 kHz",
+        "SmartEco, Aspect, Keystone, Test Pattern",
+        "2× AAA",
+        "12 € – 19 € / $13 – $21"
+      ],
+      [
+        "Optoma BR-3075W",
+        "Optoma (HD / UHD / GT)",
+        "IR 38 kHz",
+        "Retroiluminación azul, 3D, Freeze, ID Proyector",
+        "2× AAA",
+        "15 € – 25 € / $16 – $27"
+      ],
+      [
+        "XGIMI Bluetooth Voice Remote",
+        "XGIMI (Halo / Horizon / Elfin)",
+        "Bluetooth + Voz",
+        "Enfoque automático, Asistente Google, selector foco",
+        "2× AAA",
+        "25 € – 35 € / $27 – $38"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epson 219863500",
+      "badge": "Estándar Epson 3LCD",
+      "bestFor": "Proyectores Epson de oficina y cine en casa (series EB-X, EB-W, EB-U y EH-TW)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Amplia gama Epson 3LCD (sustituye también a referencias 217830700 y 157593800)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "14 € – 24 € / $15 – $25",
+      "keySpecs": [
+        "Tecla dedicada A/V Mute para tapar imagen y silenciar",
+        "Botón Split para pantalla dividida en dos fuentes",
+        "Acceso directo a búsqueda automática de entrada HDMI/VGA",
+        "Emisor IR de largo alcance para montaje en techo"
+      ],
+      "pros": [
+        "Funciona al instante sin introducir códigos en casi todo el catálogo Epson",
+        "Botones grandes y bien espaciados para salas con poca luz",
+        "Incluye controles de corrección trapezoidal rápida"
+      ],
+      "cons": [
+        "No cuenta con retroiluminación",
+        "Carece de botones dedicados para Android TV en modelos Epson con dongle integrado"
+      ],
+      "analysis": "Epson mantiene una de las bases de códigos infrarrojos más consistentes del mercado de proyección, lo que convierte al Epson 219863500 en un comodín fiable para decenas de modelos tanto de aula como de cine doméstico. Sus botones más valiosos son A/V Mute, que oscurece la proyección de golpe durante una pausa, y Source Search, que evita tener que navegar por menús cuando conectas un portátil nuevo. Al usar pilas AA, ofrece un alcance IR muy solvente incluso cuando el proyector está colgado a cuatro metros en el techo y apuntas rebotando la señal contra la pantalla blanca.",
+      "queryES": "mando proyector Epson 219863500",
+      "queryUS": "Epson 219863500 projector remote"
+    },
+    {
+      "name": "BenQ RC02",
+      "badge": "Mejor para cine BenQ",
+      "bestFor": "Proyectores DLP BenQ de salón y gaming (series TH585, W1070, W2700, TK800)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Proyectores BenQ DLP domésticos y profesionales (compatible con RC01 / 5J.J9R06.001)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $13 – $21",
+      "keySpecs": [
+        "Acceso directo a modo Eco / SmartEco para alargar la lámpara",
+        "Botón de patrón de prueba (Test Pattern) para cuadrar la pantalla",
+        "Control directo de modo de imagen, contraste y relación de aspecto",
+        "Formato compacto y ligero"
+      ],
+      "pros": [
+        "Permite calibrar brillo, modo de color y Keystone sin entrar en submenús",
+        "Muy económico frente al repuesto servido por servicio técnico oficial",
+        "Respuesta rápida en rebotes contra la pared"
+      ],
+      "cons": [
+        "Algunos modelos BenQ 4K recientes con Android TV usan un mando BT adicional para el dongle",
+        "Sin retroiluminación en las versiones de repuesto estándar"
+      ],
+      "analysis": "El BenQ RC02 es el mando clásico de los proyectores DLP más populares de la marca. Su punto fuerte frente a cualquier mando universal es que mantiene los accesos directos de ajuste óptico y de colorimetría: puedes cambiar entre modo Cine, Brillo o Juego y activar SmartEco con una sola pulsación para reducir el ruido del ventilador y ahorrar horas de lámpara. Si tu proyector BenQ incluye un dongle QS01/QS02 de Android TV interno, recuerda que el RC02 controla el proyector base (encendido, HDMI, imagen), mientras que la interfaz Smart se maneja por CEC o con el mando Bluetooth del dongle.",
+      "queryES": "mando proyector BenQ RC02",
+      "queryUS": "BenQ RC02 projector remote"
+    },
+    {
+      "name": "Optoma BR-3075W",
+      "badge": "Retroiluminado para sala oscura",
+      "bestFor": "Proyectores Optoma HD, UHD y tiro corto (HD146X, UHD35, UHD38, GT1080)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Proyectores Optoma DLP (sustituye a BR-3074W y BR-3081B)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 25 € / $16 – $27",
+      "keySpecs": [
+        "Teclado completo retroiluminado en azul suave",
+        "Selector de ID de proyector para usar varios equipos en una sala",
+        "Teclas dedicadas para 3D, Freeze, Aspect y Keystone",
+        "Modo ratón virtual vía USB en modelos compatibles"
+      ],
+      "pros": [
+        "Retroiluminación excelente para salas de cine completamente a oscuras",
+        "Acabado ergonómico y botones de goma con buen recorrido",
+        "Compatible con la gran mayoría de Optoma modernos"
+      ],
+      "cons": [
+        "La retroiluminación reduce ligeramente la duración de las pilas AAA",
+        "El botón de encendido requiere doble pulsación de confirmación (como en el original)"
+      ],
+      "analysis": "El Optoma BR-3075W destaca en un detalle fundamental para quienes ven cine con la luz apagada: su retroiluminación azul uniforme en todas las teclas. A diferencia de otros repuestos genéricos que eliminan la luz para abaratar costes, este modelo conserva la iluminación al pulsar cualquier botón, facilitando encontrar el cambio de entrada HDMI o el ajuste de formato sin encender el móvil. También incluye las funciones de cambio de ID (para instalaciones con dos proyectores) y acceso directo a modos 3D y Dynamic Black.",
+      "queryES": "mando proyector Optoma BR-3075W",
+      "queryUS": "Optoma BR-3075W backlit remote"
+    },
+    {
+      "name": "XGIMI Bluetooth Voice Remote",
+      "badge": "Bluetooth + Auto-Focus",
+      "bestFor": "Proyectores inteligentes XGIMI (MoGo, Halo, Elfin y Horizon)",
+      "signalType": "Bluetooth LE + Micrófono",
+      "compatibilityScope": "Ecosistema XGIMI Android TV / Google TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "25 € – 35 € / $27 – $38",
+      "keySpecs": [
+        "Conexión Bluetooth 360° sin necesidad de apuntar al proyector",
+        "Interruptor inferior o botón dedicado para enfoque manual/automático",
+        "Micrófono integrado para Google Assistant",
+        "Emparejamiento rápido manteniendo Home + Back"
+      ],
+      "pros": [
+        "Recupera la función exclusiva de enfoque motorizado de XGIMI",
+        "Funciona aunque el proyector esté detrás del sofá",
+        "Construcción metálica/policarbonato muy cuidada"
+      ],
+      "cons": [
+        "No sirve para proyectores tradicionales solo IR",
+        "Requiere emparejamiento previo tras cambiar de unidad"
+      ],
+      "analysis": "Los proyectores portátiles y de salón de XGIMI no dependen de un receptor infrarrojo clásico, sino de Bluetooth de bajo consumo. Por eso, si pierdes el mando de un Horizon o un Halo, ningún mando universal IR convencional podrá manejarlo. El repuesto Bluetooth Voice Remote de XGIMI es imprescindible porque integra la tecla de calibración de enfoque automático y el selector deslizante para afinar la nitidez con las teclas de volumen, además del micrófono para dictar búsquedas en YouTube o Netflix.",
+      "queryES": "mando proyector XGIMI bluetooth original",
+      "queryUS": "XGIMI Bluetooth Voice Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ir-vs-bluetooth-en-proyectores",
+      "heading": "Infrarrojos frente a Bluetooth: por qué falla un mando universal común",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan programar un mando universal de televisor barato para controlar su proyector y descubren que no aparece ningún código válido. A diferencia de los televisores, marcas como Epson, BenQ, Optoma o ViewSonic utilizan tramas infrarrojas propias con comandos específicos de óptica, inversión de techo (Ceiling Mount) y corrección trapezoidal que no existen en las bases de códigos de TV.",
+        "Por otro lado, los proyectores inteligentes portátiles modernos —como XGIMI, Anker Nebula o Dangbei— han eliminado total o parcialmente el puerto IR y operan mediante Bluetooth LE para funcionar desde cualquier ángulo, incluso cuando colocas el proyector en una mesita detrás de ti."
+      ]
+    },
+    {
+      "id": "proyectores-portatiles-economicos-hy300",
+      "heading": "Qué mando usar en proyectores portátiles económicos (Magcubic HY300 y similares)",
+      "level": 2,
+      "paragraphs": [
+        "Los proyectores Android económicos tipo Magcubic HY300, Salange o Toptro suelen usar mandos IR de bajo coste con un botón de cursor tipo ratón (Mouse Toggle) para navegar por aplicaciones no adaptadas a televisor. Si se rompe o se pierde el mando original, los códigos de Epson o BenQ no sirven.",
+        "En estos equipos tienes dos soluciones reales: comprar el repuesto específico de 'mando HY300 / proyector Android IR' (muy económico) o conectar un ratón inalámbrico / Air Mouse USB 2.4 GHz en el puerto USB trasero del proyector, que además hace mucho más cómoda la navegación por Android."
+      ],
+      "callout": {
+        "label": "Truco de alcance IR en techo",
+        "text": "Si tu proyector IR está colgado en el techo detrás de ti y no capta bien el mando, apunta hacia la pantalla blanca de proyección: la señal infrarroja rebota contra la tela y llega al sensor frontal del proyector."
+      }
+    },
+    {
+      "id": "como-emparejar-mando-bluetooth-xgimi",
+      "heading": "Cómo emparejar un mando Bluetooth de proyector desde cero",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar un mando Bluetooth de repuesto para XGIMI o un dongle Android TV de BenQ, el mando no funcionará nada más poner las pilas porque necesita vincularse a la dirección MAC del proyector.",
+        "Coloca el mando a menos de 10 centímetros de la lente o del lateral del proyector y sigue la secuencia estándar:"
+      ],
+      "bullets": [
+        "Enciende el proyector desde su botón físico superior o trasero y espera a que cargue la pantalla de inicio.",
+        "Mantén pulsados simultáneamente los botones Vol- y Home (o Back + Home según generación) durante 3 a 5 segundos hasta que el LED del mando parpadee rápidamente.",
+        "Suelta las teclas y espera unos segundos a que aparezca la confirmación de 'Mando conectado' en pantalla."
+      ]
+    },
+    {
+      "id": "alternativas-universales-para-salas-cine",
+      "heading": "Cuándo conviene un mando universal avanzado para el proyector",
+      "level": 2,
+      "paragraphs": [
+        "Si además del proyector tienes un receptor AV Denon o Yamaha, una pantalla motorizada RF y un Apple TV o reproductor Blu-ray 4K, usar el mando original del proyector solo para encender y apagar resulta incómodo.",
+        "En ese escenario, un sistema con Hub como el SofaBaton X1S incluye la base de datos oficial de Epson, BenQ y Optoma (y aprendizaje IR para cualquier modelo raro), permitiéndote encender el proyector, seleccionar la entrada HDMI del amplificador y manejar el Apple TV desde un único mando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo asegurarte de pedir el mando correcto",
+    "paragraphs": [
+      "Lo primero es leer la etiqueta inferior o trasera de tu proyector para anotar el modelo exacto (por ejemplo, Epson EH-TW5820 o BenQ W1070) y comprobar el aspecto del mando antiguo en el manual PDF del fabricante.",
+      "Si el mando original tenía un botón de micrófono y no tenía diodo LED IR en la punta, estás ante un mando Bluetooth: descarta cualquier repuesto infrarrojo universal. En proyectores IR tradicionales de Epson, BenQ y Optoma, los repuestos específicos de catálogo ofrecen compatibilidad total sin necesidad de programación previa y cuestan menos de 25 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los mandos de proyector Epson sirven para cualquier modelo Epson?",
+      "answer": "La gran mayoría de proyectores Epson 3LCD domésticos y de oficina comparten el mismo conjunto de códigos infrarrojos básicos (encendido, Source, menú, Keystone), por lo que un Epson 219863500 controla casi toda la gama."
+    },
+    {
+      "question": "¿Por qué tengo que pulsar dos veces el botón de apagar en Optoma y BenQ?",
+      "answer": "Es una medida de seguridad térmica integrada en el firmware de casi todos los proyectores de lámpara para evitar que apagues la bombilla de golpe por un toque accidental mientras está muy caliente."
+    },
+    {
+      "question": "¿Qué hago si pierdo el mando de un proyector portátil Magcubic HY300?",
+      "answer": "Puedes comprar un repuesto IR específico para HY300 por unos 8-12 euros o conectar temporalmente un ratón USB inalámbrico o un teclado Air Mouse 2.4 GHz al puerto USB del proyector."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": 121,
+  "slug": "como-encontrar-mando-perdido-fire-tv-roku-apple-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Encontrar un Mando Perdido (Fire TV, Roku, Apple TV y Trucos)",
+  "metaDescription": "Activa el buscador por pitido en Alexa Pro y Roku Pro, utiliza la búsqueda por proximidad Bluetooth del iPhone con tu Apple TV y añade localizadores a cualquier mando.",
+  "primaryKeyword": "como encontrar mando perdido fire tv roku apple tv",
+  "secondaryKeywords": [
+    "localizador pitido control remoto perdido",
+    "buscar siri remote con iphone"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como encontrar mando perdido fire tv roku apple tv",
+  "amazonBrandsModels": [
+    "Amazon Alexa Voice Remote Pro",
+    "Roku Voice Remote Pro 2nd Ed",
+    "Funda AirTag Apple TV Siri Remote"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE / RF + Altavoz piezoeléctrico",
+    "compatibility": "Amazon Fire TV, Roku Ultra/Streaming Stick, Apple TV 4K",
+    "programming": "Comando de voz, botón en reproductor o iPhone Buscar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1779,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes un Alexa Voice Remote Pro di «Alexa, encuentra mi mando»; en Roku pulsa el botón lateral de la caja o pide «Hey Roku, find my remote» en los modelos Pro; y en Apple TV 4K (2.ª gen. o superior con Siri Remote USB-C/Lightning) abre el centro de control del iPhone para usar el radar de proximidad Bluetooth.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Buscador por voz nativo",
+      "bestFor": "Usuarios de Fire TV Stick y Fire TV Cube que pierden el mando entre los cojines",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Fire TV Stick (2.ª gen en adelante), Fire TV Cube y Smart TV Fire TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "34 € – 39 € / $34 – $39",
+      "keySpecs": [
+        "Altavoz integrado que emite pitido de localización",
+        "Activación desde app Fire TV o diciendo «Alexa, encuentra mi mando»",
+        "Teclas retroiluminadas por sensor de movimiento",
+        "Dos botones programables personalizables (1 y 2)"
+      ],
+      "pros": [
+        "Funciona incluso sin tener otro dispositivo Echo cerca usando la app móvil de Fire TV",
+        "Retroiluminación automática muy útil para verlo de noche",
+        "Incluye emparejamiento Bluetooth para auriculares"
+      ],
+      "cons": [
+        "Si las pilas AAA están agotadas por completo, el altavoz no sonará",
+        "El pitido se apaga tras unos segundos o al pulsar cualquier botón"
+      ],
+      "analysis": "El Alexa Voice Remote Pro resuelve el problema crónico de los mandos oscuros que desaparecen en el sofá. Incorpora un pequeño altavoz en la parte trasera que emite un tono agudo de alta frecuencia cuando das la orden por voz a un altavoz Echo o pulsas el icono de buscador dentro de la aplicación oficial de Fire TV en tu teléfono. Además del localizador, suma retroiluminación activada al levantarlo y dos teclas programables para abrir aplicaciones o rutinas de hogar conectado con un toque. Es compatible con la gran mayoría de dispositivos Fire TV recientes (excepto el Stick de primera generación) y conserva el emisor infrarrojo superior para encender el televisor y subir el volumen de la barra de sonido.",
+      "queryES": "Amazon Alexa Voice Remote Pro",
+      "queryUS": "Amazon Alexa Voice Remote Pro"
+    },
+    {
+      "name": "Roku Voice Remote Pro 2nd Ed",
+      "badge": "Recargable USB-C + Lost Remote Finder",
+      "bestFor": "Quienes usan Roku Streaming Stick o Roku Ultra y buscan batería recargable y buscador",
+      "signalType": "Wi-Fi Direct / RF + IR",
+      "compatibilityScope": "Reproductores Roku modernos y pantallas Roku TV compatibles",
+      "powerOrBattery": "Batería recargable USB-C",
+      "priceRange": "29 € – 34 € / $29",
+      "keySpecs": [
+        "Función Lost Remote Finder activable por voz o desde la app Roku",
+        "Puerto de carga USB-C de larga duración",
+        "Retroiluminación automática en los botones principales",
+        "Botones de acceso rápido y control de volumen/encendido IR"
+      ],
+      "pros": [
+        "Olvidas cambiar pilas gracias al puerto USB-C estándar",
+        "El sonido de localización es claro y fácil de seguir dentro de una habitación",
+        "Admite comandos manos libres con «Hey Roku»"
+      ],
+      "cons": [
+        "Disponibilidad más limitada en Europa frente a Latinoamérica y Estados Unidos",
+        "Requiere que el reproductor Roku esté encendido o en reposo conectado a red"
+      ],
+      "analysis": "La segunda edición del Roku Voice Remote Pro mejora la autonomía respecto a la primera versión e incorpora carga directa por USB-C junto al sistema Lost Remote Finder. Cuando el control remoto se extravía, basta con decir «Hey Roku, find my remote» si tienes activado el micrófono manos libres, pulsar el botón físico superior en cajas como el Roku Ultra o activar la búsqueda desde la app móvil de Roku. El mando reproducirá un tono audible repetitivo hasta que lo encuentres y presiones cualquier tecla. Su retroiluminación blanca facilita localizarlo en estancias a oscuras y su radiofrecuencia atraviesa obstáculos sin necesidad de apuntar al televisor.",
+      "queryES": "Roku Voice Remote Pro",
+      "queryUS": "Roku Voice Remote Pro 2nd Edition"
+    },
+    {
+      "name": "Funda AirTag Apple TV Siri Remote",
+      "badge": "Rastreo de precisión UWB",
+      "bestFor": "Añadir localización exacta en centímetros al Siri Remote de Apple TV 4K",
+      "signalType": "Silicona + alojamiento AirTag (UWB / Bluetooth)",
+      "compatibilityScope": "Apple TV Siri Remote 2.ª y 3.ª generación (aluminio)",
+      "powerOrBattery": "No aplica (usa la pila CR2032 del AirTag)",
+      "priceRange": "10 € – 15 € / $10 – $14",
+      "keySpecs": [
+        "Alojamiento trasero oculto para Apple AirTag",
+        "Protege la carcasa de aluminio frente a caídas",
+        "Aumenta el agarre y evita que resbale entre cojines",
+        "Mantiene libres el puerto USB-C/Lightning y el emisor IR"
+      ],
+      "pros": [
+        "Habilita la flecha de Búsqueda de Precisión (UWB) del iPhone y un pitido mucho más potente",
+        "Evita que el mando se deslice por el reposabrazos gracias a la silicona texturizada",
+        "Funciona aunque el Apple TV esté desconectado o el mando sin batería"
+      ],
+      "cons": [
+        "Requiere comprar el Apple AirTag por separado",
+        "Añade un ligero abultamiento en la parte posterior"
+      ],
+      "analysis": "Aunque Apple integró la búsqueda por proximidad Bluetooth en tvOS 17 para el Siri Remote de segunda y tercera generación, su radar no emite sonido ni ofrece flecha direccional exacta porque el mando carece de chip de banda ultraancha (U1) y de altavoz. Una funda de silicona con hueco integrado para AirTag soluciona ambas carencias de golpe: añade un zumbador audible desde la app Buscar, habilita las indicaciones de distancia en centímetros en el iPhone y engrosa ligeramente el perfil delgado del mando de aluminio para que no se cuele con tanta facilidad por las rendijas del sofá.",
+      "queryES": "funda AirTag Apple TV Siri Remote",
+      "queryUS": "AirTag case Apple TV Siri Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "encontrar-mando-fire-tv-sin-morir-en-el-intento",
+      "heading": "Cómo hacer sonar un mando perdido de Amazon Fire TV",
+      "level": 2,
+      "paragraphs": [
+        "Solo el Alexa Voice Remote Pro incorpora altavoz interno para emitir pitidos de localización. Si posees ese modelo y el Fire TV está conectado a la corriente, puedes decirle a cualquier altavoz Echo de la habitación: «Alexa, encuentra mi mando». También puedes abrir la aplicación móvil de Fire TV en tu teléfono (conectado al mismo Wi-Fi), tocar el icono del mando o el menú de opciones y seleccionar «Encontrar mi mando».",
+        "Si utilizas el mando estándar que viene incluido con el Fire TV Stick o el Fire TV Lite, no existe altavoz físico dentro del control remoto. En ese caso, tu salvavidas inmediato es la propia app gratuita Amazon Fire TV para iOS y Android, que convierte la pantalla del móvil en un mando completo por Wi-Fi mientras buscas el físico."
+      ]
+    },
+    {
+      "id": "localizar-mando-roku-boton-fisico-y-voz",
+      "heading": "Cómo activar el buscador de mando en Roku y Roku TV",
+      "level": 2,
+      "paragraphs": [
+        "Roku fue pionero en incluir un localizador físico en sus gamas altas. Si tienes un reproductor Roku Ultra, busca el pequeño botón con icono de mando en el lateral o la parte superior de la caja negra y púlsalo una vez: el control remoto comenzará a pitar si es compatible con Lost Remote Finder (modelos Voice Remote Pro o mandos mejorados de Roku Ultra).",
+        "En dispositivos sin botón físico en la carcasa, como el Roku Streaming Stick 4K, puedes activar la alarma sonora desde la aplicación oficial de Roku en tu móvil entrando en la pestaña Dispositivos > tres puntos > Hacer sonar mando, o pronunciando «Hey Roku, find my remote» si el mando Pro tiene el micrófono siempre activo."
+      ]
+    },
+    {
+      "id": "buscar-siri-remote-apple-tv-con-iphone",
+      "heading": "Cómo buscar el Siri Remote del Apple TV con tu iPhone",
+      "level": 2,
+      "paragraphs": [
+        "Con tvOS 17 y iOS 17 (o versiones posteriores), Apple añadió un localizador por intensidad de señal Bluetooth para el Siri Remote plateado de segunda generación (Lightning) y tercera generación (USB-C). Para usarlo, desliza el Centro de Control en tu iPhone, toca el icono del mando Apple TV Remote, pulsa en la parte superior sobre el nombre de tu Apple TV y selecciona el botón «Buscar».",
+        "Aparecerá un círculo en pantalla que cambia de tamaño y vibra con mayor intensidad a medida que te acercas al mando perdido. Ten en cuenta que este método mide la fuerza de la señal Bluetooth LE (RSSI): te indicará «Lejos», «Cerca» o «Aquí», pero el Siri Remote no pita ni muestra flechas exactas como un AirTag."
+      ]
+    },
+    {
+      "id": "comparativa-tecnologias-localizacion-mandos",
+      "heading": "Comparativa de tecnologías para localizar mandos perdidos",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sistemas de rastreo ofrecen la misma precisión dentro de una vivienda. La siguiente tabla resume qué puedes esperar de cada método según el hardware de tu mando a distancia."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre sistemas de búsqueda de mandos a distancia",
+        "headers": [
+          "Sistema / Mando",
+          "¿Emite pitido?",
+          "Precisión",
+          "Requisito clave"
+        ],
+        "rows": [
+          [
+            "Alexa Voice Remote Pro",
+            "Sí (altavoz trasero)",
+            "Alta (por oído)",
+            "Pilas AAA con carga y Fire TV encendido/reposo"
+          ],
+          [
+            "Roku Voice Remote Pro",
+            "Sí (altavoz integrado)",
+            "Alta (por oído)",
+            "Emparejado por RF/Wi-Fi Direct al Roku"
+          ],
+          [
+            "Apple Siri Remote (2.ª/3.ª gen)",
+            "No",
+            "Media (círculo RSSI Bluetooth)",
+            "iPhone con iOS 17+ y tvOS 17+"
+          ],
+          [
+            "Funda con Apple AirTag / Tile",
+            "Sí (altavoz potente)",
+            "Muy alta (UWB en centímetros)",
+            "Comprar rastreador + funda de silicona"
+          ],
+          [
+            "Mando IR tradicional de TV",
+            "No",
+            "Nula sin accesorio",
+            "Añadir etiqueta adhesiva Bluetooth/Tile"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-para-mandos-ir-tradicionales",
+      "heading": "Trucos si has perdido un mando infrarrojo tradicional sin localizador",
+      "level": 2,
+      "paragraphs": [
+        "Un mando a distancia infrarrojo convencional de televisor Samsung, LG, Sony o de aire acondicionado no emite señal alguna mientras no pulses un botón, por lo que ningún teléfono puede rastrearlo por Bluetooth o Wi-Fi. Si suele desaparecer en casa, la solución más efectiva es pegar en la parte trasera un localizador ultradelgado tipo Tile Sticker o introducirlo en una funda de silicona con espacio para AirTag o rastreador compatible con la red Buscar de Google.",
+        "Además, mientras aparece, recuerda que casi todos los televisores actuales permiten controlarse desde el móvil mediante aplicaciones oficiales (LG ThinQ, SmartThings, Google TV) o utilizando el mando del propio televisor sobre dispositivos HDMI-CEC conectados."
+      ],
+      "bullets": [
+        "Revisa siempre debajo de los cojines verticales y en el hueco trasero del sofá reclinable.",
+        "Coloca una funda de silicona de color llamativo (azul, naranja o verde neón) para distinguirlo sobre tapicerías oscuras.",
+        "Fija una base magnética o soporte junto a la mesa auxiliar para crear el hábito de dejarlo siempre en el mismo punto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un mando o accesorio para no volver a perderlo",
+    "paragraphs": [
+      "Si estás valorando comprar un mando de repuesto para Fire TV o Roku porque el original desaparece cada semana, merece la pena invertir unos euros extra en la versión Pro con altavoz integrado. El coste adicional frente al mando estándar se amortiza rápidamente al evitar horas buscando entre mantas y cojines, y además ganas teclas retroiluminadas que hacen el mando visible en sesiones de cine nocturnas.",
+      "Para usuarios de Apple TV 4K o mandos de televisores grandes que ya funcionan bien, no hace falta cambiar de mando: una funda de silicona con alojamiento para AirTag o un adhesivo Tile Sticker proporciona un pitido más potente que el de cualquier mando Pro y añade protección contra caídas al suelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El buscador del Alexa Voice Remote Pro funciona si el mando está debajo de un cojín grueso?",
+      "answer": "Sí, aunque el cojín amortigua parte del volumen, el tono agudo del altavoz trasero sigue siendo audible en una habitación en silencio. El pitido suena durante unos 30 segundos seguidos y puedes volver a activarlo si necesitas más tiempo."
+    },
+    {
+      "question": "¿Puedo usar la búsqueda del iPhone con el antiguo Siri Remote negro de cristal?",
+      "answer": "No. La función de radar por proximidad Bluetooth en tvOS 17 solo es compatible con el Siri Remote plateado de aluminio (2.ª generación con puerto Lightning y 3.ª generación con USB-C). El modelo negro original de primera generación no soporta esta telemetría."
+    },
+    {
+      "question": "¿Por qué la app de Fire TV o Roku no encuentra mi mando para hacerlo sonar?",
+      "answer": "Para que la orden llegue al mando, el reproductor (Fire TV o Roku) debe estar conectado a la corriente y al mismo Wi-Fi que tu teléfono, y las pilas o batería del mando no pueden estar completamente descargadas."
+    },
+    {
+      "question": "¿Existe alguna forma de localizar un mando de Chromecast con Google TV?",
+      "answer": "El mando estándar del Chromecast con Google TV no tiene altavoz ni localizador nativo. En el Google TV Streamer (modelo reciente de sobremesa) sí se incluyó un botón físico trasero en la caja para hacer sonar su mando incluido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

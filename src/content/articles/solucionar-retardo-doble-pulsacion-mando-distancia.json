@@ -1,0 +1,185 @@
+{
+  "id": 159,
+  "slug": "solucionar-retardo-doble-pulsacion-mando-distancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Por Qué tu Mando Salta de Dos en Dos (Doble Pulsación) y Solución",
+  "metaDescription": "Corrige el efecto rebote cuando una sola pulsación mueve dos menús seguidos: conflicto doble IR + HDMI-CEC, ajuste de repetición en SofaBaton y limpieza de membrana.",
+  "primaryKeyword": "solucionar doble pulsacion retardo mando distancia",
+  "secondaryKeywords": [
+    "mando salta de dos en dos canales",
+    "ajuste repeticion teclas ir cec"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre solucionar doble pulsacion retardo mando distancia",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth / HDMI-CEC",
+    "compatibility": "Smart TV, Fire TV, Apple TV, decodificadores y mandos universales",
+    "programming": "Ajuste de repetición / Desactivación IR duplicado / Limpieza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un mando salta dos canales o dos casillas del menú con un solo clic, el origen suele ser uno de tres fallos: recepción duplicada simultánea por infrarrojos y HDMI-CEC, una tasa de repetición de señal mal calibrada en un mando universal, o suciedad conductiva en la membrana interna de la cruceta. Desactivar el envío IR redundante en el reproductor o reducir el número de repeticiones (Repeat) corrige el problema en la mayoría de casos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "Ajuste fino de repetición",
+      "bestFor": "Corregir saltos en equipos sensibles ajustando la duración de señal",
+      "signalType": "Infrarrojo (IR) + Bluetooth",
+      "compatibilityScope": "Televisores, barras de sonido, proyectores, Apple TV y Fire TV",
+      "powerOrBattery": "2× AA",
+      "priceRange": "50 € – 65 € / $55 – $69",
+      "keySpecs": [
+        "Ajuste individual de retraso (Delay) y repetición por cada botón en la app",
+        "Control Bluetooth nativo sin latencia para cajas de streaming",
+        "Pantalla OLED superior con cambio rápido de dispositivo"
+      ],
+      "pros": [
+        "Permite reducir las ráfagas IR si un equipo salta de dos en dos",
+        "Elimina la interferencia de HDMI-CEC al manejar el reproductor directamente por Bluetooth"
+      ],
+      "cons": [
+        "Inversión superior frente a un mando básico si solo necesitas reemplazar un control sencillo"
+      ],
+      "analysis": "Uno de los puntos fuertes del SofaBaton U2 frente a los mandos universales económicos es el control granular sobre cómo se emiten las órdenes. Si tu televisor o decodificador interpreta una pulsación corta como dos pasos seguidos, desde la aplicación móvil de SofaBaton puedes editar la tecla afectada y reducir la duración de envío infrarrojo o ajustar el retardo entre comandos. Además, al soportar Bluetooth directo para Fire TV o Nvidia Shield, evitas la doble señal que a veces genera el puente HDMI-CEC.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Reemplazo rápido y fiable",
+      "bestFor": "Sustituir un mando viejo con membrana desgastada por rebote mecánico",
+      "signalType": "Infrarrojo (IR) + Aprendizaje",
+      "compatibilityScope": "TV, decodificador, barra de sonido y Blu-ray",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "20 € – 27 € / $22 – $29",
+      "keySpecs": [
+        "Teclado de goma de alta respuesta con retorno táctil definido",
+        "Aprendizaje IR directo de pulsación corta sin ráfagas largas",
+        "Compatible con televisores Samsung, LG, Sony, Philips y proyectores"
+      ],
+      "pros": [
+        "Elimina de raíz los fallos de doble pulsación causados por contactos sulfatados",
+        "Buena relación calidad-precio para uso diario en el salón"
+      ],
+      "cons": [
+        "No cuenta con menú en app para modificar milisegundos de repetición"
+      ],
+      "analysis": "Si el problema de doble pulsación aparece únicamente en las flechas de dirección o en el botón OK de un mando con varios años de uso, lo más probable es que el recubrimiento de carbono de la membrana haya perdido elasticidad o acumulado grasa. En esos casos, sustituirlo por un One For All Evolve 4 URC7145 ofrece una respuesta limpia de un solo pulso por clic y permite clonar cualquier tecla especial del mando anterior.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All Evolve 4 URC7145"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-doble-pulsacion",
+      "heading": "Diagnóstico rápido: por qué salta de dos en dos el mando",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno de doble pulsación (también llamado efecto rebote o key bounce) ocurre cuando el equipo receptor recibe dos veces la misma orden en menos de 200 milisegundos. Identificar si el fallo es de software, de protocolo o físico te ahorrará desmontar el mando innecesariamente."
+      ],
+      "table": {
+        "caption": "Síntomas y causas reales de la doble pulsación o retardo en mandos",
+        "headers": [
+          "Síntoma exacto",
+          "Causa técnica más probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Solo pasa al controlar Fire TV, Apple TV o Chromecast con el mando de la TV",
+            "Bucle HDMI-CEC + señal IR recibida a la vez por el mismo equipo",
+            "Desactivar control IR del reproductor o usar solo Bluetooth"
+          ],
+          [
+            "Ocurre en todos los menús tras configurar un mando universal",
+            "Ráfaga de repetición (Repeat) demasiado larga en el perfil IR",
+            "Bajar nivel de repetición o re-aprender la tecla con toque breve"
+          ],
+          [
+            "Solo falla la flecha derecha o el botón OK; el resto va bien",
+            "Suciedad conductiva o desgaste del contacto de carbono en la placa",
+            "Limpiar placa y almohadillas con alcohol isopropílico"
+          ],
+          [
+            "El menú tarda 1-2 segundos en responder y luego salta varios pasos",
+            "Pilas agotadas o interferencia de lámparas LED / luz solar en el receptor",
+            "Cambiar pilas alcalinas y alejar focos o barras LED del sensor IR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conflicto-ir-y-hdmi-cec",
+      "heading": "El conflicto más común: doble orden por IR y HDMI-CEC",
+      "level": 2,
+      "paragraphs": [
+        "Cuando manejas un reproductor externo conectado por HDMI (como un Fire TV Stick, Apple TV o decodificador) usando el mando del televisor, puede producirse una colisión silenciosa. El televisor recibe tu pulsación de flecha abajo y la reenvía por el cable HDMI gracias a HDMI-CEC.",
+        "Si además ese mando universal o inteligente está emitiendo infrarrojos directamente hacia el reproductor, el equipo recibe la orden por dos vías distintas con unas décimas de diferencia y avanza dos casillas. Para resolverlo, entra en la configuración del reproductor y desactiva la recepción IR redundante, o bien desactiva el reenvío de teclas en el menú CEC de tu televisor."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Tapa con la mano la parte frontal del mando mientras pulsas la flecha en un reproductor Bluetooth o controlado por CEC. Si sigue moviéndose una sola vez, confirma que el fallo era la duplicidad con el haz infrarrojo."
+      }
+    },
+    {
+      "id": "ajuste-repeticion-mandos-universales",
+      "heading": "Ajuste de tasa de repetición en mandos universales y de aprendizaje",
+      "level": 2,
+      "paragraphs": [
+        "Los protocolos infrarrojos como NEC o RC5 repiten la trama de datos mientras mantienes el dedo sobre el botón para que puedas desplazarte rápido por una guía de canales. Algunos mandos universales envían por defecto tres o cuatro tramas seguidas incluso ante un toque rápido.",
+        "En modelos avanzados como el SofaBaton U2 o antiguos Logitech Harmony puedes entrar en los ajustes del dispositivo y bajar el parámetro de repetición al mínimo (0 o 1). Si estás usando la función de aprendizaje IR en un mando clásico como One For All, repite la grabación dando un toque seco y brevísimo al botón del mando original en lugar de mantenerlo pulsado."
+      ]
+    },
+    {
+      "id": "limpieza-membrana-y-pilas-bajas",
+      "heading": "Limpieza de membrana interna e interferencias por pilas bajas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando las pilas alcalinas bajan de 1,1 voltios por celda, el microcontrolador del mando sufre caídas de tensión justo al encender el LED infrarrojo, reiniciando la transmisión a mitad de trama y provocando que el televisor interprete pulsos cortados como dos órdenes distintas. Cambiar por pilas nuevas suele eliminar el retardo al instante.",
+        "Si las pilas son nuevas y solo fallan uno o dos botones concretos, abre la carcasa con una púa de plástico, retira la goma de teclas y limpia los contactos dorados o negros de la placa con un bastoncillo humedecido en alcohol isopropílico. Seca completamente antes de volver a cerrar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena reparar y cuándo cambiar el mando",
+    "paragraphs": [
+      "Antes de comprar un mando nuevo, realiza las dos comprobaciones gratuitas que resuelven el 80% de los casos: sustituye las pilas por unas alcalinas nuevas y comprueba si el salto desaparece al desactivar temporalmente HDMI-CEC en los ajustes del televisor. Si el problema se debe a un conflicto de protocolos entre tu barra de sonido, consola y reproductor, comprar otro mando idéntico no solucionará nada.",
+      "Si confirmas que el fallo está en la placa interna —por ejemplo, tras haber derramado líquido o porque la cruceta hace doble clic mecánico incluso sin apuntar al equipo en modos Bluetooth—, la limpieza con alcohol isopropílico es el último paso antes del reemplazo. Cuando el recubrimiento conductor de la goma ya está gastado, resulta más práctico invertir en un mando universal duradero como el One For All Evolve 4 o el SofaBaton U2 que aplicar parches temporales de pintura conductiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando salta de dos en dos solo cuando enciendo las luces del salón?",
+      "answer": "Algunas bombillas LED económicas, tiras RGB o pantallas de plasma emiten ruido infrarrojo en la banda de 38 kHz, saturando el receptor del televisor y provocando retardos seguidos de lecturas duplicadas."
+    },
+    {
+      "question": "¿Cómo se corrige el doble salto en el mando del Fire TV Stick?",
+      "answer": "Ve a Configuración > Equipos de control > Administrar equipo > Televisión y comprueba que no esté enviando órdenes IR redundantes. También conviene desemparejar y volver a emparejar el mando manteniendo el botón Inicio 10 segundos."
+    },
+    {
+      "question": "¿Sirve el limpiador de contactos electrónicos para arreglar un mando que rebota?",
+      "answer": "Sí, el limpiador de contactos de residuo cero o el alcohol isopropílico al 99% eliminan la grasa y la humedad que causan falsos contactos en la membrana de goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "mando-proyector-benq-rc02-optoma-br3075w"
+  ]
+}

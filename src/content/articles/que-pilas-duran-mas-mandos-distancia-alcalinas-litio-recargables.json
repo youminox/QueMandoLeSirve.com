@@ -1,0 +1,198 @@
+{
+  "id": 176,
+  "slug": "que-pilas-duran-mas-mandos-distancia-alcalinas-litio-recargables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Qué Pilas Usar en Mandos a Distancia: Alcalinas, Litio o NiMH 1.2V",
+  "metaDescription": "Por qué algunas pilas recargables de 1.2V dan problemas de alcance en mandos Bluetooth o de aire acondicionado y cómo evitar fugas ácidas eligiendo bien.",
+  "primaryKeyword": "que pilas son mejores para mandos a distancia",
+  "secondaryKeywords": [
+    "pilas recargables 1.2v fallan en mando",
+    "pilas litio aaa sin fugas mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre que pilas son mejores para mandos a distancia",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Samsung SolarCell TM2360E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth BLE / RF 433 MHz",
+    "compatibility": "Mandos de TV, aire acondicionado split, decodificadores y universales",
+    "programming": "Sin impacto en memoria EEPROM al cambiar pilas rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mandos infrarrojos sencillos de bajo consumo, las pilas alcalinas de marca fiable ofrecen la mejor relación coste-duración, mientras que las de litio 1.5V (no recargables) son ideales si quieres olvidarte de fugas ácidas durante años. Las recargables NiMH de 1.2V funcionan bien en mandos IR modernos, pero pueden reducir el alcance o provocar avisos prematuros de batería baja en mandos Bluetooth con micrófono o mandos de aire acondicionado con pantalla LCD.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de pilas AA y AAA en mandos a distancia",
+    "headers": [
+      "Tipo de pila",
+      "Voltaje nominal",
+      "Riesgo de fuga",
+      "Comportamiento en mandos"
+    ],
+    "rows": [
+      [
+        "Alcalina estándar (1.5V)",
+        "1.5 V (cae a 0.9 V)",
+        "Medio-alto si se dejan agotadas",
+        "Excelente en IR clásico; dura 12–24 meses en TV"
+      ],
+      [
+        "Litio primario Li-FeS2 (1.5V)",
+        "1.5 V estable (hasta 1.7 V en vacío)",
+        "Prácticamente nulo",
+        "Máxima vida útil (hasta 10 años en almacén) y sin sulfatación"
+      ],
+      [
+        "Recargable NiMH baja autodescarga (1.2V)",
+        "1.2 V constante",
+        "Muy bajo",
+        "Ideal en mandos con retroiluminación o Bluetooth de alto uso; algunas pantallas LCD marcan batería baja"
+      ],
+      [
+        "Recargable Litio-Ion regulada a 1.5V (USB-C)",
+        "1.5 V constante por regulador",
+        "Muy bajo",
+        "Soluciona el fallo de voltaje en splits y mandos con voz, pero tiene mayor autodescarga"
+      ],
+      [
+        "Salina / Zinc-Carbón económica",
+        "1.5 V (caída rápida)",
+        "Muy alto",
+        "Solo recomendable para pruebas; sulfatan los muelles con facilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Bajo consumo IR",
+      "bestFor": "Televisores con mando IR tradicional donde 2 pilas AAA duran más de un año",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 700 marcas de televisores LED, OLED y LCD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 16 € / $14 – $18",
+      "keySpecs": [
+        "Memoria no volátil que conserva la programación sin pilas",
+        "Emisión infrarroja de bajo consumo en reposo",
+        "Función de aprendizaje tecla a tecla",
+        "Botones de goma grandes con buena respuesta táctil"
+      ],
+      "pros": [
+        "Funciona sin problemas tanto con alcalinas como con NiMH 1.2V",
+        "No pierde el código del televisor al cambiar baterías",
+        "Carcasa ligera y resistente a caídas cotidianas"
+      ],
+      "cons": [
+        "Sin Bluetooth ni micrófono para búsqueda por voz",
+        "Requiere línea de visión directa hacia el televisor"
+      ],
+      "analysis": "Un mando infrarrojo puro como el One For All Contour TV URC1210 ilustra perfectamente por qué el consumo en reposo importa tanto como la química de la pila. Al no mantener ningún enlace Bluetooth activo ni pantalla LCD encendida permanentemente, su consumo en espera es de apenas unos microamperios. Con dos pilas alcalinas AAA de calidad o unas recargables NiMH de baja autodescarga supera fácilmente los doce meses de uso diario sin pérdida de alcance.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All URC1210"
+    },
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Sin pilas desechables",
+      "bestFor": "Usuarios de Smart TV Samsung que quieren eliminar por completo las pilas AAA",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Televisores Samsung QLED, Neo QLED, OLED y Crystal UHD recientes",
+      "powerOrBattery": "Batería interna + Panel solar + USB-C",
+      "priceRange": "39 € – 55 € / $44 – $59",
+      "keySpecs": [
+        "Panel fotovoltaico trasero que carga con luz natural o artificial",
+        "Puerto USB-C inferior para carga rápida de emergencia",
+        "Micrófono integrado para Bixby y Alexa",
+        "Diseño ultracompacto sin tapa trasera de pilas"
+      ],
+      "pros": [
+        "Cero riesgo de fugas ácidas por olvido de pilas gastadas",
+        "Recarga continua si se deja boca abajo cerca de una ventana",
+        "Emparejamiento instantáneo por Bluetooth en televisores Samsung"
+      ],
+      "cons": [
+        "Solo compatible con ecosistema Samsung Smart TV",
+        "Si se agota del todo tras meses en un cajón requiere cable USB-C"
+      ],
+      "analysis": "Para quienes buscan olvidarse definitivamente de comprar paquetes de pilas AAA o recargar celdas externas, el Samsung SolarCell TM2360E demuestra hacia dónde evoluciona el sector. Su batería interna se alimenta mediante luz ambiental y, en caso necesario, acepta cualquier cargador USB-C estándar durante diez minutos para ofrecer semanas de uso en un mando con micrófono Bluetooth.",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell TM2360E remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-pilas-12v-recargables",
+      "heading": "Por qué las pilas recargables de 1.2V fallan en ciertos mandos",
+      "level": 2,
+      "paragraphs": [
+        "Una pila alcalina nueva entrega 1.5 voltios por celda (3.0 V en un mando de dos pilas), mientras que una pila recargable NiMH recién cargada marca unos 1.35 V y se estabiliza rápidamente en 1.2 V (2.4 V en conjunto). Muchos circuitos infrarrojos sencillos funcionan hasta 1.8 V, por lo que no notan la diferencia.",
+        "Sin embargo, los mandos de aire acondicionado split con pantalla LCD grande, los mandos con giroscopio (como LG Magic Remote) o los controles con micrófono Bluetooth incorporan umbrales de corte de tensión pensados para la curva de descarga alcalina. A 2.4 V el microcontrolador interpreta que las pilas están casi agotadas: reduce la potencia del LED infrarrojo, atenúa el contraste de la pantalla o desconecta el Bluetooth."
+      ],
+      "bullets": [
+        "Mandos de aire acondicionado (Daikin, Mitsubishi, Gree): suelen exigir 2.7 V–3.0 V para mantener el contraste de la pantalla y emitir ráfagas largas de configuración.",
+        "Mandos Smart TV con voz (Fire TV, Google TV, LG): el micrófono y el radio BLE consumen picos de corriente que hacen caer el voltaje de una NiMH gastada.",
+        "Mandos universales retroiluminados: las NiMH de baja autodescarga (como Eneloop) rinden muy bien si se recargan cada 3 o 4 meses."
+      ]
+    },
+    {
+      "id": "litio-15v-vs-alcalinas-evitar-fugas",
+      "heading": "Pilas de litio 1.5V vs alcalinas: el secreto para evitar sulfatación",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de muerte prematura en mandos a distancia no son las caídas al suelo, sino el electrolito alcalino derramado sobre los muelles y la placa PCB. Cuando una pila alcalina se descarga por completo y permanece meses dentro del mando —algo habitual en segundas residencias o en el mando del aire acondicionado durante el invierno—, libera hidróxido de potasio corrosivo.",
+        "Las pilas primarias de litio de 1.5V (Li-FeS2, no recargables) mantienen el voltaje plano cerca de 1.5 V durante casi toda su vida útil, soportan temperaturas extremas sin perder carga y están selladas para no sulfatar el compartimento. Cuestan el doble o el triple que una alcalina convencional, pero en un mando de poco uso pueden durar entre 5 y 8 años sin dañar el equipo."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si guardas un aire acondicionado portátil o un televisor secundario fuera de temporada, retira siempre las pilas alcalinas del mando antes de guardarlo en un cajón."
+      }
+    },
+    {
+      "id": "se-borra-la-programacion-al-cambiar-pilas",
+      "heading": "¿Se borra la programación del mando universal al cambiar las pilas?",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos universales modernos (One For All, Meliconi, SofaBaton, Philips) guardan los códigos de marca y las teclas aprendidas en memoria flash o EEPROM no volátil. Esto significa que puedes dejar el mando sin pilas durante días o semanas sin perder la configuración.",
+        "La única excepción son modelos universales muy económicos o antiguos que dependen de un condensador interno: en esos casos, cambia las dos pilas en menos de 30 segundos y no mezcles nunca una pila nueva con una usada, ya que la celda agotada puede invertirse y sulfatar rápidamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir la pila exacta según tu mando",
+    "paragraphs": [
+      "Si el mando es de uso diario y solo tiene infrarrojos (televisor secundario, TDT, barra de sonido), compra alcalinas de primera marca o recargables NiMH de baja autodescarga (LSD) si ya tienes cargador en casa. Evita las pilas salinas baratas de bazar porque se descargan rápido y corroen los contactos metálicos.",
+      "Para mandos de aire acondicionado split, controles con Bluetooth y voz o mandos de alto valor difícilmente reemplazables, las pilas de litio 1.5V son la inversión más segura: garantizan el alcance máximo desde el primer día y eliminan el riesgo de ácido en la placa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pilas recargables de 1.2V en el mando del aire acondicionado?",
+      "answer": "Puedes probarlas, pero en muchos splits la pantalla LCD se verá tenue o el mando perderá alcance a más de tres metros. Si notas que falla con NiMH recién cargadas, cambia a alcalinas de 1.5V o litio 1.5V."
+    },
+    {
+      "question": "¿Cómo limpio los muelles del mando si ya se sulfató una pila alcalina?",
+      "answer": "Retira las pilas con guantes, humedece un bastoncillo de algodón con vinagre blanco o zumo de limón para neutralizar el residuo alcalino, raspa suavemente la costra verde o blanca y limpia después con alcohol isopropílico antes de secar por completo."
+    },
+    {
+      "question": "¿Es malo mezclar una pila alcalina y una recargable en el mismo mando?",
+      "answer": "Sí. Tienen voltajes y resistencias internas distintas; la pila más débil se sobredescargará y puede calentarse o reventar liberando líquido corrosivo dentro del mando."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

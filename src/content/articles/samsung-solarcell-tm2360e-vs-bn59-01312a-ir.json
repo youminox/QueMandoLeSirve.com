@@ -1,0 +1,246 @@
+{
+  "id": 216,
+  "slug": "samsung-solarcell-tm2360e-vs-bn59-01312a-ir",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-tv",
+  "title": "Samsung SolarCell TM2360E vs BN59-01312A y Repuesto IR",
+  "metaDescription": "Comparamos el mando solar USB-C Samsung TM2360E, el One Remote con pilas BN59-01312A y el clásico IR AA59-00741A en ergonomía, voz y precio real.",
+  "primaryKeyword": "samsung solarcell tm2360e vs bn59-01312a",
+  "secondaryKeywords": [
+    "mando solar samsung vs pilas",
+    "bn59-01312a vs aa59-00741a"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: samsung solarcell tm2360e vs bn59-01312a",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "Samsung BN59-01312A",
+    "Samsung AA59-00741A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR 38 kHz / IR clásico",
+    "compatibility": "Smart TV Samsung Tizen (2018–2025) y televisores Samsung LED",
+    "programming": "Emparejamiento Bluetooth (Volver + Play/Pausa) o IR directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung SolarCell TM2360E elimina las pilas mediante su panel solar trasero, carga USB-C y diseño compacto con Bluetooth y voz. El BN59-01312A ofrece la misma experiencia One Remote con voz y Bluetooth a mitad de precio usando pilas AA, mientras que el clásico IR AA59-00741A es la opción barata con números físicos para TDT tradicional.",
+  "comparisonTable": {
+    "caption": "Samsung SolarCell TM2360E vs BN59-01312A vs AA59-00741A",
+    "headers": [
+      "Característica",
+      "Samsung SolarCell TM2360E",
+      "Samsung BN59-01312A",
+      "Samsung AA59-00741A"
+    ],
+    "rows": [
+      [
+        "Señal",
+        "Bluetooth + IR (encendido)",
+        "Bluetooth + IR (encendido)",
+        "Infrarrojo (IR 38 kHz)"
+      ],
+      [
+        "Alimentación",
+        "Panel solar + USB-C",
+        "2× pilas AA",
+        "2× pilas AAA"
+      ],
+      [
+        "Control por voz",
+        "Sí (micrófono)",
+        "Sí (micrófono)",
+        "No"
+      ],
+      [
+        "Teclado numérico",
+        "Virtual (botón 123)",
+        "Virtual (botón 123)",
+        "Físico 0 al 9"
+      ],
+      [
+        "Palancas Vol/Ch",
+        "Sí, basculantes",
+        "Sí, basculantes",
+        "Botones clásicos"
+      ],
+      [
+        "Compatibilidad",
+        "Samsung Tizen con BT",
+        "Samsung QLED/UHD (2019+)",
+        "Casi cualquier TV Samsung"
+      ],
+      [
+        "Precio",
+        "42 € – 55 € / $45 – $59",
+        "14 € – 22 € / $15 – $22",
+        "7 € – 10 € / $8 – $11"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Más moderno y sin pilas",
+      "bestFor": "Smart TV Samsung recientes (2021-2025) sin gastar en pilas",
+      "signalType": "Bluetooth + IR 38 kHz",
+      "compatibilityScope": "Samsung QLED, Neo QLED, OLED y Crystal UHD con BT",
+      "powerOrBattery": "Batería interna (panel solar + USB-C)",
+      "priceRange": "42 € – 55 € / $45 – $59",
+      "keySpecs": [
+        "Panel solar trasero apto para luz interior",
+        "Puerto USB-C de carga rápida",
+        "Chasis un 20 % más compacto",
+        "4 botones de streaming + micrófono"
+      ],
+      "pros": [
+        "Sin gasto en pilas durante años",
+        "Conexión Bluetooth sin apuntar a la pantalla",
+        "Palancas cómodas de volumen y canal"
+      ],
+      "cons": [
+        "Precio alto frente a modelos con pilas",
+        "No aprovecha voz si tu TV carece de Bluetooth"
+      ],
+      "analysis": "El SolarCell TM2360E elimina la tapa de pilas integrando una célula fotovoltaica trasera que recarga su batería con luz artificial o natural. Si pasa tiempo en una sala oscura, diez minutos por USB-C bastan para semanas de uso. Su cuerpo compacto y sin piezas móviles resiste mejor las caídas que las tapas deslizantes tradicionales.",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell Remote TM2360E"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Control Bluetooth y voz Samsung sin pagar el sobreprecio solar",
+      "signalType": "Bluetooth + IR 38 kHz",
+      "compatibilityScope": "Samsung QLED, The Frame y Crystal UHD (2018-2024)",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "14 € – 22 € / $15 – $22",
+      "keySpecs": [
+        "Diseño One Remote con palancas basculantes",
+        "Micrófono superior para búsquedas por voz",
+        "Control HDMI-CEC de barras y decodificadores",
+        "Emparejamiento Volver + Play/Pausa"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el TM2360E",
+        "Las pilas AA ofrecen gran autonomía",
+        "Algo más largo, cómodo para manos grandes"
+      ],
+      "cons": [
+        "Cambio de pilas AA cada 6-9 meses",
+        "La tapa trasera puede coger holgura"
+      ],
+      "analysis": "El BN59-01312A ofrece prácticamente la misma experiencia One Remote que el SolarCell por mucho menos dinero: voz, Bluetooth para manejar la tele desde cualquier ángulo y palancas de volumen. Si no te molesta usar dos pilas AA recargables al año, es la compra más equilibrada.",
+      "queryES": "Samsung BN59-01312A mando original",
+      "queryUS": "Samsung BN59-01312A remote"
+    },
+    {
+      "name": "Samsung AA59-00741A",
+      "badge": "El clásico con números",
+      "bestFor": "Personas mayores, uso de TDT o televisores Samsung sin Bluetooth",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Casi el 99 % de televisores Samsung desde 2012",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "7 € – 10 € / $8 – $11",
+      "keySpecs": [
+        "Teclado numérico físico del 0 al 9",
+        "Botones directos de Guía TDT, Teletexto e Info",
+        "Funciona directo por IR sin emparejar",
+        "Teclas grandes de goma de alto contraste"
+      ],
+      "pros": [
+        "Muy barato y compatible con casi cualquier Samsung",
+        "Cambio directo de canal sin menús en pantalla",
+        "Cero desvinculaciones Bluetooth"
+      ],
+      "cons": [
+        "Sin micrófono de voz ni accesos directos a apps",
+        "Requiere apuntar al receptor IR del televisor"
+      ],
+      "analysis": "El AA59-00741A es el mando infrarrojo tradicional de botones de goma. Aunque no tiene Bluetooth ni voz, soluciona el mayor problema de los One Remote para quienes ven TDT o personas mayores: números físicos del 0 al 9, Guía y tecla Info. Como Samsung mantiene su código IR clásico, funciona incluso en modelos Neo QLED actuales.",
+      "queryES": "Samsung AA59-00741A mando TV",
+      "queryUS": "Samsung AA59-00741A remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "panel-solar-y-usb-c-frente-a-pilas-aa",
+      "heading": "Panel solar + USB-C frente a pilas AA: carga en interiores",
+      "level": 2,
+      "paragraphs": [
+        "El Samsung SolarCell TM2360E no necesita sol directo en la ventana: su panel fotovoltaico trasero aprovecha la iluminación LED interior o la claridad natural del salón cuando lo dejas apoyado boca abajo sobre la mesa. Conviene evitar dejarlo bajo sol directo extremo en verano para no recalentar la batería interna.",
+        "Si permanece guardado en un cajón o en una habitación a oscuras durante semanas, su puerto USB-C inferior permite una recarga rápida con el mismo cargador del móvil. Por su parte, el BN59-01312A depende de dos pilas AA alcalinas o recargables que duran entre 6 y 9 meses según la frecuencia con la que uses el micrófono Bluetooth."
+      ]
+    },
+    {
+      "id": "bluetooth-vs-infrarrojo-y-compatibilidad-real",
+      "heading": "Bluetooth vs Infrarrojo: qué comprobar en tu televisor Samsung",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos TM2360E y BN59-01312A encienden la tele por infrarrojos y operan el resto de funciones por Bluetooth Low Energy, evitando tener que apuntar a la pantalla.",
+        "Antes de comprarlos, verifica que tu televisor tenga Bluetooth. Las gamas básicas sin módulo Bluetooth solo obedecen al clásico infrarrojo AA59-00741A."
+      ],
+      "callout": {
+        "label": "Cómo emparejar el TM2360E o BN59-01312A",
+        "text": "Con el televisor encendido, mantén pulsados Volver y Play/Pausa durante 3 a 5 segundos hasta ver el aviso de conexión completa en pantalla."
+      }
+    },
+    {
+      "id": "ergonomia-del-one-remote-frente-al-teclado-numerico",
+      "heading": "Ergonomía minimalista One Remote frente al teclado numérico",
+      "level": 2,
+      "paragraphs": [
+        "En la mano se nota la evolución de formato: el SolarCell TM2360E es más corto, plano y ligero, pensado para manejarse con el pulgar en un radio mínimo, mientras que el BN59-01312A resulta ligeramente más largo y curvado en la base, ofreciendo mejor apoyo para manos grandes.",
+        "Ninguno de los dos incorpora números físicos del 0 al 9. Si consumes principalmente Netflix, Prime Video, Disney+ o YouTube, esta limpieza de botones evita pulsaciones accidentales a oscuras. Sin embargo, si cambias continuamente entre canales de TDT por su número de dial, pulsar el botón virtual 123 resulta lento frente a la inmediatez del clásico AA59-00741A."
+      ]
+    },
+    {
+      "id": "diferencias-entre-original-y-reemplazos-economicos",
+      "heading": "Cuidado con las réplicas sin Bluetooth del BN59-01312A",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar el Samsung BN59-01312A online verás copias económicas de entre 6 y 9 euros idénticas por fuera. Muchas de esas réplicas eliminan el chip Bluetooth y el micrófono para abaratar costes, convirtiendo un One Remote en un mando puramente infrarrojo (como ocurre con el BN59-01315A).",
+        "Para no llevarte sorpresas, verifica siempre que la ficha del vendedor indique explícitamente conectividad Bluetooth y función de voz activa, y en el caso del SolarCell TM2360E confirma que el panel trasero sea una célula solar real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para acertar con tu mando Samsung",
+    "paragraphs": [
+      "Elige el Samsung SolarCell TM2360E si tienes un Smart TV Samsung moderno con Bluetooth integrado, buscas un diseño compacto y quieres olvidarte por completo de comprar pilas gracias a su panel solar y puerto USB-C.",
+      "Elige el BN59-01312A original si quieres exactamente las mismas funciones de voz, palancas basculantes y enlace Bluetooth gastando menos de la mitad, o apuesta por el clásico infrarrojo AA59-00741A si prefieres botones numéricos físicos para ver TDT o para personas mayores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung SolarCell TM2360E sirve para un televisor de 2018 o 2019?",
+      "answer": "Sí, siempre que ese modelo incluyera Smart Remote con Bluetooth de serie (como gamas QLED, RU8000 o NU8000)."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse por USB-C el SolarCell?",
+      "answer": "Unos 60-90 minutos para carga completa con un cargador de 5V, aunque 15 minutos dan semanas de uso."
+    },
+    {
+      "question": "¿Cómo sé si mi BN59-01312A va por Bluetooth o solo IR?",
+      "answer": "Tapa la punta del mando con la mano y pulsa Home. Si el televisor responde, está conectado por Bluetooth."
+    },
+    {
+      "question": "¿El AA59-00741A funciona en televisores Samsung QLED y OLED nuevos?",
+      "answer": "Sí, casi todos los Samsung modernos conservan el receptor IR compatible con el código clásico de la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

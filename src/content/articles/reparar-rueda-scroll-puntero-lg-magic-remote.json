@@ -1,0 +1,185 @@
+{
+  "id": 175,
+  "slug": "reparar-rueda-scroll-puntero-lg-magic-remote",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Rueda Central Hundida o Suelta en LG Magic Remote: Reparación",
+  "metaDescription": "Por qué se rompe el eje hexagonal de la ruedecilla del LG Magic Remote, cómo abrir la carcasa con púa plástica y cuándo compensa reparar o cambiar el mando.",
+  "primaryKeyword": "reparar rueda scroll lg magic remote",
+  "secondaryKeywords": [
+    "ruedecilla mando lg hundida patina",
+    "arreglar boton ok central magic remote"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre reparar rueda scroll lg magic remote",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "LG Magic Remote MR23GA"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR 38 kHz",
+    "compatibility": "Televisores LG webOS (series 2018 a 2025)",
+    "programming": "Emparejamiento automático por BT (botón Rueda/OK)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La rueda del LG Magic Remote se hunde o patina cuando se fractura su vástago hexagonal de plástico ABS dentro del potenciómetro rotatorio (encoder) o se despega el microinterruptor táctil inferior. Puedes abrir el mando con una púa plástica sin tornillos ocultos salvo bajo la tapa de pilas, limpiar el encoder con limpiacontactos o sustituir la rueda por un repuesto metálico o impreso en 3D, aunque si la placa está dañada conviene reemplazar el mando.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma de la rueda central",
+    "headers": [
+      "Síntoma observado",
+      "Causa mecánica probable",
+      "Solución recomendada",
+      "Dificultad y coste"
+    ],
+    "rows": [
+      [
+        "La rueda gira loca y no sube ni baja listas",
+        "Eje hexagonal de plástico partido o redondeado",
+        "Sustituir la rueda por repuesto reforzado o reparar eje con pin metálico",
+        "Media (3–6 € en repuesto)"
+      ],
+      [
+        "La rueda está hundida y no hace clic al pulsar OK",
+        "Soporte lateral de la horquilla roto o microswitch SMD vencido",
+        "Pegar refuerzo en la horquilla o resoldar pulsador táctil de 4 pines",
+        "Alta (requiere soldador)"
+      ],
+      [
+        "El scroll salta de forma errática arriba y abajo",
+        "Suciedad, grasa o polvo dentro del encoder óptico/mecánico",
+        "Aplicar limpiacontactos residuo cero y girar 30 segundos",
+        "Baja (10 min)"
+      ],
+      [
+        "La rueda funciona pero el puntero no aparece",
+        "Fallo en el giroscopio IMU o pérdida de enlace Bluetooth",
+        "Desvincular (Home + Back 5 s) y volver a emparejar",
+        "Muy baja (sin abrir)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Repuesto oficial reciente",
+      "bestFor": "Sustituir mandos LG Magic Remote rotos en televisores webOS 2021–2025",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Smart TV LG OLED, QNED, NanoCell y UHD 4K con webOS",
+      "powerOrBattery": "2× AA",
+      "priceRange": "34 € – 45 € / $38 – $49",
+      "keySpecs": [
+        "Puntero giroscópico de alta precisión",
+        "Micrófono integrado para LG ThinQ y Alexa",
+        "Rueda central de scroll con pulsación OK",
+        "Botones dedicados Netflix, Prime Video, Disney+ y LG Channels"
+      ],
+      "pros": [
+        "Emparejamiento directo en televisores LG modernos sin códigos",
+        "Conserva puntero aéreo y control por voz completos",
+        "Construcción original con mejor tacto que clones infrarrojos"
+      ],
+      "cons": [
+        "Mantiene diseño interno de rueda susceptible a caídas frontales",
+        "Precio superior frente a mandos básicos solo IR"
+      ],
+      "analysis": "Si tras abrir tu mando descubres que el encoder rotatorio arrancó las pistas de la placa PCB o el microinterruptor SMD quedó aplastado, reparar sin estación de soldadura resulta poco rentable. El LG Magic Remote MR24GA recupera de inmediato el puntero giroscópico por Bluetooth, la búsqueda por voz y el control de volumen por infrarrojos hacia barras de sonido mediante HDMI-CEC o base de datos integrada. Frente a copias genéricas sin giroscopio que solo emiten señal IR de 38 kHz, el modelo original mantiene la fluidez completa de los menús de webOS.",
+      "queryES": "LG Magic Remote MR24GA original",
+      "queryUS": "LG Magic Remote MR24GA original"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompe-eje-hexagonal",
+      "heading": "Por qué se rompe el eje de la rueda en los Magic Remote",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos AN-MR18BA, AN-MR19BA, AN-MR20GA, MR21GA, MR22GA, MR23GA y MR24GA, la ruedecilla central cumple dos funciones a la vez: girar sobre un eje para desplazarse por listas y bascular hacia abajo para presionar un microinterruptor central que actúa como botón OK.",
+        "El problema mecánico nace en el vástago izquierdo de la rueda, una pieza hexagonal de apenas 2 milímetros de grosor moldeada en plástico ABS. Cada vez que presionas OK con fuerza o el mando cae al suelo boca abajo, la palanca descarga toda la torsión sobre ese pequeño hexágono hasta fisurarlo. Cuando se parte, la rueda gira libre sin arrastrar el rotor del encoder."
+      ],
+      "bullets": [
+        "Giro sin respuesta en pantalla: el eje hexagonal se ha redondeado o partido.",
+        "Rueda inclinada hacia un lado: se ha roto el muñón de apoyo opuesto al encoder.",
+        "Doble clic o falta de pulsación OK: la lámina metálica interna del pulsador táctil está vencida."
+      ]
+    },
+    {
+      "id": "como-abrir-carcasa-sin-marcas",
+      "heading": "Cómo abrir la carcasa del LG Magic Remote paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de mandos antiguos, la mayoría de los LG Magic Remote modernos combinan un tornillo pequeño bajo la tapa de las pilas (dependiendo de la generación) con grapas perimetrales de presión bastante firmes. Forzar la unión con un destornillador metálico deja muescas visibles en el plástico negro y puede cortar pistas cercanas al borde.",
+        "Antes de empezar, retira las dos pilas AA para evitar cortocircuitos accidentales en la placa. Verifica si existe un tornillo Phillips PH0 en el compartimento de baterías; en las series MR21 a MR24 suele venir ensamblado únicamente con pestañas plásticas, aunque conviene revisar debajo de la etiqueta blanca."
+      ],
+      "bullets": [
+        "Inserta una púa plástica de apertura (tipo guitarra o kit de móvil) justo en la hendidura lateral a la altura del botón de silencio o volumen.",
+        "Desliza la púa hacia abajo rodeando la base curva hasta liberar los primeros clips sin hacer palanca brusca.",
+        "Repite el recorrido por el lado contrario y separa la tapa trasera levantando desde la zona de las pilas hacia el emisor IR superior.",
+        "Extrae los dos tornillos internos que sujetan la placa verde al frontal de silicona para acceder al conjunto de la rueda."
+      ],
+      "callout": {
+        "label": "Precaución técnica",
+        "text": "No tires de la placa PCB hacia arriba sin comprobar antes si el mazo del micrófono o los muelles de contacto de las pilas están encajados en guías plásticas."
+      }
+    },
+    {
+      "id": "reparar-eje-o-limpiar-encoder",
+      "heading": "Reparación del eje roto, limpieza del encoder y refuerzo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tengas la rueda expuesta, inspecciona con buena luz si el hexágono partido quedó incrustado dentro del orificio del encoder. Si está atascado, calienta la punta de una aguja metálica fina, insértala en el trozo de plástico roto, deja enfriar diez segundos y tira suavemente para extraerlo.",
+        "Si la rueda simplemente saltaba líneas al girar, aplica dos pulsaciones breves de limpiacontactos dieléctrico de residuo cero directamente en el lateral del encoder mientras giras la ruedecilla durante medio minuto. Evita usar lubricantes aceitosos tipo WD-40 multiusos porque atraen pelusa y deterioran las pistas de carbón."
+      ],
+      "bullets": [
+        "Sustitución directa: existen ruedas de repuesto fabricadas en aluminio CNC o resina reforzada que encajan en el mismo alojamiento.",
+        "Reparación casera con pin metálico: taladra con broca de 1 mm el centro del muñón roto y pega con epoxi bicomponente un trozo de clip metálico o aguja recortada.",
+        "Si el botón OK no hace clic, limpia la cúpula del microswitch o sustituye el pulsador SMD si dispones de soldador de punta fina."
+      ]
+    },
+    {
+      "id": "cuando-compensa-reparar-o-comprar",
+      "heading": "Cuándo merece la pena reparar y cuándo cambiar el mando",
+      "level": 2,
+      "paragraphs": [
+        "Abrir y limpiar un LG Magic Remote cuesta cero euros y devuelve la vida a mandos que solo sufrían suciedad o un eje desplazado. Comprar una rueda de repuesto reforzada por menos de seis euros también tiene sentido si el televisor es reciente y el resto de botones de goma y el micrófono responden bien.",
+        "Por el contrario, si además de la rueda partida notas la membrana de goma gastada en los botones de dirección, consumo excesivo de pilas por sulfatación previa o fallos intermitentes del puntero giroscópico, invertir en un mando oficial nuevo evita abrir la carcasa repetidamente y te asegura garantía completa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si decides comprar un Magic Remote nuevo",
+    "paragraphs": [
+      "Antes de pedir un reemplazo, verifica el año de fabricación de tu televisor LG en la etiqueta trasera o en el menú Ajustes > Soporte > Información de TV. Aunque el MR24GA y el MR23GA mantienen retrocompatibilidad con muchos modelos webOS desde 2018 en adelante mediante actualización de firmware, algunos modelos antiguos solo aceptan puntero con las series AN-MR18BA, AN-MR19BA o AN-MR20GA.",
+      "Fíjate también en que el anuncio especifique claramente Bluetooth, puntero aéreo y control por voz. Muchos mandos económicos de 10 euros imitan la carcasa externa del Magic Remote pero eliminan el giroscopio y la rueda real, funcionando únicamente como mandos infrarrojos convencionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve pegar la rueda rota con pegamento instantáneo (cianoacrilato)?",
+      "answer": "No es recomendable usarlo directamente dentro del encoder porque el líquido fluye por capilaridad y bloquea el giro de la pieza interna de forma permanente. Si usas adhesivo, debe aplicarse fuera del mando para fijar un refuerzo metálico o un vástago nuevo y dejar secar 24 horas antes de montar."
+    },
+    {
+      "question": "¿Puedo usar el televisor LG mientras reparo la rueda?",
+      "answer": "Sí. Puedes usar los cuatro botones direccionales que rodean la rueda para moverte por webOS, pulsar la tecla central aunque no gire, o instalar la app gratuita LG ThinQ en tu móvil para controlar el puntero táctil desde la pantalla del teléfono."
+    },
+    {
+      "question": "¿Los mandos LG Magic Remote de años distintos son intercambiables?",
+      "answer": "En la mayoría de televisores LG desde 2019 hasta 2025, un MR23GA o MR24GA se empareja sin problemas y reemplaza a versiones anteriores como MR21GA o MR22GA, conservando todas las funciones clave salvo algún acceso directo de streaming impreso distinto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

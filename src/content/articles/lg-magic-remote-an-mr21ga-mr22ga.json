@@ -1,0 +1,235 @@
+{
+  "id": 50,
+  "slug": "lg-magic-remote-an-mr21ga-mr22ga",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "LG Magic Remote AN-MR21GA y MR22GA: Guía de Compatibilidad",
+  "metaDescription": "Comprueba si el LG Magic Remote AN-MR21GA o MR22GA sirve para tu TV LG OLED C1/C2, NanoCell o UHD, diferencias frente al MR24GA y mejores opciones.",
+  "primaryKeyword": "lg magic remote an-mr21ga mr22ga",
+  "secondaryKeywords": [
+    "repuesto magic remote lg 2021 2022",
+    "mando lg oled c1 c2 nanocell"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de LG AN-MR21GA",
+  "amazonBrandsModels": [
+    "LG AN-MR21GA",
+    "LG Magic Remote MR22GA",
+    "LG Magic Remote MR23GA",
+    "LG AKB75095308"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy + IR 38 kHz + NFC",
+    "compatibility": "LG webOS 2021–2023 (OLED C1/C2/G1/G2, QNED, NanoCell, UP/UQ)",
+    "programming": "Emparejamiento automático pulsando rueda OK (scroll)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El LG Magic Remote AN-MR21GA (gama 2021) y su sucesor directo MR22GA (gama 2022) son prácticamente idénticos en chasis, sensores y protocolo Bluetooth/IR: ambos son 100 % compatibles con televisores LG OLED C1, C2, G1, G2, QNED, NanoCell y UHD de 2021 y 2022, además de modelos 2023. Mantienen el puntero giroscópico en pantalla, micrófono para Alexa/ThinQ, NFC Magic Tap y rueda central de desplazamiento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: LG AN-MR21GA / MR22GA frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Protocolo de señal",
+      "Puntero y Voz",
+      "Televisores LG compatibles",
+      "Alimentación",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "LG AN-MR21GA / MR22GA",
+        "Bluetooth + IR + NFC",
+        "Sí (giroscopio + mic)",
+        "Gamas 2021, 2022 y 2023 (webOS 6 a 23)",
+        "2× AA",
+        "32 € – 48 € / $34 – $52"
+      ],
+      [
+        "LG Magic Remote MR23GA",
+        "Bluetooth + IR + NFC",
+        "Sí (giroscopio + mic)",
+        "Gamas 2021, 2022, 2023 y 2024",
+        "2× AA",
+        "35 € – 52 € / $38 – $55"
+      ],
+      [
+        "LG AKB75095308 (IR directo)",
+        "Solo Infrarrojos (IR)",
+        "No (sin puntero ni voz)",
+        "Prácticamente todos los LG LED/OLED",
+        "2× AAA",
+        "8 € – 13 € / $9 – $14"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG AN-MR21GA / MR22GA (Magic Remote Original)",
+      "badge": "Protagonista recomendado",
+      "bestFor": "Propietarios de LG OLED C1/C2, G1/G2, NanoCell 2021–2022 y UHD UP/UQ que buscan todas las funciones originales",
+      "signalType": "Bluetooth + IR + NFC",
+      "compatibilityScope": "Smart TV LG 2021, 2022 y 2023 (series OLED, QNED, NanoCell, UP, UQ)",
+      "powerOrBattery": "2× AA",
+      "priceRange": "32 € – 48 € / $34 – $52",
+      "keySpecs": [
+        "Puntero aéreo por giroscopio con rueda central clicable (Scroll + OK)",
+        "Micrófono integrado compatible con LG ThinQ, Google Assistant y Alexa",
+        "Chip NFC Magic Tap para duplicar pantalla tocando con el móvil",
+        "6 teclas de acceso rápido (Netflix, Prime Video, Disney+, Rakuten/LG Channels, Alexa, Google)"
+      ],
+      "pros": [
+        "Experiencia idéntica al mando de fábrica en webOS 6.0, webOS 22 y webOS 23",
+        "Control universal IR integrado para manejar decodificadores o barras de sonido",
+        "Ergonomía curvada mejorada frente a los antiguos MR19BA y MR20GA"
+      ],
+      "cons": [
+        "No sirve para televisores LG de 2019 o 2020 (que requieren MR19BA o MR20GA)",
+        "La rueda central puede coger holgura tras años de uso intensivo si se golpea"
+      ],
+      "analysis": "El LG AN-MR21GA marcó un rediseño importante respecto al MR20GA: cuerpo más delgado y plano en la zona superior, base más estable y sustitución del teclado de accesos rápidos para dar entrada a Disney+ y botones dedicados para asistentes de voz. El MR22GA del año siguiente conservó exactamente la misma placa Bluetooth, distribución de teclas y perfil ergonómico, variando únicamente pequeños ajustes de serigrafía y lote de fabricación. Al encender el televisor, el botón Power funciona por infrarrojos directos; una vez dentro de webOS, basta pulsar la rueda central (OK) apuntando a la pantalla para que el televisor muestre el mensaje de registro Bluetooth y active el puntero aéreo y el micrófono. Si tienes un LG OLED C1, C2, B1, B2 o cualquier NanoCell/UHD de 2021 o 2022, tanto el MR21GA como el MR22GA ofrecen compatibilidad total sin perder NFC ni control por voz.",
+      "queryES": "LG Magic Remote AN-MR21GA MR22GA original",
+      "queryUS": "LG Magic Remote AN-MR21GA MR22GA genuine"
+    },
+    {
+      "name": "LG Magic Remote MR23GA",
+      "badge": "Revisión más reciente",
+      "bestFor": "Quienes no encuentran stock del MR21GA/MR22GA o tienen un LG 2023/2024",
+      "signalType": "Bluetooth + IR + NFC",
+      "compatibilityScope": "Smart TV LG 2021, 2022, 2023 y 2024 con Magic Remote",
+      "powerOrBattery": "2× AA",
+      "priceRange": "35 € – 52 € / $38 – $55",
+      "keySpecs": [
+        "Retrocompatible con televisores LG de 2021 y 2022",
+        "Mismo diseño fino con puntero giroscópico y rueda scroll",
+        "Botones directos actualizados para plataformas de streaming",
+        "NFC Magic Tap integrado en la zona inferior"
+      ],
+      "pros": [
+        "Mayor disponibilidad en tiendas oficiales y menos riesgo de copias falsas",
+        "Funciona exactamente igual que el MR21GA y MR22GA en gamas C1/C2",
+        "Permite emparejar dispositivos HDMI externos mediante configuración universal"
+      ],
+      "cons": [
+        "Precio ligeramente superior al de los lotes en liquidación del MR21GA",
+        "Cuidado con clones sin Bluetooth que imitan su carcasa"
+      ],
+      "analysis": "El LG MR23GA (y su variante sin NFC MR23GN en algunas regiones) es la evolución natural del MR21GA y MR22GA. A nivel práctico, LG mantuvo el mismo protocolo de emparejamiento Bluetooth para no fragmentar sus repuestos entre 2021 y 2023. Si encuentras el MR21GA agotado o a precio inflado, el MR23GA es una compra segura que conserva el puntero aéreo, la búsqueda por voz y el control de volumen/canales sin pérdida de funciones.",
+      "queryES": "LG Magic Remote MR23GA original",
+      "queryUS": "LG Magic Remote MR23GA official"
+    },
+    {
+      "name": "LG AKB75095308",
+      "badge": "Alternativa económica IR",
+      "bestFor": "Uso secundario, personas mayores o como mando de respaldo sin puntero",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Todos los televisores LG LED, NanoCell, QNED y OLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Funciona al instante sin emparejamiento Bluetooth",
+        "Cruceta direccional clásica en lugar de puntero móvil",
+        "Teclado numérico tradicional completo y botones de teletexto",
+        "Cuerpo ligero con pilas AAA estándar"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que un Magic Remote original",
+        "Sin latencia ni desconexiones Bluetooth al encender la tele",
+        "Ideal si el cursor flotante de LG te resulta incómodo"
+      ],
+      "cons": [
+        "Sin puntero giroscópico, sin micrófono y sin rueda de scroll",
+        "Navegar por menús largos de YouTube o navegador web es más lento"
+      ],
+      "analysis": "Aunque el AKB75095308 no pertenece a la familia Magic Remote, es la alternativa más práctica cuando buscas gastar poco o cuando un familiar prefiere botones fijos en vez de un puntero que se mueve por la pantalla. Controla encendido, volumen, entradas HDMI, ajustes de imagen y aplicaciones de webOS mediante la cruceta de cuatro direcciones, aunque exige apuntar directamente al receptor infrarrojo situado bajo el marco inferior del televisor.",
+      "queryES": "mando LG AKB75095308 original",
+      "queryUS": "LG AKB75095308 replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-an-mr21ga-vs-mr22ga",
+      "heading": "Diferencias reales entre AN-MR21GA y MR22GA",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan al ver las dos referencias en tiendas online. En la práctica, el AN-MR21GA se incluyó en las cajas de los televisores LG de 2021 (OLED A1, B1, C1, G1, NanoCell 75/80/90 y series UP), mientras que el MR22GA (referencia interna AKB76039902 / AKB76040002 según mercado) acompañó a la generación de 2022 (OLED A2, B2, C2, G2, QNED y series UQ).",
+        "Ambos comparten exactamente las mismas dimensiones, peso, disposición de los 6 botones de streaming y chip Bluetooth/NFC. La compatibilidad es bidireccional: un MR22GA funciona en un televisor LG de 2021 y un AN-MR21GA funciona en un televisor LG de 2022 sin ninguna limitación."
+      ],
+      "callout": {
+        "label": "Cuidado con los clones",
+        "text": "En marketplaces abundan réplicas idénticas por fuera por 12–15 € que solo llevan emisor infrarrojo y carecen de Bluetooth, puntero aéreo y micrófono. Un Magic Remote auténtico siempre incluye la rueda giratoria clicable, micrófono funcional y código de barras o referencia LG impresa en el interior de la tapa."
+      }
+    },
+    {
+      "id": "compatibilidad-por-anio-televisor",
+      "heading": "Qué televisores LG son compatibles (y cuáles no)",
+      "level": 2,
+      "paragraphs": [
+        "LG cambia la generación del protocolo Magic Remote cada dos o tres años. Por eso es fundamental confirmar el año de tu televisor revisando la letra central del modelo en la etiqueta trasera (por ejemplo, OLED55C14LB es 2021; 55UQ80006LB es 2022; 55UR78006LK es 2023).",
+        "Si tu televisor es de 2020 (series CX, BX, UN, NANO81/91) o de 2019 (C9, SM, UM), el AN-MR21GA y el MR22GA encenderán la tele por infrarrojos, pero webOS rechazará el emparejamiento Bluetooth mostrando el mensaje 'Este mando no es compatible con este televisor'. Para esos años anteriores necesitas el MR20GA o MR19BA."
+      ],
+      "bullets": [
+        "Compatibles totales (Bluetooth + Puntero + Voz): Series 2021 (A1, B1, C1, G1, QNED91/99, NANO75/80/85/90, UP75/UP77/UP80), 2022 (A2, B2, C2, G2, QNED80/85/99, UQ75/UQ80/UQ90) y 2023 (C3, G3, UR).",
+        "Importante en gama básica UP/UQ/UR: algunos modelos de entrada de 43 o 50 pulgadas compatibles con Magic Remote traían un mando IR sencillo en la caja, pero sí tienen receptor Bluetooth interno y aceptan el AN-MR21GA/MR22GA sin problema."
+      ]
+    },
+    {
+      "id": "como-emparejar-y-desvincular",
+      "heading": "Cómo emparejar el LG Magic Remote paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de recibir tu repuesto o el puntero ha dejado de moverse por la pantalla, el proceso de registro Bluetooth dura menos de diez segundos. Primero coloca dos pilas alcalinas AA nuevas respetando la polaridad y enciende el televisor apuntando al receptor inferior.",
+        "Una vez que aparezca la imagen, apunta al centro de la pantalla y pulsa una sola vez la rueda central (OK). En la esquina superior derecha aparecerá el aviso 'Registrando Magic Remote' y, dos segundos después, 'El Magic Remote se ha registrado correctamente'."
+      ],
+      "bullets": [
+        "Si el televisor estaba enlazado a otro mando averiado, mantén pulsados a la vez los botones Back (Atrás) y Home (Casita) durante 5 segundos hasta que el botón de encendido parpadee tres veces; esto reinicia el vínculo Bluetooth.",
+        "Para recalibrar un puntero desviado, deja el mando quieto sobre una mesa plana durante 5 segundos o agítalo suavemente de izquierda a derecha mientras está vinculado."
+      ]
+    },
+    {
+      "id": "durabilidad-y-rueda-central",
+      "heading": "Construcción, ergonomía y desgaste habitual",
+      "level": 2,
+      "paragraphs": [
+        "El plástico ABS mate de la serie MR21GA/MR22GA resiste bien el sudor y no marca huellas como los acabados brillantes. Su punto más delicado sigue siendo el conjunto mecánico de la rueda central (scroll): al ser un eje plástico pequeño que además actúa como botón OK, las caídas frontales sobre suelo duro pueden partir una de sus patillas internas, haciendo que la rueda gire en falso.",
+        "Usar una funda de silicona ajustada protege precisamente esa zona expuesta y alarga la vida útil del mecanismo varios años sin añadir peso molesto en la mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar tu LG Magic Remote",
+    "paragraphs": [
+      "Lo primero es verificar que compras una unidad original con Bluetooth y giroscopio, no un clon 'tipo Magic Remote' que solo funciona por infrarrojos. Revisa siempre la descripción del vendedor para confirmar que incluye búsqueda por voz y puntero en pantalla.",
+      "Lo segundo es comparar el precio entre el AN-MR21GA, el MR22GA y el MR23GA. Al ser funcionalmente equivalentes en televisores LG de 2021 a 2023, elige el que esté disponible con mejor precio y envío directo fiable. Y si tu objetivo es simplemente tener un segundo mando para el dormitorio o evitar el cursor flotante, ahorra dinero optando directamente por el infrarrojo AKB75095308."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El LG AN-MR21GA o MR22GA sirve para un LG OLED C3 o B3 de 2023?",
+      "answer": "Sí. Aunque la gama 2023 venía de serie con el MR23GA, el protocolo Bluetooth de webOS 23 mantiene compatibilidad hacia atrás con el AN-MR21GA y el MR22GA, conservando puntero, rueda y micrófono."
+    },
+    {
+      "question": "¿Por qué mi televisor LG enciende con el mando pero no sale el puntero?",
+      "answer": "El encendido funciona por infrarrojos (IR), pero el puntero y el micrófono requieren conexión Bluetooth. Si no aparece el cursor, pulsa la rueda OK durante 2 segundos para registrarlo, o reinicia el mando pulsando Home + Back durante 5 segundos."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables en el LG Magic Remote?",
+      "answer": "Puedes usarlas, pero las pilas recargables NiMH trabajan a 1,2 V por celda (2,4 V en total) frente a los 3,0 V de unas alcalinas nuevas. Esto puede provocar desconexiones tempranas del Bluetooth o avisos frecuentes de batería baja en pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

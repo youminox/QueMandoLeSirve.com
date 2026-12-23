@@ -1,0 +1,257 @@
+{
+  "id": 133,
+  "slug": "mando-proyector-benq-rc02-optoma-br3075w",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mandos Proyector BenQ RC02 y Optoma BR-3075W: Repuestos Clave",
+  "metaDescription": "Analizamos los mandos de repuesto más buscados para proyectores BenQ (RC02 / 5J.JGV06.001) y Optoma (BR-3075W / BR-3081B) retroiluminados para sala oscura.",
+  "primaryKeyword": "mando proyector benq rc02 optoma br-3075w",
+  "secondaryKeywords": [
+    "repuesto mando proyector benq th tk",
+    "control remoto optoma hd146x uhd"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de BenQ RC02 5J.JGV06.001",
+  "amazonBrandsModels": [
+    "BenQ RC02 5J.JGV06.001",
+    "Optoma BR-3075W",
+    "Optoma BR-3081B",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz específico proyector (retroiluminado)",
+    "compatibility": "Proyectores BenQ series TH/TK/W y Optoma HD/UHD",
+    "programming": "Plug & Play directo (sin códigos en originales)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1751,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BenQ RC02 (5J.JGV06.001) es el repuesto exacto y sin emparejamiento para proyectores BenQ de cine en casa y gaming (series TH, TK y W), destacando por su retroiluminación azul para sala oscura. Si tu equipo es Optoma, la pareja equivalente la forman el Optoma BR-3075W (con puntero láser y teclas iluminadas) y el BR-3081B, mientras que el SofaBaton U2 permite unificar proyector y receptor AV.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos de repuesto para proyectores BenQ y Optoma",
+    "headers": [
+      "Modelo",
+      "Marca compatible",
+      "Retroiluminación",
+      "Funciones clave",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "BenQ RC02 (5J.JGV06.001)",
+        "BenQ (TH, TK, W, HT)",
+        "Sí (LED azul)",
+        "Acceso directo Keystone, ECO, 3D, HDMI",
+        "2× AAA"
+      ],
+      [
+        "Optoma BR-3075W",
+        "Optoma (HD146X, UHD, EH)",
+        "Sí (LED blanco)",
+        "Retroiluminado + diseño compacto cine",
+        "2× AAA"
+      ],
+      [
+        "Optoma BR-3081B",
+        "Optoma (series HD/GT/W)",
+        "Sí (parcial/completa según rev.)",
+        "Botones directos Fuente, Aspecto, Eco",
+        "2× AAA"
+      ],
+      [
+        "SofaBaton U2",
+        "BenQ, Optoma y 13 equipos más",
+        "Pantalla OLED",
+        "Unifica proyector + barra/AV + TV Box",
+        "2× AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BenQ RC02 5J.JGV06.001",
+      "badge": "Repuesto oficial BenQ sala oscura",
+      "bestFor": "Proyectores BenQ TH585, TH685, TK700, TK850, W1700 y W2700",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Gama Home Cinema y Gaming de BenQ (código interno RC02 / 5J.JGV06.001)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "25 € – 39 € / $28 – $42",
+      "keySpecs": [
+        "Retroiluminación completa azul activada mediante botón dedicado",
+        "Botones directos para Keystone, modo ECO, brillo, contraste y 3D",
+        "Selector independiente para encendido (ON) y apagado (OFF)",
+        "Emisor infrarrojo de alta potencia preparado para montaje en techo"
+      ],
+      "pros": [
+        "Conserva el 100% de atajos de calibración de imagen que pierden los universales",
+        "Doble pulsación de seguridad en apagado con botón separado para evitar cortes accidentales",
+        "Luz de teclas uniforme y agradable que no deslumbra en sala totalmente oscura"
+      ],
+      "cons": [
+        "Precio sensiblemente mayor al de las copias genéricas sin retroiluminación",
+        "Solo controla el proyector (no maneja amplificador AV ni Fire TV)"
+      ],
+      "analysis": "El BenQ RC02 (referencia de pieza 5J.JGV06.001) es mucho más que un simple mando de encendido y volumen: es la herramienta que te da acceso inmediato a los ajustes críticos de un proyector instalado en el techo. A diferencia de los mandos universales que solo replican las flechas y el botón Menu, el RC02 incorpora teclas directas para la corrección trapezoidal (Keystone), el cambio de modo de lámpara ECO/SmartEco, la selección de entrada HDMI 1/2 y los perfiles de color. Un detalle técnico fundamental es que separa físicamente el botón de encendido (ON) del de apagado (OFF), evitando que una pulsación distraída en la oscuridad apague la lámpara cuando querías subir el brillo. Además, su emisor infrarrojo tiene potencia suficiente para rebotar en la pantalla blanca de proyección y alcanzar el sensor trasero del proyector montado sobre el sofá.",
+      "queryES": "benq rc02 5j jgv06 001 mando proyector",
+      "queryUS": "benq rc02 5j jgv06 001 projector remote"
+    },
+    {
+      "name": "Optoma BR-3075W",
+      "badge": "Estándar retroiluminado Optoma",
+      "bestFor": "Proyectores Optoma HD146X, HD28e, UHD35, UHD38 y UHD50X",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Proyectores Optoma Home Entertainment y 4K UHD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 35 € / $24 – $38",
+      "keySpecs": [
+        "Teclado retroiluminado blanco para uso nocturno",
+        "Botones directos de relación de aspecto, HDR, 3D y Dynamic Black",
+        "Diseño compacto y ligero de tacto mate",
+        "Sin configuración previa: insertar pilas y usar"
+      ],
+      "pros": [
+        "Imprescindible para ajustar HDR y nitidez en modelos UHD35/UHD38",
+        "Tamaño reducido que cabe cómodamente en cualquier mano",
+        "Buena sensibilidad de rebote IR hacia proyectores colgados"
+      ],
+      "cons": [
+        "Algunas copias no originales de Amazon omiten la retroiluminación",
+        "Los botones son pequeños si estás acostumbrado a mandos de TV"
+      ],
+      "analysis": "El Optoma BR-3075W ocupa en el catálogo de Optoma el mismo lugar estratégico que el RC02 en BenQ. Es el mando compacto retroiluminado que acompaña a los superventas HD146X y a la familia 4K UHD35/UHD38. Su mayor valor reside en el acceso rápido al menú de imagen, la conmutación entre modos de brillo y el ajuste de formato sin tener que navegar por submenús. Al comprarlo como repuesto, conviene fijarse en la ficha del vendedor para confirmar que incluye el LED de retroiluminación activo, ya que existen clones baratos idénticos por fuera pero con teclas opacas.",
+      "queryES": "optoma br 3075w mando proyector repuesto",
+      "queryUS": "optoma br-3075w remote control"
+    },
+    {
+      "name": "Optoma BR-3081B",
+      "badge": "Alternativa directa Optoma",
+      "bestFor": "Proyectores Optoma de tiro corto (GT) y gama media/educativa",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Series Optoma GT1080, EH334, W335, HD27HDR y compatibles",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 28 € / $20 – $30",
+      "keySpecs": [
+        "Distribución clásica con cruceta central amplia",
+        "Teclas de congelación de imagen (Freeze) y ocultación (AV Mute)",
+        "Acceso directo a fuentes VGA, HDMI y menú Keystone",
+        "Construcción resistente para uso frecuente"
+      ],
+      "pros": [
+        "Más económico que el BR-3075W manteniendo compatibilidad cruzada en muchos Optoma",
+        "Cruceta direccional amplia y fácil de localizar al tacto",
+        "Incluye función AV Mute útil en presentaciones"
+      ],
+      "cons": [
+        "Acabado más básico orientado a sala mixta u oficina",
+        "No todas las remesas integran retroiluminación completa"
+      ],
+      "analysis": "El Optoma BR-3081B comparte el protocolo infrarrojo estándar de Optoma, por lo que funciona sin problemas en la mayoría de proyectores de la marca aunque el modelo original fuera ligeramente distinto. Resulta muy práctico si usas el proyector tanto para cine como para presentaciones o videojuegos, gracias a su botón AV Mute que oscurece la proyección al instante sin apagar la lámpara.",
+      "queryES": "optoma br 3081b mando proyector",
+      "queryUS": "optoma br-3081b projector remote"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Unificador todo en uno",
+      "bestFor": "Salas dedicadas con proyector, receptor AV y reproductor streaming",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "Más de 500,000 dispositivos incluyendo proyectores BenQ y Optoma",
+      "powerOrBattery": "2× AA",
+      "priceRange": "45 € – 59 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior para elegir entre Proyector, AV y Fire TV/Apple TV",
+        "Base de datos oficial para BenQ RC02 y Optoma BR-3075W",
+        "Botones de volumen asignables permanentemente al receptor AV",
+        "Macros de encendido secuencial"
+      ],
+      "pros": [
+        "Elimina la necesidad de usar tres mandos distintos en el sofá",
+        "Combina el IR del proyector con el Bluetooth del dispositivo de streaming",
+        "Se actualiza mediante app móvil sin cables"
+      ],
+      "cons": [
+        "Las teclas numéricas y de navegación no son retroiluminadas",
+        "Requiere configuración inicial de unos 10 minutos"
+      ],
+      "analysis": "Cuando proyectas en casa, rara vez usas solo el proyector: el sonido suele salir por un receptor AV o barra de sonido, y el vídeo entra desde un Fire TV, Nvidia Shield o Apple TV. El SofaBaton U2 permite cargar el perfil exacto del BenQ RC02 o del Optoma BR-3075W junto con el resto de tu equipo, dejando el control de volumen fijo en el amplificador mientras navegas por el streaming.",
+      "queryES": "sofabaton u2 mando universal proyector",
+      "queryUS": "sofabaton u2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-retroiluminacion-sala-oscura",
+      "heading": "Por qué la retroiluminación importa más en proyectores que en televisores",
+      "level": 2,
+      "paragraphs": [
+        "En un televisor convencional, la propia pantalla ilumina el salón lo suficiente como para distinguir las teclas del mando. En una sala de cine en casa con proyector, el entorno permanece prácticamente a oscuras para preservar el contraste nativo de la proyección.",
+        "Por eso el BenQ RC02 (5J.JGV06.001) y el Optoma BR-3075W integran un botón específico que enciende un LED interno bajo todas las teclas de goma durante unos segundos. Comprar un repuesto genérico de 8 euros sin retroiluminación suele acabar en pulsaciones erróneas —como cambiar de fuente HDMI o activar el modo Keystone sin querer— en mitad de una película."
+      ]
+    },
+    {
+      "id": "alcance-ir-proyectores-techo",
+      "heading": "Alcance infrarrojo y rebote en proyectores colgados del techo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un televisor que está frente a ti, un proyector suele estar colgado justo encima de tu cabeza o en la pared trasera, mientras que tú apuntas de forma natural hacia la pantalla de proyección. Los mandos originales de BenQ y Optoma utilizan diodos IR de mayor potencia que permiten que la señal rebote en la tela blanca de la pantalla y llegue al sensor frontal del proyector.",
+        "Además, casi todos los proyectores de gama media incluyen dos receptores IR (uno en el frontal junto a la lente y otro en la parte superior o trasera). Si notas que tu mando pierde respuesta, revisa primero en el menú del proyector que no hayas desactivado por error uno de los dos sensores."
+      ],
+      "callout": {
+        "label": "Truco de instalación",
+        "text": "En proyectores BenQ y Optoma puedes configurar en el menú de sistema qué sensor infrarrojo está activo (Frontal, Trasero o Ambos). Déjalo siempre en «Ambos» para no tener que girar el brazo hacia el techo al pulsar."
+      }
+    },
+    {
+      "id": "diferencias-clon-economico-vs-original",
+      "heading": "Diferencias reales entre el repuesto oficial y los clones compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar la referencia 5J.JGV06.001 o BR-3075W verás dos franjas de precio muy claras: copias compatibles entre 10 y 14 euros, y unidades originales o OEM de calidad entre 24 y 39 euros. Ambos suelen encender y apagar el equipo correctamente, pero presentan tres diferencias claras:",
+        "En primer lugar, la mayoría de copias baratas eliminan los LEDs de retroiluminación para ahorrar costes de placa. En segundo lugar, el tacto de la membrana de goma en los clones tiende a ser más duro y ruidoso. Por último, el ángulo de emisión del diodo infrarrojo suele ser más estrecho en los genéricos, obligándote a apuntar directamente hacia el proyector en lugar de poder rebotar la señal en la pantalla."
+      ]
+    },
+    {
+      "id": "compatibilidad-cruzada-modelos-benq-optoma",
+      "heading": "Cómo confirmar si el RC02 o el BR-3075W sirven para tu modelo exacto",
+      "level": 2,
+      "paragraphs": [
+        "BenQ utiliza un código infrarrojo muy uniforme en toda su división de proyectores de entretenimiento doméstico. El RC02 (5J.JGV06.001) controla sin problemas modelos populares como TH585, TH685, TK700, TK700STi, TK800M, TK850, W1700, W1720, W2700 y HT2050A. Incluso en modelos antiguos como el W1070 responde a las funciones principales, aunque alguna tecla de acceso directo moderna pueda variar.",
+        "En el caso de Optoma, el BR-3075W y el BR-3081B cubren la inmensa mayoría de proyectores DLP de la marca lanzados en la última década, desde el clásico HD141X y HD146X hasta los modelos 4K UHD35, UHD38 y UHD50X. Solo debes asegurarte de que tu proyector no incluya un dongle Android TV externo (como el QS01 de BenQ), ya que para manejar las apps de ese stick necesitarás el mando específico o un unificador Bluetooth como el SofaBaton U2."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar el mando para tu proyector",
+    "paragraphs": [
+      "Antes de hacer clic en comprar, mira la etiqueta inferior de tu proyector o el compartimento de las pilas del mando viejo para anotar el código de referencia exacto. Si tu proyector es BenQ de la serie TH, TK o W, el BenQ RC02 (5J.JGV06.001) con retroiluminación azul es la compra más segura porque mantiene los botones separados de encendido y apagado junto con los accesos de calibración.",
+      "Si tienes un Optoma de cine en casa, prioriza el Optoma BR-3075W verificando en las opiniones o especificaciones que conserva la luz blanca en los botones; si prefieres gastar algo menos o usas el proyector en un aula o sala luminosa, el Optoma BR-3081B cumple con solvencia. Finalmente, si estás cansado de manejar el proyector, el receptor de sonido y el reproductor multimedia con tres mandos distintos en la oscuridad, el SofaBaton U2 te permitirá centralizar todo el sistema en un único dispositivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El BenQ RC02 necesita programación o códigos para funcionar?",
+      "answer": "No. Basta con colocar dos pilas AAA nuevas y apuntar al proyector; funciona de manera inmediata en todos los modelos BenQ compatibles sin introducir códigos ni emparejar Bluetooth."
+    },
+    {
+      "question": "¿Por qué el botón de apagado (OFF) del mando BenQ o Optoma pide pulsar dos veces?",
+      "answer": "Es una medida de seguridad térmica incorporada en los proyectores de lámpara para evitar que apagues el equipo por accidente y tengas que esperar varios minutos de enfriamiento antes de poder volver a encenderlo."
+    },
+    {
+      "question": "¿Puedo usar un mando de proyector Optoma en un BenQ o viceversa?",
+      "answer": "No son compatibles entre sí. Aunque ambos utilizan tecnología DLP e infrarrojos a 38 kHz, cada fabricante emplea códigos hexadecimales propietarios distintos. Para mezclar marcas necesitas un mando universal programable como el SofaBaton U2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

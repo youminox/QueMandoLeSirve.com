@@ -1,0 +1,253 @@
+{
+  "id": 79,
+  "slug": "sony-bravia-rmt-tx300e-rmt-tx100d",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Sony RMT-TX300E y RMT-TX100D: Repuesto IR Directo Bravia",
+  "metaDescription": "Evaluamos el mando infrarrojo clásico Sony RMT-TX300E y RMT-TX100D para televisores Bravia LED y 4K: instalación instantánea con pilas y comparativa.",
+  "primaryKeyword": "sony rmt-tx300e rmt-tx100d",
+  "secondaryKeywords": [
+    "mando infrarrojo sony bravia",
+    "repuesto directo tv sony barato"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Sony RMT-TX300E",
+  "amazonBrandsModels": [
+    "Sony RMT-TX300E",
+    "Sony RMT-TX100D",
+    "One For All URC4912",
+    "Sony RMF-TX520E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) 38 kHz Sony SIRCS estándar",
+    "compatibility": "Televisores Sony Bravia LCD, LED, OLED y 4K (2012-2024) sin requerir emparejamiento",
+    "programming": "Sin programación: poner pilas alcalinas AAA y usar al instante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1525,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Sony RMT-TX300E y RMT-TX100D son los mandos infrarrojos de repuesto directo más fiables y económicos para televisores Sony Bravia LED y 4K. No requieren códigos ni emparejamiento Bluetooth: basta con insertar dos pilas AAA para controlar cualquier Bravia moderno o antiguo. La única renuncia frente a los mandos RMF-TX de gama alta es la ausencia de micrófono para comandos de voz.",
+  "comparisonTable": {
+    "caption": "Sony RMT-TX300E y RMT-TX100D frente a sus alternativas Bravia",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Micrófono Voz",
+      "Accesos Streaming",
+      "Instalación"
+    ],
+    "rows": [
+      [
+        "Sony RMT-TX300E",
+        "Infrarrojos (IR)",
+        "No",
+        "Netflix y YouTube",
+        "Directa con pilas"
+      ],
+      [
+        "Sony RMT-TX100D",
+        "Infrarrojos (IR)",
+        "No",
+        "Netflix y Google Play",
+        "Directa con pilas"
+      ],
+      [
+        "One For All URC4912 (Sony)",
+        "Infrarrojos (IR) + Aprendizaje",
+        "No",
+        "3 teclas personalizables",
+        "Directa + aprendizaje barra"
+      ],
+      [
+        "Sony RMF-TX520E",
+        "IR + Bluetooth Voz",
+        "Sí (Google Assistant)",
+        "Netflix, Prime, Disney+, YouTube",
+        "Emparejamiento VOL- + Mic"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony RMT-TX300E",
+      "badge": "Repuesto directo más popular",
+      "bestFor": "Televisores Sony Bravia 4K y Full HD sin necesidad de micrófono",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Prácticamente toda la gama Sony Bravia LED, LCD, OLED y Android TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 18 € / $12 – $18",
+      "keySpecs": [
+        "Protocolo oficial Sony SIRCS compatible hacia atrás y adelante",
+        "Teclas dedicadas de Netflix y YouTube en zona central",
+        "Teclado numérico completo 0-9 y guía EPG para TDT/cable",
+        "Sin emparejamiento Bluetooth ni configuración de códigos"
+      ],
+      "pros": [
+        "Funciona nada más poner las pilas en casi cualquier Sony Bravia",
+        "Botones de goma firmes con excelente separación táctil",
+        "Muy barato frente a un mando Bluetooth RMF-TX"
+      ],
+      "cons": [
+        "No incluye micrófono para búsquedas por voz",
+        "Exige apuntar hacia el sensor inferior del televisor"
+      ],
+      "analysis": "El Sony RMT-TX300E (y su versión gemela para el mercado americano RMT-TX300U) se ha convertido en el estándar de facto cuando se estropea o extravía el mando original de un televisor Sony Bravia. Gracias a que Sony mantiene intacto su protocolo infrarrojo SIRCS desde hace más de dos décadas, este control remoto obedece al instante en pantallas LED básicas de hace diez años y también en modelos recientes con Google TV. Incluye botones directos para Netflix y YouTube, teclado numérico clásico para cambiar de canal en la TDT o en el decodificador, teclas de subtítulos, teletexto y acceso directo al menú Action Menu y Home. Es la solución ideal para personas mayores, habitaciones secundarias o usuarios que nunca utilizan el asistente de voz y prefieren un mando sencillo, ligero y sin fallos de desconexión Bluetooth.",
+      "queryES": "Sony RMT-TX300E mando repuesto",
+      "queryUS": "Sony RMT-TX300U replacement remote"
+    },
+    {
+      "name": "Sony RMT-TX100D",
+      "badge": "Clásico Android TV",
+      "bestFor": "Televisores Sony Bravia 2015-2019 (series W, X80C, X85C, XD)",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Sony Bravia Full HD y 4K UHD (2014-2020) y modelos recientes vía IR básico",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 17 € / $11 – $17",
+      "keySpecs": [
+        "Botón dedicado de Netflix y Google Play",
+        "Tecla Football / Modo Deporte y Sync Menu",
+        "Emisor IR de amplio alcance y bajo consumo",
+        "Diseño clásico alargado con superficie texturizada"
+      ],
+      "pros": [
+        "Botón Sync Menu muy útil para controlar barras de sonido por HDMI-CEC",
+        "Instalación instantánea sin configuración",
+        "Compatible con la mayoría de Bravia modernos y antiguos"
+      ],
+      "cons": [
+        "Sin micrófono de voz",
+        "El botón Google Play está obsoleto en televisores recientes con Google TV"
+      ],
+      "analysis": "El Sony RMT-TX100D comparte el mismo ADN técnico que el RMT-TX300E, pero corresponde a una generación ligeramente anterior enfocada en los primeros Bravia con Android TV. Su principal diferencia visual está en los accesos directos: sustituye el botón de YouTube por Google Play y conserva teclas clásicas como Sync Menu o Football. En la práctica, ambos mandos son intercambiables para las funciones esenciales de volumen, canales, entradas HDMI y navegación, por lo que conviene elegir el RMT-TX300E si usas YouTube a diario.",
+      "queryES": "Sony RMT-TX100D mando original",
+      "queryUS": "Sony RMT-TX100D remote control"
+    },
+    {
+      "name": "One For All URC4912",
+      "badge": "Mejor reemplazo con aprendizaje",
+      "bestFor": "Quienes tienen una barra de sonido externa y quieren un solo mando",
+      "signalType": "Infrarrojos (IR) + Aprendizaje",
+      "compatibilityScope": "Todos los televisores Sony Bravia LCD, LED, OLED y Plasma",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "17 € – 23 € / $18 – $25",
+      "keySpecs": [
+        "Preprogramado para Sony Bravia sin configuración",
+        "Función de aprendizaje para copiar el volumen de tu barra de sonido",
+        "3 botones de acceso directo a apps de streaming",
+        "Garantía de compatibilidad 100% con todas las generaciones Sony"
+      ],
+      "pros": [
+        "Permite controlar el volumen de una barra de sonido o receptor AV externo",
+        "Construcción muy robusta y resistente a caídas",
+        "Teclas con relieve agradable"
+      ],
+      "cons": [
+        "Sin micrófono Bluetooth",
+        "Algo más caro que un RMT-TX300E genérico"
+      ],
+      "analysis": "El One For All URC4912 (modelo específico para Sony) ofrece una ventaja clave frente a los RMT-TX300E y RMT-TX100D originales: incorpora memoria de aprendizaje infrarrojo. Si conectas una barra de sonido de otra marca por cable óptico sin HDMI-CEC, puedes clonar las teclas de volumen y silencio directamente desde el mando de la barra hacia el URC4912, evitando tener dos controles sobre la mesa.",
+      "queryES": "One For All URC4912 mando Sony",
+      "queryUS": "One For All URC4912 Sony replacement remote"
+    },
+    {
+      "name": "Sony RMF-TX520E",
+      "badge": "Opción con voz Bluetooth",
+      "bestFor": "Sony Bravia Android TV / Google TV cuando sí usas Google Assistant",
+      "signalType": "IR + Bluetooth Voz",
+      "compatibilityScope": "Sony Bravia Android TV y Google TV (2018-2024)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 39 € / $25 – $35",
+      "keySpecs": [
+        "Micrófono integrado para búsquedas por voz",
+        "4 botones de streaming (Netflix, Prime Video, Disney+, YouTube)",
+        "Conserva teclado numérico completo",
+        "Doble conectividad IR y Bluetooth"
+      ],
+      "pros": [
+        "No requiere apuntar al televisor una vez emparejado",
+        "Permite dictar títulos de películas o abrir apps por voz",
+        "Acabado original de gama media-alta"
+      ],
+      "cons": [
+        "Cuesta más del doble que el RMT-TX300E",
+        "Exige emparejamiento Bluetooth (VOL - y Micrófono)"
+      ],
+      "analysis": "Si tu televisor Sony Bravia traía originalmente un mando por voz y echas en falta dictar búsquedas en YouTube o preguntar al asistente, el RMT-TX300E se quedará corto. En ese caso, el Sony RMF-TX520E es el salto natural: mantiene exactamente la comodidad del teclado numérico y la ergonomía clásica, pero añade el transceptor Bluetooth y el micrófono integrado.",
+      "queryES": "Sony RMF-TX520E mando voz original",
+      "queryUS": "Sony RMF-TX520E voice remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-rmt-tx300e-y-rmt-tx100d",
+      "heading": "Diferencias reales entre el Sony RMT-TX300E y el RMT-TX100D",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista parecen hermanos gemelos, y en términos electrónicos casi lo son. Tanto el Sony RMT-TX300E como el RMT-TX100D transmiten exactamente los mismos códigos infrarrojos SIRCS de Sony para encendido, volumen, cambio de canal, cruceta de dirección, entradas HDMI y menú Home. Si tienes un televisor Sony Bravia fabricado entre 2012 y 2024, cualquiera de los dos lo controlará nada más insertar las pilas.",
+        "Las diferencias se reducen a la distribución de dos botones multimedia y al año de fabricación: el RMT-TX300E (más moderno, lanzado con las series WE, XE y XF) incorpora botones dedicados de Netflix y YouTube, mientras que el RMT-TX100D (de la generación 2015-2016) incluye Netflix y Google Play, además de una tecla específica para el modo Football."
+      ]
+    },
+    {
+      "id": "ventajas-de-elegir-un-mando-solo-infrarrojos",
+      "heading": "Por qué muchos usuarios prefieren un RMT-TX frente a un mando Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los televisores Sony modernos con Google TV suelen incluir mandos Bluetooth de la serie RMF-TX, el mando infrarrojo clásico sigue teniendo ventajas claras en el uso cotidiano. En primer lugar, su autonomía es muy superior: al no mantener una radio Bluetooth activa ni alimentar un micrófono, dos pilas alcalinas AAA duran fácilmente más de un año.",
+        "En segundo lugar, elimina por completo los problemas de desincronización. Nunca te encontrarás con el mensaje de 'Mando desconectado' tras una actualización del sistema operativo o un cambio de pilas. Es la razón por la que muchos propietarios compran un RMT-TX300E como mando secundario para personas mayores o como respaldo rápido en casa."
+      ],
+      "bullets": [
+        "Cero configuración: poner pilas y funcionar al instante.",
+        "Incluye botones numéricos 0-9 completos para sintonizar canales de TDT o cable directamente.",
+        "Controla barras de sonido Sony o equipos compatibles conectados por HDMI-CEC (Bravia Sync)."
+      ]
+    },
+    {
+      "id": "original-vs-compatible-generico",
+      "heading": "Original vs. copia compatible económica: en qué fijarse",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon y plataformas de repuestos conviven unidades originales de Sony con decenas de clones compatibles que imitan la carcasa del RMT-TX300E por unos diez euros. Los clones suelen funcionar bien en cuanto a códigos porque el protocolo IR de Sony es abierto y muy sencillo, pero la diferencia se nota al cabo de unos meses en la goma de los botones y en el ángulo del LED emisor.",
+        "Las copias más baratas obligan a apuntar con mucha precisión hacia el sensor del televisor y sus teclas centrales (flechas y OK) tienden a endurecerse o requerir doble pulsación tras un año de uso. Si vas a usar el televisor a diario, merece la pena verificar que el vendedor especifique 'Original Sony' o elegir una alternativa de marca reconocida como el One For All URC4912."
+      ],
+      "callout": {
+        "label": "Consejo de verificación",
+        "text": "Un mando Sony original siempre lleva el logotipo 'SONY' impreso con nitidez en la parte inferior del frontal; los clones genéricos suelen dejar ese espacio vacío."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo comprar para tu televisor Sony Bravia",
+    "paragraphs": [
+      "Si buscas el reemplazo directo más económico y sencillo para un Sony Bravia LED, LCD o 4K y no utilizas búsquedas por voz, el Sony RMT-TX300E es la compra más práctica gracias a su botón directo de YouTube y su compatibilidad universal con toda la marca. El RMT-TX100D cumple igual de bien si lo encuentras en oferta, aunque su botón de Google Play resulta menos útil hoy en día.",
+      "Si además de controlar el televisor quieres manejar el volumen de una barra de sonido externa conectada por cable óptico, elige el One For All URC4912 por su función de aprendizaje. Por último, si tu Bravia usa Google TV o Android TV y dependes del micrófono de Google Assistant, descarta los modelos RMT-TX y apuesta directamente por el Sony RMF-TX520E o superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sony RMT-TX300E sirve para un Bravia 4K con Google TV moderno?",
+      "answer": "Sí. Todos los televisores Sony Bravia modernos siguen conservando el receptor infrarrojo compatible con los mandos RMT-TX. Podrás encender, subir el volumen y navegar por todos los menús de Google TV al instante, pero sin función de micrófono."
+    },
+    {
+      "question": "¿Necesita algún código o configuración al sacarlo de la caja?",
+      "answer": "No. Al usar el protocolo infrarrojo estándar de Sony, solo tienes que colocar dos pilas AAA y empezar a usarlo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre RMT-TX300E y RMT-TX300U?",
+      "answer": "La letra final indica la región comercial (E para Europa, U para Estados Unidos/América). A nivel de señales infrarrojas funcionan igual, aunque cambian ligeramente algunos accesos directos regionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

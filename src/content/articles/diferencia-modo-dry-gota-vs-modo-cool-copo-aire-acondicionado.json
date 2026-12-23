@@ -1,0 +1,204 @@
+{
+  "id": 46,
+  "slug": "diferencia-modo-dry-gota-vs-modo-cool-copo-aire-acondicionado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Modo Dry (Gota) vs Modo Cool (Copo): Cuándo Ahorra Luz Cada Uno",
+  "metaDescription": "Comparamos el funcionamiento técnico del compresor en modo Dry y modo Cool desde tu mando para reducir humedad bochornosa sin disparar la factura eléctrica.",
+  "primaryKeyword": "diferencia modo dry y modo cool aire acondicionado",
+  "secondaryKeywords": [
+    "cuando usar simbolo gota deshumidificador",
+    "cual modo gasta menos luz minisplit"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre diferencia modo dry y modo cool aire acondicionado",
+  "amazonBrandsModels": [
+    "Tado Smart AC Control V3+",
+    "Sensibo Sky"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + sensor de humedad",
+    "compatibility": "Splits inverter y on-off con modo Dry",
+    "programming": "Selección mediante botón MODE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo Cool (copo de nieve) trabaja para bajar la temperatura del aire hasta los grados que marcas en el mando, mientras que el modo Dry (gota de agua) prioriza eliminar la humedad ambiental haciendo funcionar el compresor en ciclos cortos con el ventilador al mínimo. Dry ahorra electricidad en días húmedos y templados (24–27 °C), pero con calor seco intenso consume lo mismo o enfría peor que Cool.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre modo Cool (copo) y modo Dry (gota)",
+    "headers": [
+      "Parámetro de funcionamiento",
+      "Modo Cool (Copo)",
+      "Modo Dry (Gota)"
+    ],
+    "rows": [
+      [
+        "Objetivo principal",
+        "Reducir la temperatura sensible (°C)",
+        "Condensar vapor de agua (% humedad)"
+      ],
+      [
+        "Velocidad del ventilador interior",
+        "Ajustable (Baja, Media, Alta, Auto)",
+        "Fija en velocidad muy baja o intermitente"
+      ],
+      [
+        "Comportamiento del compresor",
+        "Modula potencia hasta alcanzar la consigna",
+        "Ciclos breves de arranque y pausa constante"
+      ],
+      [
+        "Control de temperatura en mando",
+        "Total (habitualmente 16 °C – 30 °C)",
+        "Limitado o bloqueado según fabricante"
+      ],
+      [
+        "Escenario ideal de ahorro",
+        "Calor seco o temperaturas exteriores > 32 °C",
+        "Clima costero o días bochornosos con > 65 % HR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tado Smart AC Control V3+",
+      "badge": "Monitor de humedad en pantalla",
+      "bestFor": "Controlar el punto exacto de humedad relativa antes de activar Dry o Cool",
+      "signalType": "IR 38 kHz + Wi-Fi",
+      "compatibilityScope": "Aires acondicionados split, ventana y portátiles con mando IR con pantalla",
+      "powerOrBattery": "USB 5V con cable y adaptador",
+      "priceRange": "89 € – 109 € / $95 – $115",
+      "keySpecs": [
+        "Higrómetro y termómetro de alta precisión integrados en el módulo",
+        "Pantalla táctil LED matricial para ver temperatura y humedad al instante",
+        "Recomendación de confort ambiental dentro de la app",
+        "Geolocalización para apagar el split cuando nadie está en casa"
+      ],
+      "pros": [
+        "Permite saber en segundos si el bochorno es por calor real o por exceso de humedad",
+        "Automatiza el cambio entre modos según horarios y presencia",
+        "Compatible con Apple HomeKit, Alexa y Google Home"
+      ],
+      "cons": [
+        "Algunas automatizaciones avanzadas requieren suscripción Auto-Assist",
+        "Depende de alimentación USB fija cerca del split"
+      ],
+      "analysis": "El mayor error al elegir entre la gota y el copo es decidir a ciegas sin saber cuánta humedad hay realmente en la habitación. Tado Smart AC Control V3+ integra un higrómetro digital preciso que muestra en su aplicación si la estancia está en zona de confort (40 %–55 % de humedad) o si ha subido del 65 % en días lluviosos o costeros. Gracias a esa lectura puedes programar el salto automático a modo Dry únicamente cuando hace falta y evitar que el compresor trabaje en ciclos poco eficientes.",
+      "queryES": "Tado Smart AC Control V3+ climatizacion",
+      "queryUS": "Tado Smart AC Control V3+ smart thermostat"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Automatización Climate React",
+      "bestFor": "Alternar automáticamente entre Cool, Dry y Fan según umbrales de confort",
+      "signalType": "IR 38 kHz + Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Cualquier split o minisplit con mando infrarrojo estándar",
+      "powerOrBattery": "USB 5V",
+      "priceRange": "85 € – 105 € / $89 – $109",
+      "keySpecs": [
+        "Función Climate React basada en temperatura, humedad o sensación térmica",
+        "Historial gráfico de consumo estimado y humedad por horas",
+        "Instalación adhesiva en pared con vista directa al receptor del aire",
+        "Compatible con la mayoría de marcas de España y Latinoamérica"
+      ],
+      "pros": [
+        "Cambia solo de Cool a Dry o Fan sin que tengas que tocar el mando",
+        "Muy sencillo de emparejar leyendo la señal de tu mando original",
+        "Gráficas claras para comprobar cuántas horas estuvo encendido el compresor"
+      ],
+      "cons": [
+        "No tiene pantalla física en el propio dispositivo",
+        "Requiere señal Wi-Fi estable de 2.4 GHz"
+      ],
+      "analysis": "Sensibo Sky destaca por su motor de reglas Climate React, que evalúa la combinación real de grados y porcentaje de humedad en la sala. Si durante la madrugada baja la temperatura pero sube la humedad, puede pasar tu minisplit de Cool a Dry o a simple ventilación Fan para evitar que pases frío y recortar el gasto eléctrico nocturno sin despertarte.",
+      "queryES": "Sensibo Sky controlador aire acondicionado",
+      "queryUS": "Sensibo Sky smart AC controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-dentro-del-split-en-cada-modo",
+      "heading": "Qué cambia en el compresor y la turbina cuando eliges Gota o Copo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modos utilizan el mismo circuito frigorífico, la lógica electrónica del equipo cambia por completo al pulsar el botón MODE del mando. En modo Cool (copo de nieve), la placa electrónica compara la temperatura de la habitación con la que marcaste y modula la velocidad del compresor inverter —o lo deja encendido de continuo en modelos antiguos on/off— junto con el caudal de aire que seleccionaste.",
+        "En modo Dry (gota de agua), el ventilador de la unidad interior cae automáticamente a su velocidad más baja posible. Al pasar el aire muy despacio por el serpentín frío, el vapor de agua se condensa con rapidez en gotas que salen por el tubo de desagüe, mientras el aire vuelve a la sala solo un poco más fresco pero notablemente más seco."
+      ],
+      "bullets": [
+        "En modo Dry muchos mandos bloquean la tecla Fan Speed y no dejan subir la potencia del chorro de aire.",
+        "Algunos modelos permiten ajustar grados en Dry, mientras que otros fijan automáticamente una diferencia de -2 °C respecto a la temperatura ambiente inicial."
+      ]
+    },
+    {
+      "id": "mito-ahorro-electrico-modo-dry",
+      "heading": "El mito de que el modo Dry siempre gasta menos luz",
+      "level": 2,
+      "paragraphs": [
+        "Se repite con frecuencia que poner la gota reduce la factura eléctrica a la mitad frente al copo de nieve, pero esa afirmación solo es cierta bajo condiciones concretas de humedad y temperatura. El componente que dispara el contador eléctrico en un aire acondicionado es el compresor exterior, no el ventilador interior.",
+        "Si vives en una zona seca como Madrid, Zaragoza o el centro de México a 35 °C y activas el modo Dry buscando ahorrar, el equipo no conseguirá bajar la sensación térmica con rapidez porque el ventilador gira muy lento. Acabarás dejando el aparato encendido muchas más horas o pasando calor, mientras que un equipo inverter en modo Cool a 25 °C estabiliza la estancia en veinte minutos y luego baja el consumo a un mínimo de mantenimiento."
+      ],
+      "callout": {
+        "label": "Regla práctica de eficiencia",
+        "text": "Usa Dry cuando la humedad relativa supere el 60–65 % y la temperatura interior sea moderada (23–27 °C). Usa Cool a 25–26 °C cuando haga calor real por encima de 28 °C, independientemente de la humedad."
+      }
+    },
+    {
+      "id": "cuando-usar-dry-para-dormir-y-salud",
+      "heading": "Cuándo conviene el modo Dry de noche o con lluvia",
+      "level": 2,
+      "paragraphs": [
+        "En ciudades costeras o días de tormenta de verano, el termómetro puede marcar apenas 25 °C pero el aire resulta pesado y pegajoso por encima del 75 % de humedad relativa. En ese escenario, poner Cool a 22 °C provoca frío molesto y reseca en exceso la garganta, mientras que Dry elimina el bochorno manteniendo una temperatura agradable y silenciosa.",
+        "También es muy útil en habitaciones donde se tiende ropa dentro de casa en invierno o entretiempo, o en dormitorios con tendencia a condensación en ventanas, ya que extrae litros de agua hacia el desagüe sin convertir la estancia en una nevera."
+      ]
+    },
+    {
+      "id": "como-configurar-mando-evitar-excesos",
+      "heading": "Cómo ajustar el mando paso a paso para gastar lo mínimo",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el menor consumo posible desde tu mando actual, empieza comprobando la sensación térmica real: si sudas incluso quieto sin que haga mucho calor, pulsa MODE hasta ver la gota de agua y déjalo actuar entre 45 y 90 minutos. Notarás que el aire deja de sentirse pegajoso.",
+        "Para jornadas de calor intenso, selecciona el copo de nieve (Cool), fija 25 °C o 26 °C y deja la velocidad del ventilador en Auto. En equipos inverter modernos, bajar de 25 °C a 20 °C no enfría más rápido la habitación, pero sí obliga al compresor a trabajar al 100 % de potencia durante mucho más tiempo, elevando el consumo eléctrico hasta un 30 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si necesitas un controlador con higrómetro integrado",
+    "paragraphs": [
+      "La mayoría de mandos físicos de aire acondicionado no muestran el porcentaje de humedad ambiental en su pantalla LCD, así que activas el modo Dry por intuición. Si vives en zonas húmedas o te preocupa controlar el gasto real del compresor, añadir un termostato inteligente infrarrojo con higrómetro cambia por completo la gestión diaria.",
+      "Modelos como Tado Smart AC Control V3+ o Sensibo Sky sustituyen las órdenes de tu mando clásico y miden temperatura y humedad en tiempo real cada pocos minutos, permitiéndote automatizar cuándo merece la pena deshumidificar con Dry y cuándo enfriar con Cool."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El modo Dry enfría la habitación o solo quita humedad?",
+      "answer": "Enfría ligeramente porque el aire pasa por el evaporador frío para condensar el agua, pero su caída de temperatura es suave (entre 1 °C y 3 °C). No está pensado para combatir olas de calor seco."
+    },
+    {
+      "question": "¿Puedo dejar el modo Dry encendido toda la noche?",
+      "answer": "Sí, aunque si el ambiente no es muy húmedo puede resecar demasiado las vías respiratorias al bajar la humedad por debajo del 35–40 %. En noches normales suele ser más equilibrado usar Cool a 26 °C con modo Sleep."
+    },
+    {
+      "question": "¿Por qué no me deja subir la velocidad del ventilador en modo Dry?",
+      "answer": "Es un comportamiento normal programado de fábrica. Para que el vapor de agua condense sobre las aletas frías del split, el aire debe circular despacio; si la turbina girase rápido, arrastraría la humedad de vuelta al cuarto."
+    },
+    {
+      "question": "¿Cuál gasta menos luz en un minisplit inverter: Cool a 26 °C o Dry?",
+      "answer": "En días húmedos y templados, Dry consume menos porque el compresor hace pausas largas. En días muy calurosos, Cool a 26 °C estabiliza antes el inverter al mínimo de revoluciones y resulta igual o más eficiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

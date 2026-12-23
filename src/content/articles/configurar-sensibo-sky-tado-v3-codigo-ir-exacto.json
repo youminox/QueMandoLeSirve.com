@@ -1,0 +1,202 @@
+{
+  "id": 170,
+  "slug": "configurar-sensibo-sky-tado-v3-codigo-ir-exacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Ajustar Sensibo Sky y Tado° V3+ si No Detectan Todos los Modos",
+  "metaDescription": "Soluciona desincronizaciones de estado entre el mando físico y tu controlador Wi-Fi, calibra el offset de temperatura y selecciona el perfil IR exacto de tu split.",
+  "primaryKeyword": "configurar sensibo sky tado v3 codigo aire",
+  "secondaryKeywords": [
+    "tado no reconoce todos los modos split",
+    "calibrar temperatura sensibo tado"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar sensibo sky tado v3 codigo aire",
+  "amazonBrandsModels": [
+    "Sensibo Sky",
+    "Tado Smart AC Control V3+"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Wi-Fi 2.4 GHz",
+    "compatibility": "Splits y minisplits con mando infrarrojo",
+    "programming": "Detección automática y ajuste manual de perfil IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1665,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando Sensibo Sky o Tado° V3+ omiten modos como calor, ventilación o deshumidificación, el fallo casi nunca está en el emisor sino en un perfil de código infrarrojo genérico. A diferencia de un televisor, los mandos de aire acondicionado envían el estado completo en cada pulsación. Para corregirlo, debes probar variantes del código maestro dentro de la aplicación, calibrar el offset térmico por ubicación y evitar mezclar órdenes desde el mando físico original.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Sensibo Sky",
+      "badge": "Perfil IR granular",
+      "bestFor": "Usuarios que necesitan elegir manualmente entre variantes de código IR y calibrar alertas térmicas",
+      "signalType": "IR 38 kHz / Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Aires acondicionados split, minisplit y ventana con mando IR",
+      "powerOrBattery": "Micro-USB 5V con adaptador incluido",
+      "priceRange": "85 € – 105 € / $89 – $109",
+      "keySpecs": [
+        "Sensor de temperatura y humedad integrado",
+        "Base de datos con miles de tramas IR completas",
+        "Función Climate React por umbrales de confort",
+        "Compatible con Alexa, Google Home y Apple HomeKit (vía puente o modelos Air)"
+      ],
+      "pros": [
+        "Permite cambiar el modelo de mando IR desde soporte o lista avanzada sin borrar automatizaciones",
+        "Captura muy bien tramas largas de fabricantes como Daikin, Mitsubishi y Fujitsu",
+        "Calibración independiente de temperatura y humedad desde la app"
+      ],
+      "cons": [
+        "Funciones avanzadas como Climate React Plus requieren suscripción",
+        "No incorpora pantalla táctil física para cambiar grados en la pared"
+      ],
+      "analysis": "Sensibo Sky destaca por su base de datos de tramas infrarrojas específicas para splits y minisplits. Su ventaja frente a emisores genéricos radica en que desglosa cada combinación de modo, velocidad del ventilador y orientación de lamas. Cuando el asistente inicial detecta un perfil parcial —por ejemplo, solo frío y automático—, su equipo de soporte o el menú de cambio de modelo de mando permiten cargar un conjunto de códigos superior que desbloquea calefacción, modo Dry y oscilación vertical u horizontal. Además, integra sensores con resolución suficiente para aplicar un offset manual preciso si lo colocas cerca de una ventana o sobre una pared cálida.",
+      "queryES": "sensibo sky controlador aire acondicionado wifi",
+      "queryUS": "sensibo sky smart ac controller"
+    },
+    {
+      "name": "Tado Smart AC Control V3+",
+      "badge": "Termostato de pared",
+      "bestFor": "Quienes buscan control físico táctil en la habitación y geolocalización integrada",
+      "signalType": "IR 38 kHz / Wi-Fi 2.4 GHz",
+      "compatibilityScope": "Equipos split y portátiles con mando IR con pantalla LCD",
+      "powerOrBattery": "USB 5V con cable blanco de 1,85 m",
+      "priceRange": "95 € – 119 € / $99 – $125",
+      "keySpecs": [
+        "Matriz LED táctil capacitiva en el frontal",
+        "Receptor IR integrado para leer el mando original (AC-to-App sync)",
+        "Geolocalización y detección de ventanas abiertas",
+        "Integración nativa con Apple HomeKit, Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Lectura directa de órdenes del mando original si se apunta hacia el Tado",
+        "Pantalla limpia para ajustar consigna sin depender del móvil",
+        "Muy estable en Apple HomeKit y rutinas de ahorro energético"
+      ],
+      "cons": [
+        "Si el equipo usa un protocolo propietario poco común, oculta modos hasta validar otro código en soporte",
+        "El sensor interno tiende a marcar entre 0,5 °C y 1,5 °C de más por calor de la fuente USB"
+      ],
+      "analysis": "El Tado° Smart AC Control V3+ sustituye visualmente a un termostato clásico gracias a su frontal blanco con matriz LED táctil. Su punto fuerte frente a otros controladores es el receptor infrarrojo integrado: cuando pulsas el botón de encendido en el mando físico apuntando hacia la unidad Tado, el dispositivo intenta actualizar su estado en la nube. No obstante, durante el alta inicial suele asignar un conjunto de códigos conservador que a veces deja fuera el modo calor, el ventilador silencioso o las lamas. Cambiar entre los distintos perfiles IR que propone la aplicación o solicitar la carga del juego completo para tu referencia exacta de mando resuelve la mayoría de bloqueos.",
+      "queryES": "tado control climatizacion inteligente v3+",
+      "queryUS": "tado smart ac control v3+"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-faltan-modos-split",
+      "heading": "Por qué el controlador Wi-Fi no muestra todos los modos de tu split",
+      "level": 2,
+      "paragraphs": [
+        "Un mando de televisor transmite un código corto por cada tecla: subir volumen envía siempre la misma trama binaria. En cambio, un mando a distancia de aire acondicionado envía un paquete completo de estado en cada pulsación. Esa trama infrarroja a 38 kHz contiene a la vez el modo activo, la temperatura exacta, la velocidad de turbina, el estado de las lamas y funciones como el temporizador.",
+        "Cuando configuras Sensibo Sky o Tado° V3+ por primera vez, la aplicación pide pulsar el botón de encendido del mando original frente al sensor. A partir de esa única trama, el sistema identifica la familia del fabricante (por ejemplo, Midea, Gree, Daikin o Mitsubishi Electric). El problema aparece porque muchas marcas comparten el encabezado de encendido pero cambian los bytes dedicados a calefacción, modo Dry o velocidad automática. Si el algoritmo elige un perfil simplificado, la interfaz ocultará modos que tu equipo sí soporta."
+      ],
+      "bullets": [
+        "Mando solo frío asignado por error a una bomba de calor inverter.",
+        "Velocidad de ventilación limitada a 3 niveles cuando tu split tiene 5 o modo Quiet.",
+        "Oscilación horizontal (swing) ausente porque el perfil detectado pertenece a una serie básica."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu mando original tiene botones dedicados para 'Heat' o 'Swing 3D', no te quedes con el primer código que encienda la máquina; prueba al menos dos variantes alternativas dentro del asistente."
+      }
+    },
+    {
+      "id": "seleccionar-perfil-ir-exacto",
+      "heading": "Cómo forzar el perfil IR exacto en Sensibo y Tado°",
+      "level": 2,
+      "paragraphs": [
+        "En Tado° V3+, abre la configuración de la estancia afectada, entra en 'Dispositivo' y selecciona 'Configuración del mando a distancia'. Allí puedes ejecutar de nuevo el aprendizaje por pulsación o pulsar 'Probar otro conjunto de códigos'. En lugar de limitarte a encender y apagar, verifica durante la prueba que el split pita al cambiar a Calor (Heat), Frío (Cool), Deshumidificación (Dry) y Ventilador (Fan).",
+        "En Sensibo Sky, el proceso se realiza desde 'Configuración del dispositivo' > 'Cambiar tipo de mando'. Si la lista automática no refleja tu referencia exacta —impresa normalmente en la tapa de las pilas o en la trasera del mando original, como ARC480A1 o RG10A—, puedes buscar por ese código de pieza o abrir un ticket rápido desde la app adjuntando una foto de la etiqueta del mando. El equipo técnico de ambas marcas suele cargar el mapa binario completo en menos de 24 horas."
+      ],
+      "table": {
+        "caption": "Síntomas habituales de perfil IR incorrecto y solución directa",
+        "headers": [
+          "Síntoma en la app",
+          "Causa en la trama IR",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Falta el modo Calor (Heat)",
+            "Perfil asignado de equipo solo frío",
+            "Cambiar a variante Heat-Pump o cargar referencia exacta del mando"
+          ],
+          [
+            "El split pita pero no cambia grados",
+            "Escala Celsius/Fahrenheit o rango 16–30 °C distinto",
+            "Seleccionar perfil específico para tu región (EU/LATAM)"
+          ],
+          [
+            "Apaga bien pero no enciende",
+            "Bit de encendido invertido o toggle requerido",
+            "Probar el siguiente juego de códigos en el asistente"
+          ],
+          [
+            "No mueve las lamas",
+            "Byte de swing excluido en el perfil genérico",
+            "Activar soporte avanzado de lamas o solicitar mapeo completo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-temperatura-offset",
+      "heading": "Calibrar el offset de temperatura para evitar lecturas irreales",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Sensibo Sky como Tado° V3+ alojan el termistor cerca de la electrónica Wi-Fi y del conector USB de alimentación. Ese pequeño consumo continuo genera un calentamiento residual que suele elevar la lectura entre 0,5 °C y 1,5 °C respecto a la temperatura real de la estancia. Si además instalas el controlador justo encima de un radiador, cerca de un televisor o expuesto al sol directo de la tarde, el aire acondicionado arrancará antes de tiempo o no cortará nunca.",
+        "Para calibrar correctamente el offset, coloca un termómetro digital fiable a la altura del sofá o la cama durante al menos 30 minutos con el aire apagado. Anota la diferencia frente a lo que marca la aplicación. En Sensibo, entra en 'Configuración del dispositivo' > 'Calibración' y resta o suma esa cifra (por ejemplo, -1,0 °C). En Tado°, accede a 'Ajustes' > 'Estancia' > 'Desviación de temperatura' (Offset) e introduce el valor de corrección."
+      ],
+      "bullets": [
+        "Evita instalar el controlador sobre conductos de aire o justo debajo de la unidad interior.",
+        "Respeta una distancia de 2 a 5 metros en línea de visión directa hacia el receptor del split.",
+        "Comprueba la calibración tanto en invierno como en verano si la pared exterior cambia mucho de temperatura."
+      ]
+    },
+    {
+      "id": "evitar-desincronizacion-mando-fisico",
+      "heading": "Cómo evitar desincronizaciones con el mando físico original",
+      "level": 2,
+      "paragraphs": [
+        "El infrarrojo de los aires acondicionados es unidireccional: el split no envía confirmación por radiofrecuencia de vuelta a la aplicación. Si alguien en casa coge el mando físico de plástico, enciende el minisplit a 22 °C y no apunta hacia el controlador inteligente, Sensibo o Tado° seguirán mostrando el equipo como apagado.",
+        "En Tado° V3+ puedes mitigar esto colocando el controlador de forma que, al apuntar al split desde el sofá, el haz infrarrojo alcance también al receptor del propio Tado. Aun así, la regla más práctica consiste en guardar el mando físico en un cajón como respaldo y usar la app, la matriz táctil de Tado o comandos de voz para el día a día. Si necesitas mantener ambos operativos, crea una escena nocturna de apagado programado para garantizar que ningún equipo quede encendido por descuido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir controlador inteligente para tu split",
+    "paragraphs": [
+      "Antes de comprar un controlador Wi-Fi por infrarrojos, verifica que tu unidad interior utiliza un mando con pantalla LCD y comunicación IR estándar, y no un termostato cableado de pared sin receptor óptico. Muchos sistemas por conductos antiguos carecen de sensor infrarrojo en el salón; en ese caso ni Sensibo Sky ni Tado° V3+ podrán gobernar la máquina sin un adaptador adicional.",
+      "Si conviven varias personas en casa que prefieren botones físicos frente al móvil, Tado° V3+ aporta una ventaja clara gracias a su pantalla táctil en la pared. Si buscas automatizaciones detalladas por humedad y temperatura sin pagar extras de entrada por la gestión granular de lamas, Sensibo Sky ofrece una interfaz muy directa para ajustar perfiles IR avanzados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué Tado° V3+ no me deja bajar de 18 °C o subir de 30 °C?",
+      "answer": "Los límites de temperatura dependen del perfil infrarrojo cargado para tu marca. Si tu mando original baja hasta 16 °C pero la app se detiene en 18 °C, debes cambiar al siguiente conjunto de códigos compatible dentro de la configuración del dispositivo."
+    },
+    {
+      "question": "¿Funciona Sensibo Sky si se cae la conexión a internet?",
+      "answer": "Las automatizaciones en la nube y el control remoto fuera de casa requieren internet, pero siempre conservarás el control inmediato usando el mando físico original del aire acondicionado, ya que el receptor del split sigue activo."
+    },
+    {
+      "question": "¿Dónde encuentro el código exacto del mando de mi aire acondicionado?",
+      "answer": "Dale la vuelta al mando original o retira la tapa de las pilas. Verás una referencia serigrafiada como RG57A, RG10A, YAN1F1 o ARC480A1; ese número identifica el protocolo exacto ante el soporte de Sensibo o Tado°."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": 33,
+  "slug": "como-programar-mando-universal-aire-acondicionado-chunghop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Programar el Mando Universal Chunghop K-1028E y KT-9018E",
+  "metaDescription": "Guía paso a paso para introducir el código manual o lanzar el escaneo automático en tu mando Chunghop K-1028E / KT-9018E hasta que el aire acondicionado pite.",
+  "primaryKeyword": "como programar mando universal aire acondicionado chunghop",
+  "secondaryKeywords": [
+    "configurar k-1028e kt-9018e",
+    "busqueda automatica codigo minisplit"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal aire acondicionado chunghop",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "Chunghop KT-9018E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (tramas largas de climatización)",
+    "compatibility": "1,000 a 4,000 códigos de splits y minisplits",
+    "programming": "Código manual 4 dígitos o búsqueda automática"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1519,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar un mando universal Chunghop K-1028E o KT-9018E, apunta hacia la unidad interior del aire acondicionado y mantén pulsado el botón SET durante 3 segundos hasta que el código parpadee en la esquina inferior derecha. Pulsa TEMP+ o TEMP- para recorrer los códigos hasta que el equipo emita un pitido, y confirma de inmediato pulsando OK.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Estándar 1,000 códigos",
+      "bestFor": "Splits domésticos antiguos y actuales de marcas comerciales",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Daikin, Mitsubishi, Fujitsu, LG, Samsung, Gree, Midea, Carrier y marcas blancas",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Base de datos de 1,000 códigos",
+        "Pantalla LCD retroiluminada con reloj y temporizador",
+        "Linterna LED integrada en el cabezal",
+        "Alcance efectivo de hasta 8 metros"
+      ],
+      "pros": [
+        "Botones directos de frío y calor rápido (Cool / Heat)",
+        "Conserva el código en memoria al cambiar las pilas",
+        "Muy ligero y fácil de leer"
+      ],
+      "cons": [
+        "La pantalla LCD no tiene retroiluminación constante",
+        "Algunos códigos alternativos no activan la oscilación vertical"
+      ],
+      "analysis": "El Chunghop K-1028E sigue siendo el repuesto más utilizado cuando el control remoto original de un minisplit se rompe o sulfata. Su chip interno almacena mil tablas de pulsos infrarrojos de 38 kHz, suficientes para cubrir la inmensa mayoría de receptores de fabricantes japoneses, coreanos y chinos (especialmente OEM fabricados por Midea y Gree). Su memoria EEPROM retiene el código seleccionado durante unos minutos al reemplazar las pilas AAA, evitando tener que repetir el escaneo.",
+      "queryES": "mando universal aire acondicionado chunghop k-1028e",
+      "queryUS": "chunghop k-1028e universal ac remote"
+    },
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Ampliado 4,000 códigos",
+      "bestFor": "Equipos Inverter recientes, cassettes y marcas blancas difíciles",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Más de 4,000 códigos para minisplits Inverter, aire por conductos y equipos asiáticos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $17",
+      "keySpecs": [
+        "Memoria ampliada de 4,000 códigos",
+        "Bloqueo infantil de teclado",
+        "Lectura de temperatura ambiente en pantalla",
+        "Búsqueda automática rápida por pulsación larga"
+      ],
+      "pros": [
+        "Cobertura muy superior en marcas blancas de supermercado",
+        "Muestra la temperatura de la habitación en tiempo real",
+        "Tecla de bloqueo para evitar cambios accidentales"
+      ],
+      "cons": [
+        "El escaneo automático completo tarda más por tener 4,000 códigos",
+        "Plástico algo más rígido en la tapa de las pilas"
+      ],
+      "analysis": "El Chunghop KT-9018E multiplica por cuatro la librería del K-1028E. Esa diferencia resulta clave en instalaciones con equipos Inverter modernos o marcas blancas vendidas en grandes superficies (como Mundoclima, Hisense, Haier, Mirage o York), cuyos receptores IR utilizan tramas de datos más largas y específicas. Incluye además un termistor interno para mostrar la temperatura ambiente en el propio display.",
+      "queryES": "mando universal aire acondicionado chunghop kt-9018e",
+      "queryUS": "chunghop kt-9018e universal ac remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-senales-aire-acondicionado",
+      "heading": "Por qué los mandos de aire acondicionado necesitan programación específica",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un televisor, donde cada pulsación envía una orden aislada (como subir volumen o cambiar de canal), el control remoto de un aire acondicionado split o minisplit transmite una trama completa de estado cada vez que presionas una tecla. En un solo destello infrarrojo de 38 kHz viajan juntos el modo de operación, la temperatura objetivo, la velocidad del ventilador, la posición de las lamas y el temporizador.",
+        "Por ese motivo no puedes usar un mando universal de televisor para encender tu climatizador. Los modelos Chunghop K-1028E y KT-9018E están diseñados exclusivamente para reconstruir esas tramas largas de climatización, empaquetando entre 1,000 y 4,000 perfiles distintos bajo códigos numéricos de cuatro dígitos."
+      ],
+      "bullets": [
+        "Asegúrate de que la unidad interior tiene corriente eléctrica en el disyuntor antes de empezar.",
+        "Colócate a menos de 4 metros de la consola, sin obstáculos ni luz solar directa sobre el receptor.",
+        "Usa pilas alcalinas AAA nuevas; una tensión baja provoca destellos débiles que el split ignora."
+      ]
+    },
+    {
+      "id": "metodo-1-codigo-manual",
+      "heading": "Método 1: Introducción manual por código de marca",
+      "level": 2,
+      "paragraphs": [
+        "Si conoces la marca del equipo, introducir el código directamente es el procedimiento más rápido porque evita recorrer cientos de perfiles que no corresponden a tu fabricante. En los modelos Chunghop, cada marca suele contar con un rango amplio de códigos debido a que los fabricantes cambian de proveedor de placas electrónicas según el año de producción.",
+        "Sigue esta secuencia exacta apuntando siempre al receptor del split:"
+      ],
+      "bullets": [
+        "1. Mantén pulsado el botón SET durante 3 segundos hasta que el número de 4 dígitos de la esquina inferior derecha comience a parpadear.",
+        "2. Suelta SET y utiliza las teclas TEMP+ o TEMP- para desplazarte hasta el primer código de tu marca.",
+        "3. Observa si el aire acondicionado emite un pitido o enciende su compresor/ventilador al llegar al código correcto.",
+        "4. Pulsa OK inmediatamente para guardar el código en la memoria y salir del modo edición.",
+        "5. Comprueba que responden las funciones básicas: encendido, cambio entre modo frío (copo de nieve) y calor (sol), y velocidad del ventilador."
+      ],
+      "table": {
+        "caption": "Rangos de códigos más frecuentes para Chunghop K-1028E y KT-9018E",
+        "headers": [
+          "Marca de Aire Acondicionado",
+          "Códigos habituales K-1028E",
+          "Códigos habituales KT-9018E",
+          "Observaciones técnicas"
+        ],
+        "rows": [
+          [
+            "Daikin",
+            "0740 – 0759",
+            "0740 – 0775",
+            "Probar primero 0740 y 0745 en splits Inverter"
+          ],
+          [
+            "Mitsubishi Electric",
+            "0551 – 0599",
+            "0551 – 0620",
+            "Algunos modelos Heavy usan códigos 0580+"
+          ],
+          [
+            "Fujitsu / General",
+            "0700 – 0719",
+            "0700 – 0735",
+            "Verificar si responde la tecla Swing tras guardar"
+          ],
+          [
+            "LG",
+            "0600 – 0609",
+            "0600 – 0625",
+            "El código 0600 cubre casi toda la gama Artcool"
+          ],
+          [
+            "Samsung",
+            "0610 – 0629",
+            "0610 – 0645",
+            "En equipos antiguos probar 0610 y 0618"
+          ],
+          [
+            "Gree / Mundoclima / Mirage",
+            "0000 – 0039",
+            "0000 – 0080",
+            "Fabricante OEM mayoritario; 0000 y 0020 son clave"
+          ],
+          [
+            "Midea / Carrier / Toshiba",
+            "0040 – 0058",
+            "0040 – 0110",
+            "Si un código enciende pero falla el modo calor, seguir probando"
+          ],
+          [
+            "Haier / Hisense",
+            "0001 – 0019 / 0230",
+            "0001 – 0045 / 0230+",
+            "Los Haier recientes responden mejor en el rango 0450+"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-busqueda-automatica",
+      "heading": "Método 2: Búsqueda automática cuando no aparece tu marca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu aire acondicionado pertenece a una marca blanca, un equipo reetiquetado por una tienda de bricolaje o un modelo antiguo cuyo manual se perdió, la búsqueda automática es la vía infalible. El mando recorrerá secuencialmente toda su base de datos enviando una señal de encendido por cada código.",
+        "Para activar el escaneo automático en el Chunghop K-1028E o KT-9018E, mantén pulsado el botón SET durante unos 6 segundos seguidos (sin soltarlo a los 3 segundos). Verás que el código en pantalla empieza a avanzar solo de uno en uno cada segundo aproximadamente. En cuanto el aire acondicionado emita un pitido o se encienda, pulsa OK al instante para detener la cuenta."
+      ],
+      "callout": {
+        "label": "Truco si te pasas del código",
+        "text": "Es muy común reaccionar un segundo tarde al oír el pitido y que el contador avance dos o tres números de más. No reinicies todo el proceso: vuelve a pulsar SET 3 segundos y retrocede con TEMP- uno a uno hasta escuchar el pitido de nuevo; entonces pulsa OK."
+      }
+    },
+    {
+      "id": "funciones-avanzadas-y-fallos",
+      "heading": "Qué hacer si el mando enciende el equipo pero fallan botones",
+      "level": 2,
+      "paragraphs": [
+        "Un síntoma habitual al programar mandos universales de aire acondicionado es encontrar un código que enciende y apaga el split, pero no permite cambiar la velocidad del ventilador o deja bloqueada la calefacción. Esto ocurre porque dos modelos de la misma marca comparten la cabecera de encendido en la trama infrarroja, pero difieren en los bytes de modo o oscilación.",
+        "Si te ocurre esto, no te conformes con el primer pitido. Apunta el número que te funcionó parcialmente (por ejemplo, 0021), vuelve a entrar con SET durante 3 segundos y sigue avanzando con TEMP+ hasta encontrar un segundo código que también haga pitar la máquina. En la mayoría de los casos hay dos o tres códigos compatibles por modelo, y solo uno desbloquea todas las prestaciones originales."
+      ],
+      "bullets": [
+        "Modo frío/calor directo: las teclas Fast Cool y Fast Heat fijan 21 °C o 27 °C con ventilador alto de un solo toque.",
+        "Si la pantalla muestra el símbolo de un candado, mantén pulsados TEMP+ y TEMP- a la vez durante 3 segundos para desbloquear el teclado.",
+        "Si el equipo solo pita pero no arranca, comprueba que no esté activado un código de solo-frío en una bomba de calor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el K-1028E frente al KT-9018E",
+    "paragraphs": [
+      "Aunque ambos modelos comparten prácticamente la misma ergonomía y procedimiento de configuración, la diferencia de precio es mínima y conviene elegir bien según la antigüedad de tu instalación. El Chunghop K-1028E de 1,000 códigos resuelve sin problemas equipos fabricados entre 2005 y 2018 de marcas reconocidas como LG, Samsung, Daikin o Fujitsu.",
+      "Si vas a sustituir el mando de un minisplit Inverter comprado recientemente, un equipo de marca blanca (como Equation, Comfee, Cecotec o Mirage) o un sistema de cassette comercial, merece la pena ir directamente a por el Chunghop KT-9018E. Sus 4,000 códigos reducen drásticamente la probabilidad de quedarte sin funciones como el modo Eco, la deshumidificación o el control de lamas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo se reinicia de fábrica un mando Chunghop si se queda bloqueado?",
+      "answer": "Retira una de las pilas AAA, espera unos 30 segundos y vuelve a colocarla mientras mantienes pulsado el botón OK o simplemente tras esperar un minuto para que se descarguen los condensadores internos. En algunos lotes basta con pulsar el pequeño botón RESET empotrado con la punta de un clip."
+    },
+    {
+      "question": "¿Pierde el código si le cambio las pilas?",
+      "answer": "No si realizas el cambio en menos de dos minutos. Tanto el K-1028E como el KT-9018E guardan el código activo en memoria no volátil o mediante un condensador de respaldo. Si dejas el mando sin pilas durante días, podría volver al código 0000."
+    },
+    {
+      "question": "¿Sirve el mando Chunghop para un aire acondicionado portátil?",
+      "answer": "Sí, siempre que el aire acondicionado portátil cuente con receptor infrarrojo de fábrica y haya traído un mando original previamente. En estos casos suele funcionar con códigos OEM de Midea, Gree o Haier mediante el escaneo automático."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

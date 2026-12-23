@@ -1,0 +1,205 @@
+{
+  "id": 43,
+  "slug": "mando-funciona-unos-botones-otros-no-limpieza-grafito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Botones del Mando que No Funcionan o Van Duros: Limpieza y Arreglo",
+  "metaDescription": "Descubre por qué falla la grasa de silicona en la placa de tu mando a distancia y cómo limpiar o restaurar los contactos de grafito en 15 minutos.",
+  "primaryKeyword": "mando funciona unos botones y otros no",
+  "secondaryKeywords": [
+    "arreglar botones duros control remoto",
+    "limpiar placa goma grafito mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre mando funciona unos botones y otros no",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Meliconi Gumbody Light Digital"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Mantenimiento placa PCB y goma conductora",
+    "compatibility": "Mandos IR de TV, TDT, aire acondicionado y audio",
+    "programming": "Limpieza con alcohol isopropílico o reemplazo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un mando funciona en unos botones y en otros hay que apretar con fuerza, la causa en el 90 % de los casos es el aceite exudado por la membrana de silicona o suciedad acumulada sobre los contactos de grafito de la placa. Desmontar el mando y limpiar la placa y las almohadillas con alcohol isopropílico lo repara en 15 minutos.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma de los botones del control remoto",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Solución recomendada",
+      "Probabilidad de éxito"
+    ],
+    "rows": [
+      [
+        "Hay que apretar muy fuerte en botones concretos (Vol+, OK)",
+        "Aceite de silicona o grasa sobre pistas de cobre/grafito",
+        "Limpiar placa y goma con alcohol isopropílico",
+        "Muy alta (85–90 %)"
+      ],
+      [
+        "Botones pegajosos o atascados físicamente",
+        "Derrame de refresco, café o polvo compactado",
+        "Lavar la goma con agua tibia y jabón neutro",
+        "Muy alta (90 %)"
+      ],
+      [
+        "Una fila o columna entera de botones no responde",
+        "Pista cortada en el PCB por sulfatación de pilas o golpe",
+        "Revisar continuidad o sustituir el mando",
+        "Baja (requiere puenteo)"
+      ],
+      [
+        "Almohadilla de goma desgastada y lisa sin grafito",
+        "Desgaste mecánico tras años de uso intensivo",
+        "Aplicar pintura conductiva o lámina de aluminio/grafito",
+        "Media-alta (60–75 %)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Reemplazo rápido y duradero",
+      "bestFor": "Sustituir un mando de televisor con pistas internas cortadas o membrana irrecuperable",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Compatible con la mayoría de marcas de televisores LED, OLED y LCD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Teclado de goma de alta resistencia con botones bien espaciados",
+        "Configuración en 30 segundos mediante código o aprendizaje IR",
+        "Incluye teclas directas para menús, guía TDT y formato de imagen",
+        "Carcasa compacta ligera"
+      ],
+      "pros": [
+        "Más económico y rápido que comprar kits de reparación de grafito",
+        "Compatible con televisores antiguos y modernos sin complicaciones",
+        "Botones cómodos y fáciles de limpiar"
+      ],
+      "cons": [
+        "Solo controla un dispositivo (televisor)",
+        "No tiene control por voz Bluetooth"
+      ],
+      "analysis": "Si tras abrir tu mando a distancia descubres que el ácido de una pila sulfatada ha corroído las pistas de la placa o que el recubrimiento de grafito de los botones principales está completamente borrado, invertir en pintura conductiva puede costar más que un mando nuevo. El One For All Contour TV URC1210 ofrece una alternativa inmediata, ligera y con una matriz de botones de silicona de buena respuesta táctil para recuperar el control completo del televisor en menos de dos minutos.",
+      "queryES": "one for all contour tv urc1210 mando",
+      "queryUS": "one for all simple tv universal remote"
+    },
+    {
+      "name": "Meliconi Gumbody Light Digital",
+      "badge": "Protegido contra caídas",
+      "bestFor": "Hogares donde el mando sufre caídas frecuentes o exposición a humedad y suciedad",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Televisores y decodificadores TDT / satélite (hasta 2 equipos)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Cuerpo recubierto de goma blanda antigolpes",
+        "Sellado superior que reduce la entrada de polvo y migas",
+        "Búsqueda automática y manual de códigos",
+        "Soporte web de códigos por modelo exacto"
+      ],
+      "pros": [
+        "Muy resistente a golpes contra el suelo",
+        "Tacto ergonómico que evita que resbale del sofá",
+        "Permite controlar TV y decodificador externo"
+      ],
+      "cons": [
+        "La carcasa de goma atrae algo de pelusa con el tiempo",
+        "No compatible con dispositivos exclusivamente Bluetooth"
+      ],
+      "analysis": "La causa principal de que los botones acaben fallando son las microfisuras en la placa por caídas y la entrada de polvo o líquidos entre la carcasa. El Meliconi Gumbody Light Digital integra un recubrimiento exterior de goma protectora que amortigua impactos y reduce la holgura alrededor de la membrana, alargando notablemente la vida útil de los contactos internos en salones con uso intensivo.",
+      "queryES": "meliconi gumbody light digital mando",
+      "queryUS": "meliconi universal tv remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-unos-botones-y-otros-no",
+      "heading": "Por qué fallan unos botones concretos y otros funcionan bien",
+      "level": 2,
+      "paragraphs": [
+        "Si el mando enciende el televisor pero el botón de subir volumen, OK o la flecha abajo requieren una presión exagerada para reaccionar, el fallo casi nunca es electrónico. La mayoría de los controles remotos funcionan mediante una matriz de contactos abiertos en la placa de circuito impreso (PCB) que se cierran cuando la almohadilla negra conductora de la membrana de silicona presiona sobre ellos.",
+        "Con el paso de los años y el calor de las manos, la silicona del teclado exuda un aceite transparente y aceitoso. Esa película aislante se deposita exactamente sobre los botones más usados (encendido, volumen y cruceta), impidiendo que el contacto de grafito cierre el circuito eléctrico aunque la electrónica siga intacta."
+      ],
+      "callout": {
+        "label": "Regla de seguridad antes de abrir",
+        "text": "No uses papel de lija, estropajos ni limpiadores abrasivos sobre la placa verde o marrón. Eliminarías la fina capa de carbón conductor que protege las pistas y dejarías el botón inutilizado para siempre."
+      }
+    },
+    {
+      "id": "materiales-necesarios-limpieza",
+      "heading": "Materiales necesarios y cómo abrir el mando sin romper pestañas",
+      "level": 2,
+      "paragraphs": [
+        "Para realizar una limpieza segura en 15 minutos solo necesitas un destornillador pequeño (si lleva tornillos ocultos bajo las pilas o una pegatina), una púa de plástico o tarjeta vieja, bastoncillos de algodón y alcohol isopropílico de alta pureza (o jabón neutro para la goma).",
+        "Antes de hacer palanca por los bordes, retira las pilas y revisa bien el compartimento: muchos mandos Samsung, LG o Sony esconden un único tornillo en la zona de las baterías y el resto del cierre va a presión mediante pestañas plásticas. Introduce la tarjeta plana por la junta lateral y deslízala suavemente hasta liberar los clics sin forzar la carcasa."
+      ]
+    },
+    {
+      "id": "proceso-limpieza-placa-y-goma",
+      "heading": "Limpieza paso a paso de la placa y la membrana de goma",
+      "level": 2,
+      "paragraphs": [
+        "Una vez separadas las dos mitades de la carcasa, extrae la placa electrónica y la lámina de goma con los botones. Es habitual encontrar un líquido aceitoso justo debajo de las teclas más usadas: no es agua ni derrame, sino la propia silicona degradada."
+      ],
+      "bullets": [
+        "Humedece un bastoncillo con alcohol isopropílico (evita el alcohol sanitario de 70º con agua o acetona, que puede dañar plásticos) y limpia suavemente cada contacto negro o dorado de la placa PCB.",
+        "Lava la lámina de goma completa con agua tibia y unas gotas de lavavajillas neutro frotando con los dedos, especialmente por la cara trasera donde están los puntos negros de grafito.",
+        "Seca perfectamente la membrana de goma con papel absorbente y déjala reposar 10 minutos para asegurar cero humedad antes de montarla.",
+        "Aprovecha para limpiar las carcasas plásticas por dentro si había restos de refresco o polvo acumulado."
+      ]
+    },
+    {
+      "id": "que-hacer-si-grafito-desgastado",
+      "heading": "Qué hacer si el grafito está gastado tras la limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Si después de limpiar y secar todo con cuidado el botón sigue sin responder, observa con buena luz el punto negro debajo de esa tecla en la goma o comprueba si tiene continuidad con un multímetro. Tras muchos años de uso, la película conductora puede haberse desgastado hasta perder su capacidad de conducir.",
+        "Como reparación de emergencia económica puedes recortar un diminuto cuadrado de papel de aluminio de cocina (o cinta de aluminio adhesiva) y pegarlo sobre el punto negro desgastado con una gota mínima de adhesivo de silicona o pegamento flexible (nunca cianocrilato duro cerca de la placa sin secar, pues sus vapores blanquean y aíslan los contactos). Si varios botones fallan en fila por una pista cortada o sulfatación de pilas, la opción más práctica es sustituir el mando por un repuesto compatible o un universal sencillo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena reparar y cuándo cambiar el mando",
+    "paragraphs": [
+      "Limpiar un mando a distancia original siempre es la primera opción recomendable cuando el problema es progresivo (botones que van cada vez más duros) o tras un derrame reciente de bebida. Mantienes la ergonomía original, los accesos directos exactos y no gastas nada si ya tienes alcohol isopropílico o jabón en casa.",
+      "Por el contrario, si al abrirlo detectas óxido verde por pilas sulfatadas extendiéndose por las pistas de cobre, pestañas internas rotas o desgaste severo en más de cinco teclas principales, un mando universal de 12 a 18 euros o un repuesto compatible directo te ahorrará tiempo y fallos intermitentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el lápiz de grafito normal para reparar los botones del mando?",
+      "answer": "Es un truco temporal poco duradero: el grafito de lápiz se desprende en polvo con las pulsaciones y puede ensuciar la placa provocando pulsaciones fantasma. Es preferible limpiar el aceite primero o usar pintura conductiva de carbón o lámina de aluminio."
+    },
+    {
+      "question": "¿Puedo usar alcohol normal de farmacia (96º o 70º) para limpiar la placa?",
+      "answer": "El de 96º puede usarse con mucha moderación si no tienes isopropílico, pero el de 70º contiene demasiada agua y aditivos que dejan residuos. Seca siempre muy bien la placa antes de poner las pilas."
+    },
+    {
+      "question": "¿Por qué fallan siempre los mismos botones (Volumen, Canales, OK)?",
+      "answer": "Porque son los más pulsados: sufren mayor desgaste mecánico en su capa de grafito y acumulan más grasa corporal y exudación de la goma de silicona."
+    },
+    {
+      "question": "¿Cómo saber si el fallo está en el mando y no en el televisor?",
+      "answer": "Apunta el mando hacia la cámara frontal de tu móvil y pulsa los botones que fallan junto a los que sí funcionan. Si los que funcionan parpadean en violeta y los que fallan no emiten luz, el problema está confirmado en el contacto del mando."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

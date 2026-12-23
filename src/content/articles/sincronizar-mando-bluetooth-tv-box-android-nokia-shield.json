@@ -1,0 +1,216 @@
+{
+  "id": 180,
+  "slug": "sincronizar-mando-bluetooth-tv-box-android-nokia-shield",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Cómo Sincronizar el Mando de un Android TV Box, Nokia 8000 o Shield",
+  "metaDescription": "Recupera la conexión Bluetooth o 2.4 GHz en reproductores Nvidia Shield TV, Nokia Streaming Box 8000/8010, Mecool KM2 y cajas Android genéricas.",
+  "primaryKeyword": "sincronizar mando bluetooth tv box android nvidia shield",
+  "secondaryKeywords": [
+    "emparejar mando nokia streaming box 8000 mecool x96",
+    "mando tv box no funciona"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre sincronizar mando bluetooth tv box android nvidia shield",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "Xiaomi XMRM-006"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy (BLE) / RF 2.4 GHz / IR 38 kHz",
+    "compatibility": "Nvidia Shield TV, Nokia 8000/8010, Mecool KM2, Xiaomi Mi Box, X96/HK1",
+    "programming": "Combinación de teclas BLE (Back + Home / Vol-) o receptor USB 2.4 GHz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1563,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar un mando Bluetooth en un Android TV Box, Nokia Streaming Box o Nvidia Shield, mantén pulsadas las teclas de emparejamiento (habitualmente Atrás + Inicio o OK + Vol-) durante 5 segundos a menos de 50 cm del reproductor hasta que el LED parpadee rápido. Si el sistema no responde, conecta un ratón USB o usa HDMI-CEC para abrir Ajustes > Mandos y accesorios.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Universal 2.4 GHz + BT",
+      "bestFor": "Cajas Android genéricas (X96, H96, Mecool) y reemplazo universal con giroscopio",
+      "signalType": "Bluetooth 5.0 + Dongle USB 2.4 GHz + IR Learning",
+      "compatibilityScope": "Android TV, Google TV, Nvidia Shield, Windows y cajas AOSP",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Modo dual Bluetooth 5.0 y receptor USB 2.4 GHz incluido",
+        "Botón de encendido programable por infrarrojos (IR Learning)",
+        "Giroscopio de 6 ejes para puntero Air Mouse",
+        "Retroiluminación LED y micrófono integrado para Google Assistant"
+      ],
+      "pros": [
+        "Funciona sin Bluetooth gracias al adaptador USB plug-and-play",
+        "Permite encender el televisor y la caja desde un único botón",
+        "Teclas retroiluminadas útiles en salas oscuras"
+      ],
+      "cons": [
+        "El botón de voz requiere perfil Bluetooth activo en algunas apps",
+        "Consume pilas rápido si se deja la retroiluminación siempre activa"
+      ],
+      "analysis": "El WeChip G20S Pro BT resuelve el problema más habitual en decodificadores Android y cajas TV Box chinas: la pérdida del emparejamiento Bluetooth tras un reinicio o actualización de firmware. Al incluir tanto conectividad Bluetooth nativa como un receptor USB 2.4 GHz, puedes navegar por los menús de recuperación desde el primer segundo sin necesitar un ratón auxiliar. Además, su tecla de encendido permite clonar la señal infrarroja de tu mando original mediante aprendizaje IR directo, ideal para cajas X96 o HK1 que solo despiertan por infrarrojos.",
+      "queryES": "WeChip G20S Pro BT mando bluetooth",
+      "queryUS": "WeChip G20S Pro BT air mouse remote"
+    },
+    {
+      "name": "Xiaomi XMRM-006",
+      "badge": "Bluetooth Original",
+      "bestFor": "Xiaomi Mi Box S, Mi TV Stick y receptores certificados Google TV",
+      "signalType": "Bluetooth BLE + IR de encendido",
+      "compatibilityScope": "Xiaomi Mi Box S/4K, Mi TV Stick, Android TV certificados",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $14 – $21",
+      "keySpecs": [
+        "Emparejamiento rápido mediante combinación App + Home",
+        "Micrófono dedicado para Asistente de Google",
+        "Botones directos de Netflix y Prime Video",
+        "Bajo consumo en espera gracias a Bluetooth Low Energy"
+      ],
+      "pros": [
+        "Sincronización inmediata en dispositivos Android TV oficiales",
+        "Ergonomía ligera y respuesta táctil firme",
+        "Estabilidad de señal sin cortes a 8 metros"
+      ],
+      "cons": [
+        "No incluye receptor USB para cajas Android sin Bluetooth",
+        "Sin teclado numérico ni botones de aprendizaje IR"
+      ],
+      "analysis": "El Xiaomi XMRM-006 es el estándar de referencia para usuarios de Mi Box S y reproductores Android TV certificados que buscan recuperar el control por voz sin latencia. Utiliza protocolo Bluetooth Low Energy y reserva el diodo infrarrojo frontal exclusivamente para el encendido inicial cuando el reproductor entra en suspensión profunda. Su combinación de teclas circulares (Botón Mi/App + Inicio durante 5 segundos a 20 cm del equipo) fuerza el reinicio de la tabla HID Bluetooth sin necesidad de entrar previamente en el menú de ajustes.",
+      "queryES": "Xiaomi XMRM-006 mando original",
+      "queryUS": "Xiaomi XMRM-006 replacement bluetooth remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ir-bluetooth-24ghz",
+      "heading": "Por qué falla la sincronización: IR, Bluetooth BLE y 2.4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "No todos los mandos de TV Box funcionan con la misma tecnología, y confundirlas es la causa principal por la que muchos usuarios cambian las pilas sin éxito. Los reproductores certificados por Google (Nvidia Shield TV, Nokia Streaming Box 8000/8010, Mecool KM2, Chromecast con Google TV) utilizan Bluetooth Low Energy (BLE) para los comandos de navegación y el micrófono, pero suelen depender de una señal infrarroja (IR) o HDMI-CEC para encender el televisor.",
+        "Por el contrario, las cajas Android genéricas (series X96, T95, H96 Max, TX3) traen de fábrica un mando IR básico de línea de visión directa o un mando inalámbrico con dongle USB de 2.4 GHz. Si tu mando Bluetooth pierde el enlace tras un corte eléctrico o una actualización de Android TV, el receptor queda atrapado en la pantalla de inicio sin aceptar órdenes hasta que ejecutes un emparejamiento forzado."
+      ],
+      "bullets": [
+        "Mandos Bluetooth (BLE): requieren registro en la memoria del sistema operativo; si se borra la caché Bluetooth, dejan de responder.",
+        "Mandos 2.4 GHz con receptor USB: no aparecen en el menú Bluetooth; se comunican directamente con su pincho USB como si fueran un teclado HID.",
+        "Mandos híbridos IR + BT: usan infrarrojos para encender la caja desde apagado total y Bluetooth una vez cargado Android."
+      ]
+    },
+    {
+      "id": "tabla-combinaciones-emparejamiento",
+      "heading": "Combinaciones exactas de emparejamiento por marca",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante asigna una secuencia distinta para activar el modo de descubrimiento (pairing mode) en el mando. Antes de pulsar los botones, retira las pilas durante 15 segundos, coloca pilas alcalinas nuevas de 1,5 V (las recargables de 1,2 V causan caídas de voltaje en el chip Bluetooth) y acércate a menos de 30 centímetros del reproductor."
+      ],
+      "table": {
+        "caption": "Combinaciones oficiales de sincronización en reproductores Android TV",
+        "headers": [
+          "Dispositivo / Mando",
+          "Combinación de botones",
+          "Tiempo pulsado",
+          "Señal luminosa esperada"
+        ],
+        "rows": [
+          [
+            "Nvidia Shield TV (2017/2019)",
+            "Select (centro) o Back + Home",
+            "3 a 5 segundos",
+            "Parpadeo rápido de retroiluminación"
+          ],
+          [
+            "Nokia Streaming Box 8000 / 8010",
+            "Home + Vol- (o OK + Back según revisión)",
+            "5 segundos",
+            "LED rojo/azul intermitente rápido"
+          ],
+          [
+            "Mecool KM2 / KM6 / KD3",
+            "Vol- + OK (o Vol- + Back)",
+            "5 segundos",
+            "Parpadeo continuo del LED superior"
+          ],
+          [
+            "Xiaomi Mi Box S / Mi Stick",
+            "Botón Mi (App) + Home (círculo)",
+            "5 segundos",
+            "Pitido de confirmación en pantalla"
+          ],
+          [
+            "WeChip G20S Pro BT (Modo BT)",
+            "OK + Back (sin receptor USB conectado)",
+            "3 a 5 segundos",
+            "LED parpadea rápido esperando enlace"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-entrar-ajustes-sin-mando",
+      "heading": "Cómo navegar por el menú si ningún mando responde",
+      "level": 2,
+      "paragraphs": [
+        "Si el emparejamiento rápido en pantalla no salta de forma automática, necesitarás acceder manualmente a Ajustes > Mandos y accesorios > Añadir accesorio. Para llegar hasta ahí sin un mando operativo tienes tres vías inmediatas que no requieren conocimientos técnicos avanzados.",
+        "La más fiable consiste en conectar cualquier ratón USB de ordenador al puerto USB-A del TV Box. Android TV reconoce al instante los clics izquierdo (aceptar) y derecho (atrás). En dispositivos sin puerto USB libre, como ciertos sticks HDMI, puedes activar HDMI-CEC en tu televisor (Anynet+ en Samsung, Simplink en LG, Bravia Sync en Sony) para moverte por el menú del Android TV Box usando las flechas del mando original del televisor."
+      ],
+      "callout": {
+        "label": "Solución de bloqueo en Nvidia Shield",
+        "text": "Si tu Nvidia Shield TV no detecta el mando tras una actualización, desconecta el cable de alimentación 30 segundos, conecta un cable USB al mando o usa la app oficial NVIDIA SHIELD TV en tu móvil (conectado al mismo Wi-Fi) para ir a Ajustes > Accesorios y olvidar el mando antiguo antes de volver a vincularlo."
+      }
+    },
+    {
+      "id": "reset-cache-bluetooth-android",
+      "heading": "Limpiar la caché Bluetooth y evitar desconexiones",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un mando se sincroniza pero se desconecta a los pocos minutos o sufre retraso al pulsar las flechas, el problema suele estar en interferencias en la banda de 2,4 GHz o en una caché Bluetooth corrupta. Los puertos USB 3.0 de muchos TV Box generan ruido electromagnético en 2,4 GHz cuando tienen un disco duro externo conectado justo al lado.",
+        "Para estabilizar la señal, entra en Ajustes > Aplicaciones > Ver todas las aplicaciones > Mostrar aplicaciones del sistema. Busca el proceso 'Bluetooth' o 'Compartir por Bluetooth', pulsa en Borrar caché y Forzar detención, y reinicia el reproductor. Si utilizas un disco duro USB 3.0 o un adaptador Ethernet, aléjalo mediante un cable alargador de al menos 20 centímetros."
+      ],
+      "bullets": [
+        "Cambia el router Wi-Fi de canal (evita canales saturados en 2,4 GHz o pasa el TV Box a Wi-Fi de 5 GHz).",
+        "Elimina mandos duplicados o antiguos de la lista de dispositivos vinculados.",
+        "Comprueba en Ajustes > Mandos y accesorios si hay una actualización de firmware pendiente para el propio mando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un mando de reemplazo para tu TV Box",
+    "paragraphs": [
+      "Si tras limpiar la caché Bluetooth y probar con pilas alcalinas nuevas el LED del mando no enciende o el receptor sigue sin detectarlo, el módulo inalámbrico interno o los contactos de la placa han fallado. Antes de pedir un sustituto, verifica si tu reproductor cuenta con puerto USB disponible o si depende exclusivamente de Bluetooth.",
+      "Para cajas Android genéricas sin certificación de Google (X96, H96, Tanix), evita comprar mandos Bluetooth puros: la mayoría de sus firmwares AOSP capan el perfil de audio HID y requieren un receptor USB de 2,4 GHz incluido en la caja, como el del WeChip G20S Pro BT. En cambio, para Nvidia Shield, Nokia 8000/8010, Mecool KM2 o Xiaomi Mi Box, prioriza modelos con certificación Bluetooth BLE y botón dedicado para el Asistente de Google."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando Bluetooth enciende el TV Box pero no funcionan las flechas?",
+      "answer": "Porque el botón de encendido envía una señal infrarroja (IR) directa que no necesita vinculación, mientras que las flechas, el botón OK y el micrófono viajan por Bluetooth. Debes volver a emparejar el mando desde Ajustes > Mandos y accesorios."
+    },
+    {
+      "question": "¿Cómo sincronizo un mando en el Nokia Streaming Box 8000 si se ha desvinculado?",
+      "answer": "Apunta al Nokia Box a menos de 30 cm y mantén pulsados a la vez el botón Home (casita) y el botón Bajar Volumen (o Atrás + OK según la versión del mando) durante unos 5 segundos hasta que aparezca en pantalla el mensaje de emparejamiento completado."
+    },
+    {
+      "question": "¿Sirve el mando del Fire TV o Chromecast en una Nvidia Shield o Android TV Box?",
+      "answer": "Los mandos de Chromecast con Google TV y Fire TV utilizan Bluetooth estándar y pueden emparejarse manualmente desde el menú de accesorios de Android TV como mando genérico, aunque algunos botones específicos (como Alexa o accesos directos) pueden no responder."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables en mandos Bluetooth de TV Box?",
+      "answer": "No es lo más recomendable para el emparejamiento inicial. Las pilas NiMH recargables entregan 1,2 V por celda (2,4 V en total) frente a los 1,5 V de las alcalinas (3,0 V en total), lo que provoca falsos avisos de batería baja y cortes en el chip Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "alexa-voice-remote-pro-fire-tv",
+    "repuesto-mando-fire-tv-stick-l5b83g-l5b83h",
+    "mando-chromecast-google-tv-g9n9n"
+  ]
+}

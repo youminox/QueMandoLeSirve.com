@@ -1,0 +1,209 @@
+{
+  "id": 27,
+  "slug": "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "La Barra de Sonido No Sube el Volumen con el Mando de la TV: Solución",
+  "metaDescription": "Resuelve los 5 conflictos más comunes de HDMI ARC/eARC y CEC (puerto incorrecto, cable sin Ethernet, salida PCM y reinicio eléctrico) en barras Samsung, LG, Bose y Sony.",
+  "primaryKeyword": "barra de sonido no sube volumen con mando tv",
+  "secondaryKeywords": [
+    "conflicto hdmi arc earc cec",
+    "solucion volumen barra sonido desincronizado"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre barra de sonido no sube volumen con mando tv",
+  "amazonBrandsModels": [
+    "One For All Streamer URC7935",
+    "Samsung AH59-02767A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "HDMI-CEC (Anynet+ / Simplink / Bravia Sync) + IR",
+    "compatibility": "Barras Samsung, LG, Sony, Bose, Sonos y JBL",
+    "programming": "Configuración de puerto ARC y protocolo CEC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 939,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una barra de sonido reproduce audio pero no sube ni baja el volumen con el mando del televisor, el fallo casi siempre está en el protocolo HDMI-CEC (Anynet+, Simplink o Bravia Sync) o en una conexión física fuera del puerto HDMI ARC/eARC. Desconectar ambos equipos de la corriente durante dos minutos y activar el control CEC suele resolver el 80% de los casos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Streamer URC7935",
+      "badge": "Solución si falla el CEC",
+      "bestFor": "Controlar el volumen de la barra por IR directo cuando falla el HDMI-CEC",
+      "signalType": "Infrarrojos (IR 38 kHz) con aprendizaje",
+      "compatibilityScope": "Barras de sonido, televisores y dispositivos de streaming IR",
+      "powerOrBattery": "4× pilas AAA",
+      "priceRange": "22 € – 29 € / $25 – $32",
+      "keySpecs": [
+        "Volumen independiente asignable a la barra",
+        "Cruceta optimizada para Smart TV o Fire TV",
+        "Aprendizaje IR botón a botón",
+        "Evita conflictos de HDMI-CEC"
+      ],
+      "pros": [
+        "Resuelve fallos de volumen con cable óptico",
+        "Funciona mezclando distintas marcas",
+        "Accesos directos a plataformas"
+      ],
+      "cons": [
+        "No controla equipos solo Bluetooth",
+        "Requiere visión directa hacia la barra"
+      ],
+      "analysis": "Si tu televisor antiguo carece de HDMI ARC o sufre bloqueos constantes de CEC al mezclar marcas (por ejemplo, TV LG con barra Samsung), el One For All Streamer URC7935 asigna el volumen al código infrarrojo de la barra mientras el resto de teclas siguen controlando el televisor.",
+      "queryES": "One For All Streamer URC7935 mando universal",
+      "queryUS": "One For All Streamer Remote URC7935"
+    },
+    {
+      "name": "Samsung AH59-02767A (Repuesto Barra)",
+      "badge": "Repuesto dedicado Samsung",
+      "bestFor": "Recuperar el control de volumen y subwoofer en barras Samsung HW",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Barras de sonido Samsung (series HW-J, HW-K, HW-M, HW-N)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Sin programación previa",
+        "Control directo de subwoofer (Woofer)",
+        "Selector de fuentes D.IN, HDMI, BT",
+        "Ecualización dedicada"
+      ],
+      "pros": [
+        "Descarta averías en el amplificador",
+        "Ajusta graves que el mando TV no muestra",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "Exclusivo para barras Samsung",
+        "No controla el televisor"
+      ],
+      "analysis": "Contar con el mando propio de la barra, como el Samsung AH59-02767A, permite ajustar el nivel del subwoofer y comprobar al instante que el receptor IR de la barra responde sin depender del enlace CEC.",
+      "queryES": "mando barra sonido Samsung AH59-02767A",
+      "queryUS": "Samsung AH59-02767A soundbar replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-puerto-hdmi-incorrecto",
+      "heading": "1. Cable conectado en un puerto HDMI normal en lugar de ARC/eARC",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual ocurre al conectar la barra de sonido en el puerto HDMI 1 o HDMI 2 del televisor sin fijarse en la serigrafía del conector. Solo un puerto específico del televisor está etiquetado como HDMI ARC o HDMI eARC (habitualmente el HDMI 2 o el HDMI 3 en televisores Samsung, LG, Sony y Hisense).",
+        "En la barra de sonido ocurre exactamente lo mismo: si tu barra dispone de dos puertos HDMI, uno suele ser 'HDMI IN' (pensado para conectar una consola o un decodificador) y el otro 'HDMI OUT (TV-ARC)'. El cable debe salir obligatoriamente del puerto 'HDMI OUT (TV-ARC)' de la barra y llegar al puerto 'HDMI ARC/eARC' del televisor."
+      ]
+    },
+    {
+      "id": "causa-2-hdmi-cec-desactivado",
+      "heading": "2. El protocolo HDMI-CEC está desactivado en el televisor",
+      "level": 2,
+      "paragraphs": [
+        "El sonido viaja por ARC, pero la orden de volumen viaja por el protocolo paralelo HDMI-CEC. Cada marca lo bautiza distinto y muchas actualizaciones lo desactivan:"
+      ],
+      "table": {
+        "caption": "Nombre del protocolo HDMI-CEC y ruta según fabricante",
+        "headers": [
+          "Marca",
+          "Nombre CEC",
+          "Ruta habitual en ajustes"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "Anynet+",
+            "General > Administrador de dispositivos externos"
+          ],
+          [
+            "LG",
+            "SIMPLINK",
+            "General > Dispositivos > Ajustes de HDMI"
+          ],
+          [
+            "Sony",
+            "Bravia Sync",
+            "Canales y entradas > Entradas externas"
+          ],
+          [
+            "Philips",
+            "EasyLink",
+            "Ajustes generales > EasyLink"
+          ],
+          [
+            "Hisense / TCL",
+            "Control HDMI / T-Link",
+            "Sistema o Entradas > Control HDMI"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-3-reinicio-electrico-handshake",
+      "heading": "3. Bloqueo del handshake HDMI-CEC (el reinicio eléctrico)",
+      "level": 2,
+      "paragraphs": [
+        "El bus HDMI-CEC suele bloquearse tras microcortes eléctricos o al conectar consolas. Apagar con el mando no limpia el error porque quedan en Standby. Para forzar un nuevo handshake:"
+      ],
+      "bullets": [
+        "Desenchufa de la pared el televisor y la barra de sonido.",
+        "Desconecta el cable HDMI de ambos extremos durante 2 minutos.",
+        "Reconecta el cable en ARC, enchufa primero la tele, enciéndela y luego enchufa la barra."
+      ],
+      "callout": {
+        "label": "Otros HDMI conectados",
+        "text": "Algunos decodificadores o consolas envían señales CEC que secuestran el volumen. Desconecta el resto de cables HDMI para aislar el conflicto."
+      }
+    },
+    {
+      "id": "causa-4-cable-hdmi-y-salida-audio",
+      "heading": "4. Cable HDMI antiguo sin línea CEC o salida de audio errónea",
+      "level": 2,
+      "paragraphs": [
+        "Un cable HDMI muy antiguo (versión 1.2 o inferior) o un cable económico con el pin 13 desconectado puede transmitir sonido pero bloquear por completo las órdenes de volumen. Usa siempre un cable certificado High Speed HDMI with Ethernet (HDMI 1.4, 2.0 o 2.1).",
+        "Comprueba también en el menú Salida de Sonido del televisor que esté seleccionado 'HDMI ARC / Receptor' y no 'Altavoz interno + Óptico' o 'Bluetooth'; de lo contrario, el mando subirá el volumen de un canal fantasma mientras la barra permanece inmóvil."
+      ]
+    },
+    {
+      "id": "causa-5-cuando-usas-cable-optico",
+      "heading": "5. Qué hacer si conectaste la barra por cable óptico (Toslink)",
+      "level": 2,
+      "paragraphs": [
+        "El cable óptico transmite solo audio, nunca órdenes de volumen. Si tu tele carece de ARC y usas cable óptico, el HDMI-CEC es físicamente imposible.",
+        "Para controlarlo con un mando, activa el 'Aprendizaje IR' en la propia barra o usa un mando universal programable como el One For All Streamer URC7935."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene añadir un mando universal o de repuesto",
+    "paragraphs": [
+      "Si tras revisar el puerto ARC, activar el CEC y hacer el reinicio eléctrico el volumen sigue fallando entre marcas distintas, programar el volumen en el One For All Streamer URC7935 resuelve el problema en dos minutos por infrarrojos.",
+      "Si además necesitas ajustar graves, diálogos o modos nocturnos que el mando del televisor no controla, un mando específico de la marca como el Samsung AH59-02767A te devuelve el control completo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué sube el volumen pero la tele muestra '0' o solo '+' y '-'?",
+      "answer": "Es normal en televisores LG y Sony con barras CEC u ópticas: indican ajuste externo sin mostrar escala numérica."
+    },
+    {
+      "question": "¿Puedo usar el mando Bluetooth de Samsung o LG con cable óptico?",
+      "answer": "Sí, configurándolo en el menú 'Mando universal' del televisor para que emita señal IR hacia tu marca de barra."
+    },
+    {
+      "question": "¿Por qué al encender la consola o el Fire TV falla el volumen de la barra?",
+      "answer": "Porque ese dispositivo envía su propia señal CEC; desactivar el HDMI-CEC dentro de la consola suele estabilizarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync"
+  ]
+}

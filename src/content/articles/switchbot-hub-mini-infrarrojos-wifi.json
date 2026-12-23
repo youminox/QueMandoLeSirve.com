@@ -1,0 +1,290 @@
+{
+  "id": 149,
+  "slug": "switchbot-hub-mini-infrarrojos-wifi",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "SwitchBot Hub Mini: Análisis del Emisor IR Compacto",
+  "metaDescription": "Evaluamos el SwitchBot Hub Mini (versión estándar y Matter): configuración en 30 segundos, clonación Smart Learning y cuándo conviene dar el salto al Hub 2.",
+  "primaryKeyword": "switchbot hub mini infrarrojos",
+  "secondaryKeywords": [
+    "hub ir compacto matter",
+    "alternativa barata broadlink rm4 mini"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de SwitchBot Hub Mini",
+  "amazonBrandsModels": [
+    "SwitchBot Hub Mini",
+    "SwitchBot Hub 2",
+    "BroadLink RM4 Mini",
+    "MOES Tuya Smart IR"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2,4 GHz + Emisor IR 360° + Bluetooth LE (+ Matter en versión v2)",
+    "compatibility": "Alexa, Google Home, Siri/Apple Home (versión Matter), TV y clima split",
+    "programming": "Smart Learning automático con 1 pulsación del mando original"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 1952,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SwitchBot Hub Mini es el emisor infrarrojo compacto más rápido de configurar del mercado gracias a su modo Smart Learning: apuntas con tu mando original, pulsas cualquier tecla y la app identifica el perfil completo en segundos. En su versión actualizada con soporte Matter, además, permite exponer el aire acondicionado y dispositivos SwitchBot directamente a Apple Home sin depender de Homebridge.",
+  "comparisonTable": {
+    "caption": "Comparativa del SwitchBot Hub Mini frente a sus rivales directos de domótica IR",
+    "headers": [
+      "Modelo",
+      "Protocolos",
+      "Soporte Matter / Apple Home",
+      "Sensor de temperatura",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "SwitchBot Hub Mini (Estándar / Matter)",
+        "Wi-Fi 2,4 GHz + IR + BLE",
+        "Sí (en versión Matter)",
+        "No integrado",
+        "Micro-USB / USB-C (según versión)"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "Wi-Fi 2,4 GHz + IR + BLE",
+        "Sí (nativo)",
+        "Sí (en el cable USB-C)",
+        "USB-C 5 V"
+      ],
+      [
+        "BroadLink RM4 Mini",
+        "Wi-Fi 2,4 GHz + IR",
+        "No",
+        "Opcional (cable HTS2)",
+        "Micro-USB 5 V"
+      ],
+      [
+        "MOES Tuya Smart IR",
+        "Wi-Fi 2,4 GHz + IR",
+        "No",
+        "No (salvo versión con pantalla)",
+        "Micro-USB 5 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SwitchBot Hub Mini",
+      "badge": "Más fácil de configurar",
+      "bestFor": "Usuarios que quieren controlar TV y aire acondicionado desde el móvil o voz en 1 minuto",
+      "signalType": "Wi-Fi 2,4 GHz + Infrarrojos (IR 38 kHz) + Bluetooth LE",
+      "compatibilityScope": "Aires acondicionados split, televisores, ventiladores IR, decodificadores y ecosistema SwitchBot",
+      "powerOrBattery": "Cable USB 5 V (consumo muy bajo, admite puerto USB de la propia TV)",
+      "priceRange": "29 € – 39 € / $29 – $39",
+      "keySpecs": [
+        "Tamaño ultracompacto de 65 × 65 × 20 mm con pegatina 3M incluida",
+        "Modo Smart Learning: detecta marca y modelo pulsando un solo botón del mando original",
+        "Versión Matter Enabled compatible con Apple HomeKit además de Alexa y Google",
+        "Funciona también como puente Bluetooth para motores SwitchBot Bot y Curtain"
+      ],
+      "pros": [
+        "La curva de aprendizaje más sencilla: no tienes que probar 20 códigos a mano",
+        "Acabado mate discreto que se oculta fácilmente bajo el televisor o en la pared",
+        "La versión Matter abre la puerta a Apple Home sin servidores externos"
+      ],
+      "cons": [
+        "No incluye sensor de temperatura/humedad integrado en el chasis",
+        "Solo funciona en redes Wi-Fi de 2,4 GHz y no incluye transformador de enchufe"
+      ],
+      "analysis": "El SwitchBot Hub Mini se ha ganado un hueco frente al clásico BroadLink RM4 Mini por una razón muy práctica: su asistente Smart Learning reduce la configuración inicial a menos de treinta segundos. En lugar de buscar tu modelo exacto de aire acondicionado o televisor entre cientos de subcódigos, eliges «Smart Learning», apuntas con tu mando físico hacia el frontal del Hub Mini y pulsas el botón de encendido. La nube de SwitchBot analiza la trama infrarroja recibida y asigna automáticamente toda la botonera completa. Además, si ya tienes o planeas añadir pulsadores mecánicos SwitchBot Bot o motores de cortina, el Hub Mini actúa simultáneamente como puente Bluetooth hacia internet. Es importante fijarse en la variante al comprar: existen unidades estándar (conector Micro-USB, ideales para Alexa y Google Home) y la revisión «Hub Mini Matter Enabled» (conector USB-C y soporte directo para Apple Home). Su emisión IR cubre sin problemas estancias de hasta 25 metros cuadrados siempre que no quede oculto dentro de un mueble cerrado.",
+      "queryES": "switchbot hub mini infrarrojos wifi",
+      "queryUS": "switchbot hub mini smart remote ir blaster"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Hermano mayor completo",
+      "bestFor": "Quienes buscan termómetro integrado, botones físicos frontales y mayor alcance IR",
+      "signalType": "Wi-Fi 2,4 GHz + Infrarrojos dual + Bluetooth LE + Matter",
+      "compatibilityScope": "Apple Home (Matter), Alexa, Google Home, equipos IR y sensores SwitchBot",
+      "powerOrBattery": "Cable USB-C con sensor de temperatura y humedad integrado",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Pantalla LED frontal con lectura en tiempo real de temperatura y humedad",
+        "Dos botones táctiles programables en el frontal para lanzar escenas sin voz",
+        "Emisor infrarrojo de doble rango para habitaciones grandes o techos altos",
+        "Soporte Matter nativo de serie en todas las unidades"
+      ],
+      "pros": [
+        "Automatiza el aire acondicionado según la temperatura real medida en la sala",
+        "Botones físicos muy útiles para apagar todo al salir de casa",
+        "Estética cuidada pensada para dejarlo a la vista sobre un mueble"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Hub Mini estándar",
+        "El sensor está en el cable, por lo que conviene no pegarlo a fuentes de calor"
+      ],
+      "analysis": "El salto del Hub Mini al SwitchBot Hub 2 se justifica principalmente por dos añadidos: el termohigrómetro integrado y los dos botones táctiles frontales. Con el Hub Mini puedes encender el aire acondicionado a las 15:00 o por voz, pero no sabes qué temperatura hace realmente en el salón a menos que compres un SwitchBot Meter aparte. El Hub 2 unifica todo en una pequeña pantalla LED muy legible y duplica la potencia de emisión infrarroja, algo recomendable en salones amplios donde el televisor y el split están en paredes opuestas.",
+      "queryES": "switchbot hub 2 matter",
+      "queryUS": "switchbot hub 2 matter smart hub"
+    },
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Rival directo clásico",
+      "bestFor": "Usuarios centrados únicamente en Alexa/Google con presupuestos ajustados",
+      "signalType": "Wi-Fi 2,4 GHz + Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Televisores, aires acondicionados, proyectores, barras de sonido y ventiladores IR",
+      "powerOrBattery": "Cable Micro-USB 5 V (compatible con sensor externo HTS2)",
+      "priceRange": "24 € – 32 € / $24 – $30",
+      "keySpecs": [
+        "Cuerpo cilíndrico negro brillante con LED de estado discreto",
+        "Gran base de datos de equipos antiguos de audio y receptores AV",
+        "Compatible con Home Assistant de forma local sin depender de la nube",
+        "Admite el cable sensor HTS2 vendido por separado"
+      ],
+      "pros": [
+        "Ligero ahorro de precio frente al Hub Mini",
+        "Muy apreciado por usuarios avanzados de Home Assistant por su integración local",
+        "Secuencias de escenas muy estables en Alexa y Google"
+      ],
+      "cons": [
+        "No tiene soporte Matter ni puente Bluetooth para otros accesorios",
+        "La app es menos intuitiva que la de SwitchBot al clonar mandos raros"
+      ],
+      "analysis": "El BroadLink RM4 Mini es el competidor histórico del SwitchBot Hub Mini. A nivel de alcance infrarrojo puro ambos rinden de forma muy similar en habitaciones medianas, y el BroadLink suele encontrarse unos euros más barato en oferta. Su gran ventaja reside en el control local si utilizas Home Assistant en una Raspberry Pi o mini PC. Sin embargo, para el usuario doméstico que configura todo desde el móvil con Alexa, Google o Apple Home, la aplicación de SwitchBot y su clonación instantánea resultan más rápidas y modernas.",
+      "queryES": "broadlink rm4 mini wifi infrarrojos",
+      "queryUS": "broadlink rm4 mini ir universal remote"
+    },
+    {
+      "name": "MOES Tuya Smart IR",
+      "badge": "Opción económica Tuya",
+      "bestFor": "Quienes ya tienen toda su casa en Smart Life / Tuya y buscan el precio mínimo",
+      "signalType": "Wi-Fi 2,4 GHz + Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Equipos IR estándar compatibles con ecosistema Tuya / Smart Life",
+      "powerOrBattery": "Cable Micro-USB 5 V",
+      "priceRange": "13 € – 19 € / $14 – $19",
+      "keySpecs": [
+        "Integración nativa en Smart Life y Tuya Smart sin instalar otra app",
+        "Cobertura IR de 360° en un disco compacto de plástico negro",
+        "Función DIY para aprender teclas sueltas de ventiladores o tiras LED",
+        "Compatible con Alexa y Google Assistant"
+      ],
+      "pros": [
+        "El precio más bajo para empezar con domótica infrarroja",
+        "Se integra directo con bombillas y enchufes Tuya en las mismas escenas"
+      ],
+      "cons": [
+        "Base de datos de aires acondicionados menos pulida en marcas europeas",
+        "Menor alcance efectivo si no tiene visión limpia hacia el aparato"
+      ],
+      "analysis": "Si ya gestionas tus enchufes e interruptores desde la app Smart Life o Tuya y quieres gastar lo mínimo posible para encender un televisor o un ventilador de torre, el emisor IR de MOES cumple su cometido por menos de 20 euros. Frente al SwitchBot Hub Mini, sacrifica la detección inteligente en un clic, el soporte Matter y el puente Bluetooth, y su base de datos de climatización requiere a veces probar varios perfiles manualmente hasta dar con el correcto.",
+      "queryES": "moes tuya smart ir mando universal",
+      "queryUS": "moes tuya wifi ir remote controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-smart-learning",
+      "heading": "Cómo funciona el modo Smart Learning de SwitchBot en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Configurar un emisor infrarrojo suele ser tedioso cuando tienes un aire acondicionado de marca blanca o un proyector poco común. SwitchBot resolvió ese cuello de botella con Smart Learning: en lugar de hacerte buscar el código de modelo en una lista interminable, la app pone el Hub Mini en escucha directa.",
+        "Solo tienes que apuntar con tu mando original a unos 15 centímetros del Hub Mini y pulsar una vez el botón de encendido. El sensor receptor interno lee la frecuencia y la estructura binaria de la trama infrarroja, la compara en segundos con su servidor y te muestra el mando virtual completo en la pantalla del teléfono para que lo pruebes al instante."
+      ],
+      "callout": {
+        "label": "Si tu mando no está en la base de datos",
+        "text": "Cuando se trata de un dispositivo muy específico (como una barra de sonido antigua o un ventilador sin marca), el Hub Mini ofrece un modo «Customize» donde puedes grabar manualmente cada botón uno por uno en menos de dos minutos."
+      }
+    },
+    {
+      "id": "version-estandar-vs-matter",
+      "heading": "SwitchBot Hub Mini estándar vs versión Matter: cuál debes comprar",
+      "level": 2,
+      "paragraphs": [
+        "Actualmente conviven dos variantes en tiendas bajo el mismo nombre comercial. La versión clásica del SwitchBot Hub Mini utiliza puerto Micro-USB y se integra perfectamente con Amazon Alexa, Google Assistant, Siri Shortcuts (mediante atajos) e IFTTT.",
+        "La revisión más reciente, identificada como «SwitchBot Hub Mini Matter Enabled», actualiza el puerto a USB-C y añade un puente Matter certificado. Si usas iPhone y quieres que el aire acondicionado o los interruptores SwitchBot aparezcan de forma nativa dentro de la app Casa de Apple (HomeKit) sin servidores intermedios, asegúrate de elegir específicamente la versión Matter."
+      ],
+      "table": {
+        "caption": "Diferencias clave entre las dos versiones del SwitchBot Hub Mini",
+        "headers": [
+          "Característica",
+          "Hub Mini Estándar",
+          "Hub Mini Matter Enabled"
+        ],
+        "rows": [
+          [
+            "Conector de corriente",
+            "Micro-USB",
+            "USB-C"
+          ],
+          [
+            "Alexa y Google Home",
+            "Sí (nativo)",
+            "Sí (nativo + Matter)"
+          ],
+          [
+            "Apple Home (app Casa)",
+            "Solo vía Atajos de Siri",
+            "Sí (nativo vía Matter)"
+          ],
+          [
+            "Puente Bluetooth SwitchBot",
+            "Sí",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alcance-ir-y-colocacion",
+      "heading": "Dónde colocar el Hub Mini para cubrir TV y aire acondicionado a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el SwitchBot Hub Mini emite infrarrojos en un patrón semicircular de 360 grados horizontales y 180 grados verticales, la luz infrarroja no atraviesa muebles, cortinas gruesas ni puertas de cristal opaco. El error más común es esconderlo detrás del televisor donde solo ve la pared trasera.",
+        "La ubicación óptima es sobre la mesa del televisor (justo debajo o delante del marco de la pantalla) o pegado en una pared lateral usando la almohadilla 3M incluida, desde donde tenga línea recta hacia la unidad interior del aire acondicionado split y rebote frontal hacia el televisor. Si lo alimentas desde un puerto USB trasero del propio televisor, ten en cuenta que muchas pantallas cortan la corriente USB al apagarse, dejando el Hub Mini desconectado del Wi-Fi."
+      ]
+    },
+    {
+      "id": "cuando-elegir-hub-2-o-broadlink",
+      "heading": "Cuándo conviene el Hub Mini y cuándo dar el salto al Hub 2 o RM4 Mini",
+      "level": 2,
+      "paragraphs": [
+        "El SwitchBot Hub Mini es la compra más equilibrada si buscas simplicidad, tamaño mínimo y compatibilidad con Apple Home (en la edición Matter) o si ya tienes otros productos SwitchBot en casa. No ocupa espacio visual y consume menos de 2 vatios.",
+        "Conviene descartarlo únicamente en tres escenarios: si necesitas controlar persianas o luces por radiofrecuencia de 433 MHz (para eso necesitas un BroadLink RM4 Pro), si quieres automatizar el clima según los grados reales de la habitación sin comprar un termómetro aparte (mejor el SwitchBot Hub 2), o si montas domótica local avanzada en Home Assistant sin nube (donde el BroadLink RM4 Mini sigue siendo más directo)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar",
+    "paragraphs": [
+      "Lo más importante al añadir el SwitchBot Hub Mini al carrito es revisar si el título del producto indica «Matter Enabled» o «versión estándar». Si utilizas Alexa o Google Home, ambas versiones ofrecen exactamente la misma experiencia infrarroja y puedes ahorrar unos euros con la estándar; si eres usuario de Apple HomeKit, la edición Matter con USB-C merece totalmente la diferencia.",
+      "Recuerda también que la caja incluye el cable USB pero no el adaptador de enchufe de pared. Cualquier cargador antiguo de teléfono de 5 V / 1 A servirá perfectamente para mantenerlo encendido de forma continua sin cortes de conexión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SwitchBot Hub Mini incluye cargador de pared en la caja?",
+      "answer": "Incluye el cable USB de alimentación y la pegatina 3M, pero no el adaptador de corriente de enchufe. Puedes usar cualquier cargador USB estándar de 5 V y al menos 1 A que tengas en casa."
+    },
+    {
+      "question": "¿Funciona con redes Wi-Fi de 5 GHz o routers de doble banda?",
+      "answer": "El Hub Mini solo se conecta a redes Wi-Fi de 2,4 GHz. Si tu router emite una única red combinada de 2,4 y 5 GHz y da error al emparejar, separa temporalmente las bandas o fuerza la conexión de tu móvil en 2,4 GHz durante los 30 segundos de configuración."
+    },
+    {
+      "question": "¿Puedo controlar equipos de radiofrecuencia (RF 433 MHz) con el Hub Mini?",
+      "answer": "No. El SwitchBot Hub Mini únicamente emite señales infrarrojas (IR) y Bluetooth Low Energy para dispositivos SwitchBot. Si necesitas controlar persianas o ventiladores por RF 433 MHz, elige el BroadLink RM4 Pro."
+    },
+    {
+      "question": "¿Cuántos mandos o dispositivos IR puedo guardar en un solo Hub Mini?",
+      "answer": "No existe un límite práctico estricto para un salón doméstico; puedes almacenar decenas de mandos virtuales (TV, aire acondicionado, barra de sonido, ventilador, proyector) siempre que todos se encuentren dentro de la misma habitación con alcance visual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

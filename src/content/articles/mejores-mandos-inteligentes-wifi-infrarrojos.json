@@ -1,0 +1,303 @@
+{
+  "id": 10,
+  "slug": "mejores-mandos-inteligentes-wifi-infrarrojos",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Mejores Mandos Inteligentes Wi-Fi y Hubs Infrarrojos",
+  "metaDescription": "Analizamos los mejores hubs infrarrojos y radiofrecuencia Wi-Fi para controlar TV y aire acondicionado con Alexa, Google Home y móvil: BroadLink, SwitchBot y Aqara.",
+  "primaryKeyword": "mejores mandos inteligentes wifi infrarrojos",
+  "secondaryKeywords": [
+    "hub ir wifi alexa google home",
+    "control remoto inteligente movil",
+    "broadlink rm4 pro",
+    "switchbot hub 2"
+  ],
+  "searchIntentSummary": "Ranking comercial pilar para mejores mandos inteligentes wifi infrarrojos",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "BroadLink RM4 Pro",
+    "SwitchBot Hub 2",
+    "Aqara Hub M2",
+    "MOES Tuya WiFi IR+RF"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz + IR 360° (+ RF / Matter)",
+    "compatibility": "TV, aire acondicionado split, audio y equipos RF 433 MHz",
+    "programming": "App móvil + Alexa, Google Home y Apple Home"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "11 min de lectura",
+  "wordCount": 2140,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-mandos-inteligentes-wifi-infrarrojos.webp",
+  "imageAlt": "Hub inteligente Wi-Fi infrarrojo de acabado negro mate sobre un mueble de roble claro junto a un televisor moderno",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El BroadLink RM4 Pro es el hub inteligente Wi-Fi más completo para controlar tanto equipos infrarrojos como dispositivos de radiofrecuencia de 433 MHz desde Alexa, Google Home o el móvil. Si solo necesitas manejar televisores y aire acondicionado gastando lo mínimo, el BroadLink RM4 Mini es la compra más equilibrada; el SwitchBot Hub 2 lidera si buscas pantalla de temperatura, humedad y puente Matter para Apple Home; el Aqara Hub M2 destaca por su puerto Ethernet y Zigbee; y el MOES Tuya WiFi IR+RF ofrece compatibilidad directa con Smart Life.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores hubs Wi-Fi infrarrojos y radiofrecuencia",
+    "headers": [
+      "Modelo",
+      "Emisión",
+      "Ecosistema / Matter",
+      "Sensores integrados",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "BroadLink RM4 Mini",
+        "IR 360°",
+        "BroadLink, Alexa, Google, HA",
+        "Opcional (cable HTS2)",
+        "22 € – 29 € / $24 – $30"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "IR 360° + RF 433 MHz",
+        "BroadLink, Alexa, Google, HA",
+        "Opcional (cable HTS2)",
+        "38 € – 48 € / $40 – $49"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "IR + Puente Matter",
+        "Matter, Apple Home, Alexa, Google",
+        "Temperatura y humedad en cable + luz",
+        "69 € – 79 € / $69"
+      ],
+      [
+        "Aqara Hub M2",
+        "IR 360° + Zigbee 3.0",
+        "Apple HomeKit, Matter, Alexa, Google",
+        "No (conecta sensores Zigbee)",
+        "50 € – 65 € / $55 – $65"
+      ],
+      [
+        "MOES Tuya WiFi IR+RF",
+        "IR 360° + RF 433/315 MHz",
+        "Tuya / Smart Life, Alexa, Google",
+        "No (hay versión con sensor)",
+        "24 € – 32 € / $25 – $33"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Mejor compra económica",
+      "bestFor": "Automatizar TV y aire acondicionado split en una habitación con bajo presupuesto",
+      "signalType": "Wi-Fi 2.4 GHz a Infrarrojo 38 kHz omnidireccional",
+      "compatibilityScope": "Más de 50.000 modelos de televisores, minisplits, ventiladores y audio IR",
+      "powerOrBattery": "USB 5V (cable incluido)",
+      "priceRange": "22 € – 29 € / $24 – $30",
+      "keySpecs": [
+        "Emisión IR de 360 grados con alcance de hasta 8 metros sin obstáculos",
+        "Base de datos extensa con aprendizaje manual de señales",
+        "Compatible con cable sensor externo HTS2 de temperatura y humedad",
+        "Integración sólida con Alexa, Google Assistant y Home Assistant local"
+      ],
+      "pros": [
+        "Muy fiable y económico para iniciarse en el control por voz",
+        "Tamaño minúsculo fácil de ocultar en cualquier estantería",
+        "Permite control local sin depender de la nube en Home Assistant"
+      ],
+      "cons": [
+        "No emite radiofrecuencia (RF) para persianas o ventiladores RF",
+        "No incluye cargador de pared USB en la caja"
+      ],
+      "analysis": "El BroadLink RM4 Mini sigue siendo el referente absoluto cuando solo necesitas convertir dispositivos infrarrojos tradicionales en aparatos conectados. Su configuración lleva apenas cinco minutos: conectas el cable USB a un cargador de 5V, lo enlazas a tu red Wi-Fi de 2.4 GHz desde la app BroadLink y seleccionas el dispositivo en su gigantesca biblioteca en la nube. Una vez vinculado con Alexa o Google Home, puedes encender el aire acondicionado desde la oficina antes de llegar a casa o pedir por voz que suba el volumen de la tele. Si además añades el cable sensor HTS2 opcional, podrás crear reglas automáticas para encender el minisplit solo cuando la habitación supere los 26 grados.",
+      "queryES": "BroadLink RM4 Mini",
+      "queryUS": "BroadLink RM4 Mini"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Más versátil (IR + RF)",
+      "bestFor": "Salones con TV, aire acondicionado y motores o luces por radiofrecuencia 433 MHz",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360° + RF 433 MHz (código fijo)",
+      "compatibilityScope": "Equipos IR + pantallas de proyector, ventiladores de techo, cortinas y enchufes RF",
+      "powerOrBattery": "USB 5V",
+      "priceRange": "38 € – 48 € / $40 – $49",
+      "keySpecs": [
+        "Doble radio: infrarrojos 38 kHz y radiofrecuencia 433 MHz",
+        "Mayor potencia de emisión IR en estancias amplias",
+        "Compatible con rutinas complejas en Alexa y Google Home",
+        "Soporta el cable sensor de temperatura/humedad HTS2"
+      ],
+      "pros": [
+        "Sustituye en un solo aparato mandos infrarrojos y mandos RF de ventiladores o toldos",
+        "Excelente alcance incluso en salones grandes",
+        "Comunidad técnica enorme con guías y soporte local"
+      ],
+      "cons": [
+        "No clona mandos de garaje con código evolutivo (Rolling Code)",
+        "Requiere Wi-Fi de 2.4 GHz estable"
+      ],
+      "analysis": "El BroadLink RM4 Pro añade al RM4 Mini la pieza que falta en muchos salones modernos: un emisor de radiofrecuencia de 433 MHz. Gracias a esta banda, puedes controlar aparatos cuyo mando no apunta con luz infrarroja, como ventiladores de techo, pantallas motorizadas de proyector, tiras LED RF o interruptores de persiana de código fijo. Basta con pulsar el botón del mando RF original cerca del RM4 Pro para que capture la frecuencia y la guarde en tu móvil. Es importante tener claro que, como todos los hubs de su clase, funciona con códigos RF fijos de 433 MHz y no es compatible con puertas de garaje de código cambiante (Rolling Code) por motivos de seguridad.",
+      "queryES": "BroadLink RM4 Pro",
+      "queryUS": "BroadLink RM4 Pro"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor con Matter y Apple Home",
+      "bestFor": "Usuarios de Apple HomeKit, Matter y climatización automática",
+      "signalType": "Wi-Fi 2.4 GHz + Bluetooth LE + Infrarrojo + Matter",
+      "compatibilityScope": "Aires acondicionados, TV, dispositivos SwitchBot y ecosistemas Matter",
+      "powerOrBattery": "USB-C 5V (adaptador incluido)",
+      "priceRange": "69 € – 79 € / $69",
+      "keySpecs": [
+        "Pantalla LED frontal con lectura continua de temperatura y humedad",
+        "Certificación Matter para exponer el aire acondicionado en Apple Home",
+        "Dos botones táctiles programables en el frontal del propio hub",
+        "Sensor de luz ambiental integrado para ajustar brillo y automatizaciones"
+      ],
+      "pros": [
+        "Permite controlar tu aire acondicionado desde la app Casa de iPhone/iPad vía Matter",
+        "Incluye sensor de clima de alta precisión en el cable y pantalla visible",
+        "Emisor IR muy potente de largo alcance"
+      ],
+      "cons": [
+        "Precio superior al de los modelos BroadLink",
+        "No soporta radiofrecuencia (RF) de 433 MHz"
+      ],
+      "analysis": "El SwitchBot Hub 2 resuelve una de las peticiones más buscadas por usuarios de Apple: llevar un aire acondicionado convencional o un televisor IR a la aplicación Casa de Apple Home sin servidores caseros. Gracias a su compatibilidad con el estándar Matter sobre Wi-Fi, el Hub 2 aparece como un puente oficial dentro de Apple Home, Google Home o SmartThings, mostrando la temperatura medida por su sensor externo e integrando el split como un termostato inteligente. Su pantalla frontal con ajuste automático de brillo y sus dos botones táctiles físicos permiten lanzar escenas con un toque al entrar en la habitación, sin sacar el teléfono del bolsillo.",
+      "queryES": "SwitchBot Hub 2",
+      "queryUS": "SwitchBot Hub 2"
+    },
+    {
+      "name": "Aqara Hub M2",
+      "badge": "Mejor con Ethernet y Zigbee",
+      "bestFor": "Casas con sensores Aqara, HomeKit y preferencia por conexión por cable",
+      "signalType": "Ethernet RJ45 / Wi-Fi + IR 360° + Zigbee 3.0",
+      "compatibilityScope": "Equipos IR (TV, AC) + hasta 128 sensores y actuadores Zigbee Aqara",
+      "powerOrBattery": "Micro-USB 5V (sin adaptador)",
+      "priceRange": "50 € – 65 € / $55 – $65",
+      "keySpecs": [
+        "Puerto Ethernet RJ45 para máxima estabilidad sin depender del Wi-Fi",
+        "Emisor infrarrojo de 360 grados con aprendizaje",
+        "Centralita Zigbee 3.0 y puente Matter/HomeKit nativo",
+        "Altavoz integrado para usarlo como timbre o alarma doméstica"
+      ],
+      "pros": [
+        "Conexión cableada por Ethernet que elimina cortes de red",
+        "Hace de cerebro central para sensores de puerta, movimiento y fugas Zigbee",
+        "Compatible de forma nativa con Apple HomeKit y Matter"
+      ],
+      "cons": [
+        "Los dispositivos IR aprendidos se exportan mejor como escenas que como mandos completos en HomeKit",
+        "Puerto de alimentación micro-USB algo veterano"
+      ],
+      "analysis": "Si ya utilizas sensores de temperatura, puertas o interruptores de la marca Aqara, el Aqara Hub M2 es una opción excelente porque combina en una sola carcasa un puente Zigbee 3.0, conexión Ethernet por cable y un emisor infrarrojo de 360 grados. Esto te permite crear automatizaciones totalmente locales y rápidas: por ejemplo, que el aire acondicionado controlado por infrarrojos se apague automáticamente si un sensor Zigbee detecta que has dejado la ventana abierta más de cinco minutos. Aunque su biblioteca de marcas infrarrojas no es tan extensa como la de BroadLink en modelos antiguos, su capacidad de aprendizaje manual cubre cualquier televisor o climatizador sin problemas.",
+      "queryES": "Aqara Hub M2",
+      "queryUS": "Aqara Hub M2"
+    },
+    {
+      "name": "MOES Tuya WiFi IR+RF",
+      "badge": "Mejor para ecosistema Tuya",
+      "bestFor": "Hogares que ya gestionan enchufes y bombillas desde Tuya o Smart Life",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360° + RF 433 / 315 MHz",
+      "compatibilityScope": "Dispositivos IR y RF de código fijo dentro de la app Smart Life / Tuya",
+      "powerOrBattery": "USB 5V",
+      "priceRange": "24 € – 32 € / $25 – $33",
+      "keySpecs": [
+        "Integración directa en la app Tuya Smart / Smart Life sin instalar apps extra",
+        "Soporte combinado de infrarrojos y radiofrecuencia 433/315 MHz",
+        "Control por voz con Alexa y Google Assistant",
+        "Formato compacto circular muy discreto"
+      ],
+      "pros": [
+        "Evita tener múltiples aplicaciones instaladas si ya usas Smart Life",
+        "Incluye RF 433 MHz a un precio cercano al del RM4 Mini",
+        "Fácil de compartir el control con otros miembros de la familia"
+      ],
+      "cons": [
+        "Dependencia mayor de la nube de Tuya frente al control local de BroadLink",
+        "Alcance RF algo más justo en paredes gruesas"
+      ],
+      "analysis": "Muchos hogares ya tienen media casa configurada en la aplicación Smart Life o Tuya Smart con bombillas, enchufes y regletas económicas. En ese escenario, el hub MOES Tuya WiFi IR+RF permite añadir el televisor, el minisplit y un ventilador de techo RF dentro de la misma aplicación y las mismas escenas 'Tap-to-Run', sin obligarte a crear otra cuenta en BroadLink o SwitchBot. Su emisor infrarrojo cubre 360 grados y soporta tanto códigos pregrabados por marca como aprendizaje manual tecla a tecla. Es una alternativa muy competitiva en precio cuando ya estás dentro del ecosistema Tuya.",
+      "queryES": "MOES Tuya WiFi IR RF",
+      "queryUS": "MOES Tuya Smart IR RF remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-hub-ir",
+      "heading": "Cómo convierte un hub Wi-Fi un equipo antiguo en inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Un televisor tradicional o un aire acondicionado split de hace diez años no tiene tarjeta Wi-Fi, pero sí entiende pulsos de luz infrarroja invisibles al ojo humano. El hub inteligente actúa como traductor: se conecta a tu router por Wi-Fi de 2.4 GHz para recibir órdenes desde tu móvil o desde un altavoz con Alexa, y emite exactamente los mismos destellos infrarrojos que enviaría el mando original.",
+        "La gran ventaja frente a un enchufe inteligente es que no corta la corriente bruscamente (lo cual daña los compresores de los aires acondicionados y desconfigura televisores), sino que envía la orden real de encendido, apagado, temperatura o cambio de entrada HDMI."
+      ],
+      "bullets": [
+        "Conservas intacto el funcionamiento de los mandos físicos originales en casa.",
+        "Puedes programar horarios de encendido y apagado desde cualquier lugar con internet.",
+        "Un solo hub controla todos los equipos IR que estén dentro de la misma habitación."
+      ]
+    },
+    {
+      "id": "limitacion-linea-vision",
+      "heading": "Dónde colocar el hub: línea de visión y paredes",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Wi-Fi o la radiofrecuencia, la luz infrarroja no atraviesa paredes ni puertas cerradas. Esto significa que necesitarás un hub por cada estancia donde quieras controlar un televisor o un aire acondicionado. Colócalo en una mesa central, estantería abierta o mueble frente a los equipos, evitando esconderlo detrás de la tele o dentro de un cajón.",
+        "Aunque los diodos emisores de 360 grados aprovechan los rebotes en paredes claras y techos, tener una línea directa sin plantas grandes ni libros delante garantiza que el split o el televisor respondan el 100 % de las veces."
+      ],
+      "callout": {
+        "label": "Aviso de red Wi-Fi",
+        "text": "Todos los hubs IR económicos funcionan exclusivamente en la banda Wi-Fi de 2.4 GHz. Si tu router mezcla 2.4 y 5 GHz bajo el mismo nombre y falla la vinculación inicial, separa temporalmente la red o acércate al router durante el emparejamiento."
+      }
+    },
+    {
+      "id": "sincronizacion-estado-ac",
+      "heading": "El reto del estado real en televisores y aires acondicionados",
+      "level": 2,
+      "paragraphs": [
+        "La comunicación infrarroja es unidireccional: el hub envía la orden al televisor, pero el televisor no responde confirmando si ya estaba encendido o apagado. Si alguien encendió la tele con el mando físico tradicional y el televisor usa el mismo código para encender y apagar (toggle), pedirle a Alexa que 'encienda la tele' podría apagarla por error.",
+        "En aires acondicionados este problema ocurre menos porque casi todos los mandos de climatización envían tramas completas con estado explícito de encendido o apagado. Aun así, contar con un sensor de temperatura o enchufe medidor ayuda a confirmar en la app si el equipo realmente está en marcha."
+      ]
+    },
+    {
+      "id": "cuando-elegir-ir-vs-rf",
+      "heading": "Cuándo merece la pena pagar por radiofrecuencia (RF 433 MHz)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el modelo más barato, revisa los mandos de tus ventiladores de techo, estores motorizados, chimeneas eléctricas o luces LED. Si el mando funciona desde debajo de la sábana o desde otra habitación sin apuntar, utiliza radiofrecuencia (RF) y no infrarrojos.",
+        "En ese caso, un RM4 Mini o un SwitchBot Hub 2 no podrán imitarlo; necesitarás obligatoriamente el BroadLink RM4 Pro o el MOES WiFi IR+RF para capturar esa señal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando inteligente Wi-Fi",
+    "paragraphs": [
+      "Define primero qué ecosistema mandará en tu casa. Si usas Alexa o Google Home y solo quieres encender el aire acondicionado y la televisión desde el móvil, el BroadLink RM4 Mini ofrece la mejor relación fiabilidad-precio del mercado. Si además tienes persianas, pantallas de proyección o ventiladores con mando de radiofrecuencia de 433 MHz, sube directamente al BroadLink RM4 Pro para unificarlo todo en un único dispositivo.",
+      "Por otro lado, si tu prioridad es la integración limpia con Apple HomeKit, automatizaciones basadas en temperatura ambiente real y soporte para el estándar Matter sin configurar servidores adicionales, el SwitchBot Hub 2 justifica su diferencia de precio gracias a su pantalla frontal, su sensor de clima y su certificación Matter. Quienes ya dependan de Smart Life encontrarán en el MOES Tuya una integración sin apps extra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un hub BroadLink RM4 o SwitchBot puede abrir la puerta del garaje?",
+      "answer": "En la inmensa mayoría de garajes comunitarios o modernos, no. Las puertas de garaje usan códigos evolutivos cifrados (Rolling Code) que cambian en cada pulsación por seguridad, mientras que los hubs RF como el RM4 Pro solo clonan mandos de código fijo de 433 MHz."
+    },
+    {
+      "question": "¿Puedo controlar dos aires acondicionados en habitaciones distintas con un solo hub?",
+      "answer": "No si están separados por paredes o puertas, porque la señal infrarroja no atraviesa tabiques. Necesitarás un hub pequeño en cada habitación que quieras automatizar."
+    },
+    {
+      "question": "¿Se puede usar el SwitchBot Hub 2 con Alexa y Google Home sin tener un Apple TV o HomePod?",
+      "answer": "Sí, funciona de manera directa con Alexa y Google Home a través de Wi-Fi. Solo necesitas un centralizador de Apple (HomePod o Apple TV) si quieres usar la integración mediante Apple Home / Matter fuera de casa."
+    },
+    {
+      "question": "¿Qué ocurre si mi marca de aire acondicionado no aparece en la app del hub?",
+      "answer": "Todos estos hubs disponen de modo aprendizaje manual: acercas el mando original del aire acondicionado al hub, pulsas los ajustes de temperatura que más utilizas (por ejemplo 22 °C en frío, 24 °C en frío y apagado) y el hub los graba uno a uno."
+    }
+  ],
+  "relatedSlugs": [
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi",
+    "broadlink-rm4-mini-vs-rm4-pro"
+  ]
+}

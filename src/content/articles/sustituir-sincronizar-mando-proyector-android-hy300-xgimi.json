@@ -1,0 +1,206 @@
+{
+  "id": 124,
+  "slug": "sustituir-sincronizar-mando-proyector-android-hy300-xgimi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Perdiste el Mando de tu Proyector HY300 o XGIMI: Cómo Recuperarlo",
+  "metaDescription": "Soluciones inmediatas para proyectores portátiles Android (Magcubic HY300, XGIMI, Wanbo): emparejar mando Bluetooth nuevo, app remota y Air Mouse USB.",
+  "primaryKeyword": "sustituir sincronizar mando proyector hy300 xgimi",
+  "secondaryKeywords": [
+    "perdi mando proyector portatil android",
+    "usar raton usb app en magcubic hy300"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre sustituir sincronizar mando proyector hy300 xgimi",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "XGIMI Bluetooth Voice Remote"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth HID / Receptor 2.4 GHz USB",
+    "compatibility": "Magcubic HY300, HY320, XGIMI MoGo/Halo/Horizon, Wanbo",
+    "programming": "Plug & Play USB / Emparejamiento Bluetooth Android"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si perdiste el mando de un proyector Android portátil (Magcubic HY300, Wanbo o XGIMI), conecta un ratón USB con cable o inalámbrico al puerto USB trasero del proyector para navegar al instante. Con el ratón podrás entrar en Ajustes > Bluetooth para emparejar un mando nuevo como el WeChip G20S Pro BT o el oficial de XGIMI, o activar el control desde el móvil.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Mejor reemplazo universal Android",
+      "bestFor": "Proyectores tipo Magcubic HY300, HY320, Wanbo y TV Box Android sin mando original",
+      "signalType": "Bluetooth 5.0 + Dongle 2.4 GHz + IR (encendido)",
+      "compatibilityScope": "Proyectores Android AOSP, Android TV, Google TV y mini PC",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $23",
+      "keySpecs": [
+        "Giroscopio integrado Air Mouse para mover un cursor en pantalla",
+        "Doble conectividad: receptor USB 2.4 GHz y Bluetooth directo",
+        "Botón de encendido programable por aprendizaje IR",
+        "Teclas retroiluminadas y micrófono de voz"
+      ],
+      "pros": [
+        "Funciona al instante conectando su pequeño receptor USB sin configurar nada",
+        "El modo Air Mouse permite manejar apps de móvil mal adaptadas en el HY300",
+        "Teclas iluminadas ideales para usar el proyector a oscuras"
+      ],
+      "cons": [
+        "El botón Power requiere aprender la señal IR del mando viejo o encender el proyector desde su botón físico",
+        "El modo Bluetooth no enciende un proyector completamente apagado"
+      ],
+      "analysis": "Los proyectores portátiles económicos basados en Android AOSP, como el popular Magcubic HY300 o las gamas de entrada de Wanbo, suelen depender de un mando infrarrojo muy básico y difícil de encontrar suelto con garantía. El WeChip G20S Pro BT es la solución más versátil para sustituirlo porque combina tres tecnologías en un solo cuerpo: trae un minirreceptor USB de 2.4 GHz que funciona nada más enchufarlo al puerto USB trasero del proyector, soporta emparejamiento Bluetooth directo si quieres dejar el puerto USB libre para un pendrive, e incluye función Air Mouse con giroscopio. Ese puntero aéreo resulta oro puro en el HY300, donde muchas aplicaciones requieren hacer clic con ratón en botones inaccesibles con cruceta.",
+      "queryES": "WeChip G20S Pro BT Air Mouse",
+      "queryUS": "WeChip G20S Pro BT remote"
+    },
+    {
+      "name": "XGIMI Bluetooth Voice Remote",
+      "badge": "Repuesto oficial XGIMI",
+      "bestFor": "Proyectores XGIMI MoGo 2, Halo+, Elfin y Horizon con Android TV / Google TV",
+      "signalType": "Bluetooth + IR (encendido)",
+      "compatibilityScope": "Gama XGIMI MoGo, Halo, Elfin, Horizon y Play",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "29 € – 39 € / $29 – $39",
+      "keySpecs": [
+        "Botón dedicado de enfoque automático / ajustes rápidos XGIMI",
+        "Conmutador inferior para alternar entre control de volumen y enfoque manual",
+        "Micrófono para Google Assistant",
+        "Emparejamiento directo manteniendo Vol- y Vol+ (o Atrás + Home)"
+      ],
+      "pros": [
+        "Conserva las funciones propietarias de enfoque y corrección trapezoidal de XGIMI",
+        "Acabado sólido y minimalista a juego con el proyector",
+        "Respuesta Bluetooth sin retardo aunque el proyector esté detrás del sofá"
+      ],
+      "cons": [
+        "No es compatible con proyectores chinos genéricos como el HY300",
+        "Precio superior al de un Air Mouse genérico"
+      ],
+      "analysis": "En marcas certificadas con Android TV o Google TV como XGIMI, perder el mando original supone un problema añadido: además de navegar por los menús, necesitas acceder al menú rápido de corrección trapezoidal (keystone) y enfoque automático del proyector. El XGIMI Bluetooth Voice Remote oficial es el único que mantiene el interruptor deslizante inferior y el botón de acceso directo a las herramientas ópticas de la marca. Para enlazar uno nuevo, basta con encender el proyector desde el botón superior de la carcasa, acercar el mando a menos de 10 cm y mantener pulsados simultáneamente los botones Vol- y Vol+ (o Atrás y Home según generación) hasta escuchar el pitido de confirmación.",
+      "queryES": "XGIMI Bluetooth mando original",
+      "queryUS": "XGIMI Bluetooth Voice Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "solucion-inmediata-raton-usb",
+      "heading": "Paso 1: El truco del ratón USB para recuperar el control al instante",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Magcubic HY300 como la práctica totalidad de proyectores XGIMI, Wanbo o Dangbei ejecutan sistema operativo Android (ya sea Android AOSP abierto o Android TV certificado) y cuentan con al menos un puerto USB-A trasero. Eso significa que reconocen de forma nativa cualquier ratón de ordenador estándar.",
+        "Enciende el proyector pulsando el botón físico de encendido en su carcasa y conecta un ratón USB con cable o inalámbrico (con su receptor USB). En menos de dos segundos aparecerá un puntero en la proyección: el clic izquierdo selecciona, el derecho actúa como el botón Atrás y la rueda sirve para hacer scroll en los menús. Con este simple gesto ya puedes ver películas o entrar en los ajustes para configurar un mando nuevo."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-recuperacion-proyector",
+      "heading": "Métodos para sustituir o sincronizar un mando en proyectores Android",
+      "level": 2,
+      "paragraphs": [
+        "Una vez recuperado el acceso al menú mediante el ratón, puedes elegir la solución permanente que mejor se adapte a tu modelo de proyector."
+      ],
+      "table": {
+        "caption": "Opciones de control de emergencia y reemplazo para proyectores Android",
+        "headers": [
+          "Método",
+          "Compatibilidad HY300 / AOSP",
+          "Compatibilidad XGIMI / Android TV",
+          "¿Enciende el proyector?"
+        ],
+        "rows": [
+          [
+            "Ratón USB estándar",
+            "Sí (Plug & Play inmediato)",
+            "Sí (Plug & Play inmediato)",
+            "No (requiere botón físico del proyector)"
+          ],
+          [
+            "Air Mouse 2.4 GHz (WeChip G20S)",
+            "Sí (inmediato por receptor USB)",
+            "Sí (funciones básicas Android)",
+            "No (salvo botón IR aprendido)"
+          ],
+          [
+            "Mando Bluetooth genérico",
+            "Sí (emparejando vía menú BT)",
+            "Sí (emparejando vía menú BT)",
+            "No (Bluetooth se apaga en reposo profundo)"
+          ],
+          [
+            "App Google Home / Android TV",
+            "No (HY300 usa AOSP sin servicios TV)",
+            "Sí (por Wi-Fi tras configuración)",
+            "No (solo en reposo de red)"
+          ],
+          [
+            "App Zank Remote / CetusPlay",
+            "Sí (instalando servidor en proyector)",
+            "Limitado",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-hy300-y-xgimi-al-sincronizar",
+      "heading": "Por qué la app de Google TV funciona en XGIMI pero falla en el HY300",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan controlar un Magcubic HY300 descargando la app oficial de Google TV o Google Home en su móvil y se frustran al ver que el proyector nunca aparece en la lista. El motivo técnico es que la mayoría de proyectores económicos tipo HY300 ejecutan Android de tablet adaptado (AOSP) y carecen del servicio «Android TV Remote Service» certificado por Google.",
+        "En un XGIMI con Android TV o Google TV oficial, en cambio, la aplicación Google Home detecta el proyector al instante dentro de la misma red Wi-Fi y te ofrece un mando táctil completo. Para proyectores AOSP como el HY300, si quieres usar el móvil sin cables necesitarás instalar con el ratón una app puente como Zank Remote o Bluetooth Keyboard & Mouse (Serverless Bluetooth Keyboard) en tu smartphone, que emula un teclado y ratón Bluetooth directamente."
+      ]
+    },
+    {
+      "id": "como-emparejar-nuevo-mando-bluetooth",
+      "heading": "Cómo emparejar un mando Bluetooth nuevo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a vincular un mando Bluetooth universal como el WeChip G20S Pro BT o un repuesto oficial de XGIMI, el procedimiento sigue una lógica común en todos los proyectores Android:",
+        "Primero, navega con el ratón USB hasta el icono de engranaje (Ajustes) > Mandos y accesorios (en Android TV) o Bluetooth (en HY300) y activa la búsqueda de nuevos dispositivos. A continuación, pon el mando nuevo en modo emparejamiento manteniendo pulsada su combinación de teclas (en el WeChip G20S Pro BT suele ser OK + Vol- hasta que parpadee el LED rápido; en XGIMI, Vol- + Vol+ durante 5 segundos). Selecciona el nombre del mando en pantalla con el ratón y confirma."
+      ],
+      "callout": {
+        "label": "Importante sobre el encendido",
+        "text": "Cuando el proyector está totalmente apagado, el chip Bluetooth suele quedar sin corriente. Para encenderlo desde el sofá necesitarás usar el botón físico de la carcasa o un mando que incluya emisor infrarrojo compatible con tu proyector."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando comprar según tu proyector portátil",
+    "paragraphs": [
+      "Si tienes un proyector económico estilo Magcubic HY300, HY320 o Salange, no pierdas tiempo buscando el mando plástico original de infrarrojos sin marca: suelen tener botones duros y un ángulo de recepción muy estrecho. Un Air Mouse con receptor USB y Bluetooth como el WeChip G20S Pro BT te dará iluminación nocturna, micrófono y un puntero aéreo mucho más cómodo para manejar interfaces Android.",
+      "En proyectores de gama media y alta como XGIMI, Anker Nebula o Wanbo con Google TV certificado, la recomendación pasa por adquirir el mando oficial Bluetooth de la marca o, en su defecto, usar temporalmente la app de Google Home en el móvil mientras llega el repuesto, asegurando así no perder los accesos directos al enfoque automático y la corrección de imagen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mando de un Fire TV Stick para controlar mi proyector HY300?",
+      "answer": "El mando de Fire TV puede emparejarse por Bluetooth en algunos proyectores Android, pero suele fallar el mapeo del botón Atrás o el encendido. Es mucho más seguro usar un Air Mouse USB estándar como el WeChip G20S Pro BT."
+    },
+    {
+      "question": "¿Cómo enciendo mi proyector HY300 si el mando nuevo es solo Bluetooth o USB?",
+      "answer": "Deberás encenderlo pulsando el botón físico ubicado en la parte trasera del propio proyector. Para apagarlo sí podrás usar el menú de apagado en pantalla desde el mando o el ratón."
+    },
+    {
+      "question": "¿Puedo usar el mando de un televisor Samsung o LG en un proyector XGIMI?",
+      "answer": "No directamente por infrarrojos, porque utilizan códigos distintos. Sin embargo, si conectas un reproductor externo como Chromecast o Apple TV por HDMI al XGIMI, podrás usar el mando del streamer para encender o apagar el proyector mediante HDMI-CEC."
+    },
+    {
+      "question": "¿Qué hago si el proyector HY300 solo tiene un puerto USB y lo necesito para un pendrive?",
+      "answer": "Conecta un mando con Bluetooth nativo (como el WeChip G20S Pro BT en modo Bluetooth en lugar de usar su dongle 2.4 GHz) o utiliza un pequeño hub USB multipuerto económico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc"
+  ]
+}

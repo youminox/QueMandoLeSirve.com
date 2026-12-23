@@ -1,0 +1,271 @@
+{
+  "id": 99,
+  "slug": "mando-chromecast-google-tv-g9n9n",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "Control por Voz Chromecast Google TV (G9N9N): Análisis y Repuesto",
+  "metaDescription": "Análisis del mando original y repuestos compatibles G9N9N para Chromecast con Google TV 4K y HD: control IR de televisor, Bluetooth y solución a pérdidas.",
+  "primaryKeyword": "mando chromecast google tv g9n9n",
+  "secondaryKeywords": [
+    "repuesto control remoto chromecast 4k hd",
+    "mando voz bluetooth google tv"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Google Chromecast Voice Remote G9N9N",
+  "amazonBrandsModels": [
+    "Google Chromecast Voice Remote G9N9N",
+    "Repuesto Compatible G9N9N Bluetooth",
+    "WeChip G20S Pro BT",
+    "One For All Streamer URC7935"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Dual: Bluetooth Low Energy (Google TV) + IR (TV / Barra sonido)",
+    "compatibility": "Chromecast con Google TV (4K y HD) y Google TV Streamer",
+    "programming": "Botones Back + Home (3 seg) / Configuración IR en Ajustes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1885,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando Google Chromecast Voice Remote G9N9N es el control remoto oficial para Chromecast con Google TV (tanto la versión 4K como la HD). Opera por Bluetooth para controlar el reproductor e incluye un emisor infrarrojo programable para encender tu televisor, ajustar el volumen de barras de sonido y cambiar la entrada HDMI desde un único mando.",
+  "comparisonTable": {
+    "caption": "Comparativa del mando Chromecast G9N9N frente a repuestos compatibles y alternativos",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Micrófono Google",
+      "Control IR de TV/Volumen",
+      "Botón Input",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Google Voice Remote G9N9N (Original)",
+        "Bluetooth + IR",
+        "Sí (nativo)",
+        "Sí (TV, barra, AVR)",
+        "Sí",
+        "20 € – 29 € / $20 – $29"
+      ],
+      [
+        "Repuesto Compatible G9N9N BT",
+        "Bluetooth + IR",
+        "Sí (en versión BT)",
+        "Según variante (verificar IR)",
+        "Sí",
+        "10 € – 16 € / $11 – $18"
+      ],
+      [
+        "WeChip G20S Pro BT",
+        "Bluetooth 5.0 + IR Learn",
+        "Sí (estándar Android)",
+        "Sí (aprendizaje IR en Power)",
+        "No dedicado",
+        "15 € – 22 € / $16 – $24"
+      ],
+      [
+        "One For All Streamer URC7935",
+        "IR (requiere HDMI-CEC / aprendizaje)",
+        "No",
+        "Sí (TV + Barra + Streamer)",
+        "Sí",
+        "24 € – 32 € / $26 – $35"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Google Chromecast Voice Remote G9N9N",
+      "badge": "Original Recomendado",
+      "bestFor": "Reemplazo exacto y sin fallos para Chromecast con Google TV 4K y HD",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Chromecast con Google TV 4K, Chromecast con Google TV HD y la mayoría de televisores por IR",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "20 € – 29 € / $20 – $29",
+      "keySpecs": [
+        "Control por voz con botón dedicado para Google Assistant",
+        "Emisor IR integrado configurable desde el menú de Google TV",
+        "Botones laterales de volumen y accesos directos a YouTube y Netflix",
+        "Botón inferior Input para cambiar de entrada HDMI en el televisor"
+      ],
+      "pros": [
+        "Emparejamiento instantáneo con Back + Home sin instalar apps externas",
+        "Permite guardar el mando del televisor en el cajón gracias al control IR de encendido, volumen e Input",
+        "Tacto compacto y ergonómico muy cómodo en la mano"
+      ],
+      "cons": [
+        "Su acabado mate claro puede mancharse si no se usa funda de silicona",
+        "Los botones laterales de volumen son algo pequeños para manos grandes"
+      ],
+      "analysis": "El Google Chromecast Voice Remote G9N9N es uno de los mandos mejor resueltos del ecosistema de streaming. Aunque tiene un tamaño muy reducido, integra una doble arquitectura Bluetooth + infrarrojos que marca la diferencia frente a controles genéricos: mientras la navegación por Google TV y el micrófono de Google Assistant operan de forma omnidireccional por Bluetooth, el diodo infrarrojo delantero se programa directamente desde la interfaz del Chromecast para controlar el encendido, el volumen y el selector de entrada (Input) de casi cualquier televisor, barra de sonido o receptor AV. Además, las actualizaciones de firmware llegan automáticamente a través del propio Chromecast, corrigiendo errores de latencia o consumo de batería. Si buscas reponer un mando perdido o dañado sin renunciar a ninguna función ni pelear con configuraciones manuales, el G9N9N original sigue siendo la compra más segura.",
+      "queryES": "mando chromecast google tv g9n9n original",
+      "queryUS": "google chromecast voice remote g9n9n"
+    },
+    {
+      "name": "Repuesto Compatible G9N9N Bluetooth",
+      "badge": "Opción Económica",
+      "bestFor": "Presupuesto ajustado en reemplazos secundarios o habitaciones infantiles",
+      "signalType": "Bluetooth (+ IR en modelos completos)",
+      "compatibilityScope": "Chromecast con Google TV 4K y HD",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "10 € – 16 € / $11 – $18",
+      "keySpecs": [
+        "Réplica física exacta de la distribución de teclas del G9N9N",
+        "Emparejamiento por Bluetooth mediante Back + Home",
+        "Incluye accesos directos estándar de YouTube y Netflix",
+        "Disponible en color blanco nieve"
+      ],
+      "pros": [
+        "Cuesta aproximadamente la mitad que el mando original de Google",
+        "Funciona sin adaptadores USB adicionales",
+        "Buena opción de respaldo para viajes o segundas residencias"
+      ],
+      "cons": [
+        "Algunas copias muy baratas omiten el emisor infrarrojo para controlar el volumen de la tele",
+        "El micrófono suele tener menor sensibilidad en entornos con ruido"
+      ],
+      "analysis": "Los repuestos compatibles marcados como G9N9N en Amazon imitan el diseño minimalista del mando original de Google por la mitad de precio. En el uso básico de navegación por menús, pausa y selección de series cumplen sin problemas tras vincularlos por Bluetooth. El punto donde conviene leer bien la ficha técnica antes de comprar es el control infrarrojo: algunas réplicas económicas funcionan por Bluetooth para el Chromecast pero carecen de diodo IR o no aceptan la programación de volumen desde los ajustes de Google TV, obligándote a usar el mando de la tele para subir el sonido.",
+      "queryES": "mando compatible chromecast google tv g9n9n",
+      "queryUS": "replacement voice remote chromecast google tv g9n9n"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Alternativa Air Mouse",
+      "bestFor": "Usuarios avanzados que usan apps no optimizadas o navegación web en Google TV",
+      "signalType": "Bluetooth 5.0 + IR Learn",
+      "compatibilityScope": "Chromecast con Google TV, Android TV Box, Nvidia Shield y PC",
+      "powerOrBattery": "2× AAA (1,5 V)",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Función Air Mouse (puntero giroscópico en pantalla) activable con un botón",
+        "Teclas retroiluminadas para uso a oscuras",
+        "Botón de encendido programable por aprendizaje IR (Learn)",
+        "Micrófono integrado compatible con búsqueda por voz"
+      ],
+      "pros": [
+        "Retroiluminación muy útil en salas de cine o dormitorios a oscuras",
+        "El puntero Air Mouse resuelve menús de apps instaladas por APK",
+        "Compatible con varios reproductores Android además del Chromecast"
+      ],
+      "cons": [
+        "No se configura automáticamente desde el menú 'Configurar botones del mando' de Google TV",
+        "Ergonomía más alargada y menos minimalista que el G9N9N"
+      ],
+      "analysis": "El WeChip G20S Pro BT es una alternativa interesante cuando el mando original se ha perdido y quieres añadir prestaciones que Google no ofrece, como teclas retroiluminadas y puntero giroscópico Air Mouse. Al conectarse por Bluetooth 5.0 estándar, no requiere ocupar ningún puerto con receptores USB (algo clave en el Chromecast, que no tiene puertos USB libres sin un hub). Eso sí, el botón de encendido infrarrojo debe entrenarse manualmente copiando la señal del mando de tu televisor mediante aprendizaje IR.",
+      "queryES": "wechip g20s pro bt mando bluetooth",
+      "queryUS": "wechip g20s pro bt bluetooth air mouse"
+    },
+    {
+      "name": "One For All Streamer URC7935",
+      "badge": "Unificador IR",
+      "bestFor": "Salones con barra de sonido, TV y varios equipos donde prefieres mando tradicional",
+      "signalType": "IR + Aprendizaje",
+      "compatibilityScope": "Televisores, barras de sonido y streamers IR (requiere HDMI-CEC para Chromecast)",
+      "powerOrBattery": "4× AAA (1,5 V)",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Anillo luminoso LED personalizable en la parte superior",
+        "Control combinado de TV, barra de sonido y reproductor",
+        "Teclas rápidas de aplicaciones programables",
+        "Diseño ergonómico con botones grandes de reproducción"
+      ],
+      "pros": [
+        "Excelente para personas que odian los mandos diminutos de los sticks HDMI",
+        "Controla barras de sonido y receptores AV complejos con total fiabilidad",
+        "Muy robusto y con gran alcance infrarrojo"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni micrófono para Google Assistant",
+        "Controla el Chromecast de forma indirecta a través del HDMI-CEC del televisor"
+      ],
+      "analysis": "El One For All Streamer URC7935 está pensado para quienes encuentran demasiado pequeño el G9N9N y prefieren un mando con cuerpo completo y botones grandes de avance y retroceso. Aunque no se empareja por Bluetooth directamente con el Chromecast, controla el televisor y la barra de sonido por infrarrojos y reenvía la navegación de la cruceta al Chromecast mediante el cable HDMI (CEC). Es una gran solución si tu televisor soporta bien HDMI-CEC y no utilizas la búsqueda por voz.",
+      "queryES": "one for all streamer urc7935",
+      "queryUS": "one for all streamer remote urc7935"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-chromecast-4k-hd-y-streamer",
+      "heading": "Compatibilidad del G9N9N con Chromecast 4K, HD y antiguos",
+      "level": 2,
+      "paragraphs": [
+        "El mando Google G9N9N es totalmente compatible tanto con el Chromecast con Google TV (4K) lanzado en 2020 como con el Chromecast con Google TV (HD) de 2022. Ambos dispositivos comparten el mismo receptor Bluetooth y la misma interfaz de configuración de botones infrarrojos.",
+        "En cambio, este mando NO funciona con las generaciones antiguas de Chromecast (Chromecast 1, 2, 3 o Chromecast Ultra) que carecen de sistema operativo Google TV en pantalla y se controlan exclusivamente desde el teléfono móvil. Tampoco incluye la tecla personalizable adicional ni el botón de 'Encontrar mi mando' que estrenó el posterior Google TV Streamer 4K, aunque sí puede vincularse como mando secundario en ese equipo."
+      ],
+      "bullets": [
+        "Chromecast con Google TV 4K (modelo GZRNL): 100 % compatible.",
+        "Chromecast con Google TV HD (modelo G454V): 100 % compatible.",
+        "Chromecast 1, 2, 3 y Ultra (sin interfaz Google TV): incompatible."
+      ]
+    },
+    {
+      "id": "como-emparejar-y-configurar-ir-en-chromecast",
+      "heading": "Cómo emparejar el nuevo mando G9N9N y configurar el volumen de la TV",
+      "level": 2,
+      "paragraphs": [
+        "Si el Chromecast se quedó sin mando, puedes usar temporalmente la aplicación móvil de Google TV (o Google Home) en tu teléfono conectado al mismo Wi-Fi para navegar hasta los ajustes. Una vez dentro de Ajustes > Mandos y accesorios > Vincular mando o accesorio, mantén pulsados los botones Back (flecha atrás) y Home (casita) en el G9N9N durante 3 segundos hasta que el LED blanco inferior parpadee.",
+        "Tras emparejar el Bluetooth, entra en Ajustes > Mandos y accesorios > Configurar botones del mando. Selecciona 'Añadir dispositivo', elige la marca de tu televisor (y de tu barra de sonido si tienes una) y sigue la prueba de encendido y volumen en pantalla. Desde ese momento el G9N9N controlará ambos equipos."
+      ],
+      "callout": {
+        "label": "Truco rápido",
+        "text": "Si tu Chromecast está detrás de un televisor colgado en la pared, el emisor infrarrojo del mando no necesita apuntar al Chromecast (porque la orden va por Bluetooth), pero sí debes apuntar hacia el sensor inferior de tu televisor cuando pulses Power, Volumen o Input."
+      }
+    },
+    {
+      "id": "solucion-problemas-g9n9n-desvinculado",
+      "heading": "Solución si el mando G9N9N parpadea pero no responde",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más comentados en foros ocurre cuando el mando deja de responder repentinamente y el LED blanco parpadea de forma continua o lenta. Para hacer un restablecimiento de fábrica en el G9N9N, retira una pila, mantén pulsado el botón Home y, sin soltarlo, vuelve a insertar la pila.",
+        "Sigue manteniendo pulsado Home hasta que la luz LED quede fija (unos 10 segundos) y suéltalo inmediatamente cuando empiece a parpadear. Después, reinicia el Chromecast desconectándolo de la corriente 30 segundos y repite el emparejamiento."
+      ]
+    },
+    {
+      "id": "funda-silicona-y-proteccion",
+      "heading": "Por qué conviene añadir una funda de silicona al G9N9N",
+      "level": 2,
+      "paragraphs": [
+        "Por su forma ovalada y su plástico liso de peso muy ligero, el mando oficial del Chromecast resbala con facilidad entre los cojines del sofá y cae al suelo con frecuencia. La tapa trasera de las pilas suele ser la primera pieza en sufrir holguras tras varios impactos.",
+        "Añadir una funda de silicona específica para el G9N9N (que apenas cuesta entre 5 y 8 euros) mejora muchísimo el agarre en la mano, evita que la tapa trasera se salga en las caídas y protege el color blanco original frente al amarilleamiento por el uso diario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un repuesto para Chromecast",
+    "paragraphs": [
+      "Lo más importante al buscar un repuesto para Chromecast con Google TV es no confundir un mando Bluetooth nativo con un mando por receptor USB de 2,4 GHz. El Chromecast solo tiene un puerto USB-C dedicado a la alimentación eléctrica; si compras un 'Air Mouse' barato que requiera conectar un dongle USB, no podrás enchufarlo sin comprar un adaptador OTG externo.",
+      "Si el presupuesto te lo permite, apuesta por el Google Chromecast Voice Remote G9N9N original: garantiza el funcionamiento perfecto del botón de Google Assistant, recibe actualizaciones de firmware y ofrece la base de datos infrarroja integrada más cómoda para manejar el televisor y la barra de sonido. Si optas por un compatible económico de 12 euros, revisa en las reseñas que incluya emisor IR funcional para el volumen de la tele, o te verás obligado a usar dos mandos en el salón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo configuro un mando nuevo en Chromecast si ya no tengo el viejo para moverme por el menú?",
+      "answer": "Pulsa el pequeño botón físico situado en la parte trasera del propio Chromecast (junto al LED) durante unos segundos para ponerlo en modo de emparejamiento, o utiliza el mando virtual de la app Google TV / Google Home desde tu smartphone conectado al mismo Wi-Fi."
+    },
+    {
+      "question": "¿El mando G9N9N funciona con pilas recargables?",
+      "answer": "Sí, aunque debido a que las pilas NiMH recargables entregan 1,2 V por celda en lugar de 1,5 V, el indicador de batería en Google TV puede avisar de 'batería baja' antes de tiempo o reducir ligeramente el alcance del infrarrojo frente a pilas alcalinas."
+    },
+    {
+      "question": "¿Se pueden reprogramar los botones de YouTube y Netflix del G9N9N?",
+      "answer": "No de forma nativa, aunque puedes instalar aplicaciones gratuitas desde Google Play Store en el propio Chromecast (como Button Mapper) para reasignar una pulsación doble o larga de esos botones a Plex, Kodi, Prime Video o Disney+."
+    },
+    {
+      "question": "¿Sirve el mando del Chromecast para controlar una barra de sonido por Bluetooth?",
+      "answer": "El G9N9N controla barras de sonido y receptores AV mediante señal infrarroja (IR) o mediante HDMI-CEC si la barra está conectada al puerto HDMI ARC/eARC del televisor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 141,
+  "slug": "como-configurar-actividades-macros-sofabaton-u2-x1s",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Crear Actividades y Macros Paso a Paso en SofaBaton U2 y X1S",
+  "metaDescription": "Configura retardos de encendido, cambios automáticos de entrada HDMI y reasignación de teclas desde la app de SofaBaton para encender tu cine con un clic.",
+  "primaryKeyword": "como configurar actividades macros sofabaton",
+  "secondaryKeywords": [
+    "app sofabaton crear macro cine",
+    "asignar teclas bluetooth sofabaton u2 x1s"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como configurar actividades macros sofabaton",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "SofaBaton X1S"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE + IR 38 kHz (+ RF/Wi-Fi vía Hub en X1S)",
+    "compatibility": "Smart TV, barras de sonido, receptores AV, Fire TV, Apple TV y consolas",
+    "programming": "App móvil SofaBaton (iOS/Android) con secuencias y retardos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear una actividad o macro en SofaBaton, abre la aplicación móvil, entra en la pestaña correspondiente (Activities en el X1S o Macros dentro de un dispositivo en el U2), añade las acciones en orden lógico —encender TV, esperar 3 segundos, cambiar entrada HDMI y encender barra de sonido— y asigna el volumen fijo al equipo de audio mediante Key Remapping.",
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "Macros en botón único",
+      "bestFor": "Salones con 2 a 4 equipos que buscan un mando ligero sin hub externo",
+      "signalType": "Bluetooth LE + IR directo",
+      "compatibilityScope": "Hasta 15 dispositivos por IR o Bluetooth",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "55 € – 65 € / $49 – $59",
+      "keySpecs": [
+        "Macros programables en botones de acceso directo desde la app",
+        "Reasignación individual de teclas entre dispositivos IR y Bluetooth",
+        "Pantalla OLED superior con rueda selectora",
+        "Sin hub: emite el infrarrojo directamente desde el mando"
+      ],
+      "pros": [
+        "Configuración rápida sin cables ni emisores externos",
+        "Permite mezclar teclas de volumen de barra de sonido dentro del perfil Fire TV"
+      ],
+      "cons": [
+        "No gestiona estados de encendido inteligentes como el X1S (si pulsas una macro dos veces, apaga equipos con Power Toggle)"
+      ],
+      "analysis": "El SofaBaton U2 no usa un sistema de actividades con seguimiento de estado como su hermano mayor, sino macros secuenciales asignadas a un botón concreto. Esto significa que debes apuntar hacia el televisor durante 2 o 3 segundos mientras el mando dispara la cadena de comandos infrarrojos y Bluetooth. Su gran punto fuerte es la reasignación de teclas (Key Assignment), que permite dejar la cruceta en Bluetooth para el reproductor y el volumen en IR para la barra de sonido.",
+      "queryES": "sofabaton u2 mando universal",
+      "queryUS": "sofabaton u2 universal remote"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Actividades con Hub",
+      "bestFor": "Sistemas de cine en casa con equipos dentro de muebles cerrados",
+      "signalType": "RF (mando a Hub) + IR + Bluetooth + Wi-Fi",
+      "compatibilityScope": "Hasta 60 dispositivos con actividades inteligentes",
+      "powerOrBattery": "Batería recargable USB-C en mando + Hub 5V",
+      "priceRange": "175 € – 195 € / $169 – $189",
+      "keySpecs": [
+        "Actividades reales con memoria de estado encendido/apagado",
+        "Hub con 2 extensores IR para controlar equipos tras puertas cerradas",
+        "Soporte de comandos discretos Power On / Power Off cuando el equipo los admite",
+        "Sincronización inalámbrica desde la app SofaBaton"
+      ],
+      "pros": [
+        "No hace falta apuntar con el mando gracias al enlace por radiofrecuencia hacia el Hub",
+        "Al cambiar de la actividad 'Ver Cine' a 'Jugar', solo cambia las entradas necesarias sin apagar la tele"
+      ],
+      "cons": [
+        "Requiere dedicar 20 minutos a ajustar retardos y entradas HDMI para evitar desincronizaciones"
+      ],
+      "analysis": "El SofaBaton X1S hereda la filosofía clásica de Logitech Harmony: trabajas por Actividades ('Ver Apple TV', 'Escuchar Música', 'Jugar PS5') en lugar de por mandos individuales. El Hub central recibe las órdenes por radiofrecuencia desde el mando y se encarga de disparar los infrarrojos y el Bluetooth de forma ordenada, recordando qué equipos ya están encendidos para no apagarlos accidentalmente al cambiar de actividad.",
+      "queryES": "sofabaton x1s mando universal hub",
+      "queryUS": "sofabaton x1s universal remote hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-macro-u2-vs-actividad-x1s",
+      "heading": "Diferencia real entre Macros (U2) y Actividades (X1S)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la aplicación móvil, conviene entender cómo ejecuta cada modelo las secuencias. En el SofaBaton U2 creas una Macro: una lista fija de pulsaciones asociadas a una tecla (por ejemplo, mantener o pulsar el botón rojo o Power). El U2 no sabe si el televisor ya estaba encendido; simplemente envía la secuencia cada vez que pulsas esa tecla.",
+        "En el SofaBaton X1S, en cambio, configuras una Actividad. El Hub registra qué dispositivos participan en esa escena. Si pasas de 'Ver TV' a 'Ver Fire TV', el X1S sabe que el televisor y el receptor AV ya están encendidos, por lo que únicamente envía el comando de cambio de puerto HDMI y enciende el Fire TV."
+      ],
+      "table": {
+        "caption": "Comparativa de arquitectura de automatización en SofaBaton",
+        "headers": [
+          "Función",
+          "SofaBaton U2",
+          "SofaBaton X1S"
+        ],
+        "rows": [
+          [
+            "Concepto principal",
+            "Macros por botón dentro de un dispositivo",
+            "Actividades globales gestionadas por Hub"
+          ],
+          [
+            "Apuntar con el mando",
+            "Necesario durante toda la secuencia IR",
+            "No necesario (transmisión RF al Hub)"
+          ],
+          [
+            "Memoria de estado (Power)",
+            "No (envía siempre la secuencia completa)",
+            "Sí (evita apagar equipos que siguen en uso)"
+          ],
+          [
+            "Reasignación de teclas (Key Remap)",
+            "Sí, botón a botón",
+            "Sí, automática por Actividad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-crear-actividad-sofabaton-x1s",
+      "heading": "Cómo configurar una actividad perfecta en SofaBaton X1S",
+      "level": 2,
+      "paragraphs": [
+        "Una vez añadidos todos tus equipos en la pestaña Devices de la app SofaBaton (televisor, barra de sonido o receptor AV y reproductor de streaming), entra en Activities y pulsa el icono '+' para crear tu primera escena, por ejemplo 'Ver Cine'.",
+        "Selecciona los equipos que deben encenderse en esa actividad. A continuación, la app te pedirá indicar qué entrada HDMI debe seleccionar el televisor y cuál el amplificador. Es fundamental no saltarse este paso y evitar confiar en el HDMI-CEC del televisor; de hecho, desactivar CEC en los ajustes del TV suele evitar que el sistema cambie de entrada solo y descoordine al SofaBaton."
+      ],
+      "bullets": [
+        "Paso 1: Define qué dispositivo controla el volumen (normalmente la barra de sonido o receptor AV).",
+        "Paso 2: Define qué dispositivo controla la navegación (cruceta y OK hacia el Fire TV, Apple TV o deco).",
+        "Paso 3: En Startup Settings, añade un retardo (Delay) de 4 a 6 segundos tras encender el televisor antes de enviar el cambio de entrada HDMI."
+      ],
+      "callout": {
+        "label": "Truco para evitar fallos de HDMI",
+        "text": "La mayoría de televisores Smart TV ignoran cualquier orden infrarroja durante los primeros 4 segundos tras recibir la señal de encendido. Añadir un Delay de 5.0 s entre 'TV Power' y 'HDMI 2' soluciona el 90 % de los errores en macros."
+      }
+    },
+    {
+      "id": "pasos-crear-macro-y-reasignar-teclas-u2",
+      "heading": "Crear macros y reasignar teclas Bluetooth + IR en el SofaBaton U2",
+      "level": 2,
+      "paragraphs": [
+        "En el SofaBaton U2 la lógica parte del dispositivo principal que vas a usar (por ejemplo, Fire TV). Entra en ese dispositivo dentro de la app y selecciona 'Assign keys for remote'. Ahí podrás mapear las teclas físicas de Volumen +, Volumen - y Mute para que apunten al perfil IR de tu barra de sonido o televisor, mientras el resto de botones siguen enviando comandos por Bluetooth al Fire TV.",
+        "Para encender todo con un toque, entra en 'Macro' dentro del mismo perfil y asigna la secuencia al botón Power o a una tecla libre (como la tecla azul). Añade: 1) TV Power On/Toggle, 2) Delay 4.5s, 3) TV Input HDMI 1, 4) Barra de Sonido Power. Al guardar, la app sincronizará los datos por Bluetooth con tu mando U2 en unos segundos."
+      ]
+    },
+    {
+      "id": "comandos-discretos-y-solucion-desincronizacion",
+      "heading": "Uso de comandos discretos Power On/Off y corrección de fallos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu televisor o receptor AV tiene comandos separados para encender (Power On) y apagar (Power Off) en la base de datos de SofaBaton —algo muy común en Samsung, LG, Sony y receptores Denon o Yamaha—, utilízalos siempre dentro de tus macros en lugar del botón clásico 'Power Toggle'. Así, aunque pulses la macro por accidente con la tele ya encendida, no la apagarás.",
+        "Si alguna vez un equipo no responde al iniciar una actividad en el X1S, no uses el mando original para corregirlo. Pulsa el botón 'Help' o usa la opción de reparación rápida en la pantalla del mando para reenviar las órdenes de encendido o cambio de entrada sin romper el estado almacenado en el Hub."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir macros simples y cuándo dar el salto a actividades con Hub",
+    "paragraphs": [
+      "Si tu televisor y barra de sonido están siempre a la vista desde el sofá y solo necesitas encender dos o tres aparatos, las macros del SofaBaton U2 combinadas con la reasignación de teclas son más que suficientes y evitan tener que enchufar un Hub adicional junto al televisor.",
+      "Por el contrario, si guardas el decodificador, la consola o el amplificador dentro de un mueble cerrado, o si distintos miembros de la familia cambian constantemente entre televisión, streaming y videojuegos, la gestión de estados mediante Actividades del SofaBaton X1S evita confusiones y garantiza que el televisor quede siempre en la entrada correcta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi televisor se enciende pero no cambia al HDMI correcto en la macro?",
+      "answer": "Porque la orden de cambio de HDMI se envía demasiado rápido mientras el sistema operativo del televisor aún está arrancando. Entra en la secuencia de la app SofaBaton y añade un retardo (Delay) de 4 a 6 segundos justo después del comando Power."
+    },
+    {
+      "question": "¿Puedo usar teclas infrarrojas y Bluetooth en la misma pantalla del SofaBaton U2?",
+      "answer": "Sí. Mediante la función 'Assign keys for remote' dentro de la app, puedes asignar cualquier botón físico de un perfil Bluetooth (como el volumen) a otro dispositivo infrarrojo guardado en el mando."
+    },
+    {
+      "question": "¿Cuántos comandos admite una sola macro en SofaBaton?",
+      "answer": "Tanto el U2 como el X1S permiten encadenar más de una decena de comandos y retardos en una misma secuencia, cantidad más que suficiente para encender TV, amplificador, reproductor, bajar luces IR y seleccionar entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

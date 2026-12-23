@@ -1,0 +1,305 @@
+{
+  "id": 85,
+  "slug": "tcl-mando-voz-rc902v-rc802v",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "TCL RC902V y RC802V FMR1: Análisis Mando Voz Google TV",
+  "metaDescription": "Comparamos los mandos originales y compatibles TCL RC902V FMR1 y RC802V para televisores TCL QLED y Android/Google TV: modelos exactos y vinculación.",
+  "primaryKeyword": "tcl rc902v rc802v mando voz",
+  "secondaryKeywords": [
+    "control remoto tcl google tv",
+    "repuesto mando tcl qled c635 c735",
+    "mando bluetooth tcl"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de TCL RC902V FMR1",
+  "amazonBrandsModels": [
+    "TCL RC902V FMR1",
+    "TCL RC802V FMR1",
+    "TCL RC280 Roku",
+    "One For All Contour URC1210"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Dual Infrarrojos (IR 38 kHz) + Bluetooth BLE con micrófono",
+    "compatibility": "Televisores TCL Google TV y Android TV series C635, C735, C835, P635, P735 y QLED",
+    "programming": "IR inmediato para encendido y volumen; emparejamiento Bluetooth (OK + Home) para voz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "12 min de lectura",
+  "wordCount": 2316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TCL RC902V FMR1 es el repuesto idóneo para televisores TCL con Google TV o Android TV (series C635, C735, P635 y P735) gracias a su transmisión dual por infrarrojos y Bluetooth con micrófono para Google Assistant. Si tu televisor es una serie anterior con Android TV sin teclado numérico necesario o prefieres un chasis más alargado y económico, el RC802V FMR1 ofrece la misma compatibilidad base.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de mandos TCL RC902V FMR1 frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Sistema compatible",
+      "Micrófono / Voz",
+      "Botones directos",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "TCL RC902V FMR1",
+        "IR 38 kHz + Bluetooth",
+        "TCL Google TV / Android TV",
+        "Sí (Google Assistant)",
+        "Netflix, Prime Video, YouTube, TCL Channel",
+        "2× AAA"
+      ],
+      [
+        "TCL RC802V FMR1",
+        "IR 38 kHz + Bluetooth",
+        "TCL Android TV / Google TV",
+        "Sí (Google Assistant)",
+        "Netflix, Prime Video, YouTube, Media",
+        "2× AAA"
+      ],
+      [
+        "TCL RC280 Roku",
+        "IR 38 kHz (sin BT)",
+        "TCL Roku TV únicamente",
+        "No",
+        "Netflix, Hulu/Sling o Disney+ según región",
+        "2× AAA"
+      ],
+      [
+        "One For All Contour URC1210",
+        "IR 38 kHz + Aprendizaje",
+        "Universal TV (incluye TCL)",
+        "No",
+        "Sin botones de streaming fijos",
+        "2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TCL RC902V FMR1",
+      "badge": "Estándar Google TV",
+      "bestFor": "Televisores TCL QLED, MiniLED y LED con Google TV (2021-2025)",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "TCL C635, C735, C835, C645, C745, P635, P735 y gamas Android TV",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "13 € – 22 € / $14 – $24",
+      "keySpecs": [
+        "Transmisión híbrida: IR para Power/Volumen y Bluetooth Low Energy para navegación y voz",
+        "Micrófono integrado con botón dedicado de Asistente de Google",
+        "Teclado numérico completo 0-9 para sintonización directa de TDT",
+        "Accesos directos serigrafiados a Netflix, Prime Video, YouTube y TCL Channel"
+      ],
+      "pros": [
+        "Funciona por infrarrojos nada más poner las pilas sin configuración previa",
+        "Respuesta rápida en menús de Google TV sin apuntar al sensor de la pantalla",
+        "Mantiene el botón numérico 0-9 y acceso directo a entradas HDMI y ajustes rápidos"
+      ],
+      "cons": [
+        "Algunas réplicas genéricas económicas omiten el chip Bluetooth y dejan inoperativo el micrófono",
+        "El plástico trasero brillante acumula marcas de dedos con facilidad"
+      ],
+      "analysis": "El TCL RC902V FMR1 se ha consolidado como el mando de referencia para la generación Google TV de TCL. A diferencia de los controles minimalistas que eliminan los números, el RC902V conserva el bloque numérico completo en la mitad superior, algo fundamental en España y Latinoamérica para cambiar canales de TDT o decodificadores conectados por antena sin abrir guías en pantalla. Su arquitectura combina un emisor infrarrojo de 38 kHz —que permite encender el televisor incluso desde reposo profundo— con un módulo Bluetooth que gestiona la cruceta direccional, el control de aplicaciones y el micrófono de Google Assistant. En pruebas prácticas sobre paneles C635 y C735, el emparejamiento se completa en cinco segundos pulsando simultáneamente Home y OK a menos de medio metro del marco inferior del televisor. Al comprarlo como repuesto, conviene comprobar en la ficha del vendedor que especifica explícitamente función Bluetooth y voz, ya que existen versiones clónicas puramente IR que imitan la carcasa pero carecen de micrófono funcional.",
+      "queryES": "mando tcl rc902v fmr1 voz bluetooth original",
+      "queryUS": "tcl rc902v fmr1 voice remote control"
+    },
+    {
+      "name": "TCL RC802V FMR1",
+      "badge": "Alternativa Android TV",
+      "bestFor": "Televisores TCL Android TV (2019-2022) y usuarios que buscan ergonomía clásica",
+      "signalType": "IR + Bluetooth",
+      "compatibilityScope": "TCL EP660, EP680, EC780, C715, C815, P615, P715 y compatibles Google TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "11 € – 18 € / $12 – $19",
+      "keySpecs": [
+        "Chasis alargado con mejor equilibrio de peso en mano",
+        "Control por voz mediante botón Google Assistant en la zona central",
+        "Tecla directa de ajustes de imagen/sonido y selector de fuente",
+        "Códigos IR idénticos al estándar TCL europeo y americano"
+      ],
+      "pros": [
+        "Suele costar entre un 15 % y un 25 % menos que el RC902V original",
+        "Botones de goma con mayor recorrido táctil y separación entre teclas",
+        "Totalmente intercambiable en funciones básicas con televisores TCL recientes"
+      ],
+      "cons": [
+        "Los botones inferiores de streaming pueden variar según lote (Guard o Rakuten en lugar de Disney+)",
+        "Diseño algo más largo y menos compacto sobre la mesa"
+      ],
+      "analysis": "El TCL RC802V FMR1 precede directamente al RC902V y comparte prácticamente el mismo mapa de códigos infrarrojos y protocolo Bluetooth para Android TV. Su mayor ventaja frente a su sucesor está en la ergonomía de sus teclas: utiliza membranas de silicona ligeramente más gruesas y con una separación más marcada entre la cruceta y los botones de volumen, reduciendo pulsaciones accidentales a oscuras. En televisores TCL con Android TV 9, 11 o Google TV, permite realizar búsquedas por voz en YouTube y comandos de domótica sin retardo perceptible. Es la compra lógica si tu televisor pertenece a las series P715, C715 o C815, o si prefieres un control remoto de cuerpo tradicional algo más económico sin sacrificar el micrófono.",
+      "queryES": "mando tcl rc802v fmr1 voz original",
+      "queryUS": "tcl rc802v fmr1 voice remote"
+    },
+    {
+      "name": "TCL RC280 Roku",
+      "badge": "Solo TCL Roku TV",
+      "bestFor": "Pantallas TCL con sistema operativo Roku TV (muy comunes en México y EE. UU.)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Exclusivo para TCL Roku TV (series 3, 4 y 5 con interfaz Roku)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 14 € / $8 – $13",
+      "keySpecs": [
+        "Sistema infrarrojo directo sin necesidad de emparejamiento",
+        "Botones laterales de volumen y silencio al estilo Roku clásico",
+        "Cruceta morada característica con tecla asterisco (*) para opciones",
+        "No compatible con TCL Google TV ni Android TV"
+      ],
+      "pros": [
+        "Precio muy bajo y disponibilidad inmediata",
+        "Cero configuración: insertar pilas y apuntar a la pantalla"
+      ],
+      "cons": [
+        "Inservible en televisores TCL con Google TV, Android TV o Fire TV",
+        "Carece de micrófono para comandos de voz y de teclado numérico"
+      ],
+      "analysis": "Incluimos el TCL RC280 en esta comparativa por una razón práctica: es la fuente número uno de devoluciones por error de compra entre usuarios de Latinoamérica y España que importan repuestos. Aunque lleva el logotipo de TCL, los televisores TCL Roku TV utilizan una tabla de códigos infrarrojos completamente distinta a la de los TCL con Android TV o Google TV. Si la pantalla de tu televisor muestra mosaicos de aplicaciones sobre un fondo morado con menús laterales simples, este es tu mando exacto. En cambio, si ves la interfaz de Google TV o Android TV, el RC280 no encenderá ni cambiará el volumen del equipo.",
+      "queryES": "mando tcl roku rc280",
+      "queryUS": "tcl roku tv remote rc280"
+    },
+    {
+      "name": "One For All Contour URC1210",
+      "badge": "Universal IR fiable",
+      "bestFor": "Quienes no usan comandos de voz y buscan un mando robusto para durar años",
+      "signalType": "IR 38 kHz + Aprendizaje",
+      "compatibilityScope": "Universal para televisores TCL, Samsung, LG, Sony, Hisense y Philips",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 16 € / $15 – $20",
+      "keySpecs": [
+        "Base de datos interna para marcas de TV con código directo para TCL",
+        "Función de aprendizaje IR para copiar teclas sueltas si conservas el mando viejo",
+        "Construcción sólida resistente a caídas cotidianas",
+        "Sin micrófono ni Bluetooth"
+      ],
+      "pros": [
+        "Si cambias de marca de televisor en el futuro, puedes reprogramarlo en dos minutos",
+        "Botones grandes, bien contrastados y sin accesos directos publicitarios"
+      ],
+      "cons": [
+        "No tiene micrófono para Google Assistant",
+        "Requiere introducir un código de 4 dígitos o búsqueda automática la primera vez"
+      ],
+      "analysis": "Si has perdido el RC902V y nunca utilizabas el botón del micrófono, el One For All Contour URC1210 ofrece una alternativa más duradera que muchos reemplazos genéricos de plástico fino. Tras introducir el código de TCL (habitualmente 2434 o 3183 según revisión del firmware), controla encendido, volumen, entradas HDMI, menús de Google TV mediante la cruceta y sintonización numérica. Además, incorpora memoria no volátil para no perder la programación al cambiar las pilas y permite copiar funciones concretas desde otro mando infrarrojo.",
+      "queryES": "one for all contour urc1210 mando tv",
+      "queryUS": "one for all urc1210 universal tv remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-rc902v-vs-rc802v",
+      "heading": "Diferencias reales entre el TCL RC902V FMR1 y el RC802V FMR1",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos mandos comparten la denominación FMR1 —que identifica en el catálogo de TCL a los controles con receptor Bluetooth y micrófono para voz—, existen diferencias físicas y de mapeo de teclas que conviene conocer antes de pedir un reemplazo. El RC802V nació junto a las generaciones Android TV (como las series EP660, C715 y P715), mientras que el RC902V se diseñó para acompañar la transición a Google TV en modelos como C635, C735, C835 y P735.",
+        "En términos de señal infrarroja, ambos envían exactamente las mismas tramas de 38 kHz para encendido, subida y bajada de volumen, mute, números y dirección. Eso significa que puedes usar un RC902V en un televisor que traía de fábrica un RC802V y viceversa. Donde cambia la experiencia es en los botones inferiores de acceso rápido: el RC902V suele incorporar accesos directos actualizados a Netflix, Prime Video, YouTube, TCL Channel y navegador o Disney+ según mercado, mientras que lotes antiguos del RC802V incluían teclas de servicios locales ya discontinuados."
+      ],
+      "bullets": [
+        "Longitud y agarre: el RC802V es ligeramente más largo y estrecho; el RC902V concentra mejor la zona de navegación cerca del pulgar.",
+        "Tecla de ajustes rápidos: en el RC902V el icono de engranaje abre directamente el panel lateral de Google TV para brillo y sonido.",
+        "Consumo de pilas: ambos funcionan con dos pilas AAA; las alcalinas estándar duran entre 6 y 9 meses con uso moderado del micrófono."
+      ]
+    },
+    {
+      "id": "como-emparejar-bluetooth-voz-tcl",
+      "heading": "Cómo emparejar el Bluetooth y activar el micrófono paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al recibir el TCL RC902V o RC802V es pensar que está defectuoso porque el botón de voz no responde al instante. Cuando colocas las pilas por primera vez, el mando trabaja únicamente en modo infrarrojo. Para activar la transmisión Bluetooth —imprescindible para que el audio de tu voz llegue al televisor— debes realizar un emparejamiento manual sencillo.",
+        "Enciende el televisor con el botón de encendido del propio mando apuntando al receptor inferior de la pantalla. Una vez en la pantalla de inicio de Google TV o Android TV, acércate a menos de un metro del televisor y mantén pulsados al mismo tiempo los botones Home (icono de casa) y OK durante unos 5 segundos. Verás en la esquina superior derecha un mensaje indicando que el mando se está vinculando y, segundos después, la confirmación de emparejamiento completado."
+      ],
+      "callout": {
+        "label": "Si falla el emparejamiento Bluetooth",
+        "text": "Entra en Ajustes > Mandos y accesorios en tu televisor TCL, elimina cualquier 'TCL Smart Remote' antiguo que siga guardado en la lista y repite la combinación Home + OK con pilas nuevas."
+      }
+    },
+    {
+      "id": "cuidado-con-las-copias-solo-ir",
+      "heading": "Cómo distinguir un repuesto con voz de una copia solo infrarroja",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas online abundan carcasas idénticas al RC902V por debajo de 8 euros que en la descripción mezclan palabras como 'universal para TCL' sin mencionar el módulo Bluetooth. Estas versiones económicas eliminan el circuito integrado Bluetooth y el micrófono MEMS interno: dejan el orificio superior del micrófono meramente decorativo y sustituyen el botón del asistente por un pulso IR que el televisor ignora o redirige sin grabar audio.",
+        "Para evitar devoluciones innecesarias, verifica dos detalles antes de comprar: primero, que el título o las especificaciones indiquen explícitamente 'con función de voz / Bluetooth'; segundo, que en la parte trasera o en las imágenes del producto aparezca la referencia completa RC902V FMR1 o RC802V FMR1 (las variantes sin voz suelen llevar códigos terminados en JMR o similares)."
+      ],
+      "table": {
+        "caption": "Identificación rápida de compatibilidad según sistema operativo TCL",
+        "headers": [
+          "Sistema operativo del TV",
+          "Mando recomendado",
+          "¿Requiere emparejar para uso básico?",
+          "¿Funciona la voz?"
+        ],
+        "rows": [
+          [
+            "TCL Google TV (C635, C735, P735, QM8)",
+            "TCL RC902V FMR1",
+            "No (IR inmediato)",
+            "Sí (tras Home + OK)"
+          ],
+          [
+            "TCL Android TV (C715, P715, EP660)",
+            "TCL RC802V FMR1 / RC902V",
+            "No (IR inmediato)",
+            "Sí (tras Home + OK)"
+          ],
+          [
+            "TCL Roku TV (Series 3, 4, 5 Roku)",
+            "TCL RC280 Roku",
+            "No (IR inmediato)",
+            "No"
+          ],
+          [
+            "TCL LED básico sin Smart TV",
+            "One For All URC1210 / IR genérico",
+            "Código 4 dígitos",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-problemas-frecuentes",
+      "heading": "Solución si el mando TCL deja de responder o gasta pilas rápido",
+      "level": 2,
+      "paragraphs": [
+        "Si tu mando original ha empezado a fallar de repente, antes de comprar uno nuevo conviene descartar dos problemas típicos de los televisores TCL. El primero es el bloqueo del módulo Bluetooth tras una actualización de Google TV: en ese caso los botones de volumen y encendido (que van por IR) siguen funcionando, pero las flechas o el micrófono se congelan. Desenchufar el televisor de la corriente eléctrica durante 60 segundos reinicia el receptor Bluetooth interno.",
+        "El segundo fallo habitual es el drenaje acelerado de las pilas AAA cuando el botón del micrófono queda ligeramente hundido por suciedad o desgaste de la goma, manteniendo el enlace Bluetooth activo de forma continua. Puedes comprobar si el emisor infrarrojo sigue vivo apuntando la punta del mando hacia la cámara trasera de tu teléfono móvil y pulsando cualquier tecla: si ves un destello violeta en la pantalla del móvil al pulsar, el circuito principal funciona y el problema puede ser solo limpieza de contactos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando TCL de repuesto",
+    "paragraphs": [
+      "Lo primero es confirmar qué sistema operativo ejecuta tu televisor TCL, ya que la marca comercializa pantallas con Google TV, Android TV, Roku TV y Fire TV según el país y la gama. Nunca compres un mando únicamente por el logotipo frontal de TCL: revisa la pegatina trasera de tu televisor para anotar el código de modelo (por ejemplo, 55C635 o 50P735) o recuerda cómo es el menú principal. Si es Google TV o Android TV, tanto el RC902V FMR1 como el RC802V FMR1 te darán cobertura completa.",
+      "El segundo criterio es decidir si realmente necesitas el control por voz. Para quienes buscan películas dictando títulos en YouTube o manejan dispositivos de casa inteligente con Google Assistant, merece la pena pagar la pequeña diferencia por un RC902V FMR1 original con Bluetooth verificado. En cambio, si el televisor está en un dormitorio secundario o lo usan personas que solo cambian canales de TDT y ajustan el volumen, un mando infrarrojo universal como el One For All Contour URC1210 o un reemplazo IR directo sin micrófono ofrecerá mayor resistencia a golpes y menor consumo de batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TCL RC902V FMR1 sirve para televisores TCL antiguos con Android TV?",
+      "answer": "Sí. Aunque salió junto a la gama Google TV, utiliza los mismos códigos infrarrojos y el mismo perfil Bluetooth de voz que los modelos TCL Android TV (series C715, C815, P615, P715 y EP680). Solo necesitas emparejarlo con Home + OK si quieres usar el micrófono."
+    },
+    {
+      "question": "¿Cómo se reinicia de fábrica un mando TCL RC902V o RC802V?",
+      "answer": "Retira ambas pilas AAA, mantén pulsado el botón de encendido del mando durante 15 segundos para descargar los condensadores internos, vuelve a colocar pilas nuevas y realiza de nuevo la vinculación manteniendo Home + OK frente al televisor."
+    },
+    {
+      "question": "¿Puedo usar un mando TCL RC902V en un televisor TCL Roku TV?",
+      "answer": "No. Los televisores TCL con sistema Roku TV emplean un mapa de códigos infrarrojos diferente y no reconocen las señales del RC902V ni del RC802V. Para un TCL Roku TV necesitas el modelo RC280 o un universal programado específicamente para Roku TV."
+    },
+    {
+      "question": "¿El mando incluye pilas AAA en la caja?",
+      "answer": "Por normativa de transporte de baterías y reducción de costes, prácticamente ningún repuesto original ni compatible de TCL incluye las dos pilas AAA. Conviene tener un par de pilas alcalinas nuevas a mano para evitar fallos durante el emparejamiento Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

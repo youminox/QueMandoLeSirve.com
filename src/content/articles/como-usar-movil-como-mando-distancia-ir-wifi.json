@@ -1,0 +1,200 @@
+{
+  "id": 38,
+  "slug": "como-usar-movil-como-mando-distancia-ir-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Usar el Móvil como Mando: Puerto IR Blaster vs Apps Wi-Fi",
+  "metaDescription": "Qué teléfonos Xiaomi, POCO y OnePlus llevan emisor infrarrojo físico integrado y cómo controlar TV y aire acondicionado desde cualquier iPhone o Android sin IR.",
+  "primaryKeyword": "como usar el movil como mando a distancia",
+  "secondaryKeywords": [
+    "celulares con puerto infrarrojo ir blaster",
+    "controlar tv aire sin infrarrojos en movil"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar el movil como mando a distancia",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "SwitchBot Hub Mini"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR Blaster integrado / Wi-Fi a IR Bridge",
+    "compatibility": "Smart TVs, televisores antiguos, aires acondicionados y TDT",
+    "programming": "App nativa (Mi Remote / Google TV) o Hub Wi-Fi"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar el móvil como mando a distancia tienes dos caminos: si tu teléfono tiene puerto infrarrojo físico (IR Blaster) en el marco superior —habitual en Xiaomi, Redmi, POCO y algunos OnePlus— usa la app Mi Remote para controlar cualquier TV o aire acondicionado sin Wi-Fi. Si usas iPhone o Samsung sin IR, necesitas apps Wi-Fi en la misma red para Smart TV o un puente Wi-Fi a IR como BroadLink RM4 Mini para equipos antiguos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Puente Wi-Fi a IR universal",
+      "bestFor": "Controlar desde iPhone o cualquier Android televisores antiguos y minisplits",
+      "signalType": "Wi-Fi 2.4 GHz a Infrarrojo 38 kHz (360°)",
+      "compatibilityScope": "Más de 50,000 dispositivos IR (TV, aire acondicionado, barras de sonido, ventiladores)",
+      "powerOrBattery": "Cable USB 5V (adaptador no incluido)",
+      "priceRange": "22 € – 28 € / $23 – $29",
+      "keySpecs": [
+        "Emisor infrarrojo omnidireccional de 360 grados",
+        "Compatible con Alexa y Google Assistant por voz",
+        "Función de aprendizaje IR para mandos raros",
+        "Admite sensor externo HTS2 de temperatura y humedad"
+      ],
+      "pros": [
+        "Funciona desde cualquier móvil aunque no tenga puerto IR",
+        "Permite encender el aire acondicionado fuera de casa por 4G/5G",
+        "Muy fiable copiando mandos de marcas blancas"
+      ],
+      "cons": [
+        "Requiere red Wi-Fi de 2.4 GHz (no funciona en 5 GHz)",
+        "Debe estar en la misma habitación con visión directa hacia el equipo"
+      ],
+      "analysis": "El BroadLink RM4 Mini resuelve la limitación física de los iPhone y Samsung modernos, que carecen de emisor infrarrojo. Se coloca sobre una estantería mirando hacia el televisor y el aire acondicionado, se conecta al router Wi-Fi y convierte cualquier pulsación en la app móvil o comando de voz de Alexa en una señal infrarroja real de 38 kHz.",
+      "queryES": "broadlink rm4 mini mando universal wifi",
+      "queryUS": "broadlink rm4 mini universal ir remote"
+    },
+    {
+      "name": "SwitchBot Hub Mini",
+      "badge": "Ecosistema Smart Home + Matter",
+      "bestFor": "Usuarios de domótica que buscan integración sencilla con Apple Home o Matter",
+      "signalType": "Wi-Fi 2.4 GHz / Bluetooth / IR 38 kHz",
+      "compatibilityScope": "Televisores, aires acondicionados, proyectores y actuadores SwitchBot",
+      "powerOrBattery": "Cable USB 5V",
+      "priceRange": "28 € – 35 € / $30 – $39",
+      "keySpecs": [
+        "Emparejamiento Smart Learning pulsando una tecla del mando original",
+        "Puente para dispositivos SwitchBot Bluetooth",
+        "Compatible con Alexa, Google Home y Siri Shortcuts",
+        "Diseño compacto con cinta adhesiva de montaje"
+      ],
+      "pros": [
+        "Configuración inicial sumamente rápida por reconocimiento automático",
+        "Interfaz de aplicación limpia y sin publicidad",
+        "Compatible con atajos de Siri en iPhone"
+      ],
+      "cons": [
+        "El aprendizaje avanzado de ciertos botones es menos flexible que en BroadLink",
+        "No incluye cargador de pared USB en la caja"
+      ],
+      "analysis": "Si utilizas iPhone y prefieres una aplicación pulida con soporte para atajos de Siri, el SwitchBot Hub Mini es una alternativa directa al BroadLink. Su modo Smart Learning reconoce el protocolo de tu televisor o aire acondicionado con solo pulsar una vez el botón de encendido del mando antiguo apuntando al hub.",
+      "queryES": "switchbot hub mini mando ir wifi",
+      "queryUS": "switchbot hub mini smart remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ir-blaster-vs-wifi",
+      "heading": "Diferencia clave entre puerto IR Blaster y apps por Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios descargan aplicaciones de mando universal en la tienda de su teléfono y se frustran al comprobar que no encienden un televisor antiguo ni un aire acondicionado. La razón es puramente física: una aplicación por sí sola no puede emitir luz infrarroja si el hardware del teléfono no monta un diodo emisor IR en su chasis.",
+        "Las apps por Wi-Fi (como Google TV, LG ThinQ, Samsung SmartThings o Roku) envían paquetes de datos a través del router hacia la tarjeta de red del televisor. Por eso exigen que la tele sea una Smart TV moderna, que esté conectada a la misma red Wi-Fi y, en muchos casos, que ya esté encendida (o con Wake-on-LAN activado) para responder."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Móvil con IR Blaster vs Apps Wi-Fi vs Hub Wi-Fi a IR",
+        "headers": [
+          "Método de control",
+          "Hardware necesario",
+          "¿Enciende TVs antiguas?",
+          "¿Controla aire acondicionado?",
+          "Alcance"
+        ],
+        "rows": [
+          [
+            "App con IR Blaster nativo",
+            "Móvil Xiaomi, POCO, Redmi o OnePlus con IR",
+            "Sí (100 %)",
+            "Sí (100 %)",
+            "Hasta 6–8 metros en línea recta"
+          ],
+          [
+            "App Wi-Fi oficial (LG, Samsung, Google TV)",
+            "Cualquier iPhone o Android",
+            "No (solo Smart TV en red)",
+            "No (salvo splits con módulo Wi-Fi)",
+            "Toda la cobertura del router Wi-Fi"
+          ],
+          [
+            "Puente Wi-Fi a IR (BroadLink / SwitchBot)",
+            "Cualquier móvil + Hub USB en la sala",
+            "Sí (100 %)",
+            "Sí (100 %)",
+            "Desde cualquier lugar por Internet 4G/5G"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "moviles-con-puerto-infrarrojo",
+      "heading": "Qué marcas de móviles siguen incluyendo emisor infrarrojo (IR Blaster)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras Apple y Samsung eliminaron el puerto infrarrojo hace años para priorizar la certificación de resistencia al agua y reducir grosores, varias marcas asiáticas mantienen este pequeño cristal oscuro en el borde superior o integrado en el módulo de cámaras.",
+        "Actualmente destacan tres familias en el mercado:"
+      ],
+      "bullets": [
+        "Xiaomi, Redmi y POCO: casi toda la gama Redmi Note (12, 13, 14), POCO X/F y los Xiaomi T/Pro mantienen el IR Blaster de serie junto a la app Mi Remote.",
+        "OnePlus y Realme: modelos recientes como OnePlus 11, 12, 12R, Nord 3 y Nord 4 han recuperado el puerto infrarrojo en la parte superior.",
+        "Honor y Huawei: gran parte de sus gamas medias y altas conservan el emisor IR con su aplicación Control Inteligente."
+      ],
+      "callout": {
+        "label": "Cómo saber si tu móvil tiene IR en 5 segundos",
+        "text": "Mira el marco superior de tu teléfono: si ves un pequeño círculo negro brillante (distinto al orificio mate del micrófono de cancelación de ruido), tienes puerto infrarrojo. También puedes abrir la app Mi Remote de Xiaomi (gratuita en Google Play); te avisará al instante si detecta hardware IR."
+      }
+    },
+    {
+      "id": "como-controlar-tv-sin-ir",
+      "heading": "Cómo controlar tu televisor desde iPhone o Android sin infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un iPhone o un Samsung Galaxy y quieres manejar tu Smart TV sin comprar accesorios extra, utiliza siempre la aplicación oficial del fabricante del sistema operativo de tu tele, evitando apps genéricas llenas de publicidad que prometen infrarrojos mágicos por software.",
+        "Para televisores con Android TV o Google TV (Sony, TCL, Philips, Xiaomi TV), abre la app Google TV o Google Home, toca el icono de mando flotante abajo a la derecha y empareja el código de 6 dígitos que aparece en la pantalla. Para Samsung usa SmartThings; para LG usa LG ThinQ; y para Fire TV Stick utiliza la app oficial Amazon Fire TV."
+      ]
+    },
+    {
+      "id": "cuando-usar-hub-wifi-ir",
+      "heading": "La solución definitiva para aire acondicionado y TVs antiguas: un Hub Wi-Fi a IR",
+      "level": 2,
+      "paragraphs": [
+        "Si lo que buscas es encender el aire acondicionado antes de llegar a casa o manejar un televisor sin conexión a Internet desde un iPhone, ninguna aplicación gratuita podrá hacerlo por sí sola. En ese caso, la inversión más práctica es un puente Wi-Fi a infrarrojos como el BroadLink RM4 Mini o el SwitchBot Hub Mini.",
+        "Estos pequeños discos se enchufan por USB en una esquina de la habitación, aprenden las señales de tus mandos físicos en dos minutos y te permiten crear botones táctiles en el móvil, temporizadores semanales e incluso controlar la temperatura con la voz usando Alexa o el Asistente de Google."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué elegir según tu teléfono y tus equipos",
+    "paragraphs": [
+      "Si ya usas un teléfono Xiaomi, POCO o OnePlus con emisor infrarrojo físico, no necesitas gastar dinero: instala Mi Remote y tendrás un mando universal de emergencia siempre en el bolsillo, muy útil incluso en hoteles, salas de espera o restaurantes.",
+      "En cambio, si toda tu familia usa iPhone o Samsung y queréis centralizar el televisor antiguo, la barra de sonido y el split de aire acondicionado en el teléfono o por voz, un puente Wi-Fi a IR por debajo de 30 euros ofrece mucha más estabilidad que depender de apps de terceros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué las apps de mando universal gratis de la Play Store no funcionan en mi Samsung?",
+      "answer": "Porque los Samsung Galaxy actuales (desde el S7 en adelante) no tienen hardware emisor infrarrojo. Esas apps solo pueden funcionar por Wi-Fi con Smart TVs modernas, nunca por infrarrojos con aires acondicionados o televisores antiguos."
+    },
+    {
+      "question": "¿Existe algún adaptador infrarrojo USB-C para conectar al móvil?",
+      "answer": "Sí, existen pequeños emisores IR que se conectan al puerto USB-C o Lightning, pero suelen tener un alcance muy corto (menos de 3 metros), requieren apps chinas poco actualizadas y dependen de la alimentación OTG del teléfono. Un Hub Wi-Fi fijo en la habitación suele dar mejor resultado."
+    },
+    {
+      "question": "¿Puedo encender la Smart TV desde el móvil si está apagada?",
+      "answer": "Por infrarrojos (con IR Blaster o Hub Wi-Fi) siempre podrás encenderla. Por app Wi-Fi directa solo funcionará si tu televisor tiene activada la opción 'Encender con móvil' o 'Wake on Wi-Fi' en los ajustes de red."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

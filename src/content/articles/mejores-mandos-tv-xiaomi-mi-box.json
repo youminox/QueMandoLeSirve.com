@@ -1,0 +1,257 @@
+{
+  "id": 118,
+  "slug": "mejores-mandos-tv-xiaomi-mi-box",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos para TV Xiaomi, Mi Box S y Mi TV Stick",
+  "metaDescription": "Comparamos todos los mandos Bluetooth de Xiaomi (XMRM-006, XMRM-019, XMRM-00A y compatibles) para acertar según tu Xiaomi TV, Mi Box S o TV Stick.",
+  "primaryKeyword": "mejores mandos tv xiaomi mi box",
+  "secondaryKeywords": [
+    "repuesto mando xiaomi tv a2 p1 4s",
+    "mando bluetooth mi tv stick"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos tv xiaomi mi box",
+  "amazonBrandsModels": [
+    "Xiaomi XMRM-006",
+    "Xiaomi XMRM-019",
+    "Xiaomi XMRM-00A",
+    "WeChip G20S Pro BT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth BLE + Voz + IR (encendido)",
+    "compatibility": "Xiaomi TV A2/P1/4S, Mi Box S, Mi TV Stick",
+    "programming": "Emparejamiento Bluetooth a 20 cm de la TV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1869,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los televisores y reproductores de Xiaomi no usan el mismo mando en todas sus generaciones: el XMRM-006 es el estándar para Mi Box S y Mi TV Stick antiguos; el XMRM-00A añade teclado numérico completo para las series Xiaomi Mi TV 4S; y el XMRM-019 incorpora Bluetooth 360° y acceso a Xiaomi TV+ para las series P1, Q1 y A2. Si buscas puntero aéreo y retroiluminación, el WeChip G20S Pro BT es el mejor compatible.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos originales y compatibles para televisores y reproductores Xiaomi",
+    "headers": [
+      "Modelo de mando",
+      "Protocolo",
+      "Teclado numérico",
+      "Micrófono Google",
+      "Equipos compatibles principales",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Xiaomi XMRM-006",
+        "Bluetooth BLE + IR (Power)",
+        "No (compacto)",
+        "Sí",
+        "Mi Box S (1.ª/2.ª gen), Mi TV Stick, Mi Box 4K",
+        "12 € – 17 € / $13 – $18"
+      ],
+      [
+        "Xiaomi XMRM-019",
+        "Bluetooth 360° + IR",
+        "No (accesos streaming)",
+        "Sí",
+        "Xiaomi TV A2, P1, P1E, Q1, F2, TV Box S 2nd Gen",
+        "15 € – 21 € / $16 – $22"
+      ],
+      [
+        "Xiaomi XMRM-00A",
+        "Bluetooth BLE + IR",
+        "Sí (0 al 9 físicos)",
+        "Sí",
+        "Xiaomi Mi TV 4S (43\", 55\", 65\"), Mi TV 4A",
+        "16 € – 22 € / $17 – $23"
+      ],
+      [
+        "WeChip G20S Pro BT",
+        "Bluetooth 5.0 + USB 2.4G + IR",
+        "No (retroiluminado)",
+        "Sí",
+        "Universal Android TV, Mi Box S, Xiaomi TV",
+        "18 € – 24 € / $19 – $25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi XMRM-006 (Repuesto Mi Box S y Stick)",
+      "badge": "Estándar TV Box y Stick",
+      "bestFor": "Reemplazar el mando de Mi Box S, Mi TV Stick y versiones compactas sin TDT",
+      "signalType": "Bluetooth BLE + IR (encendido)",
+      "compatibilityScope": "Xiaomi Mi Box S, Mi TV Stick HD/4K, Mi Box 4K (MDZ-22-AB / MDZ-24-AA)",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Diseño minimalista de 12 botones con cruceta circular",
+        "Botón superior de Google Assistant con micrófono integrado",
+        "Accesos directos dedicados para Netflix y Prime Video",
+        "Encendido infrarrojo inicial + control fluido por Bluetooth"
+      ],
+      "pros": [
+        "Ligero, ergonómico y muy fácil de usar a oscuras por tener pocos botones",
+        "Emparejamiento rápido en Mi Box S y Mi TV Stick sin configuraciones complejas"
+      ],
+      "cons": [
+        "Carece de botones numéricos para cambiar canales de TDT en un televisor",
+        "No incluye botón de silencio rápido (Mute) dedicado en muchas revisiones"
+      ],
+      "analysis": "El XMRM-006 es el mando más conocido del catálogo de Xiaomi y el repuesto exacto si perdiste el control de tu Mi Box S o Mi TV Stick. Su arquitectura de apenas doce botones prioriza la navegación rápida por Android TV: botón de encendido, cruceta central, Atrás, Inicio (círculo), selector de apps (nueve puntos o botón Mi), volumen y micrófono. A diferencia del antiguo mando de Mi Box 3 que solo funcionaba por infrarrojos, el XMRM-006 opera por Bluetooth de bajo consumo (BLE), lo que permite esconder el TV Stick detrás del televisor sin perder señal. Eso sí, asegúrate de comprar una unidad con chip Bluetooth y micrófono real, ya que existen copias baratas únicamente infrarrojas con el mismo molde plástico que no sirven para el Stick.",
+      "queryES": "Xiaomi XMRM-006 mando original Mi Box S",
+      "queryUS": "Xiaomi XMRM-006 Bluetooth voice remote"
+    },
+    {
+      "name": "Xiaomi XMRM-019 (Series P1, Q1 y A2)",
+      "badge": "Más moderno 360°",
+      "bestFor": "Televisores Xiaomi TV A2, P1, Q1 y TV Box S de 2.ª generación",
+      "signalType": "Bluetooth 360° + IR",
+      "compatibilityScope": "Xiaomi TV P1, P1E, Q1, A2, A Pro, F2 y TV Box S (2nd Gen)",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "15 € – 21 € / $16 – $22",
+      "keySpecs": [
+        "Conectividad Bluetooth 360° sin necesidad de apuntar al marco",
+        "Cuatro botones de acceso directo (Netflix, Prime Video, Apps/PatchWall)",
+        "Botón dedicado de silencio (Mute) y cambio de fuente de entrada",
+        "Micrófono para Google Assistant integrado en la parte superior"
+      ],
+      "pros": [
+        "Añade tecla de Mute dedicada y botón de entrada HDMI frente al XMRM-006",
+        "Compatible hacia atrás con la mayoría de Mi Box S tras emparejarlo"
+      ],
+      "cons": [
+        "No tiene teclado numérico físico para sintonizar canales por número",
+        "Los botones de streaming varían ligeramente según el lote regional"
+      ],
+      "analysis": "Con el lanzamiento de las gamas Xiaomi TV P1, Q1 y A2, la marca renovó su mando estándar pasando al XMRM-019. Mantiene la estética alargada y delgada en plástico negro mate, pero corrige dos ausencias críticas del modelo anterior: incorpora un botón de silencio (Mute) independiente y una tecla rápida para alternar entre puertos HDMI o abrir la configuración rápida del televisor. Su módulo Bluetooth omnidireccional ofrece una latencia muy baja al desplazarse por Google TV o Android TV. Si tienes una Xiaomi TV reciente con TDT integrada y sueles cambiar de canal pulsando el número exacto, ten en cuenta que este modelo te obligará a usar la guía en pantalla o las flechas de canal +/-.",
+      "queryES": "Xiaomi XMRM-019 mando original Xiaomi TV P1 A2",
+      "queryUS": "Xiaomi XMRM-019 Bluetooth voice remote"
+    },
+    {
+      "name": "Xiaomi XMRM-00A (Con Números / Mi TV 4S)",
+      "badge": "El mejor para TDT",
+      "bestFor": "Televisores Xiaomi Mi TV 4S y usuarios que necesitan teclado numérico 0-9",
+      "signalType": "Bluetooth BLE + IR",
+      "compatibilityScope": "Xiaomi Mi TV 4S (43\", 55\", 65\"), Mi TV 4A y compatible con P1/A2",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "16 € – 22 € / $17 – $23",
+      "keySpecs": [
+        "Teclado numérico completo del 0 al 9 para televisión abierta/TDT",
+        "Botón físico de silencio (Mute) y cambio de entrada",
+        "Micrófono para Google Assistant y accesos directos Netflix / Prime Video",
+        "Cuerpo ligeramente más largo para alojar la botonera numérica"
+      ],
+      "pros": [
+        "Imprescindible si ves televisión tradicional y no quieres pasar 40 canales con +/-",
+        "Conserva el control por voz de Google Assistant y la fluidez Bluetooth"
+      ],
+      "cons": [
+        "Más largo y menos minimalista que el XMRM-019",
+        "Algunos televisores modernos requieren confirmar el enlace en Ajustes > Mandos"
+      ],
+      "analysis": "El XMRM-00A es el mando que acompañó originalmente a la exitosa serie Xiaomi Mi TV 4S y sigue siendo la mejor compra si utilizas la televisión convencional por antena en un televisor Xiaomi. Frente a la tendencia minimalista de eliminar los números, este modelo conserva las teclas del 0 al 9 junto con un botón específico para acceder a la lista de canales y al menú de imagen. Al combinar emisor infrarrojo para el encendido en frío y Bluetooth para el resto de órdenes, resulta igual de ágil dentro de aplicaciones como YouTube o Disney+.",
+      "queryES": "Xiaomi XMRM-00A mando original con numeros Mi TV 4S",
+      "queryUS": "Xiaomi XMRM-00A Bluetooth remote numeric"
+    },
+    {
+      "name": "WeChip G20S Pro BT (Air Mouse Retroiluminado)",
+      "badge": "Mejor alternativa compatible",
+      "bestFor": "Quienes quieren teclas con luz, puntero giroscópico y doble modo Bluetooth/USB",
+      "signalType": "Bluetooth 5.0 + USB 2.4 GHz + IR",
+      "compatibilityScope": "Xiaomi Mi Box S, Xiaomi TV, Nvidia Shield y cualquier Android TV",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "18 € – 24 € / $19 – $25",
+      "keySpecs": [
+        "Retroiluminación blanca completa en toda la botonera",
+        "Giroscopio de 6 ejes para mover un cursor en pantalla (Air Mouse)",
+        "Botón Power programable por infrarrojos para encender desde apagado total",
+        "Funciona tanto por Bluetooth directo como con su receptor USB incluido"
+      ],
+      "pros": [
+        "Teclas retroiluminadas ideales para ver cine a oscuras",
+        "El puntero aéreo permite manejar apps instaladas fuera de la Play Store"
+      ],
+      "cons": [
+        "Requiere copiar la señal IR del botón de encendido si la TV está totalmente apagada",
+        "El cursor aéreo puede activarse por error si no lo bloqueas con su botón"
+      ],
+      "analysis": "Si estás cansado de pulsar botones equivocados en la oscuridad o utilizas aplicaciones en tu Mi Box S que no están adaptadas para cruceta (como navegadores web), el WeChip G20S Pro BT supera a los mandos oficiales en versatilidad. Se conecta directamente por Bluetooth 5.0 sin ocupar el único puerto USB de la Mi Box, ilumina todas sus teclas en blanco suave y permite activar un puntero aéreo con la muñeca. Además, su botón de encendido puede aprender la señal infrarroja del mando antiguo para despertar el televisor incluso cuando el módulo Bluetooth está dormido.",
+      "queryES": "WeChip G20S Pro BT mando bluetooth retroiluminado",
+      "queryUS": "WeChip G20S Pro BT backlit air mouse"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-saber-que-mando-xiaomi-necesitas",
+      "heading": "Cómo identificar el modelo exacto de tu mando Xiaomi",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera casi todos los mandos de Xiaomi comparten el mismo acabado negro mate y la cruceta circular, existen diferencias internas importantes. Si conservas el mando estropeado, retira la tapa trasera de las pilas o mira el texto serigrafiado en la parte inferior trasera: allí aparece el código de referencia exacto (XMRM-006, XMRM-019, XMRM-00A, XMRM-M6, etc.).",
+        "Si ya no tienes el mando antiguo, revisa la etiqueta trasera de tu televisor o la base de tu Mi Box. Para reproductores externos (Mi Box S o Mi TV Stick) sin antena TDT, el XMRM-006 o el XMRM-019 son las opciones correctas. Para televisores Xiaomi TV (4S, P1, A2, Q1), cualquiera de los dos Bluetooth funciona, pero elige el XMRM-00A si utilizas canales de televisión abierta con frecuencia."
+      ],
+      "callout": {
+        "label": "Cuidado con las copias solo IR",
+        "text": "En marketplaces abundan réplicas muy baratas del XMRM-006 que no llevan chip Bluetooth ni micrófono. Funcionan únicamente por infrarrojos en televisores Xiaomi, pero son totalmente inútiles en un Mi TV Stick (que no tiene receptor IR)."
+      }
+    },
+    {
+      "id": "guia-emparejamiento-bluetooth-xiaomi",
+      "heading": "Cómo enlazar un mando Bluetooth nuevo en Xiaomi TV y Mi Box",
+      "level": 2,
+      "paragraphs": [
+        "Todos los mandos Bluetooth de Xiaomi requieren un emparejamiento inicial de diez segundos la primera vez que colocas las pilas. El proceso varía ligeramente según la referencia del mando:"
+      ],
+      "bullets": [
+        "En XMRM-006 y XMRM-00A: acércate a menos de 20 centímetros del televisor o Mi Box y mantén pulsados a la vez el botón 'Mi' (izquierda de la cruceta) y el botón 'Home' (círculo a la derecha) durante 5 segundos hasta oír un pitido.",
+        "En XMRM-019: mantén pulsados simultáneamente el botón 'Apps' (cuatro cuadrados o PatchWall) y el botón 'Home' (círculo) a menos de 20 centímetros de la pantalla.",
+        "Si el televisor ya tenía otro mando enlazado y no muestra la ventana emergente, entra en Ajustes > Mandos y accesorios > Añadir accesorio usando la app Google TV del móvil o un ratón USB."
+      ]
+    },
+    {
+      "id": "diferencia-encendido-ir-y-bluetooth",
+      "heading": "Por qué el botón de encendido usa infrarrojos aunque el mando sea Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico que suele confundir a los usuarios es que cuando el televisor lleva horas apagado (en reposo profundo), su antena Bluetooth entra en suspensión para ahorrar energía. Por eso los mandos originales de Xiaomi incluyen un pequeño diodo infrarrojo en la punta superior dedicado a enviar la orden de encendido inicial.",
+        "Si compras un mando compatible puramente Bluetooth sin emisor infrarrojo (o si no apuntas hacia la parte inferior de la tele al encenderla por la mañana), es posible que no logres despertarla hasta usar el botón físico del chasis. Los cuatro modelos analizados en esta guía incorporan emisor infrarrojo en el botón de encendido para evitar ese problema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mando Xiaomi elegir según tu equipo y uso",
+    "paragraphs": [
+      "La regla práctica para no equivocarse con el ecosistema Xiaomi es sencilla: respeta el protocolo Bluetooth con micrófono y verifica si necesitas teclas numéricas. Si buscas un reemplazo rápido y económico para una Mi Box S o un Mi TV Stick oculto detrás de la pantalla, el XMRM-006 ofrece el tamaño exacto de fábrica sin botones sobrantes.",
+      "Para un televisor Xiaomi TV P1, Q1 o A2 del salón principal, el XMRM-019 aporta la comodidad del botón de silencio dedicado y selector de entradas HDMI, mientras que el XMRM-00A sigue siendo insustituible para personas acostumbradas a teclear el número del canal de TDT. Por último, si valoras poder manejar el televisor a oscuras sin fallar de tecla y usar aplicaciones con puntero, el WeChip G20S Pro BT añade retroiluminación y giroscopio por un precio muy similar al oficial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mando XMRM-019 de la Xiaomi TV A2 en una Mi Box S antigua?",
+      "answer": "Sí. Aunque el diseño exterior cambia ligeramente respecto al XMRM-006, ambos utilizan protocolo Bluetooth BLE compatible con Android TV y Google TV. Basta con mantener pulsados los botones de Apps y Home cerca de la Mi Box S para enlazarlo."
+    },
+    {
+      "question": "¿Por qué mi mando Xiaomi deja de responder y solo funciona el botón de encendido?",
+      "answer": "Significa que el enlace Bluetooth se ha desincronizado (el botón de encendido funciona por infrarrojos, por eso sigue respondiendo). Retira una pila 10 segundos, vuelve a ponerla y repite el emparejamiento manteniendo pulsados los dos botones correspondientes."
+    },
+    {
+      "question": "¿Funcionan los mandos de Xiaomi en un Xiaomi Mi TV Stick 4K sin apuntar?",
+      "answer": "Sí, siempre que sea un modelo Bluetooth real (XMRM-006 o XMRM-019). Una vez emparejado, puedes controlar el Stick aunque esté escondido detrás del televisor."
+    },
+    {
+      "question": "¿Puedo usar el mando de mi Xiaomi TV para subir el volumen de una barra de sonido?",
+      "answer": "Si la barra de sonido está conectada al puerto HDMI eARC/ARC del televisor con el control HDMI-CEC activado, el mando de Xiaomi subirá y bajará automáticamente el volumen de la barra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

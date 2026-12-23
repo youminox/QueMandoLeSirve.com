@@ -1,0 +1,244 @@
+{
+  "id": 207,
+  "slug": "lg-magic-remote-original-vs-compatible-ir-akb75095308",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-tv",
+  "title": "LG Magic Remote Original vs Compatible IR AKB75095308",
+  "metaDescription": "Analizamos qué ganas y qué pierdes al elegir un LG Magic Remote original con puntero y voz frente a un repuesto económico IR AKB75095308 de 10 €.",
+  "primaryKeyword": "lg magic remote original vs compatible ir",
+  "secondaryKeywords": [
+    "merece la pena magic remote original lg",
+    "akb75095308 vs mr24ga"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: lg magic remote original vs compatible ir",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "LG AKB75095308",
+    "One For All URC4911"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth + IR (Magic Remote) vs IR 38 kHz (AKB75095308)",
+    "compatibility": "Televisores LG webOS OLED, QNED, NanoCell y UHD",
+    "programming": "Registro Bluetooth con rueda OK vs Plug & Play IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1856,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El LG Magic Remote original (como el MR24GA) merece la pena si usas aplicaciones de streaming, navegador o búsqueda por voz en webOS, gracias a su puntero aéreo por giroscopio, rueda de scroll y control Bluetooth sin apuntar. El repuesto IR AKB75095308 de unos 10 € es la compra más práctica para ver TDT, personas mayores o televisores secundarios donde solo necesitas botones numéricos directos y máxima duración de pilas.",
+  "comparisonTable": {
+    "caption": "Cara a cara: LG Magic Remote MR24GA vs LG AKB75095308 vs One For All URC4911",
+    "headers": [
+      "Característica",
+      "LG Magic Remote MR24GA",
+      "LG AKB75095308 (IR)",
+      "One For All URC4911 (IR)"
+    ],
+    "rows": [
+      [
+        "Tecnología de señal",
+        "Bluetooth (uso diario) + IR (encendido)",
+        "Solo Infrarrojo (38 kHz)",
+        "Solo Infrarrojo (38 kHz)"
+      ],
+      [
+        "Puntero aéreo / Giroscopio",
+        "Sí (cursor en pantalla)",
+        "No (solo cruceta direccional)",
+        "No (solo cruceta direccional)"
+      ],
+      [
+        "Micrófono para voz",
+        "Sí (ThinQ AI / Alexa)",
+        "No",
+        "No"
+      ],
+      [
+        "Rueda de scroll central",
+        "Sí",
+        "No (botón OK plano)",
+        "No (botón OK plano)"
+      ],
+      [
+        "Autonomía típica (2× AA/AAA)",
+        "4 – 7 meses",
+        "14 – 24 meses",
+        "12 – 18 meses"
+      ],
+      [
+        "Precio aproximado",
+        "35 € – 49 € / $39 – $55",
+        "8 € – 12 € / $9 – $14",
+        "14 € – 19 € / $15 – $21"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Experiencia completa webOS",
+      "bestFor": "Televisores LG webOS (2021–2025) donde se usan apps, teclado en pantalla y voz",
+      "signalType": "Bluetooth + IR 38 kHz",
+      "compatibilityScope": "LG OLED, QNED, NanoCell y UHD compatibles con serie MR21/22/23/24",
+      "powerOrBattery": "2× AA",
+      "priceRange": "35 € – 49 € / $39 – $55",
+      "keySpecs": [
+        "Puntero aéreo con sensor giroscópico de alta precisión",
+        "Rueda central clickable para desplazamiento rápido",
+        "Micrófono integrado para comandos ThinQ AI y búsqueda por voz",
+        "Accesos directos a Netflix, Prime Video, Disney+ y LG Channels"
+      ],
+      "pros": [
+        "Escribir contraseñas o buscar en YouTube es tres veces más rápido con el puntero",
+        "Funciona por Bluetooth sin necesidad de apuntar al televisor",
+        "Permite controlar decodificadores externos conectados por HDMI gracias a su base IR"
+      ],
+      "cons": [
+        "Cuesta entre tres y cuatro veces más que un mando IR básico",
+        "Las pilas AA se agotan antes debido al Bluetooth y el giroscopio"
+      ],
+      "analysis": "El LG Magic Remote MR24GA (sucesor directo de los MR21GA, MR22GA y MR23GA) convierte el televisor en un entorno parecido al ratón de un ordenador. En cuanto mueves la muñeca, aparece el clásico cursor rosa sobre la interfaz de webOS, permitiéndote abrir menús, mover la barra de tiempo de una película o seleccionar letras en el teclado virtual sin pulsar veinte veces las flechas de dirección. Además, su rueda central facilita hacer scroll vertical en listados largos de plataformas o en la guía de canales de TDT. Al operar por Bluetooth una vez registrado pulsando la rueda OK frente a la tele, responde desde cualquier ángulo del salón y habilita el dictado por voz. Eso sí, antes de comprarlo debes confirmar en las especificaciones de tu televisor LG que pertenece a la gama compatible con la generación MR24GA o el año exacto de tu panel.",
+      "queryES": "LG Magic Remote MR24GA original",
+      "queryUS": "LG Magic Remote MR24GA"
+    },
+    {
+      "name": "LG AKB75095308",
+      "badge": "El mejor económico y sencillo",
+      "bestFor": "Uso principal de TDT, personas mayores, hoteles o segundo mando de batalla",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Prácticamente todos los televisores LG LED, LCD, UHD y OLED de los últimos 15 años",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Funciona al instante sin emparejamiento Bluetooth",
+        "Botones físicos grandes para canales, volumen y guía TDT",
+        "Teclas dedicadas de Netflix y Prime Video",
+        "Cuerpo ligero y plano resistente a caídas cotidianas"
+      ],
+      "pros": [
+        "Precio imbatible de alrededor de 10 euros",
+        "Cero curvas de aprendizaje: ideal para quienes odian el puntero móvil",
+        "Las pilas duran más de un año al no tener Bluetooth ni micrófono"
+      ],
+      "cons": [
+        "Obliga a apuntar hacia el receptor infrarrojo del televisor",
+        "Sin puntero aéreo, sin rueda de scroll y sin búsqueda por voz"
+      ],
+      "analysis": "El LG AKB75095308 es el clásico mando infrarrojo estándar que LG ha mantenido como arquitectura universal durante más de una década. Aunque en caja muchas gamas medias y altas incluyen ya el Magic Remote, todos los televisores LG siguen conservando el receptor infrarrojo compatible con este código NEC de 38 kHz. Su gran fortaleza es la simplicidad mecánica: tiene botones numéricos bien espaciados, acceso directo a los ajustes rápidos (rueda dentada), teletexto, subtítulos y cruceta tradicional. Para usuarios mayores a los que el puntero flotante del Magic Remote les resulta confuso o molesto porque se activa al menor roce en el sofá, el AKB75095308 es infinitamente más cómodo y predecible. No requiere registro ni configuración previa: pones dos pilas AAA y funciona al instante.",
+      "queryES": "LG AKB75095308 mando",
+      "queryUS": "LG AKB75095308 remote"
+    },
+    {
+      "name": "One For All URC4911",
+      "badge": "Alternativa IR reforzada",
+      "bestFor": "Quienes buscan un repuesto IR para LG con mejor ergonomía y función aprendizaje",
+      "signalType": "IR 38 kHz con aprendizaje",
+      "compatibilityScope": "Todos los televisores LG (LCD, LED, OLED, Plasma y QNED)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Preprogramado específicamente para televisores LG",
+        "Función Learning para copiar botones de una barra de sonido",
+        "Botones de acceso rápido para Netflix, YouTube y Prime Video",
+        "Plástico de mayor espesor y goma táctil duradera"
+      ],
+      "pros": [
+        "Permite asignar el volumen a una barra de sonido externa sin usar otro mando",
+        "Construcción notablemente más robusta que las copias genéricas de 8 €",
+        "LED infrarrojo potente con buen ángulo de cobertura"
+      ],
+      "cons": [
+        "Tampoco ofrece puntero aéreo ni micrófono Bluetooth",
+        "Ligeramente más caro que un AKB75095308 básico"
+      ],
+      "analysis": "Si descartas el Magic Remote por precio o preferencia, pero te preocupa la calidad de los plásticos finos en los clones baratos del AKB75095308, el One For All URC4911 es el punto medio más equilibrado. Está fabricado específicamente para replicar las órdenes de televisores LG sin necesidad de introducir códigos, pero añade un extra técnico muy útil: permite clonar botones concretos de otro mando infrarrojo. Así puedes hacer que las teclas de subir y bajar volumen controlen tu barra de sonido por cable óptico mientras el resto del mando gobierna tu televisor LG webOS.",
+      "queryES": "One For All URC4911 mando LG",
+      "queryUS": "One For All URC4911 LG remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puntero-bluetooth-vs-cruceta-ir",
+      "heading": "Puntero aéreo y Bluetooth frente a cruceta infrarroja clásica",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia real entre ambos mandos no está en el diseño exterior, sino en cómo interactúas con webOS. En un televisor LG moderno, la pantalla de inicio, los menús laterales de imagen y los reproductores de streaming están pensados para moverse con fluidez usando el cursor del Magic Remote. Seleccionar un minuto concreto de una película o escribir el correo de tu cuenta en Disney+ lleva apenas unos segundos con el giroscopio.",
+        "Con el AKB75095308 puedes hacer exactamente las mismas tareas dentro de los menús del televisor —no pierdes acceso a ninguna app ni a la calibración de imagen—, pero tendrás que desplazarte paso a paso con las cuatro flechas de dirección. Además, al carecer de Bluetooth, si tienes una barra de sonido alta delante del sensor inferior de la tele, tendrás que levantar más la mano para que la señal infrarroja llegue sin obstáculos."
+      ],
+      "bullets": [
+        "Con Magic Remote: puntero instantáneo, scroll rápido en guías de TV y dictado de voz en YouTube.",
+        "Con AKB75095308: pulsaciones predecibles, cero movimientos involuntarios del cursor y respuesta directa sin emparejamiento."
+      ]
+    },
+    {
+      "id": "compatibilidad-por-ano-en-magic-remote",
+      "heading": "Cuidado con la generación del Magic Remote: MR20, MR21, MR22, MR23 y MR24",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar un reemplazo original es pensar que cualquier LG Magic Remote sirve para cualquier televisor LG. Aunque todos usan Bluetooth, LG cambia los perfiles de emparejamiento y la compatibilidad de chipsets cada pocos años. Por ejemplo, un MR24GA o MR22GA está diseñado para televisores de 2021 a 2025, pero no se registrará por Bluetooth en un LG de 2017 o 2018 (que usaban los modelos AN-MR650A o AN-MR18BA).",
+        "Por el contrario, el LG AKB75095308 funciona de forma universal en prácticamente cualquier televisor LG fabricado desde 2010 hasta hoy porque el protocolo infrarrojo NEC de LG no ha cambiado sus códigos básicos de navegación, volumen y encendido."
+      ]
+    },
+    {
+      "id": "consumo-bateria-y-mantenimiento",
+      "heading": "Durabilidad, caída de pilas y averías habituales",
+      "level": 2,
+      "paragraphs": [
+        "El Magic Remote incorpora piezas móviles mecánicas: concretamente la rueda de scroll central, que sufre desgaste si se presiona con demasiada fuerza o si acumula polvo tras años de uso. También es más sensible a golpes fuertes debido a la electrónica del giroscopio y el micrófono interno, y sus dos pilas AA suelen durar entre cuatro y siete meses.",
+        "El AKB75095308 carece de partes móviles complejas y utiliza una placa simple con membrana de goma conductiva. Su consumo en reposo es prácticamente nulo, por lo que unas pilas alcalinas AAA superan con facilidad el año y medio de servicio continuo."
+      ],
+      "callout": {
+        "label": "Nota práctica",
+        "text": "Muchos hogares compran un AKB75095308 de 10 euros como segundo mando de respaldo en el salón: así conservan el Magic Remote intacto para navegar por aplicaciones y dejan el modelo IR económico para el uso diario de TDT o para los niños."
+      }
+    },
+    {
+      "id": "veredicto-de-compra",
+      "heading": "Veredicto: cuándo compensa gastar 40 € y cuándo ahorrar con el de 10 €",
+      "level": 2,
+      "paragraphs": [
+        "Compra el LG Magic Remote original (verificando siempre la compatibilidad exacta con el año de tu televisor) si utilizas aplicaciones de streaming a diario, navegas por YouTube con frecuencia o valoras no tener que apuntar hacia la pantalla. La agilidad de la rueda central y el puntero justifican la diferencia de precio en el televisor principal del salón.",
+        "Elige el LG AKB75095308 (o el One For All URC4911 si quieres controlar también una barra de sonido) si buscas un repuesto rápido y barato, si usas el televisor sobre todo para ver canales de TDT o consolas por HDMI, o si compras el mando para una persona mayor a la que el cursor flotante le resulta incómodo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir tu mando para televisor LG",
+    "paragraphs": [
+      "Antes de decidir entre el Magic Remote original y un mando infrarrojo compatible, revisa el año de fabricación de tu televisor LG en la etiqueta trasera. Si tu modelo es anterior a 2020 y buscas puntero y voz, no compres un MR24GA pensando que es retrocompatible: busca la referencia exacta (como AN-MR18BA o AN-MR19BA) o te arriesgas a que solo funcione el botón de encendido por IR y falle el emparejamiento Bluetooth.",
+      "Valora también si hay niños pequeños o mascotas en casa y cuántas veces cae el mando al suelo cada semana. El coste de reposición de un AKB75095308 es tan bajo que tener uno como mando auxiliar evita desgastar el Magic Remote original, mucho más costoso y delicado. Si finalmente optas por un Magic Remote compatible de marca blanca en lugar del original LG, asegúrate en la ficha técnica de que incluye chip Bluetooth real con función de puntero y voz, ya que muchos vendedores anuncian mandos estéticamente idénticos al Magic Remote que en realidad solo transmiten por infrarrojos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando IR AKB75095308 puede abrir Netflix, Prime Video y los ajustes de imagen en un LG moderno?",
+      "answer": "Sí. Incluye botón Home para acceder a todas las aplicaciones instaladas en webOS, botón de ajustes (engranaje) y teclas directas de Netflix y Prime Video. La única diferencia es que te moverás con las flechas direccionales en lugar de usar el puntero."
+    },
+    {
+      "question": "¿Cómo sé si un Magic Remote barato de Amazon es original con puntero o solo IR?",
+      "answer": "Desconfía de los mandos con forma de Magic Remote que cuestan menos de 18 euros: casi siempre son copias que funcionan únicamente por infrarrojos y carecen de giroscopio, rueda funcional y micrófono. El Magic Remote original de LG ronda entre 35 y 49 euros y especifica compatibilidad Bluetooth y voz."
+    },
+    {
+      "question": "¿Puedo usar los dos mandos (Magic Remote y AKB75095308) en el mismo televisor LG a la vez?",
+      "answer": "Sí, funcionan simultáneamente sin interferencias. El Magic Remote se comunica por Bluetooth y el AKB75095308 envía señales por infrarrojos al sensor frontal de la tele."
+    },
+    {
+      "question": "¿Cómo se enlaza un Magic Remote nuevo cuando llega a casa?",
+      "answer": "Inserta las pilas, apunta hacia el televisor encendido y pulsa el botón central de la rueda (OK) durante unos segundos. En pantalla aparecerá el aviso de 'El mando Magic Remote se ha registrado correctamente'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

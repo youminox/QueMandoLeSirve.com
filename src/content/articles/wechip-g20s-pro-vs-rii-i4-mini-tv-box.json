@@ -1,0 +1,234 @@
+{
+  "id": 219,
+  "slug": "wechip-g20s-pro-vs-rii-i4-mini-tv-box",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "WeChip G20S Pro Air Mouse vs Rii i4 Mini: ¿Cuál para tu TV Box?",
+  "metaDescription": "Duelo entre la comodidad a una mano del Air Mouse giroscópico WeChip G20S Pro BT y la velocidad de escritura QWERTY del miniteclado Rii i4 Mini.",
+  "primaryKeyword": "wechip g20s pro vs rii i4 mini",
+  "secondaryKeywords": [
+    "air mouse vs miniteclado android tv",
+    "mejor control para kodi y smart tv"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: wechip g20s pro vs rii i4 mini",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "Rii i4 Mini Bluetooth",
+    "Rii i8+ Wireless"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 5.0 + 2.4 GHz RF (Dongle USB) + IR Learning",
+    "compatibility": "Android TV Box, Nvidia Shield, Kodi, HTPC, Smart TV",
+    "programming": "Plug & Play + aprendizaje IR de botón Power"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WeChip G20S Pro BT es mejor para el uso diario en sofá con una sola mano gracias a su giroscopio Air Mouse, micrófono de voz y retroiluminación en formato de mando clásico. El Rii i4 Mini Bluetooth gana claramente si navegas en web, configuras Kodi, introduces contraseñas largas o usas un mini PC en el salón, donde su teclado QWERTY completo y touchpad integrado ahorran muchísimo tiempo.",
+  "comparisonTable": {
+    "caption": "Cara a cara: WeChip G20S Pro BT vs Rii i4 Mini vs Rii i8+ Wireless",
+    "headers": [
+      "Modelo",
+      "Formato de manejo",
+      "Conectividad",
+      "Escritura rápida",
+      "Micrófono y aprendizaje IR",
+      "Batería"
+    ],
+    "rows": [
+      [
+        "WeChip G20S Pro BT",
+        "Mando vertical (1 mano) + Air Mouse",
+        "Bluetooth 5.0 + USB 2.4 GHz + IR",
+        "Dictado por voz o teclado en pantalla",
+        "Sí (voz + Power/Mute por IR)",
+        "2× AAA"
+      ],
+      [
+        "Rii i4 Mini Bluetooth",
+        "Miniteclado horizontal (2 manos) + Touchpad",
+        "Bluetooth 4.0 + USB 2.4 GHz",
+        "Teclado QWERTY físico completo",
+        "No tiene micrófono ni IR",
+        "Batería recargable 700 mAh"
+      ],
+      [
+        "Rii i8+ Wireless",
+        "Miniteclado horizontal + Touchpad grande",
+        "USB 2.4 GHz (sin Bluetooth)",
+        "Teclado QWERTY físico completo",
+        "No tiene micrófono ni IR",
+        "Batería recargable o AAA según versión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Mejor uso a una mano",
+      "bestFor": "Ver series, manejar Kodi, IPTV y búsqueda por voz desde el sofá",
+      "signalType": "Bluetooth 5.0 / RF 2.4 GHz / IR Learning",
+      "compatibilityScope": "Android TV, Nvidia Shield, Fire TV (BT), PC, TV Box",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "15 € – 21 € / $16 – $22",
+      "keySpecs": [
+        "Giroscopio de 6 ejes que mueve el puntero al girar la muñeca",
+        "Doble modo inalámbrico: Bluetooth directo o receptor USB 2.4 GHz",
+        "Retroiluminación blanca completa para usar a oscuras",
+        "Botón de encendido y Mute programables por infrarrojo"
+      ],
+      "pros": [
+        "Ergonomía idéntica a un mando de televisor tradicional",
+        "Permite encender la TV Box y apagar la tele sin cambiar de mando",
+        "Incluye micrófono compatible con Google Assistant en Android TV"
+      ],
+      "cons": [
+        "Escribir URLs o contraseñas con el puntero sigue siendo lento",
+        "Algunas apps bloquean la búsqueda por voz fuera del mando oficial"
+      ],
+      "analysis": "El WeChip G20S Pro BT mejora al popular G20 original añadiendo conectividad dual: puedes conectarlo por Bluetooth sin gastar un puerto USB de tu Nvidia Shield o Chromecast con Google TV, o usar su dongle USB 2.4 GHz en una TV Box genérica. Su mayor fortaleza es la naturalidad al verlo en la mano: cruceta de dirección, botón Atrás, Home, volumen y acceso directo al puntero Air Mouse cuando entras en aplicaciones de móvil adaptadas que no responden a la cruceta. Además, sus teclas retroiluminadas y la posibilidad de clonar por IR el botón de encendido del televisor lo convierten en un mando único muy práctico para el salón.",
+      "queryES": "WeChip G20S Pro BT Air Mouse mando",
+      "queryUS": "WeChip G20S Pro BT Air Mouse remote"
+    },
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Mejor para escribir y navegar",
+      "bestFor": "Introducir contraseñas, navegar en web, usar Kodi y HTPC",
+      "signalType": "Bluetooth 4.0 + RF 2.4 GHz (Dongle USB)",
+      "compatibilityScope": "TV Box, Windows, Linux, Raspberry Pi, Smart TV, Android",
+      "powerOrBattery": "Batería Li-ion recargable 700 mAh (Micro-USB)",
+      "priceRange": "22 € – 29 € / $24 – $30",
+      "keySpecs": [
+        "Teclado QWERTY completo con retroiluminación y teclas multimedia",
+        "Touchpad central multitáctil con scroll de dos dedos",
+        "Rueda física superior para desplazamiento rápido y botones L/R",
+        "Cambio instantáneo entre canal Bluetooth y receptor USB 2.4 GHz"
+      ],
+      "pros": [
+        "Velocidad de escritura incomparable frente a teclados en pantalla",
+        "Permite controlar dos equipos distintos alternando BT y USB",
+        "Batería interna duradera con modo reposo automático"
+      ],
+      "cons": [
+        "Exige usar ambas manos como un mando de consola",
+        "Sin botón infrarrojo para apagar televisores antiguos ni micrófono"
+      ],
+      "analysis": "El Rii i4 Mini Bluetooth juega en otra liga cuando el uso de la TV Box va más allá de pulsar Play en Netflix. Si añades repositorios en Kodi, buscas vídeos en YouTube con frecuencia, usas el navegador Chrome en la tele o controlas un mini PC conectado al televisor, teclear letra a letra con una cruceta resulta desesperante. El Rii i4 condensa un teclado QWERTY completo, un touchpad de buena precisión, botones de clic izquierdo/derecho en los hombros superiores y una rueda de scroll lateral muy cómoda. Su doble conectividad permite tener el dongle USB pinchado en un PC de salón y el Bluetooth enlazado a una Android TV Box, cambiando entre ambos con una simple combinación de teclas.",
+      "queryES": "Rii i4 Mini teclado Bluetooth touchpad",
+      "queryUS": "Rii i4 Mini Bluetooth keyboard touchpad"
+    },
+    {
+      "name": "Rii i8+ Wireless",
+      "badge": "Alternativa económica QWERTY",
+      "bestFor": "Quienes buscan miniteclado barato solo con receptor USB 2.4 GHz",
+      "signalType": "RF 2.4 GHz (Dongle USB incluido)",
+      "compatibilityScope": "TV Box Android, Windows, Raspberry Pi, PS4/PS5, Smart TV",
+      "powerOrBattery": "Batería BL-5C recargable o 2× AAA según edición",
+      "priceRange": "13 € – 18 € / $14 – $19",
+      "keySpecs": [
+        "Touchpad de mayor superficie en la mitad superior derecha",
+        "Cruceta direccional dedicada en el lado izquierdo",
+        "Teclas de acceso rápido para volumen, correo y navegador",
+        "Receptor USB nano guardado bajo la tapa trasera"
+      ],
+      "pros": [
+        "Más barato que el Rii i4 y muy fácil de encontrar",
+        "Touchpad amplio cómodo para arrastrar ventanas",
+        "Plug & Play inmediato sin emparejamientos Bluetooth"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni rueda de scroll dedicada",
+        "El plástico y las teclas se sienten algo más básicos que en el i4"
+      ],
+      "analysis": "El Rii i8+ es probablemente el miniteclado más vendido para Android TV Box y Raspberry Pi. Aunque carece de la conectividad Bluetooth dual y del acabado más refinado del Rii i4 Mini, ofrece un touchpad ligeramente más grande y una cruceta física en el lado izquierdo que se agradece al navegar por menús simples. Su principal limitación frente al WeChip G20S Pro y al Rii i4 es que depende obligatoriamente de un puerto USB libre para su receptor 2.4 GHz, lo que dificulta usarlo en dispositivos con un único puerto como un Chromecast con Google TV salvo que añadas un hub OTG.",
+      "queryES": "Rii i8+ miniteclado inalambrico touchpad",
+      "queryUS": "Rii i8+ wireless mini keyboard touchpad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "air-mouse-giroscopico-vs-touchpad-qwerty",
+      "heading": "Air Mouse giroscópico vs miniteclado con touchpad: dos mundos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre el WeChip G20S Pro y el Rii i4 Mini es de postura y hábito de uso. Un Air Mouse como el WeChip te permite estar recostado con una sola mano ocupada, moviendo el puntero en la pantalla mediante pequeños giros de muñeca. Es natural para hacer clic en menús de streaming, subir el volumen o cambiar de episodio.",
+        "Un miniteclado como el Rii i4 exige sentarte o sujetar el dispositivo con ambas manos para escribir con los pulgares y deslizar el dedo por el touchpad. Resulta mucho menos relajado para hacer zapping en YouTube o Plex, pero imbatible en cuanto necesitas escribir texto real."
+      ],
+      "bullets": [
+        "El Air Mouse brilla en aplicaciones de TV adaptadas y para abrir apps de móvil forzadas en Android TV.",
+        "El miniteclado QWERTY brilla en navegadores web, configuraciones de red, contraseñas Wi-Fi y escritorios Windows o Linux."
+      ]
+    },
+    {
+      "id": "bluetooth-vs-dongle-usb-24ghz",
+      "heading": "Bluetooth vs dongle USB 2.4 GHz: latencia y puertos libres",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el WeChip G20S Pro BT como el Rii i4 Mini ofrecen ambas tecnologías, un detalle muy importante porque no todas las cajas multimedia se comportan igual. El receptor USB 2.4 GHz funciona incluso antes de que arranque el sistema operativo (útil en la BIOS de un HTPC o en menús de recuperación) y despierta la TV Box con cero retraso.",
+        "Por el contrario, la conexión Bluetooth te ahorra ocupar puertos USB valiosos en dispositivos compactos como el Fire TV Stick (vía emparejamiento directo), tablets o televisores con Android TV integrado. Como contrapartida, el Bluetooth puede tardar uno o dos segundos en reconectarse cuando el mando entra en reposo."
+      ],
+      "callout": {
+        "label": "Aviso de compatibilidad",
+        "text": "Si vas a usar el WeChip G20S Pro BT en un dispositivo sin puerto USB libre, asegúrate de comprar específicamente la versión Pro BT (Bluetooth) y no el G20S estándar que solo funciona por dongle USB."
+      }
+    },
+    {
+      "id": "uso-en-kodi-iptv-y-encendido-tv",
+      "heading": "Experiencia en Kodi, listas IPTV y encendido del televisor",
+      "level": 2,
+      "paragraphs": [
+        "En Kodi o reproductores IPTV, el WeChip G20S Pro BT ofrece una ventaja práctica decisiva: su botón de encendido y silencio pueden aprender por infrarrojos la señal de tu televisor. Así puedes encender la tele, navegar por Kodi con la cruceta y subir el volumen con un solo accesorio en la mesita.",
+        "El Rii i4 Mini no tiene emisor infrarrojo alguno, por lo que seguirás necesitando el mando del televisor al lado para encender la pantalla o cambiar de entrada HDMI, salvo que tu TV Box controle la tele mediante HDMI-CEC."
+      ]
+    },
+    {
+      "id": "autonomia-pilas-aaa-vs-bateria",
+      "heading": "Pilas AAA frente a batería recargable integrada",
+      "level": 2,
+      "paragraphs": [
+        "El WeChip G20S Pro utiliza dos pilas AAA convencionales. Si usas la retroiluminación a diario duran entre dos y tres meses, pero siempre puedes cambiarlas en diez segundos y seguir viendo la película.",
+        "El Rii i4 Mini integra una batería de litio de 700 mAh recargable por cable Micro-USB. Dura semanas con una carga gracias a su apagado automático agresivo, aunque al cabo de un par de años perderá capacidad y tendrás que cargarlo con más frecuencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar según el uso real de tu TV Box",
+    "paragraphs": [
+      "Piensa qué haces el 90 % del tiempo frente a la pantalla. Si ves plataformas de streaming, IPTV o Kodi ya configurado y apenas tecleas más allá de buscar una película por voz o unas pocas letras, quédate con el WeChip G20S Pro BT. Su manejo a una mano y el botón IR para encender el televisor lo hacen infinitamente más cómodo como mando principal.",
+      "Si en cambio conectas un mini PC al televisor, navegas por páginas web, gestionas descargas o introduces nombres de usuario y contraseñas a menudo, el Rii i4 Mini Bluetooth te ahorrará una cantidad enorme de frustración. Muchos usuarios avanzados acaban teniendo el Air Mouse en el sofá para el día a día y un miniteclado guardado en el cajón para tareas de mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El micrófono del WeChip G20S Pro funciona en cualquier Smart TV?",
+      "answer": "Funciona de forma nativa en dispositivos certificados con Android TV o Google TV (como Nvidia Shield, Xiaomi Mi Box o Chromecast) y en Windows. En algunas TV Box chinas con Android móvil modificado o en ciertas Smart TV Samsung/LG puede no reconocer la entrada de voz."
+    },
+    {
+      "question": "¿Puedo usar el Rii i4 Mini con un Amazon Fire TV Stick?",
+      "answer": "Sí, puedes emparejarlo directamente por Bluetooth desde el menú de mandos y dispositivos Bluetooth del Fire TV Stick sin necesidad de cables OTG, lo que resulta muy útil para escribir en el navegador Silk."
+    },
+    {
+      "question": "¿El giroscopio del Air Mouse se descalibra con el tiempo?",
+      "answer": "A veces el puntero puede derivar ligeramente tras varios días de uso. En el WeChip G20S Pro basta con dejarlo apoyado sobre una superficie plana durante 3 segundos o pulsar la combinación de calibración indicada en el manual para centrarlo."
+    },
+    {
+      "question": "¿Tienen letra Ñ los miniteclados Rii i4 y Rii i8+?",
+      "answer": "Depende de la distribución que compres en tienda. La versión internacional US no trae tecla física Ñ (aunque puedes configurarla por software), mientras que en Amazon España suelen vender la variante con distribución española (ES) que sí incluye la Ñ impresa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

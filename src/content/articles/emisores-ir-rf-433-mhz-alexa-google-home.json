@@ -1,0 +1,256 @@
+{
+  "id": 184,
+  "slug": "emisores-ir-rf-433-mhz-alexa-google-home",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Mejores Emisores IR y RF 433 MHz para Alexa y Google Home",
+  "metaDescription": "Comparamos los mejores hubs duales IR + RF 433 MHz para automatizar con voz ventiladores de techo, pantallas de proyección, luces RF, TV y aire acondicionado.",
+  "primaryKeyword": "emisores ir rf 433 mhz alexa google home",
+  "secondaryKeywords": [
+    "puente radiofrecuencia 433 domotica",
+    "controlar persianas ventilador voz"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: emisores ir rf 433 mhz alexa google home",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Pro",
+    "MOES Tuya WiFi IR+RF",
+    "Sonoff RF Bridge R2",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz a Infrarrojos (38 kHz) + Radiofrecuencia (433 / 315 MHz)",
+    "compatibility": "Alexa, Google Home, Siri (Atajos), TV, AC, ventiladores RF, persianas RF",
+    "programming": "Base de códigos en la nube o clonación directa de mando de código fijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1839,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BroadLink RM4 Pro es el emisor dual IR y RF 433 MHz más completo y fiable para controlar ventiladores de techo, pantallas de proyección motorizadas, televisores y aires acondicionados mediante Alexa o Google Home. Si buscas integración directa con el ecosistema Smart Life/Tuya a menor precio, el MOES Tuya WiFi IR+RF es la mejor alternativa, mientras que el SwitchBot Hub 2 destaca si prefieres compatibilidad Matter sin radiofrecuencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de puentes inteligentes IR y RF 433 MHz para domótica por voz",
+    "headers": [
+      "Modelo",
+      "Emisión Infrarroja (IR)",
+      "Radiofrecuencia (RF)",
+      "Ecosistema / App",
+      "Ventaja diferencial"
+    ],
+    "rows": [
+      [
+        "BroadLink RM4 Pro",
+        "Sí, 360° (38 kHz)",
+        "Sí, 433 MHz y 315 MHz",
+        "BroadLink / Alexa / Google / Home Assistant",
+        "Mayor compatibilidad RF y sensor HTS2 opcional"
+      ],
+      [
+        "MOES Tuya WiFi IR+RF",
+        "Sí, 360° (38 kHz)",
+        "Sí, 433 MHz y 315 MHz",
+        "Tuya / Smart Life / Alexa / Google",
+        "Automatizaciones nativas con otros dispositivos Tuya"
+      ],
+      [
+        "Sonoff RF Bridge R2",
+        "No (solo RF)",
+        "Sí, 433 MHz",
+        "eWeLink / Alexa / Google",
+        "Recibe sensores RF 433 MHz para disparar rutinas"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "Sí, alto alcance",
+        "No (solo IR + BLE)",
+        "SwitchBot / Matter / Apple Home",
+        "Pantalla con termohigrómetro y soporte Matter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Mejor Dual IR + RF",
+      "bestFor": "Controlar ventiladores de techo RF, estores, pantallas de proyección y equipos IR desde Alexa o Google",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360° + RF 433/315 MHz",
+      "compatibilityScope": "Más de 50,000 dispositivos IR y mandos RF de código fijo (EV1527, PT2262)",
+      "powerOrBattery": "USB 5V (cable incluido; admite cable sensor HTS2 opcional)",
+      "priceRange": "38 € – 49 € / $39 – $49",
+      "keySpecs": [
+        "Doble banda de radiofrecuencia (433 MHz y 315 MHz) con alcance de hasta 20 metros",
+        "Emisor infrarrojo omnidireccional de alta potencia (8–10 metros)",
+        "Compatible con Alexa, Google Home, Siri Shortcuts, IFTTT y Home Assistant",
+        "Admite el cable sensor HTS2 de temperatura y humedad en la entrada USB"
+      ],
+      "pros": [
+        "Clonación rápida de mandos RF de ventiladores, luces y pantallas motorizadas",
+        "Muy estable en redes Wi-Fi de 2,4 GHz y reconocido por Home Assistant",
+        "Permite añadir lectura real de temperatura ambiente para automatizar el aire acondicionado"
+      ],
+      "cons": [
+        "No incluye adaptador de pared USB en la caja (solo cable)",
+        "No clona mandos RF de código evolutivo (Rolling Code) de garajes"
+      ],
+      "analysis": "El BroadLink RM4 Pro es el estándar de referencia cuando necesitas unificar en un solo aparato tanto los equipos infrarrojos del salón (televisor, barra de sonido, split de aire acondicionado) como dispositivos ocultos o de techo que funcionan por radiofrecuencia de 433 MHz. Su módulo RF atraviesa paredes y techos con facilidad, permitiendo que Alexa encienda el ventilador del dormitorio, baje la pantalla motorizada del proyector o abra las cortinas eléctricas sin necesidad de línea de visión directa. Además, su integración con la app BroadLink ofrece una de las bibliotecas de códigos más extensas del mercado y permite aprender botones individuales en apenas diez segundos.",
+      "queryES": "BroadLink RM4 Pro",
+      "queryUS": "BroadLink RM4 Pro universal remote"
+    },
+    {
+      "name": "MOES Tuya WiFi IR+RF",
+      "badge": "Mejor Ecosistema Tuya",
+      "bestFor": "Usuarios que ya tienen enchufes, bombillas o interruptores en Smart Life / Tuya",
+      "signalType": "Wi-Fi 2.4 GHz + IR 360° + RF 433/315 MHz",
+      "compatibilityScope": "Equipos IR estándar y mandos RF 433/315 MHz de código fijo",
+      "powerOrBattery": "Micro-USB 5V",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Control nativo desde las apps Smart Life y Tuya Smart",
+        "Emisión IR 360 grados + puente RF 433 MHz integrado",
+        "Creación de escenas combinadas con sensores Tuya",
+        "Compatible con Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a alternativas de marca",
+        "Centraliza todo en Smart Life sin instalar otra app adicional",
+        "Tamaño compacto fácil de ocultar sobre un mueble"
+      ],
+      "cons": [
+        "La interfaz de clonación RF personalizada es algo más tosca en Alexa",
+        "Menor potencia de alcance RF que el BroadLink RM4 Pro en casas grandes"
+      ],
+      "analysis": "Si ya gestionas tu casa conectada desde Smart Life o Tuya, añadir una aplicación extra solo para los mandos resulta poco práctico. El hub dual MOES Tuya WiFi IR+RF resuelve ese problema integrando emisor infrarrojo y radiofrecuencia 433 MHz directamente dentro de tu ecosistema Tuya. Puedes crear automatizaciones locales como encender el televisor y bajar las persianas RF en cuanto llegas a casa, o apagar el aire acondicionado si un sensor de puerta Tuya detecta la ventana abierta. Es una alternativa económica y funcional para apartamentos o habitaciones individuales.",
+      "queryES": "MOES Tuya WiFi IR RF 433",
+      "queryUS": "MOES WiFi IR RF 433MHz remote hub"
+    },
+    {
+      "name": "Sonoff RF Bridge R2",
+      "badge": "Mejor para Sensores RF",
+      "bestFor": "Puente bidireccional 433 MHz en proyectos domóticos y alarmas sencillas",
+      "signalType": "Wi-Fi 2.4 GHz + RF 433 MHz (sin IR)",
+      "compatibilityScope": "Mandos, interruptores de pared y sensores de puerta/movimiento 433 MHz",
+      "powerOrBattery": "Micro-USB 5V",
+      "priceRange": "16 € – 22 € / $17 – $24",
+      "keySpecs": [
+        "Emite y recibe señales RF de 433,92 MHz",
+        "Soporta hasta 16 mandos virtuales de 4 botones (64 códigos)",
+        "Dispara notificaciones o escenas en eWeLink al detectar sensores RF",
+        "Compatible con Alexa y Google Home mediante escenas"
+      ],
+      "pros": [
+        "Muy económico si ya tienes emisores IR y solo te falta RF 433 MHz",
+        "Capaz de escuchar sensores de apertura o botones inalámbricos RF",
+        "Muy popular entre usuarios avanzados de domótica"
+      ],
+      "cons": [
+        "No incluye emisor de infrarrojos (no sirve para TV ni aire acondicionado)",
+        "Más limitado en la compatibilidad con ventiladores RF complejos de 6 velocidades"
+      ],
+      "analysis": "A diferencia del BroadLink RM4 Pro o el MOES, el Sonoff RF Bridge R2 no tiene diodos infrarrojos: es un puente puro de radiofrecuencia de 433 MHz. Su punto fuerte radica en su capacidad de escucha, ya que no solo replica pulsaciones de mandos a distancia, sino que también recibe alertas de sensores magnéticos de puertas, timbres o detectores de movimiento RF 433 MHz para disparar rutinas en la app eWeLink. Conviene tener claro que no controlará tu televisor ni tu split de aire, pero es un complemento excelente y barato para añadir radiofrecuencia a tu red.",
+      "queryES": "Sonoff RF Bridge R2 433 MHz",
+      "queryUS": "Sonoff RF Bridge R2 433MHz"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor con Matter (Solo IR)",
+      "bestFor": "Quienes buscan Matter, Apple HomeKit y pantalla de temperatura (sin necesitar RF 433)",
+      "signalType": "Wi-Fi 2.4 GHz + IR de largo alcance + Bluetooth + Matter",
+      "compatibilityScope": "Equipos IR (TV, AC, audio) y dispositivos SwitchBot",
+      "powerOrBattery": "USB-C con sensor de temperatura/humedad en el cable",
+      "priceRange": "65 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Certificación Matter sobre Wi-Fi para Apple Home, Alexa y Google Home",
+        "Pantalla LED frontal con temperatura, humedad y dos botones táctiles",
+        "Emisor IR de gran potencia con aprendizaje inteligente",
+        "Sensor de luz ambiental integrado"
+      ],
+      "pros": [
+        "Integración nativa con Apple HomeKit sin servidores externos",
+        "Diseño muy cuidado para colocar a la vista en el salón",
+        "Botones físicos en el propio hub para lanzar escenas sin el móvil"
+      ],
+      "cons": [
+        "No incluye radiofrecuencia RF 433 MHz (solo IR y Bluetooth)",
+        "Precio más elevado que los hubs duales tradicionales"
+      ],
+      "analysis": "Aunque el SwitchBot Hub 2 no integra radiofrecuencia de 433 MHz —motivo por el que no sirve para ventiladores de techo RF ni persianas de radiofrecuencia—, merece figurar en esta comparativa para evitar confusiones de compra y ofrecer la mejor alternativa si tus equipos son únicamente infrarrojos y buscas soporte oficial de Matter y Apple HomeKit. Su pantalla frontal muestra en todo momento la temperatura y humedad reales medidas en el cable USB-C, permitiendo que Siri o Alexa regulen el aire acondicionado con precisión.",
+      "queryES": "SwitchBot Hub 2 Matter",
+      "queryUS": "SwitchBot Hub 2 Matter IR blaster"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ir-y-rf-433-mhz",
+      "heading": "Diferencia práctica entre Infrarrojos (IR) y Radiofrecuencia (RF 433 MHz)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un emisor infrarrojo económico (como el BroadLink RM4 Mini) pensando que podrán controlar con Alexa su ventilador de techo o las cortinas motorizadas, y descubren tarde que el aparato no responde. La razón es física: si tu mando original funciona apuntando hacia la pared contraria o desde otra habitación sin que haya un LED emisor en la punta, funciona por radiofrecuencia (habitualmente en la banda libre de 433,92 MHz o 315 MHz), no por infrarrojos.",
+        "Mientras la señal infrarroja requiere visión directa y rebota mal en estancias grandes, la radiofrecuencia de 433 MHz atraviesa muebles, techos y tabiques sin problema. Por eso los hubs duales como el BroadLink RM4 Pro o el MOES IR+RF combinan ambos transmisores en una sola carcasa."
+      ],
+      "bullets": [
+        "Equipos típicos por IR: televisores, barras de sonido, proyectores, decodificadores y aires acondicionados split.",
+        "Equipos típicos por RF 433 MHz: ventiladores de techo con luz, pantallas de proyección motorizadas, estores, tiras LED RF y enchufes inalámbricos básicos."
+      ]
+    },
+    {
+      "id": "limite-codigo-fijo-vs-rolling-code",
+      "heading": "Código fijo vs. Rolling Code: qué mandos RF NO se pueden clonar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de adquirir un puente RF 433 MHz debes conocer una limitación técnica universal de seguridad: estos hubs solo pueden aprender y replicar mandos de código fijo (chips como EV1527 o PT2262) donde cada botón envía siempre la misma trama binaria.",
+        "Por motivos de seguridad, las puertas de garaje, los portones comunitarios, las alarmas de hogar y algunas persianas modernas de marcas como Somfy RTS utilizan código evolutivo o Rolling Code (KeeLoq). En esos sistemas, el código cambia dinámicamente en cada pulsación, por lo que ni el BroadLink RM4 Pro ni el MOES ni el Sonoff RF Bridge podrán clonarlos."
+      ],
+      "callout": {
+        "label": "Cómo saber si tu mando de ventilador o estor es compatible",
+        "text": "Revisa la etiqueta trasera del mando original o abre la tapa de las pilas. Si indica '433 MHz' o '433.92 MHz' y pertenece a un ventilador de techo, lámpara LED o pantalla de proyector estándar, en más del 90% de los casos usa código fijo clonable."
+      }
+    },
+    {
+      "id": "integracion-alexa-google-home",
+      "heading": "Cómo configurar las rutinas de voz en Alexa y Google Home",
+      "level": 2,
+      "paragraphs": [
+        "La integración por voz funciona de manera distinta según si el dispositivo es infrarrojo o de radiofrecuencia. Para televisores o aires acondicionados IR descargados desde la base de datos oficial de la nube, Alexa y Google Home los reconocen automáticamente como 'Televisor' o 'Termostato', permitiéndote decir directamente 'Alexa, pon el aire a 23 grados' o 'Ok Google, sube el volumen de la tele'.",
+        "En cambio, cuando clonas manualmente los botones de un mando RF 433 MHz (como 'Ventilador Velocidad 2' o 'Bajar Pantalla'), los asistentes de voz no siempre entienden órdenes complejas de forma nativa. El truco más limpio consiste en crear una Escena o Botón en la app BroadLink o Smart Life (por ejemplo, 'Modo Cine') y luego crear una Rutina en la app de Alexa o Google Home para ejecutarla con la frase natural que tú elijas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de elegir tu emisor IR + RF",
+    "paragraphs": [
+      "Empieza por hacer inventario de los mandos que quieres jubilar. Si todos tus aparatos requieren apuntar en línea recta (TV, proyector, aire acondicionado), no necesitas pagar el sobreprecio de la radiofrecuencia y puedes ahorrar optando por un emisor solo IR o el SwitchBot Hub 2 si buscas Apple HomeKit y Matter.",
+      "En cambio, si tienes un ventilador de techo, luces LED inalámbricas o una pantalla de proyección con mando RF 433 MHz, el BroadLink RM4 Pro es la inversión más segura gracias a su doble banda (433/315 MHz), su potente antena interna y su compatibilidad madura con Alexa, Google Home y Home Assistant. Si ya utilizas exclusivamente la app Smart Life para toda tu casa, el MOES Tuya WiFi IR+RF te evitará gestionar una aplicación adicional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el BroadLink RM4 Pro para abrir la puerta del garaje con Alexa?",
+      "answer": "En la inmensa mayoría de garajes modernos no sirve, ya que las puertas de garaje emplean mandos Rolling Code (código variable cifrado) o frecuencias de 868 MHz por seguridad. Solo funciona en motores antiguos de código fijo a 433 o 315 MHz."
+    },
+    {
+      "question": "¿Funcionan estos emisores en redes Wi-Fi de 5 GHz?",
+      "answer": "No. Todos los emisores IR/RF de domótica (BroadLink, MOES, Sonoff, SwitchBot) utilizan chips Wi-Fi de 2,4 GHz por su mayor penetración en paredes y menor consumo. Durante la configuración inicial asegúrate de conectar el móvil a la banda de 2,4 GHz de tu router."
+    },
+    {
+      "question": "¿Puedo controlar dos habitaciones distintas con un solo emisor IR + RF?",
+      "answer": "La señal RF 433 MHz sí suele atravesar un tabique hacia la habitación contigua, pero la señal infrarroja (IR) no atraviesa paredes ni puertas cerradas. Necesitarás un emisor en cada habitación donde tengas televisores o aires acondicionados."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el BroadLink RM4 Mini y el RM4 Pro?",
+      "answer": "El RM4 Mini solo emite señales infrarrojas (TV, aire acondicionado, audio). El RM4 Pro añade transmisor y receptor de radiofrecuencia (RF 433 y 315 MHz) para ventiladores de techo, persianas y luces inalámbricas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "clonar-mandos-rf-433-mhz-vs-rolling-code-puertas",
+    "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+    "como-usar-movil-como-mando-distancia-ir-wifi"
+  ]
+}

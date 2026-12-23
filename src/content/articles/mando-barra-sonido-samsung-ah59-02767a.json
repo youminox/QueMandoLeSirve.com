@@ -1,0 +1,265 @@
+{
+  "id": 156,
+  "slug": "mando-barra-sonido-samsung-ah59-02767a",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mando Barra de Sonido Samsung AH59-02767A y AH81-09773A",
+  "metaDescription": "Comprueba si el mando Samsung AH59-02767A o AH81-09773A es compatible con tu barra HW-Q, HW-T o HW-A: ajuste de subwoofer, modo Sound Mode y alternativas.",
+  "primaryKeyword": "mando barra sonido samsung ah59-02767a",
+  "secondaryKeywords": [
+    "repuesto samsung ah81-09773a",
+    "control remoto barra sonido hw-q hw-t"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Samsung AH59-02767A",
+  "amazonBrandsModels": [
+    "Samsung AH59-02767A",
+    "Samsung AH81-09773A",
+    "One For All Smart Control 5 URC7955",
+    "SofaBaton U2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario Samsung Audio",
+    "compatibility": "Barras de sonido Samsung series HW-N, HW-R, HW-Q, HW-T y HW-A",
+    "programming": "Sin código (listo al poner pilas en modelos compatibles)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 1997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung AH59-02767A funciona de forma directa sin emparejamiento en la mayoría de barras de sonido Samsung de las series HW-N, HW-R, HW-Q y HW-T, ofreciendo acceso directo al nivel de subwoofer, Sound Mode y control de graves/agudos. Su sucesor directo en las gamas HW-A y HW-Q recientes es el AH81-09773A, con distribución de teclas prácticamente idéntica. Si prefieres unificar televisor, consola y barra en un solo control, el One For All URC7955 o el SofaBaton U2 son las alternativas universales más fiables.",
+  "comparisonTable": {
+    "caption": "Comparativa entre el mando Samsung AH59-02767A, el AH81-09773A y alternativas universales",
+    "headers": [
+      "Modelo",
+      "Tipo de mando",
+      "Ajuste Subwoofer y Sound Mode",
+      "Control de TV y otros equipos",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Samsung AH59-02767A",
+        "Repuesto específico Samsung",
+        "Teclas dedicadas (Woofer + Sound Mode)",
+        "No (solo barras Samsung)",
+        "9 € – 15 € / $10 – $17"
+      ],
+      [
+        "Samsung AH81-09773A",
+        "Repuesto específico Samsung",
+        "Teclas dedicadas (Woofer + Sound Mode)",
+        "No (solo barras Samsung)",
+        "10 € – 18 € / $11 – $19"
+      ],
+      [
+        "One For All Smart Control 5 URC7955",
+        "Universal 5 dispositivos IR",
+        "Configurable por código o aprendizaje",
+        "Sí (TV, decodificador, barra, Blu-ray)",
+        "24 € – 32 € / $26 – $35"
+      ],
+      [
+        "SofaBaton U2",
+        "Universal avanzado IR + Bluetooth",
+        "Mapeo completo desde app móvil",
+        "Sí (hasta 15 equipos + macros)",
+        "50 € – 65 € / $55 – $69"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung AH59-02767A",
+      "badge": "Repuesto directo más buscado",
+      "bestFor": "Propietarios de barras Samsung HW-N, HW-R, HW-Q y HW-T",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Barras de sonido Samsung HW-N400, N450, N550, N650, R450, R550, R650, Q60R, Q70R, Q80R, T450, T550, T650 y equivalentes",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 15 € / $10 – $17",
+      "keySpecs": [
+        "Palanca basculante dedicada para subir/bajar volumen y nivel de Woofer",
+        "Botón Sound Mode para alternar entre Surround, Game, Adaptive y Standard",
+        "Tecla de ajustes (engranaje) para ecualizar Treble, Bass y Audio Sync",
+        "Botón Bluetooth Pair / Source en la parte superior"
+      ],
+      "pros": [
+        "Funciona al instante al insertar las pilas sin introducir códigos",
+        "Permite ajustar el subwoofer independiente, algo que el mando del TV por HDMI-CEC no hace",
+        "Ergonomía compacta heredada del diseño One Remote de Samsung"
+      ],
+      "cons": [
+        "No controla el televisor ni otras fuentes externas",
+        "Las versiones compatibles económicas tienen plástico algo más ligero que el original de fábrica"
+      ],
+      "analysis": "El Samsung AH59-02767A es la pieza clave cuando pierdes o se daña el mando original de tu barra de sonido Samsung. Aunque muchas barras permiten subir y bajar el volumen general desde el mando del televisor mediante HDMI-CEC (Anynet+), ese enlace nunca da acceso a los parámetros internos de la barra. Con el AH59-02767A recuperas las dos palancas basculantes características: la izquierda regula el volumen principal y la derecha controla exclusivamente la ganancia del subwoofer inalámbrico. Además, incluye el botón de engranaje para ajustar agudos, graves y retardo de audio (Audio Sync), junto con la tecla Sound Mode para activar el modo Adaptativo o Surround. No necesita programación previa; basta colocar dos pilas AAA y apuntar hacia el frontal de la barra para que responda de inmediato.",
+      "queryES": "mando Samsung AH59-02767A barra sonido",
+      "queryUS": "Samsung AH59-02767A soundbar remote"
+    },
+    {
+      "name": "Samsung AH81-09773A",
+      "badge": "Reemplazo oficial reciente",
+      "bestFor": "Barras Samsung series HW-A, HW-B, HW-Q (2020-2023) y HW-S",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Barras Samsung HW-A450, A550, A650, B450, B550, B650, Q60T, Q70T, Q600A, Q700A, Q800A y compatibles con AH59-02767A",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 18 € / $11 – $19",
+      "keySpecs": [
+        "Mismo conjunto de códigos IR Samsung Audio que el AH59-02767A",
+        "Botón dedicado Tone Control / Sound Control",
+        "Palanca de Woofer y tecla de emparejamiento Bluetooth directo",
+        "Carcasa negra mate con tacto firme"
+      ],
+      "pros": [
+        "Intercambiable en la práctica con el AH59-02767A en casi toda la gama HW",
+        "Acceso directo a funciones de voz o modo noche según firmware de la barra",
+        "Excelente alcance infrarrojo incluso con ángulos abiertos"
+      ],
+      "cons": [
+        "Al igual que el AH59-02767A, solo maneja la barra de sonido",
+        "En barras muy antiguas (anteriores a 2017, series HW-J o HW-K) algunos botones extra pueden no responder"
+      ],
+      "analysis": "El Samsung AH81-09773A es la evolución natural del AH59-02767A para las generaciones más recientes de barras HW-A, HW-B y HW-Q. En términos de protocolo infrarrojo comparten prácticamente la misma tabla de comandos, lo que significa que un AH81-09773A controla sin problemas barras diseñadas originalmente para el AH59-02767A y viceversa. La diferencia principal reside en la serigrafía del botón superior de ajustes y en la inclusión del acceso rápido Tone Control o SpaceFit en los modelos compatibles. Si encuentras el AH81-09773A a mejor precio o con envío más rápido que el AH59-02767A para una barra HW-T o HW-R, puedes comprarlo con tranquilidad sabiendo que las funciones de subwoofer, fuente y modo de sonido responderán igual.",
+      "queryES": "mando Samsung AH81-09773A barra sonido",
+      "queryUS": "Samsung AH81-09773A soundbar remote"
+    },
+    {
+      "name": "One For All Smart Control 5 URC7955",
+      "badge": "Alternativa universal 5 en 1",
+      "bestFor": "Quienes quieren un único mando para TV, barra Samsung y decodificador",
+      "signalType": "Infrarrojo (IR) + Aprendizaje",
+      "compatibilityScope": "Hasta 5 dispositivos (TV, Audio/Barra, Cable/TDT, Streaming IR, Blu-ray)",
+      "powerOrBattery": "4× AAA",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Tecla de actividad 'Watch TV' para encender televisor y barra a la vez",
+        "Bloqueo de volumen para que el volumen siempre actúe sobre la barra Samsung",
+        "Base de datos actualizada con códigos de barras HW de Samsung",
+        "Aprendizaje IR para mapear Woofer + / - en teclas de colores"
+      ],
+      "pros": [
+        "Sustituye hasta cinco mandos en la mesa del salón",
+        "Permite fijar el volumen de la barra aunque estés controlando el televisor",
+        "Buena calidad de construcción y teclado cómodo en la oscuridad"
+      ],
+      "cons": [
+        "Requiere 5 minutos de configuración inicial por códigos",
+        "No incluye micrófono de voz"
+      ],
+      "analysis": "Si estás cansado de usar el mando del televisor para cambiar de canal y el Samsung AH59-02767A solo para ajustar la barra de sonido, el One For All Smart Control 5 URC7955 unifica ambos equipos por infrarrojos. Su función más práctica para sistemas de cine en casa es el bloqueo de volumen (Volume Punch-Through): una vez configurado, las teclas de subir, bajar y silenciar envían siempre la orden a la barra Samsung aunque tengas seleccionado el televisor o el decodificador. Mediante las teclas de actividad puedes crear una macro sencilla que encienda televisor y barra con una sola pulsación. No trae botones serigrafiados de Woofer de fábrica, pero puedes asignarlos fácilmente a las teclas de colores o de avance si necesitas tocar los graves de vez en cuando.",
+      "queryES": "One For All Smart Control 5 URC7955",
+      "queryUS": "One For All Smart Control 5 URC7955"
+    },
+    {
+      "name": "SofaBaton U2",
+      "badge": "Universal avanzado con pantalla",
+      "bestFor": "Salones con TV, barra Samsung, Apple TV/Fire TV y proyector",
+      "signalType": "Infrarrojo (IR) + Bluetooth",
+      "compatibilityScope": "Hasta 15 equipos en la nube + aprendizaje personalizado",
+      "powerOrBattery": "2× AA",
+      "priceRange": "50 € – 65 € / $55 – $69",
+      "keySpecs": [
+        "Pantalla OLED superior para ver qué dispositivo estás controlando",
+        "Configuración completa desde app móvil iOS/Android por Bluetooth",
+        "Base de datos en la nube con perfiles exactos para Samsung HW-Q y HW-T",
+        "Rueda lateral de desplazamiento y macros programables"
+      ],
+      "pros": [
+        "Incluye los comandos específicos de Woofer, Sound Mode y Night Mode de Samsung en su base de datos",
+        "Permite controlar reproductores Bluetooth como Apple TV o Fire TV además de la barra IR",
+        "No exige recordar códigos numéricos; todo se descarga desde el móvil"
+      ],
+      "cons": [
+        "Cuesta más del triple que el repuesto directo Samsung",
+        "La pantalla OLED requiere cambiar de modo con la rueda antes de pulsar"
+      ],
+      "analysis": "El SofaBaton U2 ocupa el escalón superior cuando la barra Samsung convive con un televisor OLED, un reproductor en streaming Bluetooth y una consola o proyector. Desde la aplicación móvil descargas el perfil exacto de tu barra Samsung HW-Q o HW-T y puedes asignar el nivel del subwoofer, el cambio de entrada óptica/HDMI o el modo adaptativo a cualquier botón físico o a la lista de comandos en su pantalla OLED. Además, su doble conectividad IR y Bluetooth permite manejar Fire TV Stick, Apple TV o Nvidia Shield sin depender del HDMI-CEC. Es la opción recomendada si buscas sustituir definitivamente múltiples mandos sin perder ninguna función avanzada de tu barra de sonido.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-ah59-02767a-y-ah81-09773a",
+      "heading": "Diferencias reales entre el Samsung AH59-02767A y el AH81-09773A",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria, el Samsung AH59-02767A y el AH81-09773A son hermanos gemelos en protocolo infrarrojo. Ambos utilizan la misma frecuencia portadora de 38 kHz y los mismos códigos hexadecimales para encendido, cambio de entrada, volumen general, nivel de subwoofer y selección de Sound Mode.",
+        "La variación está en el año de fabricación de la barra: el AH59-02767A se distribuyó de serie con las series HW-N, HW-R, HW-T y HW-Q de 2018 a 2020, mientras que el AH81-09773A acompañó a las gamas HW-A, HW-B y HW-Q posteriores. Si compras cualquiera de los dos para una barra comprendida entre 2018 y 2024, las funciones esenciales responderán de forma idéntica."
+      ],
+      "bullets": [
+        "Series compatibles confirmadas: HW-N (400/450/550/650), HW-R (450/550/650), HW-T (400/450/550/650), HW-A (450/550/650) y HW-Q (60R/70R/60T/70T/600A/700A).",
+        "Modelos no compatibles o parciales: barras muy antiguas HW-F, HW-H o HW-J (que usaban códigos distintos para efectos 3D Sound) y barras compactas con mando tipo tarjeta."
+      ]
+    },
+    {
+      "id": "funciones-que-solo-recuperas-con-el-mando-propio",
+      "heading": "Funciones que solo recuperas con el mando propio de la barra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios posponen la compra del repuesto porque el televisor Samsung o LG sube y baja el volumen de la barra automáticamente por cable HDMI ARC. Sin embargo, el protocolo HDMI-CEC solo transmite órdenes básicas de encendido, silencio y volumen maestro.",
+        "Sin el AH59-02767A o el AH81-09773A pierdes la capacidad de regular la potencia del subwoofer inalámbrico (rango habitual de -12 a +6 dB), corregir el desfase entre imagen y voz mediante Audio Sync, o desactivar el modo Surround cuando ves un telediario y los diálogos suenan apagados."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu barra Samsung está conectada por cable óptico en lugar de HDMI ARC, el mando del televisor no podrá controlar el volumen de la barra a menos que sea un mando universal programado o uses el AH59-02767A."
+      }
+    },
+    {
+      "id": "como-emparejar-el-subwoofer-tras-cambiar-de-mando",
+      "heading": "Cómo usar el mando para re-vincular el subwoofer inalámbrico",
+      "level": 2,
+      "paragraphs": [
+        "Una utilidad poco conocida de la tecla central de encendido y la palanca de volumen/woofer es el restablecimiento del enlace inalámbrico de 5,8 GHz con el cajón de graves. Si el LED azul trasero del subwoofer parpadea y no emite sonido, necesitas el mando propio de la barra para lanzar el comando ID SET.",
+        "Con la barra apagada en espera (Standby), mantén pulsado el botón hacia arriba de la palanca derecha (Woofer) o el botón Play/Pause según la serie durante 5 segundos hasta que en la pantalla frontal de la barra aparezca el texto ID SET. En ese momento la barra buscará y fijará la conexión con el subwoofer."
+      ]
+    },
+    {
+      "id": "original-samsung-frente-a-repuesto-compatible",
+      "heading": "Repuesto original Samsung frente a copia compatible",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar la referencia AH59-02767A en tiendas online verás dos variantes claras: el recambio original distribuido por servicio técnico Samsung y los clones compatibles genéricos sin logotipo. A nivel electrónico, ambos envían exactamente la misma señal IR y funcionan sin emparejamiento.",
+        "La diferencia se nota en la durabilidad mecánica de las dos palancas basculantes (volumen y woofer). En los clones más baratos, el muelle interno de esas palancas puede coger holgura tras un año de uso intensivo, mientras que el original mantiene un clic firme y preciso. Si la diferencia de precio es de apenas 4 o 5 euros, conviene elegir la unidad original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar",
+    "paragraphs": [
+      "Lo primero que debes verificar antes de hacer el pedido es la etiqueta trasera o inferior de tu barra de sonido Samsung. Si el modelo empieza por HW-N, HW-R, HW-Q, HW-T, HW-A o HW-B, tanto el AH59-02767A como el AH81-09773A te servirán directamente al colocar las pilas. Si tienes dudas entre ambos porque tu barra es de 2021 en adelante, prioriza el AH81-09773A para asegurar la coincidencia exacta en el botón de ajustes de tono.",
+      "El segundo criterio es decidir si quieres mantener un mando separado para la barra o simplificar la mesa del salón. Si solo ajustas los graves una vez al mes y controlas el volumen diario desde el televisor por HDMI ARC, gastar entre 10 y 15 euros en el AH59-02767A es la solución más rápida y limpia. En cambio, si usas conexión por cable óptico o acumulas ya tres mandos distintos en el sofá, invertir en un One For All Smart Control 5 o un SofaBaton U2 te permitirá manejar todo desde un único dispositivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que programar o emparejar el mando Samsung AH59-02767A?",
+      "answer": "No. Funciona por infrarrojos estándar con el código fijo de barras Samsung. Solo tienes que introducir dos pilas AAA y empezar a usarlo."
+    },
+    {
+      "question": "¿Sirve el AH59-02767A para controlar también un televisor Samsung?",
+      "answer": "No directamente. Es un mando dedicado exclusivamente a la barra de sonido; sus señales infrarrojas no encienden ni cambian canales en televisores Samsung."
+    },
+    {
+      "question": "¿Puedo usar la app SmartThings si no tengo el mando físico?",
+      "answer": "Solo en modelos de barra Samsung con Wi-Fi integrado (generalmente series HW-Q de gama media-alta y S-series). Las barras Bluetooth/IR económicas como las HW-T450, R450 o A450 no aparecen en SmartThings y necesitan el mando físico."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el AH59-02767A y el AH59-02758A?",
+      "answer": "El AH59-02758A corresponde a modelos anteriores (series HW-M y K) con diseño ligeramente distinto y botones de efectos antiguos. Para series HW-N en adelante es preferible el AH59-02767A o el AH81-09773A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": 73,
+  "slug": "seki-slim-seki-grande-botones-grandes",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-universales",
+  "title": "SeKi Slim y SeKi Grande: Análisis de Mandos Botones Grandes",
+  "metaDescription": "Comparamos los mandos simplificados SeKi Slim y SeKi Grande con aprendizaje IR botón a botón: configuración frente al mando original y ergonomía real.",
+  "primaryKeyword": "seki slim seki grande mando",
+  "secondaryKeywords": [
+    "mando universal aprendizaje botones grandes",
+    "control remoto sencillo ancianos"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de SeKi Grande",
+  "amazonBrandsModels": [
+    "SeKi Grande",
+    "SeKi Slim",
+    "Flipper Big Button Remote",
+    "One For All Zapper+ URC6820"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz con clonación botón a botón (Learning)",
+    "compatibility": "Cualquier TV, decodificador TDT/cable o barra de sonido con mando IR",
+    "programming": "Aprendizaje directo frente al mando original (sin códigos)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1793,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SeKi Grande es la opción más cómoda para personas mayores o con baja visión gracias a sus teclas extra grandes, alto contraste y clonación infrarroja directa sin códigos. El SeKi Slim comparte exactamente el mismo sistema de aprendizaje IR, pero en un formato más estrecho y con teclado numérico completo de 0 a 9. Si no conservas el mando original operativo para copiar sus señales, elige en su lugar el One For All Zapper+ URC6820, que sí trae códigos preprogramados.",
+  "comparisonTable": {
+    "caption": "Comparativa de SeKi Grande frente a SeKi Slim y alternativas de botones grandes",
+    "headers": [
+      "Modelo",
+      "Método de configuración",
+      "Teclado numérico",
+      "Tamaño de botones",
+      "Requiere mando original",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "SeKi Grande",
+        "Aprendizaje IR botón a botón",
+        "No (solo +/- canales y volumen)",
+        "Extra grandes (20 mm+)",
+        "Sí, imprescindible",
+        "13 € – 18 € / $15 – $20"
+      ],
+      [
+        "SeKi Slim",
+        "Aprendizaje IR botón a botón",
+        "Sí (0–9 + volumen y canales)",
+        "Grandes en cuerpo estrecho",
+        "Sí, imprescindible",
+        "12 € – 17 € / $14 – $19"
+      ],
+      [
+        "One For All Zapper+ URC6820",
+        "Códigos preprogramados + Aprendizaje IR",
+        "No (solo botones esenciales)",
+        "Grandes con goma antideslizante",
+        "No (opcional)",
+        "16 € – 22 € / $18 – $24"
+      ],
+      [
+        "Flipper Big Button Remote",
+        "Códigos preprogramados + Aprendizaje IR",
+        "Oculto bajo tapa deslizante",
+        "Muy grandes con contraste alto",
+        "No (opcional)",
+        "28 € – 38 € / $30 – $40"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SeKi Grande",
+      "badge": "Mejor para personas mayores",
+      "bestFor": "Usuarios con movilidad reducida, temblor o baja visión que solo usan canal arriba/abajo y volumen",
+      "signalType": "IR 38 kHz Learning (clonación directa)",
+      "compatibilityScope": "100 % universal con cualquier mando IR operativo (TV, TDT, decodificador)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 18 € / $15 – $20",
+      "keySpecs": [
+        "Solo 10 botones esenciales de gran tamaño y relieve",
+        "Dos teclas de encendido independientes (ej. TV + Decodificador)",
+        "Tecla Mute, AV/Source y dos botones programables extra",
+        "Memoria EEPROM permanente que no se borra al cambiar pilas"
+      ],
+      "pros": [
+        "Imposible desconfigurar el televisor por pulsar menús por error",
+        "Permite combinar TV (volumen/encendido) y decodificador (canales) en un solo mando",
+        "Contraste excelente y peso equilibrado para manos con poca fuerza"
+      ],
+      "cons": [
+        "No trae códigos de fábrica: necesitas el mando original funcionando para copiarlo",
+        "Sin teclado numérico para ir directo al canal 24 o 105"
+      ],
+      "analysis": "El SeKi Grande resuelve el problema más habitual en casas con personas mayores: los mandos modernos llenos de botones diminutos que provocan cambios accidentales de entrada HDMI o ajustes de imagen. Su filosofía elimina todo lo superfluo y deja únicamente dos botones de encendido (ideales para encender televisor y decodificador de TDT o cable), volumen arriba/abajo, canal arriba/abajo, silencio, selección de entrada AV y dos teclas auxiliares. No utiliza códigos numéricos de marcas; en su lugar emplea aprendizaje infrarrojo puro, lo que significa que puedes copiar el volumen de una barra de sonido Samsung y los canales de un decodificador Movistar o Telmex en el mismo mando en menos de tres minutos. Su carcasa ancha ofrece un agarre muy estable sobre el sofá o la mesa, aunque exige conservar el mando original con pilas y emisor operativo en el momento de la configuración inicial.",
+      "queryES": "SeKi Grande mando botones grandes",
+      "queryUS": "SeKi Grande big button remote"
+    },
+    {
+      "name": "SeKi Slim",
+      "badge": "Mejor con teclado numérico",
+      "bestFor": "Quienes buscan botones grandes pero necesitan marcar números de canal directos (0–9)",
+      "signalType": "IR 38 kHz Learning (clonación directa)",
+      "compatibilityScope": "Cualquier TV, receptor satélite o decodificador con señal IR",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 17 € / $14 – $19",
+      "keySpecs": [
+        "Teclado numérico completo del 0 al 9 bien separado",
+        "Botones de encendido, volumen, canal +/-, Mute y AV",
+        "Misma tecnología de aprendizaje IR botón a botón que el SeKi Grande",
+        "Cuerpo alargado y fino fácil de sujetar con una mano"
+      ],
+      "pros": [
+        "Permite teclear directamente el número de canal en TDT o TV por cable",
+        "Mantiene la protección contra pulsaciones accidentales en menús avanzados",
+        "Muy económico y con memoria no volátil al retirar pilas"
+      ],
+      "cons": [
+        "También requiere el mando original operativo para grabar las teclas",
+        "Los botones son grandes, pero ligeramente menores que en el SeKi Grande"
+      ],
+      "analysis": "El SeKi Slim es la alternativa lógica cuando el usuario está acostumbrado a teclear el número de su canal favorito en lugar de pasar uno a uno con la tecla CH+. Mantiene el aprendizaje infrarrojo puro frente al mando original, eliminando las teclas de Netflix, configuración o teletexto que suelen generar confusión.",
+      "queryES": "SeKi Slim mando universal",
+      "queryUS": "SeKi Slim universal remote"
+    },
+    {
+      "name": "One For All Zapper+ URC6820",
+      "badge": "Mejor si perdiste el original",
+      "bestFor": "Reemplazar un mando perdido o roto manteniendo botones grandes y sencillos",
+      "signalType": "IR 38 kHz (Base de datos + Aprendizaje)",
+      "compatibilityScope": "TV, decodificadores y barras de sonido de más de 700 marcas",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "16 € – 22 € / $18 – $24",
+      "keySpecs": [
+        "Base de datos preprogramada SimpleSet por marcas",
+        "Función de aprendizaje IR adicional si falta alguna tecla",
+        "Correa de muñeca incluida y laterales engomados antigolpes",
+        "Soporta control combinado de TV y barra de sonido o decodificador"
+      ],
+      "pros": [
+        "Funciona aunque ya no tengas el mando original del televisor",
+        "Recubrimiento de goma muy agradable y resistente a caídas"
+      ],
+      "cons": [
+        "No incluye teclado numérico 0–9",
+        "La configuración inicial por marca es algo menos directa que clonar"
+      ],
+      "analysis": "Cuando el mando viejo ya está roto o desaparecido, los SeKi no pueden aprender ninguna señal. En ese escenario el One For All Zapper+ URC6820 toma el relevo: incorpora la biblioteca de códigos de One For All para programar directamente por marca y además conserva botones grandes, goma antideslizante y aprendizaje opcional.",
+      "queryES": "One For All Zapper+ URC6820",
+      "queryUS": "One For All URC6820 Zapper"
+    },
+    {
+      "name": "Flipper Big Button Remote",
+      "badge": "Gama alta anti-errores",
+      "bestFor": "Personas con demencia o pérdida de memoria severa que necesitan bloqueo total",
+      "signalType": "IR 38 kHz (Base de datos + Aprendizaje)",
+      "compatibilityScope": "TV y decodificadores de cable/TDT en Europa y América",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 38 € / $30 – $40",
+      "keySpecs": [
+        "Solo 6 botones visibles en uso normal",
+        "Teclado numérico y de configuración oculto bajo tapa deslizante",
+        "Función de lista de canales favoritos (hasta 25 canales)",
+        "Bloqueo para evitar borrado accidental"
+      ],
+      "pros": [
+        "Permite limitar el zapping solo a los 5 o 10 canales que ve el usuario",
+        "Funciona con o sin mando original"
+      ],
+      "cons": [
+        "Precio casi el doble que un SeKi Grande",
+        "Configuración inicial algo más laboriosa para el cuidador"
+      ],
+      "analysis": "El Flipper Big Button está pensado para situaciones donde incluso el SeKi Grande tiene demasiados botones. Su tapa deslizante esconde el teclado numérico y deja a la vista únicamente encendido, volumen, canales y silencio, permitiendo además programar una lista cerrada de canales favoritos.",
+      "queryES": "Flipper mando botones grandes",
+      "queryUS": "Flipper Big Button Remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-aprendizaje-ir-seki",
+      "heading": "Cómo funciona el aprendizaje IR de SeKi (y el requisito clave)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un mando universal convencional con códigos de 4 dígitos, tanto el SeKi Grande como el SeKi Slim salen de fábrica completamente en blanco. No llevan ninguna marca grabada en su memoria, sino un receptor infrarrojo en la punta capaz de leer y copiar la señal de otro mando.",
+        "Este detalle es fundamental antes de comprar: necesitas que el mando original del televisor o decodificador siga funcionando al menos en las teclas que quieres copiar. Si el mando original se perdió o se sulfató por completo y ya no emite luz infrarroja, un SeKi no podrá configurarse por sí solo; en ese caso debes optar por el One For All Zapper+ URC6820."
+      ],
+      "callout": {
+        "label": "Paso a paso para clonar el SeKi",
+        "text": "Coloca el SeKi y el mando original enfrentados punta con punta a 3 cm sobre una mesa. Mantén pulsados el botón de encendido izquierdo y Volumen - en el SeKi durante 5 segundos hasta que el LED parpadee, pulsa la tecla del SeKi que quieres grabar, luego pulsa la tecla equivalente en el mando original y repite hasta terminar. Guarda pulsando de nuevo el encendido."
+      }
+    },
+    {
+      "id": "seki-grande-vs-seki-slim-diferencias-reales",
+      "heading": "SeKi Grande vs. SeKi Slim: cuál se adapta mejor al usuario",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre SeKi Grande y SeKi Slim depende únicamente de dos factores: el tamaño de los dedos o la vista del usuario y si tiene costumbre de marcar los canales con números.",
+        "El SeKi Grande mide aproximadamente 17,5 cm de largo por 5 cm de ancho, con teclas rectangulares muy anchas, separación generosa y una leyenda de alto contraste fácil de leer sin gafas de cerca. Es ideal si la persona solo navega subiendo y bajando canales con CH+ / CH-. Por su parte, el SeKi Slim reduce la anchura para incorporar el bloque numérico completo del 0 al 9, algo muy valorado en televisores con decenas de canales de TDT o televisión por cable donde pasar uno a uno resulta lento."
+      ],
+      "bullets": [
+        "Elige SeKi Grande si prima el tamaño máximo de tecla y evitar confusiones con números.",
+        "Elige SeKi Slim si el usuario marca siempre el número de canal (1, 5, 24, etc.).",
+        "Ambos modelos permiten combinar en un solo mando el televisor y el decodificador externo."
+      ]
+    },
+    {
+      "id": "combinar-tv-y-decodificador-en-un-solo-seki",
+      "heading": "Cómo controlar televisor y decodificador a la vez sin cambiar de modo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores aciertos de la gama SeKi es que no tiene botones de modo TV/DVD/SAT que confunden a las personas mayores. Como cada tecla se graba de forma independiente frente al mando que tú quieras, puedes crear un mando híbrido a medida.",
+        "Por ejemplo, en el SeKi Grande puedes grabar el botón rojo de encendido izquierdo con el televisor, el botón de encendido derecho con el decodificador de fibra o TDT, los botones de volumen con el televisor (o barra de sonido) y las flechas de canal con el decodificador. Así el usuario nunca tiene que acordarse de pulsar 'TV' o 'STB' antes de subir el volumen."
+      ]
+    },
+    {
+      "id": "durabilidad-pilas-y-bloqueo-de-memoria",
+      "heading": "Durabilidad de los botones y conservación de la memoria",
+      "level": 2,
+      "paragraphs": [
+        "Un temor habitual en mandos con aprendizaje IR es que se borren cuando se agotan las pilas. Tanto el SeKi Grande como el SeKi Slim almacenan los códigos capturados en una memoria EEPROM no volátil, por lo que puedes retirar las dos pilas AAA durante semanas sin perder la configuración.",
+        "Además, el fabricante ha protegido el modo de programación mediante una combinación simultánea de dos teclas durante cinco segundos, evitando que el usuario borre o regrabe nada accidentalmente al limpiar el mando o apoyarse encima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar un mando SeKi",
+    "paragraphs": [
+      "Antes de decidirte por el SeKi Grande o el SeKi Slim, haz una prueba sencilla con el mando original de tu televisor: apunta hacia la cámara de tu móvil y pulsa encendido, volumen y canal. Si ves el destello violeta del infrarrojo en todas esas teclas, la clonación en el SeKi funcionará al cien por cien y te llevará menos de tres minutos.",
+      "Si el televisor actual utiliza un mando exclusivamente Bluetooth sin emisor IR (como algunos modelos muy específicos de Samsung SolarCell o Fire TV Stick sin televisor compatible), recuerda que el SeKi solo aprende señales infrarrojas. En esos casos primero conviene comprobar si el televisor acepta señales IR de un mando universal estándar como el One For All Zapper+ URC6820."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SeKi Grande funciona si ya no tengo el mando original del televisor?",
+      "answer": "No directamente. Los mandos SeKi vienen vacíos de fábrica y necesitan copiar la señal infrarroja del mando original. Si no lo tienes, compra el One For All Zapper+ URC6820 que incluye códigos integrados."
+    },
+    {
+      "question": "¿Se borran los botones grabados al cambiar las pilas del SeKi?",
+      "answer": "No. Tanto SeKi Grande como SeKi Slim guardan la programación en memoria permanente no volátil, por lo que conservan todos los botones aunque quites las pilas."
+    },
+    {
+      "question": "¿Puedo grabar el volumen del televisor y los canales de un decodificador TDT en el mismo SeKi?",
+      "answer": "Sí. Cada botón aprende de forma independiente, así que puedes copiar encendido y volumen del mando de la TV y los canales del mando del decodificador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre SeKi Grande y SeKi Slim?",
+      "answer": "El SeKi Grande tiene botones más anchos y prescinde de los números del 0 al 9 para simplificar al máximo. El SeKi Slim es más estrecho e incluye teclado numérico completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

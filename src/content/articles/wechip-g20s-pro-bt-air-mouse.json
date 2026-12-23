@@ -1,0 +1,277 @@
+{
+  "id": 125,
+  "slug": "wechip-g20s-pro-bt-air-mouse",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-streaming-multimedia",
+  "title": "WeChip G20S Pro BT: Análisis del Mejor Air Mouse con Voz",
+  "metaDescription": "Ponemos a prueba el Air Mouse giroscópico WeChip G20S Pro BT (Bluetooth 5.0 + 2.4 GHz + aprendizaje IR + teclas iluminadas) en Android TV Box, Shield y PC.",
+  "primaryKeyword": "wechip g20s pro bt air mouse",
+  "secondaryKeywords": [
+    "mando giroscopico android tv box",
+    "air mouse bluetooth retroiluminado voz",
+    "control remoto nvidia shield kodi"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de WeChip G20S Pro BT",
+  "amazonBrandsModels": [
+    "WeChip G20S Pro BT",
+    "WeChip W1 Air Mouse",
+    "Rii i4 Mini",
+    "Rii i8+"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth 5.0 + RF 2.4 GHz + IR Learning",
+    "compatibility": "NVIDIA Shield, Android TV Box, Fire TV, Kodi, Windows, macOS",
+    "programming": "Plug & Play USB / Emparejamiento BT + Clonado IR 2 teclas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WeChip G20S Pro BT es el Air Mouse más equilibrado para controlar un Android TV Box, NVIDIA Shield TV, reproductor con Kodi o Mini PC desde el sofá. Combina Bluetooth 5.0 nativo, receptor USB 2.4 GHz incluido, giroscopio de 6 ejes, micrófono para búsquedas por voz, retroiluminación blanca y aprendizaje infrarrojo en los botones de encendido y silencio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: WeChip G20S Pro BT frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Giroscopio / Control",
+      "Retroiluminación",
+      "Aprendizaje IR",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "WeChip G20S Pro BT",
+        "Bluetooth 5.0 + USB 2.4 GHz + IR",
+        "Giroscopio 6 ejes (Air Mouse)",
+        "Sí (LED blanco)",
+        "Sí (Power y Mute)",
+        "2× AAA"
+      ],
+      [
+        "WeChip W1 Air Mouse",
+        "USB 2.4 GHz + IR",
+        "Giroscopio 6 ejes + Teclado QWERTY",
+        "No",
+        "Sí (Power)",
+        "Batería Li-ion recargable"
+      ],
+      [
+        "Rii i4 Mini Bluetooth",
+        "Bluetooth 4.0 + USB 2.4 GHz",
+        "Touchpad capacitivo + Rueda scroll",
+        "Sí (LED blanco)",
+        "No",
+        "Batería Li-ion 700 mAh"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Elección principal",
+      "bestFor": "Usuarios de Android TV Box, NVIDIA Shield, Kodi y HTPC que buscan manejo con una sola mano",
+      "signalType": "Bluetooth 5.0 / RF 2.4 GHz / Infrarrojo (IR)",
+      "compatibilityScope": "Android TV, Google TV, Fire TV (vía BT), Windows, Linux, LibreELEC, macOS",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "15 € – 22 € / $16 – $23",
+      "keySpecs": [
+        "Giroscopio de 6 ejes para puntero aéreo de alta precisión",
+        "Modo dual Bluetooth 5.0 sin dongle + receptor nano USB 2.4 GHz",
+        "Retroiluminación completa de botones activable manualmente",
+        "Micrófono integrado para Google Assistant y dictado por voz"
+      ],
+      "pros": [
+        "Libera un puerto USB al poder conectarse por Bluetooth directo en Shield o Fire TV",
+        "Botones Power y Mute programables por infrarrojos para encender o silenciar el televisor",
+        "Ergonomía estilizada tipo mando tradicional, mucho más cómoda que un miniteclado ancho"
+      ],
+      "cons": [
+        "El micrófono funciona en modo 2.4 GHz o Bluetooth según el firmware del TV Box; en algunos Android genéricos requiere ajustar permisos",
+        "No incluye teclado físico QWERTY para escribir contraseñas largas"
+      ],
+      "analysis": "El WeChip G20S Pro BT resuelve el principal cuello de botella de los reproductores multimedia y TV Box chinos o de gama alta como la NVIDIA Shield: la navegación en aplicaciones diseñadas para pantalla táctil o ratón. Gracias a su sensor giroscópico de 6 ejes, basta un ligero giro de muñeca para mover el cursor por la pantalla con suavidad, y un clic en el botón dedicado bloquea o desbloquea el puntero aéreo al instante para volver a usar la cruceta direccional clásica. Su gran salto frente al G20S estándar es la incorporación de Bluetooth 5.0 real junto al clásico receptor USB de 2.4 GHz. Esto permite emparejarlo sin ocupar puertos USB en dispositivos como Chromecast con Google TV, Fire TV Stick (mediante adaptador o Bluetooth directo) o tabletas. Además, la retroiluminación blanca de las teclas facilita acertar con el volumen, la pausa o el botón de retroceso en salas a oscuras, mientras que el aprendizaje IR en las teclas Power y Mute permite apagar el televisor o la barra de sonido sin cambiar de control remoto.",
+      "queryES": "WeChip G20S Pro BT Air Mouse",
+      "queryUS": "WeChip G20S Pro BT Air Mouse"
+    },
+    {
+      "name": "WeChip W1 Air Mouse",
+      "badge": "Con teclado trasero",
+      "bestFor": "Quienes alternan puntero aéreo con escritura frecuente de URLs y contraseñas",
+      "signalType": "RF 2.4 GHz / Infrarrojo (IR)",
+      "compatibilityScope": "Android TV Box, Windows, Raspberry Pi, Proyectores Smart",
+      "powerOrBattery": "Batería recargable interna (Micro-USB)",
+      "priceRange": "17 € – 24 € / $18 – $25",
+      "keySpecs": [
+        "Cara frontal con cruceta de mando y cara trasera con teclado QWERTY de 45 teclas",
+        "Sensor antidescuido que desactiva la cara que mira hacia abajo",
+        "Receptor USB 2.4 GHz con alcance de hasta 10 metros",
+        "Botón de encendido con aprendizaje infrarrojo"
+      ],
+      "pros": [
+        "Teclado físico completo ideal para Kodi, navegadores web y búsquedas",
+        "Batería integrada recargable que evita comprar pilas AAA",
+        "Protección automática de pulsaciones accidentales al girarlo"
+      ],
+      "cons": [
+        "Carece de Bluetooth nativo y de micrófono para comandos de voz",
+        "Sin retroiluminación en las teclas, lo que dificulta escribir a oscuras"
+      ],
+      "analysis": "El WeChip W1 Air Mouse apuesta por el formato de doble cara: por un lado ofrece botones de mando convencional con función de puntero giroscópico y, al darle la vuelta, despliega un teclado QWERTY completo de membrana. El sensor de gravedad bloquea automáticamente las teclas de la cara inferior para que no pulses nada sin querer mientras sostienes el mando. Es una alternativa muy práctica si sueles introducir direcciones IP, rutas de red SMB en Kodi o contraseñas largas en el navegador del televisor. No obstante, frente al G20S Pro BT pierde en comodidad nocturna al no tener retroiluminación, prescinde del micrófono de voz y depende obligatoriamente de un puerto USB libre para su receptor de 2.4 GHz.",
+      "queryES": "WeChip W1 Air Mouse teclado",
+      "queryUS": "WeChip W1 Air Mouse keyboard"
+    },
+    {
+      "name": "Rii i4 Mini Bluetooth",
+      "badge": "Alternativa con touchpad",
+      "bestFor": "Control de Mini PC, Steam Deck en dock y Smart TV con navegador",
+      "signalType": "Bluetooth 4.0 / RF 2.4 GHz",
+      "compatibilityScope": "Windows, Linux, macOS, Android TV, Raspberry Pi, Smart TV",
+      "powerOrBattery": "Batería Li-ion 700 mAh recargable",
+      "priceRange": "22 € – 29 € / $24 – $31",
+      "keySpecs": [
+        "Teclado QWERTY compacto de 74 teclas retroiluminado",
+        "Touchpad multitáctil superior con clic izquierdo/derecho y rueda de desplazamiento",
+        "Conmutación rápida entre Bluetooth y receptor USB 2.4 GHz",
+        "Botones multimedia dedicados y combinación Fn completa"
+      ],
+      "pros": [
+        "Rueda física de scroll muy superior para leer documentos o webs largas",
+        "Doble conectividad inalámbrica para alternar entre dos equipos",
+        "Construcción sólida con buen tacto de goma antideslizante"
+      ],
+      "cons": [
+        "Requiere dos manos para escribir con agilidad y usar el touchpad",
+        "No incluye emisor infrarrojo ni aprendizaje de botones de TV"
+      ],
+      "analysis": "Si tu uso principal se acerca más al de un ordenador conectado al televisor (HTPC, Mini PC con Windows o Raspberry Pi) que al de una plataforma de streaming pura, el Rii i4 Mini Bluetooth ofrece una experiencia más precisa que cualquier puntero aéreo. Su touchpad capacitivo superior responde con exactitud milimétrica y la rueda mecánica central facilita desplazarse por listas largas o páginas web. Además, permite alternar entre Bluetooth y su dongle USB 2.4 GHz con un interruptor lateral. A cambio, sacrifica la ergonomía de manejo con una sola mano y el aprendizaje IR para encender el televisor que sí brinda el WeChip G20S Pro BT.",
+      "queryES": "Rii i4 Mini teclado Bluetooth",
+      "queryUS": "Rii i4 Mini Bluetooth keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-ergonomia-wechip-g20s-pro-bt",
+      "heading": "Diseño, retroiluminación y tacto de botones del G20S Pro BT",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los miniteclados anchos pensados para sujetarse como un mando de consola, el WeChip G20S Pro BT mantiene la silueta alargada de un control remoto de televisor moderno. Pesa alrededor de 65 gramos sin pilas y presenta una curvatura trasera ligera que descansa de forma natural sobre los dedos índice y medio.",
+        "Las teclas son de goma siliconada con recorrido corto y un clic audible firme pero discreto. La retroiluminación LED blanca se enciende o apaga mediante un botón específico con icono de bombilla; cuando está activa, ilumina todos los caracteres tras cada pulsación y entra en reposo automático tras unos segundos para proteger la autonomía de las dos pilas AAA."
+      ],
+      "bullets": [
+        "Distribución intuitiva: cruceta central, botón de bloqueo de cursor, volumen, avance/retroceso y accesos rápidos de inicio y menú.",
+        "Acabado mate en la carcasa frontal que disimula huellas y evita reflejos molestos frente a la pantalla.",
+        "LED indicador superior multicolor que diferencia al instante entre modo Bluetooth (azul) y modo 2.4 GHz (verde/rojo)."
+      ]
+    },
+    {
+      "id": "protocolos-senal-bluetooth-rf-ir",
+      "heading": "Bluetooth 5.0, receptor 2.4 GHz y aprendizaje IR explicados",
+      "level": 2,
+      "paragraphs": [
+        "El mayor atractivo técnico del WeChip G20S Pro BT reside en su triple arquitectura de señal. Por defecto, si conectas el pequeño adaptador USB oculto en el compartimento de las pilas, el mando opera por radiofrecuencia de 2.4 GHz sin requerir instalación de controladores en Windows, Linux, macOS o Android.",
+        "Cuando prefieres prescindir del receptor USB —algo habitual en televisores con Google TV, NVIDIA Shield TV o tabletas con pocos puertos—, basta mantener pulsados simultáneamente los botones OK y Volver durante 3 segundos para activar el emparejamiento Bluetooth 5.0. El dispositivo aparecerá en pantalla listo para vincularse con baja latencia y un alcance efectivo de hasta 10 metros sin necesidad de línea de visión directa."
+      ],
+      "callout": {
+        "label": "Cómo clonar el botón de encendido de tu TV",
+        "text": "Enfrenta el mando original de tu televisor y el WeChip G20S Pro BT cabeza con cabeza a unos 2 cm. Mantén pulsado el botón Power del WeChip hasta que el LED parpadee rápido y luego fijo; pulsa Power en el mando original hasta que el LED parpadee tres veces y repite el proceso con la tecla Mute si deseas copiar también el silencio."
+      }
+    },
+    {
+      "id": "calibracion-giroscopio-y-microfono",
+      "heading": "Precisión del giroscopio de 6 ejes y rendimiento del micrófono",
+      "level": 2,
+      "paragraphs": [
+        "El puntero aéreo funciona mediante un acelerómetro y giroscopio de 6 ejes que traduce el movimiento angular de la muñeca en desplazamiento X/Y sobre la pantalla. Si notas que el cursor deriva lentamente hacia un lado, apoya el mando sobre una mesa plana durante 3 segundos o utiliza la combinación de calibración rápida indicada en el manual para restablecer el punto cero.",
+        "Respecto al micrófono integrado, su desempeño es claro a una distancia normal de conversación (30 a 40 cm), evitando tener que acercar el mando a la boca. En modo 2.4 GHz funciona de inmediato en la mayoría de Android TV Box y PC, mientras que en Bluetooth la compatibilidad con el botón de asistente de voz depende de que el sistema operativo soporte entrada de audio HID sobre Bluetooth (totalmente compatible en Android TV 10 o superior y NVIDIA Shield)."
+      ],
+      "table": {
+        "caption": "Compatibilidad verificada por plataforma y modo de conexión",
+        "headers": [
+          "Equipo / Sistema",
+          "Modo recomendado",
+          "Air Mouse",
+          "Micrófono voz",
+          "Aprendizaje IR"
+        ],
+        "rows": [
+          [
+            "NVIDIA Shield TV",
+            "Bluetooth 5.0 o 2.4 GHz",
+            "Sí",
+            "Sí",
+            "Sí (para TV/Barra)"
+          ],
+          [
+            "Android TV Box genérico",
+            "Receptor USB 2.4 GHz",
+            "Sí",
+            "Sí (app Google)",
+            "Sí"
+          ],
+          [
+            "Amazon Fire TV Stick",
+            "Bluetooth 5.0",
+            "Sí",
+            "Limitado por FireOS",
+            "Sí (para TV)"
+          ],
+          [
+            "Windows 11 / Mini PC",
+            "USB 2.4 GHz o BT 5.0",
+            "Sí",
+            "Sí (como micro USB)",
+            "Sí (para monitor/TV)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "para-quien-conviene-wechip-g20s-pro-bt",
+      "heading": "¿Para quién merece la pena comprar el WeChip G20S Pro BT?",
+      "level": 2,
+      "paragraphs": [
+        "Este mando brilla especialmente si utilizas aplicaciones que no están optimizadas al 100 % para cruceta direccional —como navegadores web, clientes IPTV, versiones móviles instaladas en Android TV o ajustes avanzados de Kodi— donde un cursor de ratón ahorra decenas de pulsaciones.",
+        "En cambio, si tu televisor ya cuenta con un Smart TV moderno (webOS de LG con Magic Remote o Tizen de Samsung) y solo ves Netflix o YouTube, no necesitas un Air Mouse externo. Tampoco es la mejor compra si redactas correos o textos largos frente a la pantalla, escenario donde un miniteclado físico como el Rii i4 Mini resulta más veloz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un Air Mouse para tu televisor o TV Box",
+    "paragraphs": [
+      "Antes de decidirte por un mando giroscópico, revisa cuántos puertos USB libres tiene tu equipo y qué versión de sistema operativo ejecuta. Los modelos más económicos solo funcionan con receptor USB 2.4 GHz; si usas un Chromecast con Google TV o un Fire TV Stick, necesitarías un cable OTG adicional salvo que el mando incorpore Bluetooth nativo como el WeChip G20S Pro BT. Asimismo, verifica que el botón de encendido sea programable por infrarrojos (IR Learning): de lo contrario, el control remoto podrá navegar por los menús del TV Box, pero nunca podrá encender un televisor que esté completamente apagado si HDMI-CEC falla.",
+      "Otro factor decisivo en el uso diario es la retroiluminación y el tipo de alimentación. Un mando retroiluminado evita errores nocturnos al cambiar el volumen o retroceder de menú. Por último, valora si prefieres pilas AAA intercambiables —que nunca dejan el mando inutilizado mientras se carga— o batería interna recargable por USB-C, teniendo en cuenta que las pilas alcalinas o recargables NiMH estándar ofrecen entre tres y cinco meses de uso moderado en el G20S Pro BT si mantienes el puntero aéreo desactivado cuando no lo necesitas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WeChip G20S Pro BT funciona en Smart TV Samsung o LG?",
+      "answer": "Sí, pero con matices: el receptor USB 2.4 GHz funciona como ratón y teclado básico en muchos televisores Samsung Tizen y LG webOS para mover el cursor y subir volumen, aunque los botones específicos de Android (Home, Asistente de voz) no siempre están mapeados en sistemas propietarios de TV."
+    },
+    {
+      "question": "¿Por qué no funciona el micrófono en mi Fire TV o Android Box?",
+      "answer": "En Fire TV, Amazon restringe las búsquedas por voz de terceros vía Bluetooth a su propio protocolo propietario. En Android TV Box genéricos, asegúrate de usar el receptor USB 2.4 GHz incluido y verifica en los ajustes de sistema que la aplicación de Google tenga permisos de micrófono."
+    },
+    {
+      "question": "¿Cómo se reinicia o desvincula el WeChip G20S Pro BT si falla el Bluetooth?",
+      "answer": "Retira las pilas durante 10 segundos, vuelve a colocarlas y mantén pulsados los botones OK y Volver durante 3 a 5 segundos hasta que el LED parpadee rápidamente. Luego elimina el dispositivo previo de la lista Bluetooth de tu TV Box y vuelve a emparejarlo."
+    },
+    {
+      "question": "¿Se puede apagar el puntero aéreo para usar solo las flechas?",
+      "answer": "Sí. El botón con el icono de flecha/cursor situado justo encima o debajo de la cruceta activa y desactiva el giroscopio al instante, permitiendo usar el mando como un control remoto convencional sin que el cursor aparezca en pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-fire-tv-chromecast-roku-apple-tv",
+    "como-resetear-enlazar-mando-fire-tv-stick",
+    "configurar-mando-fire-tv-controlar-volumen-apagar-tv",
+    "emparejar-resetear-mando-chromecast-google-tv"
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": 26,
+  "slug": "samsung-smart-one-remote-bn59-01312a",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "Samsung BN59-01312A One Remote con Voz: Análisis y Opiniones",
+  "metaDescription": "Todo sobre el mando Samsung BN59-01312A con micrófono y Bluetooth: televisores Crystal UHD y QLED compatibles, emparejamiento y alternativas en Amazon.",
+  "primaryKeyword": "samsung bn59-01312a mando voz",
+  "secondaryKeywords": [
+    "mando samsung bn59-01357a",
+    "control remoto bluetooth samsung qled",
+    "repuesto one remote samsung"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Samsung BN59-01312A",
+  "amazonBrandsModels": [
+    "Samsung BN59-01312A",
+    "Samsung BN59-01357A",
+    "Samsung SolarCell TM2360E",
+    "Samsung AA59-00741A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth + IR 38 kHz (encendido)",
+    "compatibility": "Samsung QLED, Crystal UHD y The Frame (2018–2023)",
+    "programming": "Emparejamiento Bluetooth (Volver + Play/Pausa)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1787,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung BN59-01312A es uno de los mandos One Remote más equilibrados para sustituir el control original de televisores Samsung QLED, RU, TU y AU con Bluetooth y micrófono. Ofrece acceso directo a Netflix, Prime Video y Rakuten TV, palancas metálicas para volumen y canal, y un emparejamiento de 3 segundos sin códigos.",
+  "comparisonTable": {
+    "caption": "Samsung BN59-01312A frente a sus alternativas directas en la gama Samsung",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Alimentación",
+      "Micrófono voz",
+      "Compatibilidad principal"
+    ],
+    "rows": [
+      [
+        "Samsung BN59-01312A",
+        "Bluetooth + IR",
+        "2× AA",
+        "Sí (Bixby / Alexa / Google)",
+        "Series RU, TU, AU, Q60–Q90 (2019–2022)"
+      ],
+      [
+        "Samsung BN59-01357A (SolarCell)",
+        "Bluetooth + IR",
+        "Panel solar + USB-C",
+        "Sí",
+        "Series AU, BU, QLED 2021–2023"
+      ],
+      [
+        "Samsung SolarCell TM2360E",
+        "Bluetooth + IR",
+        "Panel solar + USB-C",
+        "Sí (sin pila interna extraíble)",
+        "Series CU, DU, QLED y OLED 2023–2025"
+      ],
+      [
+        "Samsung AA59-00741A",
+        "Solo Infrarrojo (IR)",
+        "2× AAA",
+        "No",
+        "Cualquier TV Samsung con receptor IR (sin voz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung BN59-01312A Smart One Remote",
+      "badge": "Modelo analizado",
+      "bestFor": "Propietarios de televisores Samsung Smart TV con Bluetooth que buscan micrófono y diseño clásico con pilas",
+      "signalType": "Bluetooth 4.2/5.0 + Infrarrojo para encendido",
+      "compatibilityScope": "Samsung RU7100/RU8000, TU7000/TU8000, AU7000/AU8000/AU9000, Q60R/Q70R/Q80R/Q60T/Q70T/Q60A",
+      "powerOrBattery": "2× AA (tapa trasera deslizante)",
+      "priceRange": "15 € – 24 € / $14 – $22",
+      "keySpecs": [
+        "Micrófono integrado para comandos de voz en Tizen OS",
+        "Palancas basculantes de volumen y cambio de canal",
+        "Botones dedicados de Netflix, Prime Video y Rakuten TV (o WWW/Hulu según región)",
+        "Cuerpo curvo ergonómico de plástico ABS mate"
+      ],
+      "pros": [
+        "Emparejamiento instantáneo pulsando Volver y Play/Pausa durante 3 segundos",
+        "No depende de panel solar ni puertos USB-C si prefieres cambiar pilas AA al instante",
+        "Controla barras de sonido y decodificadores mediante configuración automática en pantalla"
+      ],
+      "cons": [
+        "Las réplicas muy baratas sin marca a veces omiten el chip Bluetooth y funcionan solo por IR",
+        "Sin teclado numérico físico (requiere pulsar el botón 123 en pantalla)"
+      ],
+      "analysis": "El Samsung BN59-01312A representa la generación clásica del Smart One Remote previo a la transición solar. Su mayor virtud es la ergonomía: presenta una ligera curvatura trasera que encaja en la palma de la mano, un aro direccional preciso y dos palancas basculantes que suben o bajan volumen y canales al empujarlas hacia arriba o abajo, además de silenciar o abrir la guía al presionarlas hacia dentro. A diferencia de los mandos genéricos infrarrojos de 8 euros, el BN59-01312A auténtico incorpora radio Bluetooth y micrófono superior. Eso permite dictar búsquedas en YouTube o cambiar de entrada HDMI por voz sin tener que apuntar directamente al sensor inferior del televisor. Al comprar un repuesto en Amazon conviene comprobar en la ficha técnica que especifique 'con función de voz y Bluetooth', ya que existen clones estéticamente idénticos por 9 euros que eliminan el micrófono y trabajan únicamente por infrarrojos. Si tu televisor Samsung venía originalmente con un One Remote sin números, este modelo es compatible casi de inmediato.",
+      "queryES": "Samsung BN59-01312A mando original voz",
+      "queryUS": "Samsung BN59-01312A voice remote"
+    },
+    {
+      "name": "Samsung BN59-01357A SolarCell",
+      "badge": "Alternativa sin pilas",
+      "bestFor": "Quienes prefieren carga solar/USB-C y tienen modelos Samsung de 2021 en adelante",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Samsung AU, BU, Q60A, Q70A, Q80A, QN85A, The Frame 2021–2023",
+      "powerOrBattery": "Batería recargable interna + placa solar trasera + USB-C",
+      "priceRange": "24 € – 35 € / $25 – $36",
+      "keySpecs": [
+        "Carga mediante luz ambiental interior o exterior",
+        "Puerto USB-C inferior para carga rápida de emergencia",
+        "Botones directos de Netflix, Prime Video, Disney+ y Samsung TV Plus",
+        "Cuerpo más plano y compacto que la generación 01312A"
+      ],
+      "pros": [
+        "Te olvidas de comprar pilas AA o AAA de por vida",
+        "Incluye acceso directo a Disney+ en las versiones recientes",
+        "Mismo emparejamiento Bluetooth rápido con televisores Tizen"
+      ],
+      "cons": [
+        "Más ligero y plano, con menor sensación de solidez en mano",
+        "Si se degrada la batería interna tras muchos años no se reemplaza fácilmente"
+      ],
+      "analysis": "El BN59-01357A fue el primer SolarCell Remote de Samsung y comparte prácticamente el mismo protocolo Bluetooth con los televisores compatibles con el BN59-01312A. Elimina el compartimento de pilas AA e integra una celda fotovoltaica en la parte posterior capaz de mantener la carga con la luz del salón si dejas el mando boca abajo. En caso de quedarse sin batería tras semanas guardado en un cajón, basta conectarlo diez minutos a un cargador de móvil USB-C. Es una alternativa directa si quieres olvidarte de las pilas y buscas botones de Disney+ en lugar de Rakuten TV.",
+      "queryES": "Samsung BN59-01357A mando solar",
+      "queryUS": "Samsung BN59-01357A SolarCell remote"
+    },
+    {
+      "name": "Samsung AA59-00741A Infrarrojo Clásico",
+      "badge": "Repuesto barato con números",
+      "bestFor": "Quienes echan de menos los botones numéricos físicos y no usan el micrófono",
+      "signalType": "Infrarrojo (IR 38 kHz)",
+      "compatibilityScope": "Prácticamente todos los televisores Samsung desde 2012 hasta 2025",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "7 € – 12 € / $8 – $12",
+      "keySpecs": [
+        "Teclado numérico completo del 0 al 9 para TDT y cable",
+        "Funciona al sacar de la caja sin emparejamiento",
+        "Botones físicos dedicados para Teletexto, Subtítulos, Info y Herramientas",
+        "Compatible incluso con modelos QLED y OLED modernos por IR"
+      ],
+      "pros": [
+        "Precio muy económico y cero configuración",
+        "Ideal para personas mayores acostumbradas a marcar el número de canal directo",
+        "Respaldo perfecto si falla el Bluetooth del televisor"
+      ],
+      "cons": [
+        "Sin micrófono ni comandos de voz",
+        "Exige apuntar hacia el receptor frontal del televisor"
+      ],
+      "analysis": "Aunque el BN59-01312A destaca por su minimalismo, muchos usuarios prefieren tener botones del 0 al 9 para saltar del canal 1 al 24 en la TDT sin abrir el teclado virtual en pantalla. El clásico Samsung AA59-00741A funciona en prácticamente cualquier televisor Samsung moderno —incluidos los Crystal UHD, QLED y Neo QLED— gracias a que Samsung mantiene intactos sus códigos infrarrojos históricos. No tendrás voz ni Bluetooth, pero a cambio funciona nada más colocar las pilas y cuesta menos de la mitad.",
+      "queryES": "Samsung AA59-00741A mando TV",
+      "queryUS": "Samsung AA59-00741A remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-ergonomia-bn59-01312a",
+      "heading": "Diseño, palancas y distribución de botones del BN59-01312A",
+      "level": 2,
+      "paragraphs": [
+        "El diseño minimalista del BN59-01312A reduce la botonera a lo esencial para navegar por Tizen OS sin mirar hacia abajo. En la parte superior se ubica el botón rojo de encendido junto al pequeño orificio del micrófono y la tecla 123/Color, que despliega en pantalla el teclado numérico y los cuatro botones de colores.",
+        "Debajo de la cruceta circular aparecen tres teclas fundamentales —Volver, Home y Play/Pausa— seguidas por las dos palancas basculantes de Volumen y Canal. Empujar la palanca hacia arriba o abajo ajusta el nivel o cambia de emisora, mientras que presionarla hacia dentro silencia el audio o abre la guía de programación."
+      ],
+      "bullets": [
+        "Tecla 123/Color: esencial para escribir pines parentales o marcar canales de TDT.",
+        "Botones de streaming: suelen incluir Netflix, Prime Video y Rakuten TV (en versión europea) o Hulu/WWW (en versión americana).",
+        "Tapa trasera: se desliza hacia abajo para alojar dos pilas alcalinas AA."
+      ]
+    },
+    {
+      "id": "compatibilidad-televisores-samsung",
+      "heading": "Televisores Samsung compatibles con el BN59-01312A",
+      "level": 2,
+      "paragraphs": [
+        "No todos los televisores Samsung aceptan el emparejamiento Bluetooth de este mando. Para aprovechar el micrófono y el control sin apuntar, tu pantalla debe contar con módulo Bluetooth integrado (presente en la mayoría de series Smart TV desde la gama RU de 2019 en adelante y en modelos NU7400/NU8000 de 2018).",
+        "Si tu televisor es una serie básica sin Bluetooth —por ejemplo algunos modelos T4000, N4000 o antiguos Serie J/K económicos—, el BN59-01312A únicamente logrará encender y apagar la pantalla mediante el LED infrarrojo frontal, dejando sin respuesta el resto de botones."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad por serie de televisor Samsung",
+        "headers": [
+          "Gama / Año Samsung",
+          "¿Compatible Bluetooth + Voz?",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "QLED Q60R–Q90R / RU7100–RU8000 (2019)",
+            "Sí (nativo)",
+            "Modelo de serie en varios tamaños de esta generación"
+          ],
+          [
+            "Crystal UHD TU7000–TU8500 / Q60T–Q95T (2020)",
+            "Sí",
+            "Empareja en 3 segundos tras resetear el mando anterior"
+          ],
+          [
+            "AU7000–AU9000 / Q60A–QN90A (2021)",
+            "Sí",
+            "Totalmente compatible como repuesto del SolarCell"
+          ],
+          [
+            "CU7000 / DU7000 / QLED recientes (2023–2025)",
+            "Sí (mayoría de Smart TV con BT)",
+            "Los botones de streaming directos pueden variar según región"
+          ],
+          [
+            "Modelos básicos sin Smart TV o sin BT (N4000, T4005)",
+            "No (solo encendido IR)",
+            "Requiere mando infrarrojo clásico como AA59-00741A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-emparejar-bn59-01312a",
+      "heading": "Cómo emparejar el Samsung BN59-01312A paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas las pilas por primera vez, el mando solo envía la orden de encendido por infrarrojos hasta que completas el enlace Bluetooth con el televisor. El proceso tarda menos de cinco segundos y no requiere entrar en menús ocultos.",
+        "Enciende el televisor apuntando con el mando a unos 30 centímetros de la esquina inferior derecha (o el logotipo central de Samsung). Acto seguido, mantén pulsados simultáneamente el botón Volver (flecha curva izquierda) y el botón Play/Pausa durante al menos 3 segundos."
+      ],
+      "bullets": [
+        "Paso 1: Verifica que las pilas AA sean nuevas y estén bien orientadas.",
+        "Paso 2: Pulsa y mantén Volver + Play/Pausa durante 3–5 segundos apuntando al televisor.",
+        "Paso 3: En la esquina superior aparecerá el mensaje 'Emparejando...' seguido de 'Conexión completa'.",
+        "Si falla: desconecta el televisor de la corriente durante 30 segundos para limpiar la caché Bluetooth y repite el proceso."
+      ],
+      "callout": {
+        "label": "Ojo con las imitaciones sin Bluetooth",
+        "text": "Si al mantener Volver + Play/Pausa el televisor no muestra ningún aviso de emparejamiento y el mando solo funciona apuntando directamente a la pantalla, es muy probable que hayas recibido una réplica infrarroja sin chip Bluetooth ni micrófono."
+      }
+    },
+    {
+      "id": "original-vs-compatible-amazon",
+      "heading": "Diferencias entre el BN59-01312A original y las réplicas compatibles",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven el repuesto original fabricado por Samsung y decenas de mandos compatibles con carcasa idéntica por debajo de los 10 euros. La diferencia clave está en el interior: los compatibles baratos eliminan la antena Bluetooth y el micrófono para abaratar costes, convirtiendo el mando en un simple emisor infrarrojo.",
+        "Para identificar un auténtico BN59-01312A con voz, revisa que el listado mencione explícitamente 'Bluetooth' y 'Control por voz / Micrófono', que incluya el símbolo de micrófono impreso en el botón superior bajo el encendido y que permita emparejamiento con Volver + Play/Pausa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el BN59-01312A y cuándo elegir otro modelo",
+    "paragraphs": [
+      "El Samsung BN59-01312A es la compra más sensata si tu televisor Samsung Smart TV (series RU, TU, AU o QLED entre 2018 y 2023) trajo de fábrica un One Remote que se ha roto, extraviado o sufrido sulfatación en las pilas. Recuperarás exactamente la misma experiencia táctil, el control por voz con Bixby o Alexa y la capacidad de manejar una barra de sonido Samsung por Bluetooth o HDMI-CEC.",
+      "En cambio, si quieres olvidarte de comprar pilas AA, merece la pena pagar un poco más por el BN59-01357A SolarCell o el TM2360E más reciente. Y si quien usa el televisor prefiere pulsar números físicos del 0 al 9 para cambiar de canal en la TDT sin abrir menús en pantalla, ahorra dinero y ve directo a por el clásico infrarrojo AA59-00741A."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung BN59-01312A necesita programación con códigos?",
+      "answer": "No. Basta con encender el televisor y mantener pulsados los botones Volver y Play/Pausa durante 3 segundos para que se empareje automáticamente por Bluetooth."
+    },
+    {
+      "question": "¿Sirve este mando si mi televisor Samsung venía con un mando tradicional lleno de números?",
+      "answer": "Solo funcionará con todas sus funciones (incluida la voz) si tu televisor incorpora Bluetooth integrado, algo habitual en los modelos Smart TV de gama media y alta desde 2018. En modelos básicos sin Bluetooth solo responderá al encendido IR."
+    },
+    {
+      "question": "¿Por qué no funciona el botón de micrófono en mi BN59-01312A recién comprado?",
+      "answer": "Puede ocurrir por dos motivos: o bien el mando aún no se ha emparejado por Bluetooth (solo está trabajando en modo infrarrojo), o compraste una versión compatible económica sin micrófono interno."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el BN59-01312A y el BN59-01312F o BN59-01312G?",
+      "answer": "La referencia base BN59-01312 es idéntica en protocolo y ergonomía; la letra final (A, F, G, H) suele indicar pequeñas variaciones en los botones de acceso directo a aplicaciones según el país o el año de distribución."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

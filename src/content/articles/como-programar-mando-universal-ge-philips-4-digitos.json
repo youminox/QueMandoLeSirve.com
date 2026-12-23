@@ -1,0 +1,212 @@
+{
+  "id": 84,
+  "slug": "como-programar-mando-universal-ge-philips-4-digitos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Control Universal GE o Philips (CL3, CL4, CL5)",
+  "metaDescription": "Aprende a identificar la versión CL3/CL4/CL5/CL6 en el compartimento de pilas de tu control GE o Philips y configurarlo por código o búsqueda automática.",
+  "primaryKeyword": "como programar control universal ge philips",
+  "secondaryKeywords": [
+    "codigo cl3 cl4 cl5 cl6 control ge",
+    "setup control remoto universal 4 digitos"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar control universal ge philips",
+  "amazonBrandsModels": [
+    "GE 33709 Backlit 4-Device",
+    "Philips SRP3249B/27"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (Base de datos Jasco CL3–CL6)",
+    "compatibility": "Controles universales GE y Philips fabricados por Jasco",
+    "programming": "Código de 4 dígitos o Búsqueda Automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los controles universales GE y Philips (fabricados bajo licencia por Jasco) se programan manteniendo pulsado el botón SETUP hasta que el LED rojo quede fijo, eligiendo la tecla del aparato (TV, CBL, DVD) e introduciendo un código de 4 dígitos específico para tu versión de lista (CL3, CL4, CL5 o CL6), o lanzando la búsqueda automática si no tienes el código.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "GE 33709 Backlit 4-Device Universal Remote",
+      "badge": "El más popular con luz",
+      "bestFor": "Controlar hasta 4 dispositivos (TV, Roku/Streaming, Cable y Audio) en habitaciones oscuras",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Miles de modelos de TV, decodificadores, barras de sonido y Blu-ray (lista CL4/CL5)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 18 € / $11 – $16",
+      "keySpecs": [
+        "Teclado completo retroiluminado en azul",
+        "Control maestro de volumen para barras de sonido",
+        "Compatible con cajas Roku IR y Apple TV antiguos",
+        "Memoria permanente al cambiar baterías"
+      ],
+      "pros": [
+        "Retroiluminación excelente para ver televisión de noche",
+        "Muy fácil de programar con códigos de 4 dígitos",
+        "Relación calidad-precio difícil de superar"
+      ],
+      "cons": [
+        "No controla dispositivos que solo funcionan por Bluetooth o Wi-Fi",
+        "Acabado en plástico brillante propenso a huellas"
+      ],
+      "analysis": "El GE 33709 es uno de los controles universales más vendidos en América y una referencia directa para entender el ecosistema de códigos de Jasco. Incluye retroiluminación azul completa que se activa al pulsar cualquier tecla y permite fijar el volumen en una barra de sonido sin tener que cambiar de modo cada vez. Si necesitas un reemplazo económico, luminoso y con botones dedicados para navegación de streaming, cumple con creces.",
+      "queryES": "GE 33709 mando universal retroiluminado",
+      "queryUS": "GE 33709 backlit universal remote"
+    },
+    {
+      "name": "Philips SRP3249B/27 Universal Remote",
+      "badge": "Alternativa ergonómica",
+      "bestFor": "Quienes prefieren un acabado mate cepillado y botones grandes para 4 equipos",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Televisores, decodificadores, reproductores y barras de sonido (lista CL5/CL6)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 20 € / $13 – $19",
+      "keySpecs": [
+        "Acabado negro cepillado antideslizante",
+        "Soporte directo para controles de streaming IR",
+        "Configuración rápida en 4 pasos",
+        "Control independiente de subcanales (punto/guion)"
+      ],
+      "pros": [
+        "Muy cómodo en la mano gracias a su parte trasera curva",
+        "Incluye botón de punto/guion para TDT digital en América",
+        "Base de códigos moderna compatible con pantallas Hisense y TCL"
+      ],
+      "cons": [
+        "Sin retroiluminación en los botones",
+        "Requiere verificar la etiqueta CL dentro de las pilas para buscar códigos"
+      ],
+      "analysis": "Aunque lleva el logotipo de Philips, este modelo comparte la misma arquitectura electrónica y método de programación que los controles GE. Destaca por su acabado mate elegante y su botón dedicado para subcanales digitales (como 5.1 o 5-2), algo imprescindible en México, Colombia o Estados Unidos.",
+      "queryES": "Philips SRP3249B mando universal",
+      "queryUS": "Philips SRP3249B/27 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-version-cl3-cl4-cl5-cl6",
+      "heading": "Paso previo obligatorio: identifica tu versión CL3, CL4, CL5 o CL6",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al intentar programar un control universal GE o Philips es probar códigos de internet que no corresponden a la generación interna de ese mando. Aunque dos controles parezcan idénticos por fuera, Jasco actualiza periódicamente la tabla de códigos en memoria y la identifica con un código de versión.",
+        "Para saber cuál es el tuyo, retira la tapa trasera de las pilas y busca una pequeña etiqueta blanca o un grabado en el plástico junto a las baterías. Verás impreso «CL3», «CL4», «CL5» o «CL6» (a veces acompañado de un código de fecha). Ese dato define qué lista de 4 dígitos entiende exactamente tu control."
+      ],
+      "callout": {
+        "label": "Por qué importa la etiqueta CL",
+        "text": "Un código de Samsung para la versión CL3 puede corresponder a un reproductor DVD o no existir en la versión CL5. Verifica siempre la etiqueta del compartimento de pilas antes de empezar."
+      }
+    },
+    {
+      "id": "programacion-directa-codigo-4-digitos",
+      "heading": "Método 1: Programación directa con código de 4 dígitos",
+      "level": 2,
+      "paragraphs": [
+        "Enciende manualmente el televisor o dispositivo que deseas controlar y apunta el control hacia el sensor infrarrojo. Mantén presionado el botón SETUP (en la parte superior izquierda) hasta que la luz indicadora roja se encienda de forma fija, y luego suéltalo.",
+        "Pulsa y suelta la tecla del dispositivo correspondiente (por ejemplo, TV, CBL o STRM); el LED parpadeará una vez y volverá a quedar fijo. Introduce los 4 dígitos del código de tu marca: si el código es aceptado, la luz roja se apagará tras pulsar el cuarto dígito. Prueba de inmediato el botón de encendido y el volumen; si alguna tecla no responde, repite el proceso con el siguiente código de la tabla."
+      ],
+      "table": {
+        "caption": "Códigos de 4 dígitos más efectivos para TV en versiones CL4, CL5 y CL6",
+        "headers": [
+          "Marca de Televisor",
+          "Códigos principales (CL4 / CL5 / CL6)",
+          "Alternativas frecuentes"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "0051 / 0072 / 1451",
+            "0027 / 1351 / 2051"
+          ],
+          [
+            "LG",
+            "0178 / 1265 / 2731",
+            "0030 / 0056 / 1423"
+          ],
+          [
+            "Sony",
+            "0000 / 0810 / 1300",
+            "0011 / 1685 / 1904"
+          ],
+          [
+            "Hisense",
+            "3519 / 2183 / 1314",
+            "0748 / 1660 / 3382"
+          ],
+          [
+            "TCL",
+            "2434 / 1756 / 3183",
+            "1916 / 2414 / 4398"
+          ],
+          [
+            "Philips",
+            "1454 / 0690 / 1867",
+            "0054 / 1394 / 2372"
+          ],
+          [
+            "Vizio",
+            "1758 / 1756 / 0178",
+            "0864 / 2707 / 3761"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-busqueda-automatica-sin-codigo",
+      "heading": "Método 2: Búsqueda automática si perdiste la lista o es marca blanca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu televisor es de una marca regional (como Atvio, Speler, Ghia, Sansui o Daewoo) y ninguno de los códigos habituales funciona, utiliza la búsqueda automática de códigos. Enciende el televisor manualmente y mantén pulsado SETUP hasta que el LED rojo quede fijo.",
+        "Pulsa la tecla del dispositivo (por ejemplo, TV) y luego presiona y suelta la tecla de Encendido (Power) una vez por segundo apuntando siempre al televisor. El control irá probando un código diferente en cada pulsación. En el instante en que el televisor se apague, deja de pulsar Power y presiona inmediatamente la tecla del dispositivo (TV) para bloquear el código encontrado en la memoria."
+      ],
+      "bullets": [
+        "No pulses Power demasiado rápido o podrías pasarte del código correcto.",
+        "Si te pasaste justo cuando el televisor se apagó, pulsa Volumen - (en algunos modelos Canal -) para retroceder un código antes de guardar.",
+        "Tras guardar, vuelve a encender el televisor y comprueba que Volumen, Mute y Entrada (Input) también respondan."
+      ]
+    },
+    {
+      "id": "control-maestro-volumen-y-bloqueo",
+      "heading": "Cómo fijar el volumen en una barra de sonido (Master Volume)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos controles GE y Philips permiten que los botones de volumen controlen siempre tu barra de sonido o receptor AV, incluso cuando tienes el mando en modo TV o Streaming. Para activarlo, mantén pulsado SETUP hasta que el LED quede fijo, pulsa MUTE una vez, presiona la tecla del equipo de audio (AUX o AUD) y vuelve a pulsar MUTE.",
+        "Si el LED parpadea dos veces y se apaga, el volumen maestro habrá quedado vinculado al equipo de sonido. Para deshacerlo y devolver el control de volumen a cada equipo por separado, repite la secuencia pulsando SETUP, MUTE, la tecla TV y nuevamente MUTE."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones antes de comprar un control GE o Philips",
+    "paragraphs": [
+      "Los controles universales GE y Philips destacan por su sencillez y amplia base de datos, especialmente en América Latina y Estados Unidos. Sin embargo, antes de comprar modelos como el GE 33709 o el Philips SRP3249B, ten en cuenta que funcionan exclusivamente por infrarrojos.",
+      "Si utilizas un Roku Stick, Amazon Fire TV Stick o un Apple TV moderno oculto detrás del televisor sin línea de visión, estos mandos no podrán controlarlos porque esos reproductores operan por radiofrecuencia Wi-Fi o Bluetooth. En cambio, para televisores convencionales, decodificadores de cable/satélite y barras de sonido con sensor IR, ofrecen una compatibilidad sobresaliente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la luz roja parpadea y se apaga al introducir el código de 4 dígitos?",
+      "answer": "Si el LED parpadea varias veces rápidamente al pulsar el cuarto dígito, significa que ese código no existe en la versión de lista (CL3–CL6) de tu control. Verifica la etiqueta dentro del compartimento de pilas y prueba otro código."
+    },
+    {
+      "question": "¿Cómo saber qué código quedó guardado tras usar la búsqueda automática?",
+      "answer": "Mantén pulsado SETUP hasta que el LED quede fijo, pulsa la tecla del dispositivo (por ejemplo TV) y luego pulsa SETUP una vez. Ahora pulsa los números del 0 al 9 en orden: el número en el que el LED parpadee será el primer dígito; repite para los otros tres."
+    },
+    {
+      "question": "¿Se pierden los códigos al cambiar las pilas?",
+      "answer": "Los modelos recientes (CL4, CL5 y CL6) guardan la configuración en memoria permanente. En modelos muy antiguos (CL3 o anteriores), conviene cambiar las pilas en menos de 60 segundos para evitar que se borre el código."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

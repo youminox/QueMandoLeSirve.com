@@ -1,0 +1,271 @@
+{
+  "id": 127,
+  "slug": "tado-control-climatizacion-inteligente-v3-plus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Tado° Control Climatización V3+: Análisis y Ahorro Real",
+  "metaDescription": "Analizamos a fondo el Tado° Smart AC Control V3+ con pantalla LED matricial, Apple HomeKit, geolocalización, detección de ventanas abiertas y suscripción Auto-Assist.",
+  "primaryKeyword": "tado control climatizacion inteligente v3+",
+  "secondaryKeywords": [
+    "tado smart ac control v3+ opiniones",
+    "termostato wifi aire acondicionado split"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Tado Smart AC Control V3+",
+  "amazonBrandsModels": [
+    "Tado Smart AC Control V3+",
+    "Sensibo Sky",
+    "Sensibo Air PRO",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo 360° + Wi-Fi 2.4 GHz (Matter no nativo en V3+)",
+    "compatibility": "Aires acondicionados split, portátil y conductos con mando IR con pantalla",
+    "programming": "Asistente en app iOS/Android mediante captura de señal IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1757,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Tado° Control de Climatización Inteligente V3+ convierte cualquier aire acondicionado split o portátil con mando infrarrojo en un equipo conectado por Wi-Fi compatible con Apple HomeKit, Alexa y Google Home. Destaca por su pantalla LED táctil integrada bajo la carcasa blanca, sus sensores de temperatura y humedad precisos y su algoritmo de ahorro por geolocalización, aunque la automatización total requiere la suscripción opcional Auto-Assist.",
+  "comparisonTable": {
+    "caption": "Comparativa de controladores Wi-Fi para aire acondicionado frente al Tado° V3+",
+    "headers": [
+      "Modelo",
+      "Apple HomeKit",
+      "Pantalla / Control físico",
+      "Sensores integrados",
+      "Suscripción",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Tado° Smart AC Control V3+",
+        "Sí (nativo)",
+        "Matriz LED blanca táctil",
+        "Temperatura + Humedad",
+        "Opcional (Auto-Assist)",
+        "Cable USB 5V + adaptador"
+      ],
+      [
+        "Sensibo Air PRO",
+        "Sí (nativo)",
+        "Sin pantalla física",
+        "Temp + Humedad + Calidad aire (TVOC/CO2)",
+        "Opcional (Sensibo Plus)",
+        "Cable Micro-USB 5V"
+      ],
+      [
+        "SwitchBot Hub 2",
+        "Vía Matter (bridge)",
+        "Display LCD + 2 botones escena",
+        "Temp + Humedad + Luz ambiental",
+        "No (funciones gratis)",
+        "Cable USB-C 5V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tado° Control de Climatización Inteligente V3+",
+      "badge": "Más refinado y HomeKit",
+      "bestFor": "Hogares con ecosistema Apple HomeKit que buscan estética minimalista y control táctil en pared",
+      "signalType": "Wi-Fi 2.4 GHz -> Infrarrojo omnidireccional (IR)",
+      "compatibilityScope": "Más de 500 marcas de splits, cassettes y portátiles (Daikin, Mitsubishi, Fujitsu, LG, Samsung, Gree, Midea)",
+      "powerOrBattery": "Cable USB 5V con adaptador de pared incluido",
+      "priceRange": "79 € – 109 € / $85 – $115",
+      "keySpecs": [
+        "Pantalla de matriz LED oculta y superficie capacitiva para subir/bajar grados sin móvil",
+        "Compatibilidad nativa con Apple HomeKit, Amazon Alexa y Google Assistant",
+        "Sensor de temperatura (±0,1 °C) y humedad relativa de alta precisión",
+        "Geolocalización, programación por horarios y detección de ventanas abiertas"
+      ],
+      "pros": [
+        "Diseño limpio en blanco mate que se integra en cualquier salón montado en pared o sobre mueble",
+        "Configuración guiada muy rápida: basta apuntar con el mando original para reconocer el protocolo",
+        "Control manual directo desde el propio dispositivo si no tienes el teléfono a mano"
+      ],
+      "cons": [
+        "La automatización sin confirmar notificaciones (Geolocalización y Ventana Abierta automática) exige pagar Auto-Assist",
+        "El cable de alimentación USB blanco es visible si lo cuelgas en pared sin regleta"
+      ],
+      "analysis": "El Tado° Control de Climatización Inteligente V3+ actúa como un reemplazo inteligente del mando infrarrojo original de tu aire acondicionado split o minisplit. A diferencia de los enchufes inteligentes —que cortan la corriente de golpe y pueden dañar el compresor inverter—, el Tado° V3+ envía tramas IR completas idénticas a las del mando de fábrica (temperatura, modo frío/calor, velocidad del ventilador y oscilación de lamas). Su mayor baza frente a rivales más baratos es doble: por un lado, la integración nativa con Apple HomeKit sin necesidad de puentes adicionales; por otro, su matriz LED oculta bajo el plástico blanco, que muestra la temperatura consigna y permite modificarla con un toque en la carcasa. La aplicación móvil ofrece estadísticas claras de temperatura, humedad y consumo estimado, junto con funciones de confort como la adaptación meteorológica y el aviso al salir de casa para evitar dejar el equipo encendido en vacío.",
+      "queryES": "Tado Control Climatizacion Inteligente V3+",
+      "queryUS": "tado Smart AC Control V3+"
+    },
+    {
+      "name": "Sensibo Air PRO",
+      "badge": "Con sensor de calidad del aire",
+      "bestFor": "Usuarios preocupados por ventilación, CO2 y compuestos orgánicos además de climatización",
+      "signalType": "Wi-Fi 2.4 GHz + Bluetooth LE -> Infrarrojo (IR)",
+      "compatibilityScope": "Aires acondicionados split, ventana y portátiles con mando IR",
+      "powerOrBattery": "Cable Micro-USB 5V con adaptador",
+      "priceRange": "119 € – 149 € / $129 – $159",
+      "keySpecs": [
+        "Sensor integrado de calidad del aire (TVOC y equivalente de CO2)",
+        "Compatible con Apple HomeKit, Google Home, Alexa y SmartThings",
+        "Función Pure Boost para activar ventilación al empeorar el aire",
+        "Geolocalización y modo Climate React por rangos de temperatura/humedad"
+      ],
+      "pros": [
+        "Mide calidad del aire interior además de temperatura y humedad",
+        "Reglas Climate React muy granulares para evitar humedad excesiva",
+        "Soporte nativo para Apple HomeKit"
+      ],
+      "cons": [
+        "Precio notablemente más elevado que el Tado° V3+",
+        "No tiene pantalla ni botones táctiles para cambiar grados en la pared"
+      ],
+      "analysis": "El Sensibo Air PRO compite directamente en el segmento premium compatible con Apple HomeKit, añadiendo un sensor ambiental capaz de estimar partículas volátiles (TVOC) y niveles de CO2. Esto permite crear automatizaciones para activar el modo ventilador del split cuando la estancia se carga demasiado. Frente al Tado° V3+, ofrece reglas condicionales muy potentes mediante Climate React, pero resulta más caro y carece de pantalla LED táctil en el propio aparato, por lo que dependes siempre del móvil o de la voz para ver a qué temperatura está programado.",
+      "queryES": "Sensibo Air PRO aire acondicionado",
+      "queryUS": "Sensibo Air PRO smart AC"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Mejor relación calidad-precio con Matter",
+      "bestFor": "Quienes buscan controlar el aire acondicionado y también TV o ventiladores sin suscripciones",
+      "signalType": "Wi-Fi 2.4 GHz -> Infrarrojo + Matter sobre Wi-Fi",
+      "compatibilityScope": "Aires acondicionados, televisores, decodificadores y equipos IR genéricos",
+      "powerOrBattery": "Cable USB-C 5V (sensor integrado en el cable)",
+      "priceRange": "65 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Puente Matter nativo compatible con Apple Home, Google Home y Alexa",
+        "Pantalla retroiluminada permanente con temperatura, humedad y dos botones táctiles",
+        "Sensor de temperatura/humedad desplazado en el cable para mayor exactitud",
+        "Sin cuotas mensuales para automatizaciones o geocercas"
+      ],
+      "pros": [
+        "Controla tanto el aire acondicionado como el televisor o equipo de sonido de la misma sala",
+        "Cero suscripciones obligatorias para geolocalización y rutinas",
+        "Puerto USB-C moderno y soporte para el estándar Matter"
+      ],
+      "cons": [
+        "La interfaz de climatización en su app es menos específica que la de Tado°",
+        "En Matter puede exponer funciones básicas de encendido/temperatura sin modos avanzados de lamas"
+      ],
+      "analysis": "El SwitchBot Hub 2 es una alternativa muy seria si no quieres pagar suscripciones ni limitar el controlador a un solo aparato. Funciona como emisor infrarrojo universal con pantalla LCD permanente y coloca el termohigrómetro directamente en el cable USB-C para que el calor interno de la electrónica no falsee la lectura. Es compatible con Matter, lo que abre la puerta a Apple HomeKit sin suscripción, aunque su aplicación y algoritmos de climatización son más generalistas y menos pulidos que la experiencia dedicada de Tado°.",
+      "queryES": "SwitchBot Hub 2 Matter",
+      "queryUS": "SwitchBot Hub 2 Matter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-compatibilidad-aire-acondicionado",
+      "heading": "Qué aires acondicionados son compatibles con Tado° V3+",
+      "level": 2,
+      "paragraphs": [
+        "Para que el Tado° Control de Climatización Inteligente V3+ funcione con tu equipo, el único requisito técnico imprescindible es que el aire acondicionado utilice un mando a distancia por infrarrojos que muestre en su pequeña pantalla el estado completo actual (temperatura, modo y ventilador).",
+        "Esto cubre prácticamente el 95 % de los splits inverter, multisplits, máquinas de cassette y aires acondicionados portátiles del mercado (Daikin, Mitsubishi Electric, Fujitsu, LG, Samsung, Panasonic, Haier, Hisense, Midea o Gree). Quedan fuera únicamente sistemas de conductos con termostato cableado propietario sin receptor IR o equipos muy antiguos cuyo mando solo envía impulsos relativos sin pantalla."
+      ],
+      "bullets": [
+        "Debe haber línea de visión directa (o rebote claro en pared blanca) entre el Tado° y el receptor IR del split.",
+        "Solo funciona en redes Wi-Fi de 2.4 GHz; asegúrate de tenerla habilitada en tu router de doble banda.",
+        "Incluye soporte adhesivo 3M para fijarlo a la pared y base integrada para apoyarlo sobre una estantería."
+      ]
+    },
+    {
+      "id": "instalacion-y-aprendizaje-del-mando",
+      "heading": "Instalación paso a paso y sincronización con el mando original",
+      "level": 2,
+      "paragraphs": [
+        "La puesta en marcha lleva menos de cinco minutos desde la app de Tado°. Tras escanear el código QR trasero y conectar el dispositivo a tu red Wi-Fi, la aplicación te pide que apuntes con el mando original del aire acondicionado hacia el frontal del Tado° V3+ y pulses un botón.",
+        "A partir de esa ráfaga infrarroja, Tado° identifica el protocolo exacto del fabricante y descarga el juego completo de códigos (frío, calor, deshumidificación, ventilación automática, modo Eco y posición de lamas). Durante las pruebas finales verifica que el split emita el pitido de confirmación al enviar la orden desde el móvil."
+      ],
+      "callout": {
+        "label": "Evita desincronizaciones con el mando antiguo",
+        "text": "Como la comunicación IR es unidireccional, si sigues usando el mando físico original tras instalar el Tado°, la app no sabrá que has cambiado la temperatura. Guarda el mando original en un cajón y utiliza la pantalla táctil del Tado°, la app o la voz."
+      }
+    },
+    {
+      "id": "ahorro-real-y-suscripcion-auto-assist",
+      "heading": "Ahorro energético real y qué incluye la suscripción Auto-Assist",
+      "level": 2,
+      "paragraphs": [
+        "El ahorro en la factura eléctrica (que suele situarse entre el 15 % y el 28 % en hogares con rutinas irregulares) no proviene de magia, sino de evitar horas de funcionamiento innecesarias cuando la vivienda está vacía o cuando alguien abre una ventana para ventilar.",
+        "Conviene aclarar un detalle clave antes de comprar: sin suscripción, la app de Tado° detecta cuando sales de casa o cuando cae la temperatura bruscamente por una ventana abierta y te envía una notificación push para que pulses 'Apagar'. Si quieres que el sistema apague y encienda el aire acondicionado de forma 100 % automática sin confirmar la notificación, debes contratar Auto-Assist (aproximadamente 3,99 € al mes o 29,99 € al año)."
+      ],
+      "table": {
+        "caption": "Funciones gratuitas frente a suscripción Auto-Assist en Tado° V3+",
+        "headers": [
+          "Función",
+          "Plan gratuito",
+          "Con Auto-Assist"
+        ],
+        "rows": [
+          [
+            "Control remoto desde cualquier lugar",
+            "Incluido",
+            "Incluido"
+          ],
+          [
+            "Programación inteligente por horarios",
+            "Incluido",
+            "Incluido"
+          ],
+          [
+            "Geolocalización (Casa / Ausente)",
+            "Solo notificación manual",
+            "Cambio automático sin tocar el móvil"
+          ],
+          [
+            "Detección de ventanas abiertas",
+            "Aviso push en el móvil",
+            "Pausa automática del split"
+          ],
+          [
+            "Care & Protect (alertas de anomalías)",
+            "No incluido",
+            "Incluido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-tado-v3-plus-y-tado-x",
+      "heading": "Tado° V3+ frente a la nueva gama Tado° X",
+      "level": 2,
+      "paragraphs": [
+        "Tado° ha lanzado la familia Tado° X basada en Matter y Thread para calefacción por radiadores y calderas, pero el Control de Climatización Inteligente V3+ sigue siendo la referencia dedicada para aires acondicionados split por infrarrojos.",
+        "Ten en cuenta que los dispositivos V3+ y la línea Tado° X utilizan arquitecturas distintas en la aplicación, aunque ambos pueden convivir en ecosistemas como Apple Home, Google Home o Alexa bajo una misma casa inteligente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un controlador Wi-Fi para tu aire acondicionado",
+    "paragraphs": [
+      "El primer punto crítico es la ubicación física del dispositivo respecto al split. A diferencia de la radiofrecuencia o el Bluetooth, el infrarrojo necesita apuntar hacia la unidad interior sin muebles, cortinas ni vigas bloqueando el haz. El Tado° V3+ cuenta con varios diodos emisores de gran potencia en un ángulo amplio, pero si lo colocas en una pared lateral sin ángulo hacia el split, conviene comprobar primero que la señal llega rebotando antes de fijar el adhesivo definitivo.",
+      "En segundo lugar, valora tu ecosistema domótico y tu tolerancia a las cuotas. Si utilizas iPhone y Apple HomeKit, puedes crear automatizaciones de salida y llegada gratuitas directamente desde la app Casa de Apple usando el Tado° V3+ como accesorio HomeKit nativo, evitando así pagar Auto-Assist. En cambio, si buscas controlar también el televisor de la misma habitación o prefieres Matter sin coste adicional, modelos polivalentes como el SwitchBot Hub 2 ofrecen mayor versatilidad por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Tado° V3+ funciona con pilas o necesita estar enchufado?",
+      "answer": "Necesita estar conectado permanentemente a la corriente mediante el cable USB y el adaptador de pared incluidos, ya que mantener la conexión Wi-Fi activa las 24 horas agotaría cualquier pila en pocos días."
+    },
+    {
+      "question": "¿Puedo usar un solo Tado° V3+ para varios splits en habitaciones distintas?",
+      "answer": "No. La señal infrarroja no atraviesa paredes, por lo que necesitas un controlador Tado° Smart AC Control V3+ en cada estancia que tenga su propia unidad interior."
+    },
+    {
+      "question": "¿Funciona el Tado° V3+ si se cae Internet en casa?",
+      "answer": "Sí, parcialmente: puedes seguir encendiendo, apagando y cambiando la temperatura manualmente desde la pantalla táctil del propio aparato aunque el router no tenga conexión a Internet."
+    },
+    {
+      "question": "¿Es obligatorio pagar la suscripción Auto-Assist?",
+      "answer": "No. El control por app, los horarios inteligentes, HomeKit, Alexa y Google Home funcionan gratis para siempre. Auto-Assist solo es necesario si deseas que la geolocalización y la detección de ventanas abiertas actúen automáticamente sin confirmar avisos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

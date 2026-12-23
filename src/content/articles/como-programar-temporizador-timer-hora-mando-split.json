@@ -1,0 +1,216 @@
+{
+  "id": 54,
+  "slug": "como-programar-temporizador-timer-hora-mando-split",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Programar el Temporizador (Timer On/Off) y la Hora en tu Split",
+  "metaDescription": "Aprende a fijar el reloj y programar el apagado o encendido automático desde el mando para dormir fresco sin dejar el compresor encendido toda la madrugada.",
+  "primaryKeyword": "como programar temporizador timer mando aire acondicionado",
+  "secondaryKeywords": [
+    "poner hora reloj mando split",
+    "apagar aire acondicionado automatico noche"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar temporizador timer mando aire acondicionado",
+  "amazonBrandsModels": [
+    "Tado Smart AC Control V3+",
+    "Sensibo Sky"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Trama de estado completo",
+    "compatibility": "Splits Inverter y On/Off (Daikin, Mitsubishi, LG, Gree, Midea, Samsung)",
+    "programming": "Reloj interno + Timer On/Off / Controlador Wi-Fi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1736,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar el temporizador en un aire acondicionado split o minisplit primero debes ajustar el reloj interno del mando con el botón Clock (manteniendo pulsado 3 segundos o usando las flechas). Después, pulsa Timer Off para fijar la hora de apagado nocturno o Timer On para el encendido, y confirma apuntando hacia la unidad interior para que reciba la trama infrarroja.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tado Smart AC Control V3+",
+      "badge": "Automatización por geolocalización",
+      "bestFor": "Programación semanal sin depender de infrarrojos manuales",
+      "signalType": "Wi-Fi + Emisor IR 360°",
+      "compatibilityScope": "Aires acondicionados split, minisplit y portátiles con mando IR con pantalla",
+      "powerOrBattery": "Cable USB 5V con adaptador de corriente",
+      "priceRange": "85 € – 109 € / $90 – $115",
+      "keySpecs": [
+        "Sensor integrado de temperatura y humedad ambiental",
+        "Programación inteligente por horarios y detección de ventanas abiertas",
+        "Compatible con Apple HomeKit, Alexa y Google Home",
+        "Sustituye los temporizadores básicos del mando original"
+      ],
+      "pros": [
+        "Apaga el equipo automáticamente cuando sales de casa",
+        "Muestra consumo estimado y gráficas de temperatura nocturna",
+        "No requiere cambiar pilas ni apuntar al split"
+      ],
+      "cons": [
+        "Precio muy superior a un mando universal tradicional",
+        "Algunas funciones de automatización avanzada requieren suscripción"
+      ],
+      "analysis": "Cuando los temporizadores de un mando split convencional resultan limitados porque solo permiten un ciclo de encendido o apagado al día, el Tado Smart AC Control V3+ resuelve el problema convirtiendo cualquier aire acondicionado antiguo en un sistema programable por calendario semanal. Se coloca frente o debajo de la unidad interior y emite las mismas tramas infrarrojas de 38 kHz que el control original, pero gestionadas desde el móvil. Su sensor de temperatura evita que la habitación se enfríe de más durante la madrugada.",
+      "queryES": "Tado Smart AC Control V3+ aire acondicionado",
+      "queryUS": "Tado Smart AC Control V3+ air conditioner"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Control de climatización eficiente",
+      "bestFor": "Programar horarios múltiples y curvas de sueño por app",
+      "signalType": "Wi-Fi + IR multidireccional",
+      "compatibilityScope": "Cualquier split o minisplit con mando a distancia infrarrojo",
+      "powerOrBattery": "Alimentación micro-USB 5V",
+      "priceRange": "79 € – 99 € / $85 – $105",
+      "keySpecs": [
+        "Función Climate React con umbrales de temperatura mínima y máxima",
+        "Temporizadores ilimitados de encendido, apagado y cambio de modo",
+        "Sincronización bidireccional si alguien usa el mando físico original",
+        "Integración con Google Assistant, Amazon Alexa y Siri Shortcuts"
+      ],
+      "pros": [
+        "Configura reglas por temperatura real y no solo por hora fija",
+        "Instalación rápida en pared o mueble sin cableado al compresor",
+        "Interfaz muy clara para gestionar varios minisplits"
+      ],
+      "cons": [
+        "Necesita conexión Wi-Fi de 2,4 GHz estable",
+        "Depende de enchufe cercano para el cable USB"
+      ],
+      "analysis": "Sensibo Sky destaca frente al temporizador estándar de un mando a distancia porque introduce lógica condicional mediante Climate React. En lugar de apagar el compresor a las 03:00 sin importar el calor que haga, puedes indicarle que cambie a modo ventilación al alcanzar los 24 °C y vuelva a refrigerar si sube a 26 °C. Para usuarios de España y Latinoamérica que buscan dormir sin resfriados ni picos en la factura eléctrica, sustituye con creces la programación rígida del mando de fábrica.",
+      "queryES": "Sensibo Sky controlador aire acondicionado wifi",
+      "queryUS": "Sensibo Sky smart air conditioner controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-reloj-del-mando",
+      "heading": "Por qué debes poner en hora el mando antes de usar el Timer",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un televisor, donde cada botón envía una orden aislada, el mando de un aire acondicionado split o minisplit transmite un paquete infrarrojo completo cada vez que pulsas una tecla. Dentro de esa trama viajan la temperatura objetivo, la velocidad del ventilador, la orientación de las lamas y la hora exacta de ejecución del temporizador.",
+        "Si el reloj interno del control remoto está desajustado o parpadeando tras cambiar las pilas AAA, el equipo calculará mal cuándo encenderse o apagarse. Algunos modelos antiguos de marcas como Fujitsu, Carrier o York trabajan con cuenta atrás en horas (por ejemplo, 2.0h para apagarse en dos horas), mientras que la mayoría de splits modernos de Daikin, Mitsubishi Electric, LG, Samsung y Gree usan hora real de reloj en formato 24h o AM/PM."
+      ],
+      "bullets": [
+        "Pulsa el botón Clock (o mantén pulsado Set/Timer según el fabricante) hasta que los dígitos de la hora parpadeen en la pantalla LCD.",
+        "Ajusta la hora y los minutos con las teclas de flecha arriba/abajo o + / - de temperatura.",
+        "Vuelve a pulsar Clock o OK para fijar la hora; el icono de los dos puntos entre horas y minutos dejará de parpadear o quedará fijo según el modelo."
+      ],
+      "callout": {
+        "label": "Aviso técnico",
+        "text": "Cada vez que el reloj queda en 00:00 o 12:00 tras agotar las baterías, los temporizadores guardados se borran por completo aunque el símbolo del reloj siga viéndose en el display."
+      }
+    },
+    {
+      "id": "diferencia-timer-on-timer-off-sleep",
+      "heading": "Diferencias entre Timer On, Timer Off y modo Sleep",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir los tres temporizadores que aparecen en los mandos de climatización. Timer On programa el arranque automático del equipo a una hora concreta, ideal para encontrar la estancia fresca al volver del trabajo. Timer Off detiene por completo la unidad interior y el compresor exterior a la hora elegida.",
+        "Por su parte, el modo Sleep (o Good Sleep / Eco Night) no solo apaga el split tras un periodo de entre 6 y 8 horas, sino que modifica la curva térmica de forma gradual. Durante la primera y segunda hora sube 1 °C por hora en refrigeración para adaptarse al descenso del metabolismo corporal durante el sueño, reduciendo el ruido del ventilador y evitando despertarte con frío."
+      ],
+      "table": {
+        "caption": "Comportamiento de los modos de temporización más comunes en mandos de aire acondicionado",
+        "headers": [
+          "Función / Botón",
+          "Qué hace en el split",
+          "Cómo se configura",
+          "Cuándo conviene usarla"
+        ],
+        "rows": [
+          [
+            "Timer On (Encendido)",
+            "Arranca el equipo en el último modo y temperatura seleccionados",
+            "Pulsa Timer On, ajusta hora con flechas y confirma apuntando al split",
+            "Pre-enfriar el dormitorio o salón 30 minutos antes de llegar a casa"
+          ],
+          [
+            "Timer Off (Apagado)",
+            "Detiene el compresor y cierra la lama motorizada al llegar la hora",
+            "Pulsa Timer Off, elige la hora de corte y confirma frente al receptor IR",
+            "Apagar el aire de madrugada para ahorrar electricidad sin levantarse"
+          ],
+          [
+            "Timer On + Off combinados",
+            "Ejecuta un ciclo de encendido y posterior apagado en el mismo día",
+            "Configura primero la hora On y después la hora Off antes de confirmar",
+            "Mantener ventilación controlada durante jornadas laborales fijas"
+          ],
+          [
+            "Sleep / Eco Night",
+            "Sube 1 °C cada hora (hasta +2 °C) y apaga el equipo tras 7-8 horas",
+            "Pulsa Sleep con el aire encendido; el icono de luna o estrella aparece",
+            "Dormir toda la noche con temperatura estable y mínimo ruido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-programar-marcas-principales",
+      "heading": "Procedimiento paso a paso según la marca de tu split",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los iconos cambian ligeramente entre fabricantes europeos, japoneses y chinos, la lógica de confirmación infrarroja es prácticamente idéntica. El error más frecuente consiste en programar la hora mirando el mando en el sofá sin apuntar hacia el receptor de la unidad interior cuando se pulsa la confirmación final.",
+        "Cuando el split recibe correctamente la programación del temporizador, emite un pitido corto y enciende un pequeño LED naranja, verde o con el dibujo de un reloj en el panel frontal de la carcasa. Si esa luz piloto no se ilumina en la pared, el mando ha guardado el dato en su propia pantalla, pero el aire acondicionado no se apagará ni encenderá."
+      ],
+      "bullets": [
+        "Daikin: pulsa ON o OFF dentro de la zona Timer, ajusta la hora con las flechas y vuelve a pulsar el mismo botón apuntando a la consola.",
+        "Mitsubishi Electric: pulsa Time Set o Timer, selecciona Stop (apagado) o Start (encendido), fija la hora y verifica que el LED naranja del split quede fijo.",
+        "LG y Samsung: pulsa Timer, alterna entre On y Off con la tecla Set/Cancel y valida con Set frente a la unidad interior.",
+        "Gree, Midea, Hisense y mandos universales (Chunghop): pulsa Timer On o Timer Off, ajusta los intervalos de 0.5h o la hora de reloj y espera 3 segundos o pulsa OK."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-cancelar-timer",
+      "heading": "Cómo cancelar un temporizador activo y resolver fallos típicos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu aire acondicionado se enciende solo a mitad de la tarde o se apaga inesperadamente cada noche, lo más probable es que exista un temporizador residual guardado en la memoria de la placa electrónica de la unidad interior. Esto ocurre incluso si alguien cambió la configuración desde un segundo mando o desde una app móvil.",
+        "Para borrar cualquier programación activa, apunta el mando hacia el split y pulsa el botón Cancel (o mantén pulsado Timer Off/On durante 3 segundos hasta que desaparezcan las palabras ON u OFF de la pantalla LCD). Verifica inmediatamente que el LED indicador del temporizador en la unidad interior se apague. Si el fallo persiste tras un corte eléctrico, desconecta el térmico o interruptor magnetotérmico del aire durante dos minutos para reiniciar la placa."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si usas dos mandos distintos en la misma habitación (por ejemplo, el original y un controlador Wi-Fi), el último comando enviado sobrescribe siempre la programación anterior en la placa del split."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene pasar del temporizador básico a un controlador Wi-Fi",
+    "paragraphs": [
+      "El temporizador integrado en el mando original funciona bien cuando tienes rutinas muy estables, como apagar el equipo cada noche a las 02:30. Sin embargo, presenta dos limitaciones claras: la mayoría de controles solo permiten programar el ciclo para las siguientes 24 horas (obligando a reactivarlo cada día) y no reaccionan si cambia la temperatura exterior durante una ola de calor.",
+      "Si buscas automatizar varios días de la semana, encender el minisplit antes de regresar de viaje o evitar que el compresor trabaje en vacío cuando alguien abre la terraza, la mejor alternativa técnica es añadir un emisor infrarrojo inteligente como Tado Smart AC Control V3+ o Sensibo Sky. En caso de que tu mando original esté dañado o tenga la pantalla ilegible, un mando universal específico para aire acondicionado con reloj retroiluminado te devolverá todas las funciones Timer por una fracción del precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué parpadea el reloj del mando y no me deja programar el Timer?",
+      "answer": "Cuando la hora parpadea de forma continua suele indicar que las pilas se acaban de insertar o están bajas de voltaje. Debes confirmar la hora actual pulsando Clock o Set antes de que el mando habilite los botones de Timer On y Timer Off."
+    },
+    {
+      "question": "¿Puedo programar el apagado automático si el aire acondicionado ya está apagado?",
+      "answer": "No es recomendable, aunque algunos modelos lo permiten. Lo correcto es encender primero el split en el modo y temperatura deseados, y a continuación programar Timer Off apuntando al receptor para que registre la orden de corte."
+    },
+    {
+      "question": "¿El temporizador gasta batería si lo dejo activado todo el día?",
+      "answer": "El consumo de la pantalla LCD del mando es mínimo, pero la unidad interior mantiene un LED testigo encendido y el microcontrolador a la espera. En términos eléctricos del hogar, el consumo en reposo de la placa es de apenas 1 a 3 vatios."
+    },
+    {
+      "question": "¿Qué hago si mi mando solo muestra horas como 1h, 2h, 3h en lugar de la hora real?",
+      "answer": "Tu equipo utiliza un temporizador por cuenta regresiva. Si marcas 2.5h en Timer Off, el aire se apagará exactamente dos horas y media después de confirmar la orden, sin necesidad de configurar ningún reloj interno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

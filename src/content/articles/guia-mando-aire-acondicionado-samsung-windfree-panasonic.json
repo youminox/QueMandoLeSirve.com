@@ -1,0 +1,206 @@
+{
+  "id": 202,
+  "slug": "guia-mando-aire-acondicionado-samsung-windfree-panasonic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Guía de Mandos Samsung WindFree y Panasonic Nanoe-X: Modos Clave",
+  "metaDescription": "Configura correctamente WindFree Cooling, Good Sleep y Auto Clean en mandos Samsung, además de purificación Nanoe-X y modo Powerful en Panasonic.",
+  "primaryKeyword": "como usar mando samsung windfree panasonic nanoe",
+  "secondaryKeywords": [
+    "activar modo windfree sin corrientes",
+    "mando aire acondicionado samsung opciones"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como usar mando samsung windfree panasonic nanoe",
+  "amazonBrandsModels": [
+    "Samsung DB93-11489L",
+    "Panasonic A75C3716"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo bidireccional por trama completa",
+    "compatibility": "Splits Samsung WindFree y Panasonic Inverter Nanoe",
+    "programming": "Uso directo sin códigos en mando original"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para activar el modo WindFree en un aire acondicionado Samsung debes pulsar el botón dedicado WindFree estando primero en modo Cool (Frío), lo que cierra la lama frontal para repartir el aire por microagujeros sin corrientes. En Panasonic, el botón Nanoe-X funciona de forma independiente incluso con el compresor apagado, purificando el ambiente con bajo consumo eléctrico.",
+  "comparisonTable": {
+    "caption": "Equivalencia de funciones avanzadas en mandos Samsung WindFree y Panasonic",
+    "headers": [
+      "Función buscada",
+      "Botón en mando Samsung WindFree",
+      "Botón en mando Panasonic Inverter",
+      "Comportamiento del split"
+    ],
+    "rows": [
+      [
+        "Climatización sin corriente directa",
+        "WindFree (solo en modo Cool)",
+        "Quiet / Airflow suave",
+        "Cierra la lama (Samsung) o reduce ventilador al mínimo"
+      ],
+      [
+        "Enfriamiento rápido al llegar",
+        "Fast / Speed (o Options > Fast)",
+        "Powerful",
+        "Compresor y turbina al 100 % durante 20-30 minutos"
+      ],
+      [
+        "Purificación y antiolores",
+        "Auto Clean (secado de batería)",
+        "Nanoe / Nanoe-X",
+        "Panasonic ioniza el aire; Samsung seca el evaporador al apagar"
+      ],
+      [
+        "Descanso nocturno",
+        "Good Sleep (en Options / Timer)",
+        "Sleep",
+        "Ajusta temperatura gradualmente para evitar frío de madrugada"
+      ],
+      [
+        "Ahorro energético",
+        "Single User / Eco",
+        "Eco / Mild Dry",
+        "Limita la frecuencia máxima del compresor inverter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung DB93-11489L",
+      "badge": "Repuesto Samsung compatible",
+      "bestFor": "Sustituir mandos Samsung perdidos en splits de pared estándar y series anteriores",
+      "signalType": "Infrarrojo (trama Samsung)",
+      "compatibilityScope": "Amplia gama de aires acondicionados split Samsung (verificar si tu unidad requiere botón WindFree dedicado)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste con lectura en °C",
+        "Botones directos de Mode, Temp, Fan, Swing y Options",
+        "Acceso a Good Sleep, Single User y Auto Clean",
+        "No requiere programación en la mayoría de splits Samsung"
+      ],
+      "pros": [
+        "Maneja el menú Options igual que el mando de fábrica",
+        "Muy económico frente al repuesto en servicio técnico oficial",
+        "Incluye ajuste de temperatura en pasos de 1 °C y modo Turbo"
+      ],
+      "cons": [
+        "Las series WindFree más recientes necesitan el mando con tecla WindFree específica (ej. DB93-16761A o AR-EH03E)",
+        "No tiene retroiluminación en la pantalla"
+      ],
+      "analysis": "Los mandos de aire acondicionado no envían una orden aislada por cada pulsación, sino un paquete infrarrojo completo con todo el estado de temperatura, velocidad y modo. Por eso un mando universal genérico suele dejar fuera funciones como Single User o Good Sleep. El Samsung DB93-11489L reproduce la codificación exacta de fábrica para encender, activar Auto Clean y regular las lamas sin errores. Si tu unidad es una serie WindFree actual, comprueba la referencia bajo la tapa de las pilas o en la pegatina del split para asegurarte de que incluye el botón WindFree dedicado.",
+      "queryES": "mando aire acondicionado Samsung WindFree repuesto",
+      "queryUS": "Samsung WindFree AC Remote Control Replacement"
+    },
+    {
+      "name": "Panasonic A75C3716",
+      "badge": "Repuesto Panasonic Inverter",
+      "bestFor": "Equipos Panasonic Etherea y splits inverter con funciones Quiet y Powerful",
+      "signalType": "Infrarrojo (trama Panasonic)",
+      "compatibilityScope": "Splits Panasonic Inverter series CS/CU (revisar compatibilidad de tecla Nanoe)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "14 € – 22 € / $15 – $23",
+      "keySpecs": [
+        "Botones dedicados de Mode, Fan Speed, Air Swing y Powerful",
+        "Modo Quiet para reducir decibelios nocturnos",
+        "Temporizador programable ON/OFF por hora real",
+        "Sin necesidad de buscar códigos"
+      ],
+      "pros": [
+        "Control preciso de la lama horizontal y modo Quiet",
+        "Plástico robusto y teclas de goma duraderas",
+        "Funciona directamente al insertar las pilas"
+      ],
+      "cons": [
+        "Algunos modelos Etherea con Nanoe-X requieren la variante exacta con botón Nanoe",
+        "Pantalla sin luz de fondo"
+      ],
+      "analysis": "En Panasonic, el mando A75C3716 es uno de los repuestos más extendidos para unidades split inverter. Permite alternar entre los modos Auto, Cool, Dry y Heat, así como activar el pico de potencia Powerful cuando llegas a casa y necesitas bajar varios grados rápido. Al igual que ocurre en Samsung, es fundamental comprobar si tu unidad interior incorpora el generador de radicales hidroxilo Nanoe-X: si es así, elige la variante de mando que incluye el botón independiente Nanoe para poder usarlo en modo solo ventilación y purificación.",
+      "queryES": "mando aire acondicionado Panasonic A75C3716 Nanoe",
+      "queryUS": "Panasonic Inverter AC Remote Control Replacement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "activar-samsung-windfree-correctamente",
+      "heading": "Cómo activar el modo WindFree en Samsung sin que se apague solo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al estrenar un split Samsung WindFree es pulsar el botón WindFree en modo Auto o Heat (Calor) y ver que el equipo pita dos veces o ignora la orden. La tecnología WindFree funciona exclusivamente en modo Cool (Frío), Dry (Deshumidificación) o Fan (Ventilación) según la generación del equipo, pero su propósito principal es en refrigeración.",
+        "El procedimiento óptimo en días de mucho calor es encender el aire primero en modo Cool normal (o Fast) durante 15 o 20 minutos para que baje la temperatura de la habitación hasta unos 24-25 °C. Una vez alcanzada esa base térmica, pulsa WindFree: la lama motorizada se cerrará casi por completo y el aire saldrá a muy baja velocidad por los miles de microorificios del panel frontal, manteniendo la estancia fresca sin chorro de aire directo."
+      ],
+      "bullets": [
+        "Rango recomendado: ajusta el termostato entre 24 °C y 26 °C en WindFree; si pides 18 °C, el sistema saldrá de WindFree o no rendirá bien.",
+        "Si el equipo cambia solo de WindFree a Cool normal temporalmente, es normal: está ejecutando un ciclo breve para evitar condensación en la lama."
+      ]
+    },
+    {
+      "id": "menu-options-samsung-good-sleep-auto-clean",
+      "heading": "El botón Options de Samsung: Good Sleep, Single User y Auto Clean",
+      "level": 2,
+      "paragraphs": [
+        "Muchos mandos Samsung esconden sus mejores funciones dentro del botón Options o Clean. Al pulsarlo, verás parpadear distintos iconos en la parte inferior de la pantalla LCD; navegas entre ellos con las flechas derecha/izquierda y confirmas con Set.",
+        "La función más importante para evitar malos olores a humedad es Auto Clean (icono de ventilador con gotas o texto Clean). Actívala una sola vez: a partir de ese momento, cada vez que apagues el aire acondicionado, el ventilador interior seguirá girando a baja velocidad entre 10 y 30 minutos para secar por completo la batería del evaporador y evitar moho. Por su parte, Single User limita el consumo máximo del compresor cuando solo hay una persona en la sala, y Good Sleep ajusta la curva térmica en tres fases durante la noche."
+      ],
+      "callout": {
+        "label": "No confundir",
+        "text": "Cuando apagas el Samsung y ves que la luz de la unidad interior parpadea o sigue echando un poco de aire sin frío, no está averiado: está ejecutando el secado Auto Clean."
+      }
+    },
+    {
+      "id": "panasonic-nanoe-x-powerful-quiet",
+      "heading": "Panasonic: cómo aprovechar Nanoe-X, Powerful y Quiet",
+      "level": 2,
+      "paragraphs": [
+        "En los mandos Panasonic Etherea y gamas inverter con purificación, el botón Nanoe-X (o e-ion en generaciones anteriores) es independiente del compresor. Si pulsas Nanoe-X con el equipo encendido en frío o calor, purificará el aire mientras climatiza. Pero su gran ventaja es que puedes pulsar Nanoe-X con el split apagado: el ventilador interno se pondrá en marcha al mínimo y el generador liberará partículas para neutralizar olores de tabaco, cocina o alérgenos con un consumo inferior al de una bombilla de 25 W.",
+        "Para refrigerar rápido tras volver de la calle, utiliza el botón Powerful en lugar de bajar el termostato a 16 °C. Powerful fuerza el compresor y la turbina al máximo durante 20 minutos y luego regresa automáticamente al ajuste previo, ahorrando electricidad frente a dejarlo olvidado al mínimo. Por la noche, alterna con Quiet para bajar el ruido interior por debajo de los 20 dB."
+      ]
+    },
+    {
+      "id": "desbloquear-mando-y-cambiar-fahrenheit-celsius",
+      "heading": "Bloqueo infantil y cambio de °F a °C en ambos mandos",
+      "level": 2,
+      "paragraphs": [
+        "Si la pantalla del mando muestra un candado o las temperaturas aparecen en grados Fahrenheit (64-86 °F), no necesitas llamar al técnico. En la mayoría de mandos Samsung, mantener pulsados simultáneamente los dos botones de temperatura (+ y -) durante 3 a 5 segundos activa o desactiva el bloqueo infantil; para cambiar entre °C y °F se mantiene pulsado Temp- y Set (o se accede al pequeño orificio de Reset con un clip).",
+        "En Panasonic, muchos modelos incorporan botones ocultos en la parte inferior o bajo la tapa que requieren un palillo o clip (Set, Clock, Check, Reset). Si el mando no responde o muestra caracteres extraños en el LCD tras cambiar las pilas, pulsa el botón Reset hundido durante dos segundos para reiniciar el microcontrolador interno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos si necesitas comprar un mando de repuesto",
+    "paragraphs": [
+      "Si has perdido el mando original de tu Samsung WindFree o Panasonic Nanoe-X, evita los mandos universales genéricos de 1000 códigos si quieres seguir usando esas funciones específicas. Aunque un universal barato encenderá el equipo y regulará la temperatura, casi nunca incluye los bits de trama necesarios para activar la microventilación WindFree o el generador Nanoe-X de forma independiente.",
+      "Busca siempre la referencia exacta en la etiqueta lateral o inferior de la unidad interior del split (por ejemplo, AR09TXFCAWKNEU en Samsung o CS-Z25XKEW en Panasonic) y verifica que la foto del mando de reemplazo tenga exactamente los mismos botones dedicados que traía el equipo de fábrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el botón WindFree de mi mando Samsung?",
+      "answer": "Comprueba primero que el equipo está en modo Cool (icono de copo de nieve). El modo WindFree no se puede activar en modo Heat (Calor) ni en Auto. Si estás en Cool y sigue sin responder, revisa que las pilas tengan carga suficiente y que el sensor del split no esté bloqueado."
+    },
+    {
+      "question": "¿Gasta mucha luz dejar encendido el modo Nanoe-X de Panasonic todo el día?",
+      "answer": "No. Cuando funciona de manera autónoma sin frío ni calor (solo purificación), el compresor exterior permanece apagado y el ventilador interior junto al módulo Nanoe-X consumen alrededor de 20 a 25 vatios."
+    },
+    {
+      "question": "¿Un mando universal K-1028E sirve para Samsung WindFree o Panasonic?",
+      "answer": "Sirve para encender, apagar, cambiar la temperatura y la velocidad básica del ventilador, pero no te permitirá activar las funciones propietarias como WindFree o Nanoe-X."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

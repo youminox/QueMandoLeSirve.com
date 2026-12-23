@@ -1,0 +1,267 @@
+{
+  "id": 74,
+  "slug": "mando-aire-acondicionado-fujitsu-ar-reb1e",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando Fujitsu AR-REB1E y AR-RY12: Repuesto Directo y General",
+  "metaDescription": "Analizamos los mandos compatibles Fujitsu AR-REB1E y AR-RY12 para splits Fujitsu, General, Hiyasu y Fuji Electric: cómo saber qué serie lleva tu equipo.",
+  "primaryKeyword": "mando fujitsu ar-reb1e ar-ry12",
+  "secondaryKeywords": [
+    "repuesto mando aire acondicionado general hiyasu",
+    "control remoto fujitsu inverter"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Fujitsu AR-REB1E",
+  "amazonBrandsModels": [
+    "Fujitsu AR-REB1E",
+    "Fujitsu AR-RY12",
+    "Fujitsu AR-RAH1E",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario Fujitsu General",
+    "compatibility": "Splits Fujitsu, General, Hiyasu y Fuji Electric (series ASYG / ASY / ASHA)",
+    "programming": "Sin código (plug & play directo en AR-REB1E y AR-RY12)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1729,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fujitsu AR-REB1E es el repuesto directo ideal para los splits modernos de Fujitsu, General, Hiyasu y Fuji Electric (series LLCE, LMCE y ASYG), funcionando al instante sin introducir códigos y conservando funciones clave como Powerful, Economy y 10°C Heat. Si tu equipo es de la generación anterior (series ASY / ASHA), el equivalente exacto es el AR-RY12 o AR-RAH1E. Para controlar varias marcas en casa, el universal One For All URC1035 cubre las funciones básicas.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos Fujitsu AR-REB1E, AR-RY12, AR-RAH1E y alternativa universal",
+    "headers": [
+      "Modelo",
+      "Compatibilidad principal",
+      "Marcas hermanas",
+      "Funciones específicas",
+      "Configuración",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Fujitsu AR-REB1E",
+        "Series ASYG-LLCE, LMCE, KPCA, KMTA (R-32 y R-410A recientes)",
+        "Fujitsu, General, Hiyasu, Fuji Electric",
+        "Powerful, Economy, 10°C Heat, Swing vertical",
+        "Ninguna (poner pilas y usar)",
+        "13 € – 22 € / $15 – $24"
+      ],
+      [
+        "Fujitsu AR-RY12",
+        "Series clásicas ASY, ASHA, ASYA (2006–2015)",
+        "Fujitsu, General, Fuji Electric",
+        "Coil Dry, Powerful, Economy, Timer semanal",
+        "Ninguna (poner pilas y usar)",
+        "14 € – 21 € / $16 – $23"
+      ],
+      [
+        "Fujitsu AR-RAH1E",
+        "Series ASYG-LMCA, LUCA y splits con sensor",
+        "Fujitsu, General, Hiyasu",
+        "Human Sensor, Outdoor Low Noise, Economy",
+        "Ninguna (poner pilas y usar)",
+        "15 € – 24 € / $17 – $26"
+      ],
+      [
+        "One For All URC1035",
+        "Universal aire acondicionado multimarca",
+        "Más de 500 marcas (incluye Fujitsu)",
+        "Solo básicos: Temp, Modo, Fan, Swing básico",
+        "Búsqueda por código o automática",
+        "15 € – 20 € / $17 – $22"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fujitsu AR-REB1E",
+      "badge": "Repuesto más vendido",
+      "bestFor": "Splits Fujitsu, General, Hiyasu y Fuji Electric de las gamas LLCE, LMCE y actuales R-32",
+      "signalType": "IR 38 kHz propietario Fujitsu General",
+      "compatibilityScope": "AR-REB1E, AR-REB2E, AR-REA1E, ASYG09/12/18LLCE y series KP/KM",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Funcionamiento inmediato sin programación de códigos",
+        "Botones directos Economy, Powerful y 10°C Heat",
+        "Control de flujo de aire Swing y orientación paso a paso (Set)",
+        "Compatible con las cuatro marcas del grupo Fujitsu General"
+      ],
+      "pros": [
+        "Cubre Fujitsu, General, Hiyasu y Fuji Electric sin distinción de marca",
+        "Tamaño compacto y diseño limpio sin tapa deslizante frágil",
+        "Mantiene el modo Economy y el arranque rápido Powerful"
+      ],
+      "cons": [
+        "La pantalla LCD no cuenta con luz nocturna integrada",
+        "No incluye selector de código A/B/C/D en unidades sin interruptor"
+      ],
+      "analysis": "El Fujitsu AR-REB1E se ha convertido en el mando de referencia para la mayoría de instalaciones domésticas de Fujitsu General en España y Latinoamérica durante la última década. Su mayor ventaja práctica es la transversalidad dentro del grupo: exactamente el mismo repuesto controla sin configurar nada equipos etiquetados como Fujitsu, General, Hiyasu o Fuji Electric que compartan el chasis de las series ASYG-LLCE, LMCE, KP o KM. En uso diario ofrece acceso inmediato a las funciones que realmente ahorran energía o mejoran el confort, como el botón Economy (que suaviza la curva de potencia del compresor inverter), el modo Powerful para enfriar o calentar una estancia en pocos minutos y la función 10°C Heat pensada para evitar heladas en segundas residencias durante el invierno. Sus botones de goma tienen buen recorrido y resisten bien el uso continuado, y su pantalla muestra con claridad temperatura, modo y velocidad del ventilador.",
+      "queryES": "mando aire acondicionado Fujitsu AR-REB1E",
+      "queryUS": "Fujitsu AR-REB1E remote control"
+    },
+    {
+      "name": "Fujitsu AR-RY12",
+      "badge": "Repuesto serie clásica",
+      "bestFor": "Splits Fujitsu, General y Fuji Electric anteriores a 2015 (series ASY / ASYA)",
+      "signalType": "IR 38 kHz propietario Fujitsu General",
+      "compatibilityScope": "AR-RY12, AR-RY13, AR-RY3, AR-RY4, AR-RY16 y series ASY / ASHA",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 21 € / $16 – $23",
+      "keySpecs": [
+        "Tapa deslizante inferior para reloj y temporizador semanal",
+        "Botón dedicado Coil Dry para secado interno de la batería",
+        "Teclas Powerful y Economy en el frontal",
+        "Compatible con gamas ASY09/12U y ASYA"
+      ],
+      "pros": [
+        "Mantiene el acceso a Coil Dry para evitar malos olores por humedad",
+        "Sustituye a casi toda la familia AR-RY sin necesidad de códigos"
+      ],
+      "cons": [
+        "Formato más ancho y clásico con tapa abatible",
+        "Algunas funciones de temporizador son menos intuitivas que en el AR-REB1E"
+      ],
+      "analysis": "Si tu split Fujitsu o General lleva instalado más de diez años y su mando original tenía tapa deslizante inferior, el AR-RY12 es el recambio exacto que buscas. Además de encender y regular la temperatura sin programación, conserva el botón Coil Dry, muy útil para hacer funcionar el ventilador unos minutos en modo secado y prevenir hongos y olores en la unidad interior.",
+      "queryES": "mando aire acondicionado Fujitsu AR-RY12",
+      "queryUS": "Fujitsu AR-RY12 remote control"
+    },
+    {
+      "name": "Fujitsu AR-RAH1E",
+      "badge": "Gamas con sensor",
+      "bestFor": "Splits Fujitsu ASYG-LUCA, LTCA o KMTA con sensor de presencia o bajo ruido exterior",
+      "signalType": "IR 38 kHz propietario Fujitsu General",
+      "compatibilityScope": "AR-RAH1E, AR-RAH2E, AR-RAF1E y gamas medias/altas con Human Sensor",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 24 € / $17 – $26",
+      "keySpecs": [
+        "Botón específico para activar o desactivar el sensor de presencia",
+        "Tecla Outdoor Unit Low Noise para reducir decibelios nocturnos",
+        "Programación horaria completa y modo Economy",
+        "Compatible con Fujitsu, General y Hiyasu equivalentes"
+      ],
+      "pros": [
+        "No pierdes el control del sensor de movimiento ni el modo silencioso exterior",
+        "Pantalla amplia y muy legible"
+      ],
+      "cons": [
+        "Algo más caro que el AR-REB1E estándar",
+        "En gamas básicas los botones del sensor no tienen efecto"
+      ],
+      "analysis": "Las series superiores de Fujitsu incorporan un sensor infrarrojo de presencia que reduce el rendimiento cuando la habitación queda vacía. El AR-RAH1E conserva ese botón específico y la reducción sonora de la unidad exterior, siendo la elección acertada si tu split pertenece a la gama media-alta LUCA o LTCA.",
+      "queryES": "mando aire acondicionado Fujitsu AR-RAH1E",
+      "queryUS": "Fujitsu AR-RAH1E remote control"
+    },
+    {
+      "name": "One For All URC1035",
+      "badge": "Universal fiable",
+      "bestFor": "Hogares con aires de varias marcas distintas o urgencias sin referencia exacta",
+      "signalType": "IR 38 kHz multimarca",
+      "compatibilityScope": "Más de 500 marcas de aire acondicionado (Fujitsu, Daikin, Mitsubishi, LG)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 20 € / $17 – $22",
+      "keySpecs": [
+        "Pantalla LCD con retroiluminación integrada",
+        "Búsqueda automática y lista de códigos específica para Fujitsu",
+        "Teclas de acceso rápido para frío y calor",
+        "Memoria permanente al cambiar pilas"
+      ],
+      "pros": [
+        "Incluye retroiluminación, algo de lo que carecen muchos mandos Fujitsu",
+        "Sirve si cambias de marca de split en el futuro"
+      ],
+      "cons": [
+        "No controla funciones exclusivas como 10°C Heat, Coil Dry ni Human Sensor",
+        "Requiere buscar e introducir el código correcto en la primera puesta en marcha"
+      ],
+      "analysis": "El One For All URC1035 es un mando universal de aire acondicionado mucho más sólido que los genéricos sin marca, destacando por su pantalla retroiluminada. Aun así, frente al AR-REB1E pierde botones propios de Fujitsu General, por lo que solo compensa si necesitas un único mando comodín para varias marcas en casa.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All URC1035 AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fujitsu-general-hiyasu-y-fuji-electric-comparten-mando",
+      "heading": "Fujitsu, General, Hiyasu y Fuji Electric: por qué usan el mismo mando",
+      "level": 2,
+      "paragraphs": [
+        "En España y buena parte de Europa es muy común ver splits con el logotipo de General, Hiyasu o Fuji Electric cuyo diseño plástico es idéntico al de un equipo Fujitsu. No es casualidad: todas esas enseñas pertenecen o comercializan máquinas fabricadas por el grupo japonés Fujitsu General Limited bajo distintas redes de distribución.",
+        "Esto simplifica enormemente la búsqueda de recambios. Si tienes un aire General o Hiyasu y no encuentras su referencia exacta, puedes comprar sin miedo un Fujitsu AR-REB1E o AR-RY12 equivalente a la forma de tu mando viejo. La placa electrónica receptora de la unidad interior utiliza exactamente el mismo protocolo infrarrojo de 38 kHz."
+      ],
+      "callout": {
+        "label": "Cómo evitar errores al pedir",
+        "text": "Fíjate en dos pistas infalibles: el código impreso en la parte trasera del mando viejo (AR-REB1E, AR-RY12, etc.) o la disposición de los botones. Si tu mando viejo no tiene tapa y muestra 'Economy' y '10°C Heat', te corresponde el AR-REB1E."
+      }
+    },
+    {
+      "id": "cuando-elegir-ar-reb1e-frente-a-ar-ry12",
+      "heading": "Diferencias prácticas entre el AR-REB1E y el AR-RY12",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos mandos comparten los comandos básicos de encendido y temperatura en muchas unidades, no son intercambiables al cien por cien en funciones avanzadas. El AR-RY12 pertenece a la generación de splits R-410A con nomenclatura ASY/ASYA, e incluye comandos específicos como Coil Dry.",
+        "El AR-REB1E, en cambio, corresponde a las series posteriores LLCE, LMCE y los equipos actuales con refrigerante R-32 (KP, KM). Sustituye la tapa corredera por una botonera directa mucho más cómoda y añade el acceso rápido a 10°C Heat. Comprar el modelo exacto que corresponde a la edad de tu split garantiza que el temporizador y el control de las lamas respondan al primer toque."
+      ],
+      "bullets": [
+        "Series ASYG-LLCE / LMCE / KPCA / KMTA: elige Fujitsu AR-REB1E.",
+        "Series ASY / ASYA / ASHA (anteriores a 2015): elige Fujitsu AR-RY12.",
+        "Series ASYG-LUCA / LTCA con sensor de movimiento: elige Fujitsu AR-RAH1E."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-split-no-pita-problema-de-canal-abcd",
+      "heading": "Qué hacer si el mando Fujitsu no pita: el truco del código A/B/C/D",
+      "level": 2,
+      "paragraphs": [
+        "Una situación desconcertante ocurre cuando instalas pilas nuevas en un mando Fujitsu AR-REB1E o AR-RY12, ves en la pantalla que el mando funciona, pero el split de la pared no emite ningún pitido. Antes de pensar que está defectuoso, comprueba si tu instalación tiene dos equipos en la misma sala configurados en canales IR distintos (A, B, C o D).",
+        "Fujitsu permite asignar un código de canal secundario a la unidad interior para que dos splits cercanos no se enciendan a la vez con un solo mando. Si tu unidad fue configurada en el canal B, C o D, un mando nuevo en el canal A por defecto será ignorado. En la mayoría de mandos Fujitsu basta con pulsar la combinación de cambio de código (habitualmente mantener MODE o TEMP mientras se presiona RESET con un clip) hasta que coincida con el canal de la máquina."
+      ]
+    },
+    {
+      "id": "limpieza-bateria-y-codigo-error-en-fujitsu",
+      "heading": "Mantenimiento y consulta de fallos desde el propio mando",
+      "level": 2,
+      "paragraphs": [
+        "Otra ventaja de comprar un repuesto dedicado como el AR-REB1E o el AR-RY12 frente a un mando universal genérico es la conservación del botón Test o Filter Reset. Cuando el piloto naranja de tu split Fujitsu parpadea para avisar de limpieza de filtros o de un fallo en el sensor, solo el mando específico permite resetear el aviso o forzar el modo de prueba de la placa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu mando Fujitsu",
+    "paragraphs": [
+      "Localiza la pegatina blanca en la parte inferior o lateral derecha de la unidad interior colgada en la pared. Si el código de modelo empieza por ASYG seguido de letras como LLCE, LMCE, KP o KM (o sus equivalentes en General, Hiyasu o Fuji Electric), el Fujitsu AR-REB1E es el repuesto directo correcto.",
+      "Si el equipo es más antiguo y empieza por ASY o ASHA, decántate por el AR-RY12 para no perder el temporizador ni la función Coil Dry. En ambos casos evitarás introducir códigos manuales y tendrás el aire funcionando en segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Fujitsu AR-REB1E sirve para un aire acondicionado General o Hiyasu?",
+      "answer": "Sí. Fujitsu, General, Hiyasu y Fuji Electric pertenecen al mismo grupo fabricante y utilizan exactamente el mismo protocolo infrarrojo en sus gamas equivalentes."
+    },
+    {
+      "question": "¿Hay que configurar algún código en el AR-REB1E o AR-RY12?",
+      "answer": "No. Son mandos dedicados que funcionan nada más colocar dos pilas AAA, sin necesidad de buscar códigos ni emparejar."
+    },
+    {
+      "question": "¿Qué hago si el mando nuevo enciende la pantalla pero el aire Fujitsu no responde?",
+      "answer": "Verifica primero con la cámara del móvil si el LED infrarrojo emite luz violeta al pulsar botones. Si emite luz pero el split no pita, es probable que la unidad esté configurada en el canal IR B, C o D en lugar del canal A estándar."
+    },
+    {
+      "question": "¿Puedo usar un mando universal en lugar del Fujitsu AR-REB1E?",
+      "answer": "Sí, modelos como el One For All URC1035 encienden el equipo y regulan temperatura y ventilador, pero perderás funciones propias como 10°C Heat, Economy o el reseteo de aviso de filtros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

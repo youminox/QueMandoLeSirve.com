@@ -1,0 +1,238 @@
+{
+  "id": 53,
+  "slug": "one-for-all-lg-urc4911",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "One For All URC4911 para TV LG: Análisis y Opiniones",
+  "metaDescription": "Reseña del One For All URC4911 diseñado específicamente para televisores LG OLED, NanoCell y LED: funciona sin códigos y controla también tu barra de sonido.",
+  "primaryKeyword": "one for all urc4911 lg",
+  "secondaryKeywords": [
+    "mando sustituto lg one for all",
+    "repuesto botones grandes lg tv"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de One For All URC4911",
+  "amazonBrandsModels": [
+    "One For All URC4911",
+    "LG AKB75095308",
+    "LG Magic Remote MR23GA",
+    "One For All Contour URC1210"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz + Aprendizaje IR (Learning)",
+    "compatibility": "Todos los televisores LG (OLED, QNED, NanoCell, UHD, LED) + barras de sonido",
+    "programming": "Sin códigos en TV LG; aprendizaje rápido para audio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El One For All URC4911 es el mejor sustituto infrarrojo de marca reconocida para televisores LG OLED, NanoCell, QNED y LED. Funciona nada más poner las pilas sin introducir códigos, ofrece botones más grandes y ergonómicos que los repuestos genéricos baratos, e incluye función de aprendizaje (Learning) para controlar también el volumen de tu barra de sonido o amplificador desde el mismo mando.",
+  "comparisonTable": {
+    "caption": "One For All URC4911 frente a sus rivales directos para televisores LG",
+    "headers": [
+      "Modelo",
+      "Tipo de señal",
+      "Función aprendizaje",
+      "Accesos directos",
+      "Puntero / Voz",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "One For All URC4911",
+        "IR 38 kHz",
+        "Sí (copia cualquier tecla IR)",
+        "Netflix, Prime Video, YouTube",
+        "No",
+        "17 € – 22 € / $18 – $24"
+      ],
+      [
+        "LG AKB75095308 / AKB75675304",
+        "IR 38 kHz",
+        "No",
+        "Netflix y Prime Video",
+        "No",
+        "8 € – 13 € / $9 – $14"
+      ],
+      [
+        "LG Magic Remote MR23GA",
+        "Bluetooth + IR + NFC",
+        "Control universal vía webOS",
+        "4 a 6 plataformas",
+        "Sí (giroscopio + mic)",
+        "35 € – 52 € / $38 – $55"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC4911",
+      "badge": "Protagonista recomendado",
+      "bestFor": "Usuarios de LG que buscan botones cómodos, durabilidad y control de barra de sonido por IR",
+      "signalType": "IR 38 kHz + Learning",
+      "compatibilityScope": "100 % televisores LG (LCD, LED, Plasma, NanoCell, QNED, OLED) + audio por aprendizaje",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "17 € – 22 € / $18 – $24",
+      "keySpecs": [
+        "Plug & Play inmediato sin configuración para cualquier televisor LG",
+        "Función Learning para copiar el volumen/mute de barras de sonido o decodificadores",
+        "3 botones de acceso directo (Netflix, Prime Video, YouTube)",
+        "Construcción robusta con teclas de goma de alto contraste y buen recorrido"
+      ],
+      "pros": [
+        "Controla TV LG y barra de sonido óptica en un solo mando sin depender de HDMI-CEC",
+        "Tacto de botones y acabado muy superior a las copias genéricas de 8 euros",
+        "Garantía de compatibilidad total con webOS y menús clásicos de LG"
+      ],
+      "cons": [
+        "No incluye puntero aéreo giroscópico ni micrófono para búsquedas por voz",
+        "Requiere apuntar al receptor IR del televisor (sin Bluetooth)"
+      ],
+      "analysis": "El One For All URC4911 resuelve el problema más habitual de los repuestos infrarrojos baratos: la sensación de plástico endeble y la incapacidad de manejar equipos de audio conectados por cable óptico. Al sacar el URC4911 de su blíster e insertar dos pilas AAA, ya controla el 100 % de las funciones de cualquier televisor LG, incluyendo la tecla Home de webOS, entradas HDMI, guía de canales, ajustes de imagen y tres accesos directos a Netflix, Prime Video y YouTube. Su gran baza frente al AKB75095308 es la función de aprendizaje infrarrojo: enfrentando tu antiguo mando de la barra de sonido al URC4911 durante unos segundos, puedes grabar los botones de Volumen +, Volumen - y Silencio para gobernar la barra sin levantar otro mando de la mesa. Además, sus teclas de volumen y cambio de canal son ligeramente más anchas y tienen un relieve marcado al tacto, lo que facilita su uso a oscuras o para personas mayores.",
+      "queryES": "One For All URC4911 mando LG",
+      "queryUS": "One For All URC4911 LG TV replacement remote"
+    },
+    {
+      "name": "LG AKB75095308 / AKB75675304",
+      "badge": "Opción más barata",
+      "bestFor": "Presupuestos ajustados que solo necesitan controlar el televisor LG sin barra de sonido",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores LG LED, NanoCell, QNED y OLED",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Formato idéntico al mando IR tradicional de LG",
+        "Sin códigos ni programación previa",
+        "Botones directos de Netflix y Prime Video",
+        "Teclado numérico completo"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que el One For All URC4911",
+        "Misma distribución exacta que los mandos LG clásicos de fábrica",
+        "Ligero y compacto"
+      ],
+      "cons": [
+        "No tiene aprendizaje IR para barras de sonido sin HDMI-CEC",
+        "Abundan copias de calidad irregular si no se elige bien el vendedor"
+      ],
+      "analysis": "El LG AKB75095308 es la alternativa lógica si tu televisor no está conectado a una barra de sonido por cable óptico y simplemente quieres gastar lo mínimo posible. Cumple igual de bien en navegación básica por webOS y TDT, aunque ofrece un acabado más sencillo y carece de la capacidad de clonar teclas de otros dispositivos.",
+      "queryES": "mando LG AKB75095308 original",
+      "queryUS": "LG AKB75095308 replacement remote"
+    },
+    {
+      "name": "LG Magic Remote MR23GA",
+      "badge": "Para puntero y voz",
+      "bestFor": "Smart TV LG 2021–2024 donde se valora el cursor en pantalla y dictado por voz",
+      "signalType": "Bluetooth + IR + NFC",
+      "compatibilityScope": "Televisores LG 2021 a 2024 compatibles con Magic Remote",
+      "powerOrBattery": "2× AA",
+      "priceRange": "35 € – 52 € / $38 – $55",
+      "keySpecs": [
+        "Puntero giroscópico en pantalla con rueda scroll central",
+        "Micrófono integrado para Alexa, Google y ThinQ",
+        "Emparejamiento Bluetooth sin línea de visión directa",
+        "NFC Magic Tap"
+      ],
+      "pros": [
+        "Navegación mucho más ágil en YouTube, navegador y contraseñas",
+        "No exige apuntar directamente al televisor",
+        "Incluye control universal integrado desde webOS"
+      ],
+      "cons": [
+        "Más del doble de caro que el One For All URC4911",
+        "Incompatibilidad Bluetooth en modelos LG anteriores a 2021"
+      ],
+      "analysis": "Si tu televisor LG venía con un Magic Remote y echas de menos mover el cursor con la muñeca o dictar búsquedas por voz, ningún mando puramente infrarrojo como el URC4911 podrá replicar esas dos funciones. En ese escenario, el MR23GA sigue siendo la inversión obligada para mantener intacta la experiencia original.",
+      "queryES": "LG Magic Remote MR23GA original",
+      "queryUS": "LG Magic Remote MR23GA genuine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-ergonomia-urc4911",
+      "heading": "Diseño, tamaño de botones y ergonomía frente a un mando genérico",
+      "level": 2,
+      "paragraphs": [
+        "One For All diseñó la serie URC491x específicamente por marcas (URC4910 para Samsung, URC4911 para LG, URC4912 para Sony) con un objetivo claro: mejorar la ergonomía y la resistencia frente a los mandos clónicos económicos. La carcasa del URC4911 combina plástico ABS mate texturizado en la parte trasera con un frontal limpio donde cada grupo de teclas está bien separado.",
+        "Los botones de volumen, cambio de canal y la cruceta direccional tienen un tamaño generoso y un clic suave pero definido. Para personas mayores o para usar el mando en un salón con poca luz, esa diferenciación física evita pulsar por error los botones de salida o teletexto."
+      ]
+    },
+    {
+      "id": "senal-infrarroja-y-alcance",
+      "heading": "Rendimiento infrarrojo y compatibilidad con LG webOS",
+      "level": 2,
+      "paragraphs": [
+        "El URC4911 funciona por infrarrojos estándar de 38 kHz con un diodo emisor de amplio ángulo. Esto significa que responde con rapidez incluso a 8 metros de distancia y sin tener que apuntar con precisión milimétrica al marco inferior del televisor.",
+        "Es compatible tanto con televisores LG antiguos sin Smart TV como con toda la gama moderna con webOS (OLED, QNED, NanoCell y UHD). La tecla Home abre el lanzador inferior de aplicaciones, Settings accede directamente al menú lateral de imagen y sonido, y los tres botones dedicados lanzan Netflix, Prime Video y YouTube al instante."
+      ],
+      "bullets": [
+        "Compatible con todas las diagonales y años de televisores LG (2012–2025).",
+        "No requiere introducir códigos de 4 dígitos: viene preconfigurado de fábrica para LG."
+      ]
+    },
+    {
+      "id": "como-programar-barra-de-sonido",
+      "heading": "Cómo usar la función Learning para controlar tu barra de sonido",
+      "level": 2,
+      "paragraphs": [
+        "La característica que justifica pagar los pocos euros extra del URC4911 frente a un repuesto básico es el aprendizaje infrarrojo. Resulta especialmente útil si tienes una barra de sonido antigua conectada por cable óptico o un amplificador estéreo que no soporta HDMI-CEC.",
+        "El proceso tarda menos de un minuto y permite copiar cualquier botón de otro mando original:"
+      ],
+      "bullets": [
+        "Coloca el URC4911 y el mando de tu barra de sonido enfrentados sobre una mesa a unos 3 centímetros de distancia.",
+        "Mantén pulsados los botones Verde y Amarillo del URC4911 hasta que el LED parpadee dos veces.",
+        "Pulsa '975' en el teclado numérico; el LED parpadeará dos veces confirmando el modo aprendizaje.",
+        "Pulsa la tecla que quieres enseñar en el URC4911 (por ejemplo, Volumen +) y luego mantén pulsada la tecla Volumen + en el mando de tu barra hasta que el LED parpadee dos veces.",
+        "Repite con Volumen - y Mute, y finaliza manteniendo pulsado OK hasta que el LED parpadee dos veces."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si quieres borrar el aprendizaje de volumen para volver a controlar los altavoces internos del televisor LG, mantén pulsados Verde + Amarillo, marca '976' y pulsa dos veces la tecla que quieras restablecer."
+      }
+    },
+    {
+      "id": "para-quien-conviene-el-urc4911",
+      "heading": "Para quién conviene (y para quién no) el One For All URC4911",
+      "level": 2,
+      "paragraphs": [
+        "El URC4911 encaja perfectamente en tres perfiles: quienes buscan un mando duradero y cómodo para reemplazar un Magic Remote roto sin gastar 45 euros, hogares con personas mayores que prefieren botones grandes y fijos, y salones con barra de sonido externa donde se quiere unificar el control del volumen en un solo mando.",
+        "En cambio, si utilizas a diario la búsqueda por voz o navegas por webs y YouTube moviendo el cursor flotante de LG, echarás de menos el giroscopio y el micrófono de un Magic Remote original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica antes de comprar el One For All URC4911",
+    "paragraphs": [
+      "Dentro del segmento de mandos infrarrojos específicos para LG, el One For All URC4911 ofrece el mejor equilibrio entre calidad de materiales, respaldo de marca europea y versatilidad gracias a su modo de aprendizaje para equipos de audio. Cuesta entre 17 y 22 euros, una diferencia pequeña frente a los genéricos sin marca que se amortiza en tacto y fiabilidad a largo plazo.",
+      "Solo asegúrate de que tu barra de sonido funcione por infrarrojos (la inmensa mayoría lo hace) si planeas aprovechar la función Learning; si es una barra puramente Bluetooth sin receptor IR, no podrás clonar sus teclas, aunque podrás seguir controlándola si está conectada al televisor por HDMI ARC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El One For All URC4911 funciona con un LG OLED C1, C2, C3 o C4?",
+      "answer": "Sí. Controla todas las funciones principales, ajustes de imagen, entradas HDMI y aplicaciones de webOS mediante infrarrojos directos, sin necesidad de emparejamiento."
+    },
+    {
+      "question": "¿Tiene puntero en pantalla como el LG Magic Remote?",
+      "answer": "No. El URC4911 es un mando infrarrojo tradicional sin giroscopio ni Bluetooth; para moverte por los menús de Smart TV utilizarás las cuatro flechas de dirección y el botón OK central."
+    },
+    {
+      "question": "¿Qué pilas utiliza el URC4911 y cuánto duran?",
+      "answer": "Funciona con 2 pilas AAA (no incluidas normalmente en el paquete). Al ser un mando infrarrojo sin micrófono ni radio Bluetooth, un juego de pilas alcalinas suele durar más de un año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": 186,
+  "slug": "reprogramar-botones-netflix-apps-android-tv-button-mapper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Reprogramar los Botones de Netflix y Apps en Android/Google TV",
+  "metaDescription": "Cambia los botones inútiles de tu mando Sony, Xiaomi, TCL o Chromecast usando Button Mapper para abrir Plex, Spotify, Kodi o cambiar de entrada HDMI.",
+  "primaryKeyword": "reprogramar botones netflix mando android tv",
+  "secondaryKeywords": [
+    "cambiar funcion botones mando google tv button mapper",
+    "personalizar teclas control remoto"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre reprogramar botones netflix mando android tv",
+  "amazonBrandsModels": [
+    "Xiaomi XMRM-019",
+    "Amazon Alexa Voice Remote Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy (HID)",
+    "compatibility": "Android TV y Google TV (Sony Bravia, TCL, Xiaomi TV Box, Chromecast con Google TV)",
+    "programming": "Remapeo por software vía Accesibilidad (Button Mapper / tvQuickActions)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes reprogramar los botones de acceso directo (Netflix, Prime Video o YouTube) en Android TV y Google TV sin hacer root. Solo debes instalar una app de remapeo como Button Mapper desde Google Play Store, concederle permiso en Ajustes > Accesibilidad y asignar una acción nueva al toque corto, doble toque o pulsación larga.",
+  "comparisonTable": {
+    "caption": "Apps y métodos para remapear botones en mandos de Android TV y Google TV",
+    "headers": [
+      "Herramienta",
+      "¿Requiere ADB o PC?",
+      "¿Permite cambiar botón Netflix?",
+      "Acciones por pulsación",
+      "Coste"
+    ],
+    "rows": [
+      [
+        "Button Mapper",
+        "No (solo permiso de Accesibilidad)",
+        "Sí, en la mayoría de Sony, TCL y Xiaomi",
+        "1 toque, 2 toques, pulsación larga",
+        "Gratis (Pro ~5 € para apps/macros)"
+      ],
+      [
+        "tvQuickActions Pro",
+        "Opcional para funciones avanzadas",
+        "Sí, con alta compatibilidad en Google TV 12+",
+        "1 toque, 2 toques, pulsación larga + menú rápido",
+        "Pago único (~4 €)"
+      ],
+      [
+        "Alexa Voice Remote Pro (Hardware)",
+        "No (nativo en Fire OS)",
+        "Incluye 2 botones personalizables (1 y 2)",
+        "Mantener pulsado para asignar app/rutina",
+        "Incluido en el mando"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi XMRM-019",
+      "badge": "Mando Android TV Bluetooth",
+      "bestFor": "Televisores Xiaomi Mi TV, Xiaomi TV Box S y reproductores Android TV compatibles",
+      "signalType": "Bluetooth + IR para encendido",
+      "compatibilityScope": "Xiaomi Mi TV P1/Q1, Mi Box S 2nd Gen y Android TV genéricos",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Teclas dedicadas Netflix, Prime Video y Mi/PatchWall",
+        "Micrófono integrado para Asistente de Google",
+        "Reconocimiento rápido por Button Mapper vía HID",
+        "Emparejamiento Bluetooth presionando dos teclas"
+      ],
+      "pros": [
+        "Muy ligero y fácil de interceptar con apps de accesibilidad",
+        "Permite reasignar el botón PatchWall o Prime Video sin bloqueos",
+        "Excelente relación calidad-precio como mando de repuesto"
+      ],
+      "cons": [
+        "No tiene teclas dedicadas de avance rápido ni pausa directa",
+        "El plástico mate muestra marcas de uso con el tiempo"
+      ],
+      "analysis": "El Xiaomi XMRM-019 es uno de los mandos Bluetooth más agradecidos para personalizar con Button Mapper. Al enviar códigos de tecla estándar a través del perfil HID de Android, aplicaciones como Button Mapper o tvQuickActions detectan tanto el botón de Prime Video como el de PatchWall o el botón de micrófono, permitiéndote abrir Kodi, Plex, Tivimate o cambiar de entrada HDMI con una doble pulsación.",
+      "queryES": "mando xiaomi xmrm-019 original",
+      "queryUS": "xiaomi xmrm-019 remote control"
+    },
+    {
+      "name": "Amazon Alexa Voice Remote Pro",
+      "badge": "Botones programables nativos",
+      "bestFor": "Usuarios de Fire TV Stick que buscan botones personalizables sin instalar apps",
+      "signalType": "Bluetooth + IR 38 kHz",
+      "compatibilityScope": "Fire TV Stick 4K/Max, Fire TV Cube (no compatible de forma nativa con Android TV)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "34 € – 39 € / $34 – $39",
+      "keySpecs": [
+        "Dos botones programables nativos (1 y 2)",
+        "Retroiluminación automática activada por movimiento",
+        "Buscador de mando por sonido desde la app o Echo",
+        "Botón dedicado de auriculares Bluetooth"
+      ],
+      "pros": [
+        "No depende de permisos de accesibilidad ni actualizaciones de sistema",
+        "Retroiluminación muy útil en habitaciones a oscuras",
+        "Incluye buscador sonoro integrado"
+      ],
+      "cons": [
+        "Solo funciona plenamente dentro del ecosistema Amazon Fire TV",
+        "Los cuatro botones inferiores de streaming siguen siendo fijos"
+      ],
+      "analysis": "Si utilizas un Fire TV en lugar de Android TV puro, el Alexa Voice Remote Pro resuelve el problema de fábrica mediante dos teclas programables dedicadas (marcadas como 1 y 2). Manteniendo pulsada cualquiera de ellas durante cinco segundos, Fire OS guarda la aplicación actual o un comando de Alexa sin necesidad de software de terceros ni configuraciones complejas.",
+      "queryES": "mando amazon alexa voice remote pro",
+      "queryUS": "amazon alexa voice remote pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-remapeo-android-tv",
+      "heading": "Por qué se pueden cambiar estos botones (y qué pasa con Netflix)",
+      "level": 2,
+      "paragraphs": [
+        "Cada tecla de un mando Bluetooth o infrarrojo envía un código numérico interno (keycode) al sistema operativo Android TV o Google TV. Cuando pulsas el botón de YouTube o Prime Video, el sistema intercepta ese código y lanza el paquete de la aplicación correspondiente. Aplicaciones como Button Mapper se sitúan como un servicio de accesibilidad intermedio que captura ese código antes de que el sistema lo ejecute y lo sustituye por la acción que tú elijas.",
+        "El único matiz técnico aparece en televisores certificados con Android TV 11, 12 o Google TV recientes (especialmente ciertos modelos Sony Bravia y Chromecast), donde el fabricante protege el botón de Netflix a nivel de firmware del sistema. En esos casos concretos, el botón de Netflix no puede interceptarse con un toque corto estándar, pero sí suele funcionar con la opción 'Solución alternativa de botones' o remapeando teclas vecinas como Prime Video, YouTube, Disney+ o el botón de Entrada/TV."
+      ],
+      "bullets": [
+        "Un solo botón físico puede ejecutar hasta tres funciones distintas: toque simple, doble toque y pulsación larga.",
+        "El cambio es 100% reversible: si desinstalas Button Mapper o desactivas su servicio de accesibilidad, el mando vuelve a su comportamiento de fábrica."
+      ]
+    },
+    {
+      "id": "paso-a-paso-button-mapper",
+      "heading": "Configuración paso a paso con Button Mapper",
+      "level": 2,
+      "paragraphs": [
+        "Abre Google Play Store directamente en tu televisor Sony, TCL, Philips o Xiaomi y busca 'Button Mapper: Remap your keys'. Tras instalarla, ve a Ajustes del televisor > Sistema (o Preferencias del dispositivo) > Accesibilidad, busca Button Mapper en la sección de Servicios y actívalo. Sin este permiso, Android bloquea la lectura de teclas por seguridad.",
+        "Vuelve a abrir Button Mapper y selecciona 'Añadir botones' > '+ Añadir botones'. El sistema te pedirá pulsar la tecla física que deseas modificar. Pulsa, por ejemplo, el botón de Prime Video o el botón de colores que nunca usas. Verás aparecer un nuevo registro con el nombre del código de tecla (como KEYCODE_PROG_RED o BUTTON_12). Entra en él, activa el interruptor 'Personalizar' y elige qué quieres abrir en 'Toque único', 'Doble toque' o 'Pulsación larga'."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Deja el toque único como estaba o asígnale 'Silencio' / 'No hacer nada' si sueles pulsar el botón de Netflix por accidente al coger el mando a oscuras, y guarda la pulsación larga para abrir Plex, Kodi o Spotify."
+      }
+    },
+    {
+      "id": "usos-practicos-mas-alla-de-apps",
+      "heading": "Qué acciones útiles asignar además de abrir Plex o Spotify",
+      "level": 2,
+      "paragraphs": [
+        "Reprogramar botones no sirve únicamente para cambiar una plataforma de streaming por otra. En televisores donde el mando carece de botón directo de Silencio (Mute), Reproducción/Pausa o Cambio de entrada HDMI (como ocurre en el mando del Chromecast con Google TV o algunos Xiaomi), Button Mapper permite recuperar esas funciones perdidas.",
+        "Por ejemplo, puedes configurar una doble pulsación en el botón de silencio o en la tecla de YouTube para lanzar el menú de Entradas HDMI, activar el modo de imagen o incluso abrir el administrador de aplicaciones cerradas en segundo plano. Si tienes la versión Pro, también puedes mapear atajos de pantalla dividida o captura de pantalla."
+      ],
+      "bullets": [
+        "Cambiar de entrada HDMI rápido (ideal para pasar de Google TV a PS5 o Nintendo Switch).",
+        "Abrir directamente un reproductor multimedia local como Kodi, VLC o Plex.",
+        "Desactivar por completo una tecla molesta asignándole la acción 'No hacer nada'."
+      ]
+    },
+    {
+      "id": "solucion-si-el-sistema-bloquea-el-cambio",
+      "heading": "Qué hacer si tu televisor bloquea el servicio de accesibilidad",
+      "level": 2,
+      "paragraphs": [
+        "En algunos televisores TCL y Xiaomi con capas de ahorro energético agresivas, el sistema operativo cierra el servicio de accesibilidad de Button Mapper tras varios días en reposo. Si notas que el botón vuelve a abrir Netflix, entra en Ajustes > Aplicaciones > Acceso especial > Optimización de batería y excluye Button Mapper.",
+        "Si tras activar la accesibilidad el mando sigue ignorando el mapeo en el botón específico de Netflix, prueba la aplicación alternativa tvQuickActions Pro, que utiliza un método de escucha por ADB local capaz de capturar incluso teclas protegidas por el launcher de Google TV."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene cambiar de mando en lugar de remapear",
+    "paragraphs": [
+      "El remapeo por software con Button Mapper es la mejor solución gratuita si tu mando funciona bien y solo te estorban dos o tres botones de aplicaciones que no pagas. No te cuesta nada y te ahorra tener otro control remoto en el sofá.",
+      "Solo te conviene comprar un mando distinto si el teclado de goma está desgastado, si necesitas teclas numéricas físicas para TDT o listas IPTV, o si utilizas un Fire TV y prefieres la comodidad de botones programables por hardware como los del Alexa Voice Remote Pro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Activar Button Mapper en Accesibilidad ralentiza el televisor?",
+      "answer": "En modelos antiguos con poca memoria RAM (1 GB o menos) puede notarse un retardo mínimo al desplazarse por menús largos de forma continua. Para evitarlo, en Button Mapper activa la opción 'Solución alternativa de volumen' solo si es imprescindible y no remapees las flechas de dirección."
+    },
+    {
+      "question": "¿Funciona este truco en televisores Samsung (Tizen) o LG (webOS)?",
+      "answer": "No. Button Mapper es exclusivo para sistemas Android TV y Google TV. En Samsung y LG no existen servicios de accesibilidad que permitan instalar apps externas para interceptar los botones de Netflix o Prime Video."
+    },
+    {
+      "question": "¿Se pierden las teclas personalizadas si actualizo Android TV?",
+      "answer": "La configuración suele conservarse, pero tras una actualización mayor del sistema operativo Android suele desactivar por seguridad los permisos de Accesibilidad de apps de terceros. Solo tendrás que volver a activar el interruptor de Button Mapper en Ajustes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

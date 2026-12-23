@@ -1,0 +1,292 @@
+{
+  "id": 183,
+  "slug": "mandos-tv-control-por-voz-microfono",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos de TV con Control por Voz y Micrófono Integrado",
+  "metaDescription": "Compara los mejores mandos con micrófono para dictar búsquedas en YouTube y plataformas de streaming en televisores Samsung, LG, Sony, Xiaomi y Android TV.",
+  "primaryKeyword": "mandos tv control por voz microfono",
+  "secondaryKeywords": [
+    "control remoto con microfono google assistant alexa",
+    "mando voz smart tv android"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos tv control por voz microfono",
+  "amazonBrandsModels": [
+    "LG Magic Remote MR24GA",
+    "Sony RMF-TX800U",
+    "Samsung BN59-01312A",
+    "Xiaomi XMRM-019",
+    "WeChip G20S Pro BT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth Low Energy (BLE) para audio + IR para encendido",
+    "compatibility": "Smart TV LG webOS, Sony Google TV, Samsung Tizen, Xiaomi y Android TV Box",
+    "programming": "Emparejamiento Bluetooth obligatorio (el IR no transmite voz)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1912,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que el control por voz funcione en un televisor, el mando debe comunicarse por Bluetooth o RF 2.4 GHz, nunca solo por infrarrojos. El LG Magic Remote MR24GA y el Sony RMF-TX800U lideran en precisión de micrófono para sus respectivas marcas, el Samsung BN59-01312A destaca en televisores Tizen, mientras que el Xiaomi XMRM-019 y el WeChip G20S Pro BT son las mejores opciones para Android TV y cajas multimedia.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos de TV con micrófono integrado por plataforma",
+    "headers": [
+      "Modelo",
+      "Plataforma / Marca",
+      "Protocolo de voz",
+      "Asistente compatible",
+      "Función extra destacada"
+    ],
+    "rows": [
+      [
+        "LG Magic Remote MR24GA",
+        "LG webOS (2021–2025)",
+        "Bluetooth BLE",
+        "LG ThinQ / Alexa / Google",
+        "Puntero Air Mouse + NFC"
+      ],
+      [
+        "Sony RMF-TX800U",
+        "Sony Bravia Google TV",
+        "Bluetooth BLE",
+        "Google Assistant",
+        "Diseño compacto sin teclado numérico"
+      ],
+      [
+        "Samsung BN59-01312A",
+        "Samsung Smart TV Tizen",
+        "Bluetooth BLE",
+        "Bixby / Alexa (según modelo)",
+        "Botones metálicos de acceso directo"
+      ],
+      [
+        "Xiaomi XMRM-019",
+        "Xiaomi TV / Android TV / Mi Box",
+        "Bluetooth 5.0",
+        "Google Assistant",
+        "Alcance de 360° y micrófono claro"
+      ],
+      [
+        "WeChip G20S Pro BT",
+        "Universal Android TV / PC / Box",
+        "BT 5.0 + Dongle 2.4 GHz",
+        "Google Assistant",
+        "Retroiluminación + Giroscopio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Mejor para LG webOS",
+      "bestFor": "Televisores LG OLED, QNED, NanoCell y UHD recientes",
+      "signalType": "Bluetooth BLE + IR + NFC",
+      "compatibilityScope": "LG Smart TV webOS 6.0 / 22 / 23 / 24",
+      "powerOrBattery": "2× AA",
+      "priceRange": "34 € – 48 € / $36 – $50",
+      "keySpecs": [
+        "Micrófono de campo cercano optimizado para búsquedas en webOS",
+        "Puntero giroscópico en pantalla con rueda de desplazamiento",
+        "Chip NFC integrado para emparejamiento rápido con el móvil",
+        "Botones directos de Netflix, Prime Video, Disney+ y Alexa"
+      ],
+      "pros": [
+        "Captura la voz con claridad incluso con volumen moderado de fondo",
+        "Puntero mucho más ágil que pulsar flechas en teclados virtuales",
+        "Calidad de construcción oficial duradera"
+      ],
+      "cons": [
+        "Exclusivo para televisores LG compatibles con Magic Remote",
+        "Algo voluminoso comparado con mandos minimalistas"
+      ],
+      "analysis": "El LG Magic Remote MR24GA combina dos ventajas que transforman el uso diario de webOS: el micrófono integrado de alta sensibilidad y el puntero aéreo. Al mantener pulsado el botón del micrófono, puedes pedirle al televisor que abra una serie en Netflix, busque vídeos en YouTube o cambie el modo de imagen a Cine sin navegar por submenús. Además, la rueda central facilita desplazarse por guías de canales y resultados de búsqueda a toda velocidad. Ten en cuenta que los mandos genéricos baratos que imitan la forma del Magic Remote suelen carecer tanto del giroscopio real como del micrófono Bluetooth funcional.",
+      "queryES": "LG Magic Remote MR24GA original",
+      "queryUS": "LG Magic Remote MR24GA"
+    },
+    {
+      "name": "Sony RMF-TX800U",
+      "badge": "Mejor para Sony Bravia",
+      "bestFor": "Televisores Sony Bravia con Google TV y Android TV recientes",
+      "signalType": "Bluetooth BLE + IR",
+      "compatibilityScope": "Sony Bravia XR / X80K / X85K / X90K / A80K y superiores",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "Botón dedicado de Google Assistant con micrófono de baja latencia",
+        "Diseño ergonómico reducido sin bloque numérico clásico",
+        "Superficie fácil de limpiar con botones planos sellados",
+        "Emparejamiento rápido desde el menú de mandos de Google TV"
+      ],
+      "pros": [
+        "Integración nativa perfecta con el buscador universal de Google TV",
+        "Ligero, cómodo en mano y con muy buena respuesta táctil",
+        "Encendido infrarrojo instantáneo incluso tras cortes de luz"
+      ],
+      "cons": [
+        "Sin retroiluminación (presente solo en la gama superior RMF-TX900U)",
+        "No tiene teclas numéricas del 0 al 9 para cambiar canales de TDT rápido"
+      ],
+      "analysis": "Sony renovó por completo sus mandos con la serie RMF-TX800U, reduciendo el tamaño en un 30% respecto a los antiguos mandos largos de Bravia y priorizando el control por voz con Google Assistant. Al pulsar el botón del micrófono, el sistema atenúa automáticamente el audio de la película que estás viendo para captar tu voz con nitidez. Es la opción ideal si buscas un reemplazo original para un televisor Sony con Google TV o si quieres actualizar un mando Sony antiguo de solo infrarrojos para ganar búsquedas por voz.",
+      "queryES": "Sony RMF-TX800U mando original",
+      "queryUS": "Sony RMF-TX800U voice remote"
+    },
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Mejor para Samsung",
+      "bestFor": "Televisores Samsung QLED, UHD y Crystal con soporte Smart Remote",
+      "signalType": "Bluetooth + IR de encendido",
+      "compatibilityScope": "Samsung Smart TV series Q, RU, TU, AU, NU con Bluetooth",
+      "powerOrBattery": "2× AA",
+      "priceRange": "22 € – 35 € / $24 – $38",
+      "keySpecs": [
+        "Botón de micrófono lateral/superior para Bixby y comandos de voz",
+        "Interruptores metálicos basculantes para Volumen y Canal",
+        "Emparejamiento sencillo manteniendo Return + Play/Pause 3 segundos",
+        "Acabado ergonómico curvo muy resistente"
+      ],
+      "pros": [
+        "Alternativa muy fiable y económica frente a los modelos SolarCell",
+        "Botones de volumen y canal muy intuitivos al tacto sin mirar",
+        "Compatible con múltiples generaciones de Samsung Smart TV"
+      ],
+      "cons": [
+        "Las copias no oficiales baratas de este código suelen venir sin Bluetooth ni voz",
+        "No incluye panel solar ni carga USB-C"
+      ],
+      "analysis": "El Samsung BN59-01312A es uno de los mandos Smart Remote más equilibrados de la marca coreana. Sustituye los tradicionales botones de goma por palancas metálicas basculantes para subir el volumen o pasar canales, e integra un micrófono muy preciso en la parte superior. Al emparejarse por Bluetooth con televisores Samsung compatibles, permite dictar títulos en YouTube o pedirle al televisor que ajuste el temporizador de apagado. Al comprarlo, verifica siempre que especifique explícitamente 'con función de voz y Bluetooth', ya que existen réplicas solo IR con la misma carcasa.",
+      "queryES": "Samsung BN59-01312A mando original voz",
+      "queryUS": "Samsung BN59-01312A voice remote"
+    },
+    {
+      "name": "Xiaomi XMRM-019",
+      "badge": "Mejor Calidad-Precio Android",
+      "bestFor": "Televisores Xiaomi Mi TV, P1, Q1, A2 y dispositivos Google TV",
+      "signalType": "Bluetooth 5.0 + IR",
+      "compatibilityScope": "Xiaomi Smart TV, Mi Box S, Chromecast y Android TV genéricos",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 21 € / $16 – $23",
+      "keySpecs": [
+        "Botón dedicado de Google Assistant en la zona superior",
+        "Teclado numérico completo 0–9 para televisión tradicional",
+        "Conectividad Bluetooth de 360 grados con bajo consumo",
+        "Accesos directos a Netflix y Prime Video"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio con micrófono real funcional",
+        "Conserva los números físicos que muchos mandos modernos eliminan",
+        "Fácil de vincular en cualquier televisor con Android TV / Google TV"
+      ],
+      "cons": [
+        "Plástico mate sencillo sin retroiluminación",
+        "Los accesos directos de apps no son reprogramables de serie"
+      ],
+      "analysis": "El Xiaomi XMRM-019 destaca por ofrecer tanto control por voz con Google Assistant como un teclado numérico completo en un cuerpo ligero y económico. A diferencia de los mandos minimalistas de Samsung o Sony, te permite teclear directamente el canal de la TDT o dictar una búsqueda en YouTube desde el sofá sin tener que apuntar hacia el televisor. Funciona de maravilla en toda la gama de televisores Xiaomi (P1, A2, Q1E) y también puede vincularse como mando de repuesto Bluetooth en televisores TCL, Philips o cajas Android TV.",
+      "queryES": "Xiaomi XMRM-019 mando original",
+      "queryUS": "Xiaomi XMRM-019 bluetooth voice remote"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Mejor Universal Voz",
+      "bestFor": "TV Box Android, Nvidia Shield, proyectores Android y HTPC",
+      "signalType": "Bluetooth 5.0 + USB 2.4 GHz + IR Learning",
+      "compatibilityScope": "Android TV, Google TV, Nvidia Shield, Windows, cajas X96/Mecool",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Micrófono compatible con Google Assistant vía Bluetooth o USB 2.4 GHz",
+        "Teclas retroiluminadas para uso nocturno",
+        "Giroscopio de 6 ejes para mover un puntero en pantalla",
+        "Botón de encendido programable por infrarrojos"
+      ],
+      "pros": [
+        "Funciona incluso en dispositivos que no tienen Bluetooth integrado gracias al dongle USB",
+        "Incluye retroiluminación y puntero Air Mouse en el mismo precio",
+        "Permite clonar el botón de encendido del mando antiguo"
+      ],
+      "cons": [
+        "En algunas Smart TV de marca (Samsung/LG) el micrófono no es compatible",
+        "Requiere un puerto USB libre si se usa en modo 2.4 GHz"
+      ],
+      "analysis": "Si utilizas un reproductor Android TV Box, un proyector inteligente o una Nvidia Shield y necesitas añadir micrófono y retroiluminación sin gastar demasiado, el WeChip G20S Pro BT es la solución más versátil. Puedes conectarlo por Bluetooth directo para conservar libres los puertos USB, o bien usar su receptor inalámbrico de 2.4 GHz incluido para que funcione al instante como un micrófono y ratón aéreo sin configuraciones. Es especialmente útil para dictar búsquedas en Kodi, YouTube o Stremio sin pelearte con el teclado en pantalla.",
+      "queryES": "WeChip G20S Pro BT",
+      "queryUS": "WeChip G20S Pro BT voice air mouse"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-voz-requiere-bluetooth",
+      "heading": "Por qué los mandos con micrófono necesitan Bluetooth o 2.4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología infrarroja tradicional (IR) solo transmite códigos digitales muy breves y unidireccionales, como subir el volumen o pulsar un número. No tiene ancho de banda suficiente para digitalizar y enviar audio en tiempo real hacia el televisor.",
+        "Por esa razón, todos los mandos de TV con control por voz utilizan Bluetooth Low Energy (BLE) o un enlace de radiofrecuencia de 2,4 GHz para transmitir la señal del micrófono, reservando el diodo infrarrojo únicamente para encender el televisor cuando está en reposo profundo. Si compras un mando de repuesto barato que solo sea infrarrojo, el botón del micrófono será meramente decorativo y no funcionará."
+      ],
+      "callout": {
+        "label": "Cuidado con las réplicas económicas",
+        "text": "En plataformas de venta online abundan copias estéticamente idénticas a los mandos Samsung BN59 o LG Magic Remote por menos de 10 €. La gran mayoría carece de chip Bluetooth y micrófono real. Revisa siempre en la ficha técnica que incluya conectividad Bluetooth y función de voz."
+      }
+    },
+    {
+      "id": "compatibilidad-asistentes-voz",
+      "heading": "Google Assistant, Bixby o Alexa: qué debes comprobar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir un mando con micrófono, verifica qué asistente de voz soporta el sistema operativo de tu televisor. Un mando con el logotipo de Google Assistant no activará Bixby en un televisor Samsung Tizen, del mismo modo que el Magic Remote de LG está optimizado para webOS y su integración propia con ThinQ y Alexa.",
+        "En televisores Sony, TCL, Philips, Hisense o Xiaomi equipados con Android TV o Google TV, la compatibilidad entre marcas es mucho mayor: cualquier mando Bluetooth con perfil de audio HID estándar (como el Xiaomi XMRM-019 o el WeChip G20S Pro BT) suele ser reconocido por el sistema para dictar búsquedas en YouTube y plataformas de streaming."
+      ],
+      "bullets": [
+        "Samsung Tizen: requiere Smart Remote original o compatible certificado con protocolo Samsung Bluetooth.",
+        "LG webOS: requiere Magic Remote de la generación correspondiente al año de tu televisor (por ejemplo, MR24GA/MR23GA para modelos 2021–2025).",
+        "Android TV / Google TV: acepta tanto el mando original de la marca (Sony, Xiaomi) como mandos Bluetooth/2.4 GHz universales."
+      ]
+    },
+    {
+      "id": "como-emparejar-microfono-correctamente",
+      "heading": "Cómo emparejar el mando para que reconozca la voz",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual tras recibir un mando nuevo con micrófono es probarlo nada más poner las pilas y comprobar que enciende la tele y cambia el volumen, pero al pulsar el botón del micrófono aparece en pantalla el mensaje 'Mando no emparejado'. Esto ocurre porque el mando está enviando órdenes por infrarrojos y aún no ha establecido el enlace Bluetooth.",
+        "Para activar el micrófono debes completar el emparejamiento manual a menos de medio metro del televisor: en Samsung mantén pulsados Return + Play/Pause durante 3 segundos; en LG pulsa la rueda central OK apuntando a la pantalla; y en Sony o Xiaomi entra en Ajustes > Mandos y accesorios > Añadir accesorio mientras mantienes pulsada la combinación de emparejamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando de TV con micrófono",
+    "paragraphs": [
+      "El primer paso es confirmar que tu televisor admite control por voz. Muchos televisores económicos de gama de entrada incluyen sistemas operativos básicos sin Bluetooth integrado; en esos modelos, ningún mando Bluetooth podrá transmitir tu voz, a menos que conectes un dongle externo como un Fire TV Stick o un Google TV Streamer.",
+      "Si tu televisor es Samsung, LG o Sony y sí soporta voz de serie, prioriza siempre el modelo original de tu marca (LG MR24GA, Sony RMF-TX800U o Samsung BN59-01312A) para evitar incompatibilidades tras futuras actualizaciones de firmware. Si buscas un sustituto versátil para una tele Android TV, proyector o caja multimedia, el Xiaomi XMRM-019 ofrece el mejor equilibrio con teclas numéricas, mientras que el WeChip G20S Pro BT añade retroiluminación y puntero giroscópico por un precio muy contenido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo añadir control por voz a un televisor antiguo comprando uno de estos mandos?",
+      "answer": "No directamente en el televisor si el aparato no tiene Bluetooth ni asistente de voz en su sistema. Para tener control por voz en una tele antigua, necesitas conectar por HDMI un reproductor como Fire TV Stick, Chromecast con Google TV o un Android TV Box."
+    },
+    {
+      "question": "¿Por qué mi mando cambia de canal pero el botón del micrófono no hace nada?",
+      "answer": "Porque está funcionando únicamente por infrarrojos. Debes emparejarlo por Bluetooth con el televisor para que el audio del micrófono pueda transmitirse."
+    },
+    {
+      "question": "¿El mando Xiaomi XMRM-019 funciona en televisores Sony o TCL con Google TV?",
+      "answer": "Sí, al utilizar Bluetooth estándar de Android TV suele emparejarse sin problemas desde Ajustes > Mandos y accesorios, permitiendo usar las flechas, los números y el micrófono de Google Assistant."
+    },
+    {
+      "question": "¿Consumen más pilas los mandos con micrófono que los mandos normales?",
+      "answer": "Ligeramente más, ya que mantienen activa una conexión Bluetooth Low Energy y procesan audio cuando pulsas el botón de voz. Con pilas alcalinas de buena calidad suelen durar entre 6 y 10 meses de uso normal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

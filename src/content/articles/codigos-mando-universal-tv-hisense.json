@@ -1,0 +1,205 @@
+{
+  "id": 64,
+  "slug": "codigos-mando-universal-tv-hisense",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Hisense (VIDAA y Roku)",
+  "metaDescription": "Lista completa de códigos universales para pantallas Hisense VIDAA, Android TV y Roku TV, diferenciando los códigos según el fabricante del chasis.",
+  "primaryKeyword": "codigos mando universal tv hisense",
+  "secondaryKeywords": [
+    "programar control universal pantalla hisense",
+    "codigo hisense vidaa roku"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv hisense",
+  "amazonBrandsModels": [
+    "Hisense EN2B27",
+    "One For All URC4914"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR NEC / Roku IR (38 kHz)",
+    "compatibility": "Hisense VIDAA U, Android TV, Google TV y Roku TV",
+    "programming": "Código de 3, 4 o 5 dígitos según chasis"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos universales más efectivos para pantallas Hisense con sistema VIDAA o Android/Google TV son 3519, 1314 y 2183 en mandos de 4 dígitos, y 13519, 12183 o 14398 en controles de 5 dígitos. Si tu televisor es un Hisense Roku TV (habitual en México y EE. UU.), necesitarás los códigos de plataforma Roku: 14398, 12372 o 3061.",
+  "comparisonTable": {
+    "caption": "Códigos universales para televisores Hisense según sistema operativo y formato",
+    "headers": [
+      "Formato del mando",
+      "Hisense VIDAA / Android / Google TV",
+      "Hisense Roku TV (América)",
+      "Modelos antiguos / OEM Sharp"
+    ],
+    "rows": [
+      [
+        "3 dígitos",
+        "073, 148, 216",
+        "306, 519 (según marca)",
+        "011, 025, 048"
+      ],
+      [
+        "4 dígitos",
+        "3519, 1314, 2183",
+        "4398, 3061, 2372",
+        "0748, 0178, 1170"
+      ],
+      [
+        "5 dígitos",
+        "13519, 12183, 11314",
+        "14398, 12372, 13061",
+        "10748, 10178, 11170"
+      ],
+      [
+        "Reemplazo sin códigos",
+        "Hisense EN2B27 / One For All URC4914",
+        "Mando Roku TV genérico IR",
+        "Escaneo automático IR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hisense EN2B27 (Mando Original / Repuesto Directo)",
+      "badge": "Plug & Play VIDAA",
+      "bestFor": "Televisores Hisense VIDAA Smart TV vendidos en España y Latinoamérica",
+      "signalType": "IR (38 kHz nativo Hisense)",
+      "compatibilityScope": "Series Hisense A, B, ULED, VIDAA U3/U4/U5/U6/U7",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $18",
+      "keySpecs": [
+        "No requiere códigos ni emparejamiento previo",
+        "Botones físicos dedicados para Netflix, YouTube y Prime Video",
+        "Teclas de acceso rápido a menú de imagen, sonido y TDT",
+        "Alcance infrarrojo de hasta 10 metros"
+      ],
+      "pros": [
+        "Precio económico inferior al de muchos mandos universales",
+        "Garantiza el 100 % de las teclas especiales de VIDAA",
+        "Funciona al instante al colocar las pilas"
+      ],
+      "cons": [
+        "No es compatible con televisores Hisense Roku TV",
+        "No incluye micrófono Bluetooth para comandos de voz"
+      ],
+      "analysis": "Para la gran mayoría de pantallas Hisense con sistema operativo VIDAA, el repuesto EN2B27 es la solución más rápida y barata. Al utilizar exactamente los códigos infrarrojos internos de fábrica, evita el problema habitual de los mandos universales donde funcionan el volumen y los canales pero falla la tecla Home o el botón de cambio de entrada HDMI.",
+      "queryES": "Hisense EN2B27 mando original",
+      "queryUS": "Hisense EN2B27 replacement remote"
+    },
+    {
+      "name": "One For All URC4914 (Reemplazo Universal Hisense)",
+      "badge": "VIDAA y Android",
+      "bestFor": "Televisores Hisense recientes con opción de aprender botones de barra de sonido",
+      "signalType": "IR (Hisense + Aprendizaje IR)",
+      "compatibilityScope": "Hisense LCD, LED, QLED, MiniLED, VIDAA y Android TV",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Preprogramado para pantallas Hisense sin meter códigos",
+        "Función de aprendizaje IR para copiar botones de otro mando",
+        "4 teclas directas para plataformas de streaming",
+        "Soporte técnico europeo con base de datos actualizada"
+      ],
+      "pros": [
+        "Plásticos más resistentes que los clones genéricos de Hisense",
+        "Permite controlar el volumen de una barra de sonido mediante aprendizaje",
+        "Cubre tanto modelos VIDAA como Android/Google TV"
+      ],
+      "cons": [
+        "Sin control por voz Bluetooth",
+        "No compatible con versiones Hisense Roku TV de Norteamérica"
+      ],
+      "analysis": "El One For All URC4914 está diseñado específicamente para pantallas Hisense, por lo que no exige buscar códigos de 4 o 5 dígitos en un manual. Su valor añadido frente a un repuesto genérico está en la calidad de la cruceta de navegación y en la capacidad de aprender comandos IR de un equipo de sonido externo.",
+      "queryES": "One For All URC4914 mando Hisense",
+      "queryUS": "One For All Hisense replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-hisense-vidaa-y-hisense-roku",
+      "heading": "Por qué un código de Hisense VIDAA no funciona en Hisense Roku TV",
+      "level": 2,
+      "paragraphs": [
+        "Hisense es uno de los fabricantes que más confusión genera al programar un control remoto universal porque utiliza plataformas electrónicas completamente distintas según el sistema operativo del televisor. En España y gran parte de Sudamérica, casi todos los modelos incorporan el sistema propietario VIDAA o Android/Google TV, que responden al juego de códigos infrarrojos clásico de Hisense (como 3519, 1314 o 2183).",
+        "En cambio, en México, Estados Unidos y Canadá es muy común encontrar pantallas Hisense con Roku TV integrado. Aunque en el marco inferior ponga Hisense, la placa base y el receptor infrarrojo siguen el estándar de Roku, idéntico al de un TCL Roku TV o un Insignia Roku TV. Por eso, si intentas meter el código 3519 en un Hisense Roku TV, el televisor lo ignorará por completo y deberás usar códigos de Roku como 14398, 4398 o 2372."
+      ],
+      "bullets": [
+        "Si al encender la tele aparece el logo VIDAA o Google TV: usa 3519, 1314 o 2183.",
+        "Si la pantalla de inicio muestra mosaicos morados de Roku TV: usa 14398, 4398 o 3061.",
+        "En modelos antiguos fabricados entre 2012 y 2015: prueba 0748 o 10748."
+      ]
+    },
+    {
+      "id": "como-programar-mando-universal-hisense",
+      "heading": "Cómo programar tu mando universal paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Enciende la pantalla Hisense desde el botón físico ubicado debajo del marco central o en la parte trasera derecha. Selecciona el modo TV en tu mando universal, mantén pulsado el botón SETUP (o MAGIC) hasta que el indicador LED parpadee dos veces o quede fijo e introduce el código correspondiente de la tabla.",
+        "Comprueba primero si el botón Power apaga el televisor. Después de encenderlo de nuevo, verifica tres funciones críticas: subir y bajar el volumen, mover las flechas por el menú y pulsar OK o Home. En Hisense es frecuente encontrar códigos parciales que encienden el televisor pero no abren la pantalla de aplicaciones; si te ocurre eso, repite el proceso con el siguiente código alternativo."
+      ],
+      "callout": {
+        "label": "Mandos de operadoras (Movistar, Totalplay, Izzi, Dish)",
+        "text": "Muchos usuarios intentan programar el mando de su decodificador de fibra o cable para controlar también la TV Hisense. Si el mando de tu operadora es anterior a 2018 y no incluye la marca Hisense en su lista, utiliza la búsqueda automática (Auto Search), ya que los códigos nuevos como 13519 no existían en memorias antiguas."
+      }
+    },
+    {
+      "id": "escaneo-automatico-cuando-fallan-codigos",
+      "heading": "Escaneo automático cuando tu mando no tiene el código de Hisense",
+      "level": 2,
+      "paragraphs": [
+        "Hisense creció rápidamente en cuota de mercado durante los últimos años, por lo que algunos mandos universales económicos fabricados hace tiempo no listan la marca en su folleto impreso, aunque sí pueden contener el código bajo otro fabricante OEM (como Sharp o Haier).",
+        "Con el televisor encendido, activa el modo de búsqueda automática de tu mando universal (normalmente manteniendo pulsado SETUP hasta que quede fijo el LED y pulsando Power o Channel+ cada segundo mientras apuntas al sensor inferior del televisor). En cuanto la pantalla se apague, pulsa OK o SETUP para fijar el código encontrado."
+      ]
+    },
+    {
+      "id": "problemas-frecuentes-sensor-ir-hisense",
+      "heading": "Dónde está el sensor infrarrojo en pantallas Hisense y fallos comunes",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de televisores Hisense ULED y LED de marco fino, el receptor infrarrojo está integrado justo en la pequeña protuberancia inferior central donde brilla el piloto rojo de espera (standby). Si colocas una barra de sonido o un decodificador justo delante del centro de la tele, bloquearás la señal del mando universal.",
+        "También conviene saber que los mandos originales con micrófono de gamas altas Hisense (como la serie ERF3) usan Bluetooth para la voz, pero mantienen el envío por infrarrojos para el encendido. Por tanto, nunca necesitas emparejar nada por Bluetooth para que un mando universal básico controle tu pantalla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir un reemplazo directo en lugar de seguir probando códigos",
+    "paragraphs": [
+      "Un mando universal programado por códigos es una solución estupenda si quieres unificar el control del televisor y el decodificador en un solo aparato. No obstante, en televisores Hisense VIDAA y Google TV, los códigos genéricos suelen dejar sin función los accesos directos a fuentes HDMI o ajustes rápidos de imagen.",
+      "Si el mando universal que tienes en casa no logra abrir el menú Home o falla en las flechas de navegación, la alternativa más práctica y económica es comprar un reemplazo específico como el Hisense EN2B27 (para sistemas VIDAA) o el One For All URC4914, que ya vienen preprogramados de fábrica y funcionan al instante sin introducir ni un solo dígito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código universal más fiable para un televisor Hisense Smart TV?",
+      "answer": "En mandos de 4 dígitos, 3519 y 1314 son los más efectivos para modelos Hisense VIDAA y Android TV. En mandos de 5 dígitos, prueba primero 13519 o 12183."
+    },
+    {
+      "question": "¿Qué código debo usar si mi televisor es Hisense Roku TV?",
+      "answer": "Los modelos Hisense Roku TV utilizan la tabla infrarroja de Roku, no la de Hisense VIDAA. Prueba los códigos 14398, 12372 o 13061 en mandos de 5 dígitos, y 4398 o 3061 en mandos de 4 dígitos."
+    },
+    {
+      "question": "¿Puedo usar un mando de TV Samsung o LG en una pantalla Hisense?",
+      "answer": "No. Cada marca utiliza protocolos y frecuencias infrarrojas distintas (por ejemplo, Samsung usa NEC modificado y LG usa NEC propio). Solo funcionarán mandos universales multipropósito o repuestos compatibles con Hisense."
+    },
+    {
+      "question": "¿Por qué mi mando universal enciende la tele Hisense pero no abre Netflix?",
+      "answer": "Los códigos universales estándar de 3, 4 o 5 dígitos solo mapean comandos básicos (encendido, volumen, canales, flechas y menú). Para entrar en Netflix desde un mando universal, pulsa el botón Home o Smart y navega con las flechas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

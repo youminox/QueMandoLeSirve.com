@@ -1,0 +1,296 @@
+{
+  "id": 195,
+  "slug": "mandos-tv-carga-solar-bateria-recargable-usb-c",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-tv",
+  "title": "Mejores Mandos de TV sin Pilas: Carga Solar y Recargables USB-C",
+  "metaDescription": "Olvídate de comprar pilas AAA: analizamos los mejores mandos recargables por luz solar o USB-C para Smart TV y streaming (Samsung SolarCell, Siri Remote, Roku Pro).",
+  "primaryKeyword": "mandos tv carga solar bateria recargable usb-c",
+  "secondaryKeywords": [
+    "mando a distancia sin pilas",
+    "control remoto recargable tv streaming"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos tv carga solar bateria recargable usb-c",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "Apple TV Siri Remote 3rd Gen USB-C",
+    "Roku Voice Remote Pro 2nd Ed",
+    "SofaBaton X1S"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE / RF Wi-Fi Direct / IR 38 kHz",
+    "compatibility": "Smart TV Samsung, Apple TV 4K, Roku y equipos AV",
+    "programming": "Emparejamiento Bluetooth automático o app móvil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "11 min de lectura",
+  "wordCount": 2164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung SolarCell TM2360E lidera entre los mandos sin pilas gracias a su panel fotovoltaico trasero y puerto USB-C de respaldo. Si usas Apple TV, el Siri Remote de 3.ª generación con USB-C ofrece meses de autonomía con una sola carga, mientras que el Roku Voice Remote Pro 2.ª Ed. destaca por su retroiluminación y buscador acústico. Para controlar múltiples dispositivos de salón, el SofaBaton X1S con base recargable es la alternativa universal más completa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de mandos de TV sin pilas recargables",
+    "headers": [
+      "Modelo",
+      "Sistema de carga",
+      "Protocolo",
+      "Autonomía estimada",
+      "Compatibilidad principal"
+    ],
+    "rows": [
+      [
+        "Samsung SolarCell TM2360E",
+        "Panel solar + USB-C",
+        "Bluetooth LE + IR",
+        "Continua con luz ambiental",
+        "Smart TV Samsung (2021–2025)"
+      ],
+      [
+        "Apple TV Siri Remote 3rd Gen",
+        "USB-C (batería Li-ion)",
+        "Bluetooth 5.0 + IR",
+        "3 a 6 meses por carga",
+        "Apple TV 4K y HD + volumen TV IR"
+      ],
+      [
+        "Roku Voice Remote Pro 2nd Ed",
+        "USB-C (batería Li-ion)",
+        "Wi-Fi Direct + IR",
+        "2 a 3 meses por carga",
+        "Reproductores Roku y Roku TV"
+      ],
+      [
+        "SofaBaton X1S",
+        "USB-C (batería 1050 mAh)",
+        "Bluetooth + Wi-Fi + IR",
+        "45 a 60 días por carga",
+        "Universal (TV, AVR, proyectores, consolas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E (BN59-01432A)",
+      "badge": "Mejor carga solar",
+      "bestFor": "Propietarios de televisores Samsung QLED, Neo QLED y OLED que buscan olvidarse del cargador.",
+      "signalType": "Bluetooth LE / IR / Carga RF",
+      "compatibilityScope": "Televisores Samsung Smart TV Tizen desde 2021 en adelante (parcialmente compatible en 2018-2020 vía IR)",
+      "powerOrBattery": "Batería interna Li-ion recargable por panel solar trasero, luz artificial y puerto USB-C",
+      "priceRange": "35 € – 49 € / $39 – $55",
+      "keySpecs": [
+        "Panel fotovoltaico integrado en la carcasa trasera",
+        "Captación de radiofrecuencia (RF) de routers Wi-Fi cercanos",
+        "Puerto USB-C para carga rápida de emergencia",
+        "Micrófono integrado para Bixby, Alexa y comandos de voz"
+      ],
+      "pros": [
+        "Prácticamente autónomo si se apoya boca abajo cerca de una ventana o lámpara",
+        "Chasis fabricado con plástico reciclado ligero y muy resistente",
+        "Emparejamiento instantáneo con botones Play/Pausa + Volver"
+      ],
+      "cons": [
+        "Carece de teclado numérico físico para cambiar canales TDT directamente",
+        "No incluye cable USB-C en la caja"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E representa la evolución más madura del mando a distancia sin pilas desechables. A diferencia de las versiones anteriores con micro-USB, este modelo incorpora puerto USB-C y una celda solar capaz de aprovechar tanto la luz solar indirecta como la iluminación LED del salón. Además, integra una antena de recolección de radiofrecuencia que convierte las ondas del router Wi-Fi doméstico en microcargas de mantenimiento. En el uso diario, si acostumbras dejar el control remoto con el panel mirando hacia arriba sobre la mesa de centro, el nivel de batería raramente baja del 80 %. El envío de comandos principales se realiza por Bluetooth Low Energy, por lo que no necesitas apuntar a la pantalla, reservando el emisor infrarrojo de 38 kHz únicamente para el encendido inicial y el control básico de barras de sonido por HDMI-CEC o IR directo.",
+      "queryES": "Samsung SolarCell TM2360E mando original",
+      "queryUS": "Samsung SolarCell remote BN59-01432A USB-C"
+    },
+    {
+      "name": "Apple TV Siri Remote (3.ª generación USB-C)",
+      "badge": "Mejor acabado aluminio",
+      "bestFor": "Usuarios del ecosistema Apple TV 4K que valoran precisión táctil y durabilidad.",
+      "signalType": "Bluetooth 5.0 / IR",
+      "compatibilityScope": "Apple TV 4K (1.ª, 2.ª y 3.ª gen) y Apple TV HD; control IR de volumen en TV y receptores AV",
+      "powerOrBattery": "Batería recargable integrada mediante puerto USB-C inferior",
+      "priceRange": "59 € – 69 € / $55 – $59",
+      "keySpecs": [
+        "Cuerpo mecanizado en aluminio anodizado reciclado",
+        "Clickpad táctil con anillo exterior giratorio para avanzar fotograma a fotograma",
+        "Puerto USB-C compatible con cualquier cargador de móvil o portátil",
+        "Botón lateral dedicado para Siri y silenciado rápido"
+      ],
+      "pros": [
+        "Autonomía real de varios meses con una carga de apenas 30 minutos",
+        "El anillo táctil ofrece una navegación muy superior a la cruceta clásica",
+        "Controla el encendido y volumen del televisor o barra vía HDMI-CEC o infrarrojos"
+      ],
+      "cons": [
+        "No funciona como mando universal fuera del entorno Apple TV",
+        "El aluminio frío puede resultar resbaladizo sin funda de silicona"
+      ],
+      "analysis": "Con la tercera generación del Siri Remote, Apple sustituyó el conector Lightning por un puerto USB-C estándar, unificando el cableado del salón. Su batería de ion-litio gestionada por Bluetooth 5.0 ofrece una eficiencia sobresaliente: con un uso familiar de tres horas diarias, solo necesitarás conectarlo tres o cuatro veces al año. El clickpad central combina pulsación física en cinco direcciones con superficie capacitiva, permitiendo deslizar el pulgar sobre la línea de tiempo de películas o series con exactitud milimétrica. Respecto al control del televisor, el mando aprende automáticamente los códigos IR de volumen de televisores LG, Samsung, Sony o barras de sonido, o bien delega la tarea en el bus HDMI-CEC si tu pantalla está conectada por un puerto compatible. Es la referencia obligada si buscas un control remoto sólido, sin holguras ni tapas de pilas que se rompan.",
+      "queryES": "Apple TV Siri Remote 3 generacion USB-C",
+      "queryUS": "Apple TV Siri Remote 3rd Generation USB-C"
+    },
+    {
+      "name": "Roku Voice Remote Pro (2.ª edición)",
+      "badge": "Mejor con retroiluminación",
+      "bestFor": "Quienes ven la tele a oscuras y pierden el mando entre los cojines del sofá.",
+      "signalType": "RF Wi-Fi Direct / IR",
+      "compatibilityScope": "Roku Streaming Stick, Roku Express, Roku Ultra y televisores Roku TV",
+      "powerOrBattery": "Batería recargable integrada por USB-C con indicador LED de carga",
+      "priceRange": "29 € – 35 € / $29 – $30",
+      "keySpecs": [
+        "Botones retroiluminados activados por movimiento al levantarlo",
+        "Buscador remoto perdido mediante comando de voz o botón en el dispositivo",
+        "Puerto USB-C con autonomía de hasta 3 meses por ciclo",
+        "Dos botones programables de acceso directo personalizable"
+      ],
+      "pros": [
+        "La retroiluminación evita errores al pulsar teclas en habitaciones oscuras",
+        "El altavoz interno emite un pitido fuerte para localizarlo rápido",
+        "Incluye encendido, volumen y silencio IR para casi cualquier TV"
+      ],
+      "cons": [
+        "Disponibilidad limitada en tiendas europeas frente a Estados Unidos y México",
+        "Elimina la toma de auriculares de 3,5 mm presente en la primera generación"
+      ],
+      "analysis": "La segunda edición del Roku Voice Remote Pro corrige la mayor carencia de los mandos compactos de streaming: la visibilidad nocturna y el cable micro-USB obsoleto. Al integrar un acelerómetro interno, las teclas se iluminan suavemente en cuanto tomas el control remoto de la mesa, apagándose segundos después para preservar la batería. Su puerto USB-C permite recargarlo con el mismo cargador del teléfono, logrando entre dos y tres meses de funcionamiento continuo según el uso de los comandos de voz manos libres. Al operar por Wi-Fi Direct con el reproductor Roku, responde desde cualquier ángulo sin línea de visión directa, mientras que su emisor infrarrojo integrado asume el encendido y el volumen del televisor o decodificador. Además, su función de localización sonora resulta práctica si suele deslizarse entre las mantas del sofá.",
+      "queryES": "Roku Voice Remote Pro 2nd Edition USB-C",
+      "queryUS": "Roku Voice Remote Pro 2nd Edition USB-C"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Mejor universal recargable",
+      "bestFor": "Salones con televisor, receptor AV, proyector y consola que requieren un solo mando sin pilas.",
+      "signalType": "Bluetooth / Wi-Fi / IR (vía Hub)",
+      "compatibilityScope": "Más de 500.000 dispositivos de más de 6.000 marcas (TV, AVR, proyectores, Nvidia Shield, Apple TV)",
+      "powerOrBattery": "Batería recargable integrada de 1050 mAh vía USB-C",
+      "priceRange": "179 € – 199 € / $169 – $189",
+      "keySpecs": [
+        "Hub emisor omnidireccional con dos repetidores IR externos",
+        "Pantalla OLED de alto contraste que se enciende al levantarlo",
+        "Rueda selectora lateral para cambiar de actividad o desplazarse por listas",
+        "Configuración completa y macros desde aplicación iOS y Android"
+      ],
+      "pros": [
+        "Reemplaza hasta 60 dispositivos distintos combinando IR, Bluetooth y Wi-Fi",
+        "Batería interna de larga duración recargable por USB-C",
+        "Permite encender proyector, bajar pantalla y activar barra de sonido en un clic"
+      ],
+      "cons": [
+        "Precio notablemente superior al de un mando dedicado de marca",
+        "Requiere dedicar unos 20 minutos iniciales a configurar las actividades en la app"
+      ],
+      "analysis": "Cuando un salón reúne televisor OLED, receptor de cine en casa, reproductor multimedia y consola, los mandos originales sin pilas se quedan cortos porque solo gobiernan un ecosistema. El SofaBaton X1S resuelve ese cuello de botella combinando un mando ergonómico con batería interna USB-C de 1050 mAh y un hub inalámbrico que concentra las órdenes infrarrojas, Bluetooth y de red local. En lugar de apuntar hacia el mueble de electrónica, el mando envía la orden por RF al hub, y este dispara los códigos IR correspondientes incluso con las puertas del mueble cerradas gracias a sus blasters incluidos. Su rueda lateral y pantalla OLED facilitan saltar entre actividades como Ver Cine o Jugar, ajustando automáticamente las entradas HDMI. Es el heredero natural de la gama Logitech Harmony para quienes exigen carga moderna por USB-C.",
+      "queryES": "SofaBaton X1S mando universal hub",
+      "queryUS": "SofaBaton X1S universal remote hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-carga-solar-rf",
+      "heading": "Cómo funciona la carga solar y por radiofrecuencia en un mando de TV",
+      "level": 2,
+      "paragraphs": [
+        "Un mando a distancia convencional con pilas alcalinas consume picos altos de corriente al emitir ráfagas infrarrojas de 38 kHz, motivo por el cual las baterías recargables tradicionales se agotaban rápido. Los mandos modernos sustituyen el infrarrojo constante por Bluetooth Low Energy (BLE), reduciendo el consumo energético en más de un 70 % y haciendo viable que un pequeño panel fotovoltaico mantenga la carga.",
+        "En modelos como el Samsung SolarCell, el panel trasero no necesita sol directo de exterior; está calibrado para aprovechar el espectro de bombillas LED domésticas y luz natural difusa. De forma complementaria, la recolección de radiofrecuencia (RF harvesting) capta energía residual en la banda de 2,4 GHz emitida por el router Wi-Fi del hogar, compensando la autodescarga nocturna de la celda de ion-litio."
+      ],
+      "bullets": [
+        "Coloca el mando boca abajo cuando no lo uses para exponer el panel trasero a la luz ambiental.",
+        "Evita dejarlo tras un cristal expuesto al sol directo de verano: el calor extremo degrada la batería interna.",
+        "Si la batería cae al 0 % tras meses guardado en un cajón, bastan 15 minutos por USB-C para recuperarlo."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un cargador USB-C estándar de 5V/1A es suficiente para cargar cualquier mando recargable; no requieren protocolos de carga rápida PD de alto voltaje."
+      }
+    },
+    {
+      "id": "diferencias-usb-c-vs-solar",
+      "heading": "Carga solar frente a batería USB-C: qué conviene según tu salón",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre un control remoto con panel solar o uno exclusivamente recargable por cable USB-C depende de la luminosidad de tu estancia y del ecosistema de tu televisor. En salones muy iluminados o con uso diurno frecuente, la carga solar elimina por completo la necesidad de enchufar cables durante años.",
+        "Por el contrario, si utilizas el televisor o proyector casi siempre de noche con persianas bajadas y luces tenues, un mando solar tardará en reponer energía y terminará dependiendo del puerto USB-C igualmente. En esos escenarios resulta más práctico un modelo USB-C con botones retroiluminados, como el Roku Voice Remote Pro, o una autonomía extendida como la del Siri Remote."
+      ],
+      "table": {
+        "caption": "Comparativa práctica entre tecnología solar y batería USB-C",
+        "headers": [
+          "Criterio",
+          "Mando Solar + USB-C",
+          "Mando solo USB-C"
+        ],
+        "rows": [
+          [
+            "Mantenimiento anual",
+            "Nulo en salones luminosos",
+            "2 a 4 cargas rápidas al año"
+          ],
+          [
+            "Uso en salas oscuras",
+            "Depende del puerto USB-C auxiliar",
+            "Óptimo, especialmente con teclas retroiluminadas"
+          ],
+          [
+            "Durabilidad de la celda",
+            "Muy alta al trabajar con microciclos",
+            "Alta (300 a 500 ciclos completos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-televisores-anteriores",
+      "heading": "Compatibilidad con televisores antiguos y riesgo de clones baratos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales al buscar un mando sin pilas es comprar un Samsung SolarCell esperando que funcione por Bluetooth en un televisor de 2016 o en una marca distinta como LG o Sony. Aunque el mando emite señal infrarroja básica para el botón de encendido, el resto de funciones avanzadas dependen del emparejamiento Bluetooth propietario del fabricante.",
+        "Asimismo, en tiendas online circulan réplicas económicas con la estética del mando solar cuyo panel trasero es una simple pegatina decorativa sin conexión eléctrica. Antes de comprar, verifica la referencia oficial grabada en el chasis (por ejemplo BN59-01432A en Samsung) y comprueba si tu televisor cuenta con receptor Bluetooth integrado."
+      ],
+      "bullets": [
+        "Revisa el año de fabricación de tu Smart TV en la etiqueta trasera antes de pedir un mando original.",
+        "Desconfía de mandos solares por debajo de 15 € que anuncien pilas AAA en la descripción técnica.",
+        "Si tu televisor es anterior a 2019 y no tiene Bluetooth, opta por un mando universal con hub como el SofaBaton."
+      ]
+    },
+    {
+      "id": "cuidado-bateria-interna-largo-plazo",
+      "heading": "Mantenimiento y vida útil de la batería integrada",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de ion-litio soldadas en el interior de estos mandos están diseñadas para superar los 5 años de uso cotidiano, siempre que se respeten márgenes térmicos razonables. Al consumir corrientes mínimas comparadas con un teléfono móvil, sufren mucho menos desgaste químico por ciclos de carga.",
+        "Para comprobar el estado real de la carga, los televisores Samsung muestran una notificación en pantalla y permiten consultarlo en el menú de Configuración > General y privacidad > Ahorro de energía. En Apple TV y Roku, el porcentaje exacto aparece dentro del apartado Mandos y dispositivos del menú del sistema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando recargable sin pilas",
+    "paragraphs": [
+      "Antes de decidirte por un modelo concreto, confirma el protocolo que exige tu equipo principal. Si buscas sustituir el mando de un Smart TV reciente de Samsung, el SolarCell TM2360E ofrece integración total sin configuraciones. Para cajas de streaming dedicadas, respeta el mando oficial de Apple o Roku porque los controles universales genéricos suelen perder las funciones de micrófono y búsqueda por voz.",
+      "Comprueba también que el conector sea USB-C y no micro-USB antiguo, especialmente en unidades de liquidación o primera generación. Por último, valora si necesitas retroiluminación física: si sueles ver películas con la luz apagada, los botones iluminados por movimiento marcan una diferencia mucho mayor en comodidad diaria que el propio ahorro en pilas alcalinas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la batería de un mando solar si lo uso en una habitación sin ventanas?",
+      "answer": "La batería interna de un mando solar cargado al 100 % dura entre 2 y 4 meses incluso en completa oscuridad. Además, incluye puerto USB-C para recargarlo en unos 20 minutos con el cargador del móvil."
+    },
+    {
+      "question": "¿Puedo usar un cargador de carga rápida de móvil para mi mando USB-C?",
+      "answer": "Sí. Los mandos recargables negocian la entrada estándar de 5V mediante el chip de gestión USB-C, por lo que no sufren daños al conectarse a cargadores de smartphones o tablets."
+    },
+    {
+      "question": "¿Se puede reemplazar la batería interna si se degrada con los años?",
+      "answer": "En la mayoría de mandos sellados como el Siri Remote o el Samsung SolarCell la batería va soldada o pegada y no está pensada para reemplazo doméstico, aunque su vida útil supera habitualmente los 5 a 7 años."
+    },
+    {
+      "question": "¿El Samsung SolarCell sirve para cualquier televisor Samsung?",
+      "answer": "Funciona de forma completa por Bluetooth en televisores Smart TV Samsung fabricados desde 2021. En modelos de 2018 a 2020 puede requerir comprobar compatibilidad Bluetooth o limitarse al control básico por infrarrojos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

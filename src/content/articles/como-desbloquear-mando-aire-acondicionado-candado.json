@@ -1,0 +1,224 @@
+{
+  "id": 49,
+  "slug": "como-desbloquear-mando-aire-acondicionado-candado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Desbloquear el Mando del Aire Acondicionado (Icono Candado)",
+  "metaDescription": "Combinaciones exactas por marca (flechas +/-, Temp arriba/abajo, botón Lock) para quitar el candado en pantalla cuando el mando del split no deja pulsar teclas.",
+  "primaryKeyword": "como desbloquear mando aire acondicionado candado",
+  "secondaryKeywords": [
+    "quitar bloqueo infantil control minisplit",
+    "botones mando clima bloqueados"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como desbloquear mando aire acondicionado candado",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Gree YAN1F1"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz bidireccional en pantalla",
+    "compatibility": "Splits y minisplits (Midea, Gree, Daikin, LG, Samsung, Mitsubishi)",
+    "programming": "Combinación de teclas (2 a 5 segundos) o botón físico Lock"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1529,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando aparece un icono de candado en la pantalla LCD del mando de tu aire acondicionado o minisplit, significa que el bloqueo infantil (Child Lock) está activado e impide enviar comandos infrarrojos. Para quitarlo en la mayoría de marcas (Midea, Gree, Carrier, Hisense), mantén pulsados a la vez los botones de subir y bajar temperatura (+ y - o flechas ▲ y ▼) durante 3 a 5 segundos hasta que el candado desaparezca.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Repuesto OEM común",
+      "bestFor": "Splits Midea, Carrier, Comfee, Mundoclima y Kaisai con bloqueo por doble pulsación",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados y minisplits de plataforma Midea (RG10A / RG10B)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $13 – $21",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada con indicador de candado",
+        "Bloqueo mediante combinación Boost + Clean o ▲ + ▼",
+        "Escala dual °C / °F seleccionable",
+        "Alcance infrarrojo de hasta 8 metros"
+      ],
+      "pros": [
+        "No requiere configuración si sustituye a un RG10 original",
+        "Botones de goma bien espaciados que evitan pulsaciones accidentales",
+        "Lectura clara de temperatura, modo y bloqueo en el display"
+      ],
+      "cons": [
+        "Las combinaciones ocultas varían ligeramente según la subrevisión del split",
+        "No incluye pilas en la mayoría de paquetes de repuesto"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es uno de los mandos más extendidos en Europa y Latinoamérica bajo distintas marcas blancas y fabricantes asociados como Carrier, Mundoclima, Comfee o Inventor. Su sistema de bloqueo infantil se activa con facilidad si alguien apoya el control remoto sobre el sofá o guarda el mando en un cajón presionando dos teclas a la vez. A diferencia de los modelos antiguos con interruptor deslizante, este controlador gestiona el candado por firmware interno: si el botón físico de silicona falla por suciedad o sulfatación en la placa, ninguna combinación responderá y tocará limpiar los contactos o reemplazar la unidad.",
+      "queryES": "mando aire acondicionado Midea RG10A B2S BGEF",
+      "queryUS": "Midea RG10A B2S BGEF air conditioner remote"
+    },
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Estándar Gree y OEM",
+      "bestFor": "Minisplits Gree, Daitsu, Lennox, York y Tosot con tecla dedicada o combo + / -",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Equipos Gree y marcas OEM fabricadas sobre chasis Gree",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "10 € – 16 € / $11 – $18",
+      "keySpecs": [
+        "Bloqueo y desbloqueo simultáneo pulsando + y - durante 2 segundos",
+        "Display LCD de alto contraste sin retroiluminación permanente",
+        "Modo I Feel integrado mediante sensor en el mando",
+        "Memoria de estado al cambiar baterías rápidamente"
+      ],
+      "pros": [
+        "Desbloqueo inmediato y muy predecible con los botones + y -",
+        "Carcasa rígida resistente a caídas cotidianas",
+        "Compatible directo sin códigos con decenas de marcas de climatización"
+      ],
+      "cons": [
+        "La pantalla no tiene luz de fondo en las versiones básicas",
+        "Si el receptor IR del split está bloqueado por otro fallo, el mando parece congelado"
+      ],
+      "analysis": "El Gree YAN1F1 equipa millones de equipos split de pared en España y América Latina. Su lógica de bloqueo es directa: al mantener presionadas simultáneamente las teclas de subir y bajar temperatura, el microcontrolador bloquea todo el teclado excepto esa misma combinación de salida, mostrando un pequeño candado cerrado en la esquina inferior de la pantalla. Es un repuesto económico y fiable cuando el mando original deja de responder por desgaste de la membrana conductiva.",
+      "queryES": "mando aire acondicionado Gree YAN1F1",
+      "queryUS": "Gree YAN1F1 air conditioner remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-el-candado",
+      "heading": "Por qué aparece el candado y qué bloquea exactamente",
+      "level": 2,
+      "paragraphs": [
+        "El icono del candado no indica una avería del compresor ni un error electrónico del split interior. Se trata de una función de seguridad llamada Child Lock o bloqueo infantil integrada en la placa lógica del propio mando a distancia. Su propósito es evitar que niños o pulsaciones involuntarias cambien la temperatura de consigna, el modo de frío a calor o apaguen la máquina durante la noche.",
+        "Mientras el candado permanece activo en el cristal líquido, el microprocesador del control remoto ignora cualquier pulsación de tecla y no emite ráfagas infrarrojas de 38 kHz por el diodo LED frontal. Por eso el equipo de pared ni pita ni reacciona, aunque las pilas estén completamente nuevas y la pantalla muestre la temperatura con total nitidez."
+      ],
+      "bullets": [
+        "El bloqueo reside en el mando a distancia, no en la unidad interior del aire acondicionado.",
+        "Si usas un segundo mando compatible o el control por Wi-Fi de la app del fabricante, el equipo seguirá obedeciendo.",
+        "En algunos modelos, el candado también aparece tras una caída fuerte si dos contactos internos quedan puenteados por humedad."
+      ]
+    },
+    {
+      "id": "combinaciones-desbloqueo-por-marca",
+      "heading": "Combinaciones exactas para quitar el candado según tu marca",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la pareja de botones de temperatura es el estándar mayoritario en la industria de la climatización, fabricantes como Midea, Daikin, Samsung o LG utilizan combinaciones propias o pequeños orificios empotrados. Consulta la tabla siguiente y mantén pulsadas las teclas indicadas de forma simultánea y continua, sin soltarlas antes de tiempo."
+      ],
+      "table": {
+        "caption": "Combinaciones de desbloqueo del icono candado por fabricante",
+        "headers": [
+          "Marca / Plataforma",
+          "Combinación de teclas",
+          "Tiempo de pulsación",
+          "Detalle clave"
+        ],
+        "rows": [
+          [
+            "Gree / Daitsu / York / Lennox",
+            "Botones + y - a la vez",
+            "2 a 3 segundos",
+            "El icono del candado parpadea y desaparece"
+          ],
+          [
+            "Midea / Carrier / Mundoclima",
+            "Temp ▲ y Temp ▼ a la vez (o Clean + Turbo)",
+            "3 a 5 segundos",
+            "En serie RG10 puede ser ▲ + ▼ o Clean + Boost"
+          ],
+          [
+            "LG (minisplit / Artcool)",
+            "Botón Lock dedicado o Light + Timer",
+            "3 segundos",
+            "Algunos modelos usan un orificio Reset/Lock"
+          ],
+          [
+            "Samsung (WindFree / AR)",
+            "Botones ▲ y ▼ (Temp) o Timer + Mode",
+            "3 a 5 segundos",
+            "En mandos con tapa, revisa bajo la compuerta"
+          ],
+          [
+            "Daikin (ARC480 / ARC470)",
+            "Temp ▲ + ▼ o botón Off Timer + Cancel",
+            "2 a 5 segundos",
+            "Si tiene icono de llave/candado, pulsa Mode + Temp"
+          ],
+          [
+            "Mitsubishi Electric / Heavy",
+            "Orificio físico ACL o botón Lock",
+            "Pulsación firme",
+            "Usa un clip sin punta para presionar ACL"
+          ],
+          [
+            "Hisense / Haier / TCL",
+            "Botones + y - o Mode + ▲",
+            "3 segundos",
+            "En Haier puede ser Fan + Swing simultáneos"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Pulsa ambos botones exactamente al mismo milisegundo. Si presionas primero el botón '+' y medio segundo después el '-', el mando interpretará una subida de temperatura (que está bloqueada) y no activará la rutina de desbloqueo."
+      }
+    },
+    {
+      "id": "metodos-alternativos-orificio-lock-y-reset",
+      "heading": "Mandos con orificio empotrado, tapa deslizante o bloqueo rebelde",
+      "level": 2,
+      "paragraphs": [
+        "No todos los controles remotos dependen de una combinación simultánea. Muchos mandos de Fujitsu, Mitsubishi Heavy Industries, Panasonic y modelos antiguos de LG incluyen un botón dedicado llamado Lock o un pequeño agujero marcado como ACL (All Clear) o Reset en la parte inferior del frontal o junto al compartimento de las pilas.",
+        "Para accionar un microinterruptor empotrado necesitas un palillo de madera o un clip metálico. Evita usar alfileres o agujas afiladas porque pueden perforar la membrana de silicona o dañar la pista de cobre de la placa PCB."
+      ],
+      "bullets": [
+        "Retira las pilas AAA durante 10 minutos completos: en mandos sin memoria EEPROM persistente, la descarga total de los condensadores borra el estado de bloqueo y devuelve el controlador a fábrica.",
+        "Pulsa cualquier botón durante 5 segundos mientras el mando está sin pilas para acelerar la descarga residual del circuito.",
+        "Comprueba que ninguno de los dos botones necesarios para desbloquear esté hundido o pegajoso por grasa o líquido derramado."
+      ]
+    },
+    {
+      "id": "comprobar-si-el-mando-emite-tras-desbloquear",
+      "heading": "Cómo verificar que el mando ya emite señal infrarroja",
+      "level": 2,
+      "paragraphs": [
+        "Una vez desaparece el candado de la pantalla, apunta la parte superior del mando hacia la cámara trasera o delantera de un teléfono móvil (en Android funciona casi cualquier cámara; en iPhone usa preferiblemente la cámara frontal porque la trasera suele llevar un filtro IR más estricto). Al pulsar el botón de encendido o cambiar de grado, deberías ver un destello violeta o blanco parpadeando en la pantalla del móvil.",
+        "Si el candado ya no está en el display pero sigues sin ver destello infrarrojo, el problema no era el bloqueo infantil sino unas pilas agotadas con voltaje insuficiente para alimentar el LED emisor (por debajo de 2,3 V en conjunto) o una soldadura fría en el diodo frontal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene sustituir el mando en lugar de seguir peleando con el bloqueo",
+    "paragraphs": [
+      "Si el candado se activa solo de forma aleatoria o las teclas de temperatura ya no hacen contacto al pulsarlas juntas, la goma conductiva interna ha perdido su recubrimiento de grafito. Puedes intentar limpiar la placa con alcohol isopropílico, pero si el desgaste es profundo, un mando original OEM o un universal de climatización cuesta menos de 18 euros y resuelve el fallo al instante.",
+      "Antes de comprar un repuesto, anota la referencia exacta impresa en la tapa trasera o dentro del hueco de las pilas (por ejemplo, RG10A, YAN1F1 o ARC480A1). Si no aparece ninguna etiqueta legible, un mando universal específico para aire acondicionado con búsqueda automática de códigos por marca cubrirá tanto el encendido como los modos de frío, calor y ventilación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Quitar las pilas desbloquea siempre el mando del aire acondicionado?",
+      "answer": "En la mayoría de mandos económicos y universales sí, siempre que esperes entre 5 y 15 minutos con las pilas fuera y pulses un botón para vaciar los condensadores. Sin embargo, algunos modelos recientes de Gree, Midea y Daikin guardan el estado de bloqueo en memoria no volátil y mantienen el candado al volver a poner las baterías."
+    },
+    {
+      "question": "Mi mando tiene el candado y además la pantalla está casi borrada, ¿qué hago?",
+      "answer": "Cuando los dígitos se ven muy tenues junto al candado, las pilas están por debajo del umbral mínimo de funcionamiento. Cambia ambas pilas AAA por unas alcalinas nuevas (no recargables de 1,2 V) antes de intentar la combinación de desbloqueo."
+    },
+    {
+      "question": "¿El candado del mando puede bloquear también los botones de la unidad interior?",
+      "answer": "No. El botón físico de encendido o emergencia situado bajo la carcasa frontal del split interior sigue funcionando con normalidad aunque el mando a distancia tenga el bloqueo infantil activado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

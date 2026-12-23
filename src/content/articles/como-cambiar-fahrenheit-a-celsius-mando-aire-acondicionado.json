@@ -1,0 +1,217 @@
+{
+  "id": 52,
+  "slug": "como-cambiar-fahrenheit-a-celsius-mando-aire-acondicionado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Cambiar de Grados Fahrenheit (°F) a Celsius (°C) en el Mando",
+  "metaDescription": "Si tu mando marca 70°F en lugar de 21°C, aquí tienes la combinación exacta de teclas para volver a grados Celsius en Midea, Gree, Daikin, LG, Samsung y Chunghop.",
+  "primaryKeyword": "como cambiar fahrenheit a celsius mando aire acondicionado",
+  "secondaryKeywords": [
+    "quitar grados f poner grados c minisplit",
+    "mando clima marca 72 grados"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como cambiar fahrenheit a celsius mando aire acondicionado",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "Midea RG10A(B2S)/BGEF"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz con cambio de escala en pantalla LCD",
+    "compatibility": "Midea, Gree, LG, Samsung, Daikin, Carrier, Hisense y universales Chunghop",
+    "programming": "Combinación de 2 teclas o pulsación prolongada con mando apagado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la pantalla de tu mando marca 68°F o 72°F en lugar de 20°C o 22°C, la escala se cambió accidentalmente a Fahrenheit. En la mayoría de marcas (Midea, Carrier, Gree, Hisense), apaga el mando si es necesario y mantén pulsados a la vez los botones '+' y '-' de temperatura (o ▲ y ▼) durante 3 segundos, o bien Mode + '-' en equipos Gree, hasta que el símbolo °F vuelva a °C.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Universal 1000 en 1",
+      "bestFor": "Reemplazar mandos de aire acondicionado perdidos con cambio sencillo de escala °C/°F",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 100 marcas de splits y minisplits (LG, Samsung, Daikin, Midea, Gree, Fujitsu)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "1000 códigos pregrabados con búsqueda automática y manual",
+        "Pantalla LCD retroiluminada con linterna LED superior",
+        "Cambio directo entre °C y °F manteniendo pulsados Temp ▲ + ▼",
+        "Soporte de temporizador de encendido y apagado"
+      ],
+      "pros": [
+        "Rescata casi cualquier split antiguo cuyo mando original ya no se fabrica",
+        "Pantalla grande y fácil de leer incluso de noche",
+        "Muy económico y disponible de forma inmediata"
+      ],
+      "cons": [
+        "No incluye funciones muy específicas de gama alta como brisa indirecta WindFree",
+        "El plástico es ligero frente a un mando original de fábrica"
+      ],
+      "analysis": "El Chunghop K-1028E es el mando universal para aire acondicionado más extendido del mercado. Su lógica interna trabaja nativamente en grados Celsius, pero permite alternar a Fahrenheit si se mantienen pulsados dos botones o tras un reinicio de pilas en ciertas revisiones. Si tu mando original tiene el botón de temperatura dañado y te resulta imposible devolverlo de °F a °C, este modelo universal se configura en menos de dos minutos buscando el código de tu split.",
+      "queryES": "Chunghop K-1028E mando universal aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    },
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Repuesto OEM estándar",
+      "bestFor": "Equipos Midea, Carrier, Comfee y Mundoclima con cambio simultáneo ▲ + ▼",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados y minisplits basados en electrónica Midea",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $13 – $21",
+      "keySpecs": [
+        "Cambio instantáneo °C / °F pulsando las dos flechas de temperatura 3 segundos",
+        "Display LCD retroiluminado de alto contraste",
+        "Botón Boost, Eco y limpieza automática integrados",
+        "Alcance infrarrojo estable hasta 8 metros"
+      ],
+      "pros": [
+        "Funciona sin programación en marcas asociadas a Midea",
+        "Teclas claras y separadas que reducen errores al tacto",
+        "Muestra la temperatura con precisión de 0,5 °C en modelos compatibles"
+      ],
+      "cons": [
+        "No sirve para marcas ajenas como Daikin o Mitsubishi Electric",
+        "Pilas no incluidas"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF incorpora un atajo muy cómodo para alternar escalas: basta mantener presionadas las dos flechas de temperatura durante tres segundos. Es frecuente que los usuarios cambien sin querer a Fahrenheit al intentar activar el bloqueo infantil, ya que ambas rutinas comparten botones similares según si el mando está encendido o apagado.",
+      "queryES": "mando aire acondicionado Midea RG10A B2S BGEF",
+      "queryUS": "Midea RG10A B2S BGEF remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-a-fahrenheit",
+      "heading": "Por qué tu mando ha pasado de golpe a grados Fahrenheit",
+      "level": 2,
+      "paragraphs": [
+        "Ver números como 68, 70 o 75 en la pantalla del aire acondicionado suele asustar a primera vista, pero el equipo no está averiado ni calentando a 70 grados reales. Los mandos a distancia de climatización se fabrican con firmware global para mercados como Estados Unidos (que usa Fahrenheit) y Europa o Latinoamérica (que usan Celsius).",
+        "Basta con pulsar dos teclas a la vez por accidente al recoger el mando o colocar pilas nuevas mientras se presiona un botón para que el microcontrolador conmute la escala de °C a °F. En muchos casos, la unidad interior de pared también cambiará su propio visor LED a Fahrenheit en cuanto reciba la siguiente orden infrarroja."
+      ]
+    },
+    {
+      "id": "tabla-combinaciones-por-marca",
+      "heading": "Cómo cambiar de °F a °C según la marca de tu aire acondicionado",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante asigna una combinación específica para evitar que el usuario cambie de escala en el uso diario. En algunas marcas debes hacerlo con el mando encendido; en otras (como Gree o Hisense), el mando exige estar apagado en pantalla (en modo espera) para aceptar el cambio."
+      ],
+      "table": {
+        "caption": "Combinaciones exactas para cambiar de grados Fahrenheit (°F) a Celsius (°C)",
+        "headers": [
+          "Marca / Modelo",
+          "Estado del mando",
+          "Combinación exacta",
+          "Duración"
+        ],
+        "rows": [
+          [
+            "Gree / Daitsu / York / Lennox",
+            "Mando APAGADO",
+            "Mode + botón '-' (bajar temp)",
+            "Pulsación simultánea breve o 2 s"
+          ],
+          [
+            "Midea / Carrier / Mundoclima",
+            "Encendido o apagado",
+            "Flechas ▲ y ▼ a la vez",
+            "3 segundos seguidos"
+          ],
+          [
+            "LG (minisplit / Dual Inverter)",
+            "Encendido",
+            "Botón Swing (o Room Temp) o °C/°F",
+            "Mantener 3 a 5 segundos"
+          ],
+          [
+            "Samsung (AR / WindFree)",
+            "Encendido",
+            "Botón Set / °C-°F o Temp ▲ + ▼",
+            "3 segundos"
+          ],
+          [
+            "Daikin (ARC470 / ARC480)",
+            "Encendido",
+            "Temp ▲ y Temp ▼ simultáneos",
+            "5 segundos"
+          ],
+          [
+            "Hisense / TCL / Haier",
+            "Mando APAGADO",
+            "Mode + botón '-' o ▲ + ▼",
+            "3 segundos"
+          ],
+          [
+            "Chunghop K-1028E (Universal)",
+            "Encendido",
+            "Temp ▲ y Temp ▼ a la vez",
+            "3 segundos (o botón oculto °C/°F)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de oro para Gree y clones",
+        "text": "En los mandos fabricados por Gree (muy comunes bajo marcas como Daitsu, Lennox, General Electric o Tosot), si pulsas Mode y '-' con la pantalla encendida no ocurrirá nada. Apaga primero el mando desde el botón rojo Power y, con la pantalla vacía o mostrando solo la hora, pulsa Mode y '-' exactamente al mismo tiempo."
+      }
+    },
+    {
+      "id": "equivalencia-rapida-y-pantalla-split",
+      "heading": "Qué pasa con el visor de la unidad interior y equivalencias rápidas",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de splits modernos, la pantalla LED de la unidad interior copia la escala que le envía el mando a distancia en cada trama infrarroja. Esto significa que en cuanto devuelvas el mando a grados Celsius (°C) y pulses una vez subir o bajar temperatura apuntando al equipo, el display de la pared volverá automáticamente a mostrar 21°C o 24°C.",
+        "Mientras logras aplicar la combinación, ten presente esta referencia rápida para no pasar frío ni disparar el consumo eléctrico: 68 °F equivalen a 20 °C, 72 °F equivalen a 22 °C y 75 °F equivalen a 24 °C."
+      ],
+      "bullets": [
+        "Si tu mando tiene un pequeño botón físico etiquetado como °C/°F o un orificio empotrado, presiónalo con un palillo de madera.",
+        "Si la combinación no responde, retira las pilas 5 minutos y vuelve a insertarlas sin tocar ninguna tecla frontal durante el proceso."
+      ]
+    },
+    {
+      "id": "diferencia-con-el-modo-calor",
+      "heading": "No confundas la escala Fahrenheit con el modo automático o calor",
+      "level": 2,
+      "paragraphs": [
+        "A veces el usuario ve un número alto y piensa que el aire está en modo calefacción, pero la pista definitiva está en la pequeña letra junto al dígito: si pone 'F' en lugar de 'C', el rango habitual del mando irá de 60°F a 86°F (equivalente a 16°C–30°C). Cambiar el modo de frío (copo de nieve) a calor (sol) nunca modifica la unidad de medida; solo el atajo de teclado del fabricante lo hace."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer si un botón falla y no puedes salir de Fahrenheit",
+    "paragraphs": [
+      "Para ejecutar cualquier combinación simultánea (como ▲ + ▼ o Mode + -) es imprescindible que ambos botones hagan buen contacto eléctrico sobre la placa del mando. Si una de las dos teclas está hundida, sucia o desgastada, el mando nunca detectará la doble pulsación y quedarás atrapado en grados Fahrenheit.",
+      "En esa situación puedes abrir el mando con cuidado para limpiar los contactos de grafito con alcohol isopropílico o sustituirlo directamente por un mando universal de climatización como el Chunghop K-1028E (por menos de 14 euros) o un repuesto OEM específico como el Midea RG10A."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué en mi mando Gree no funciona pulsar + y - a la vez para quitar Fahrenheit?",
+      "answer": "Porque en Gree la combinación + y - sirve para activar o quitar el bloqueo infantil (icono del candado). Para cambiar entre °F y °C en Gree debes apagar el mando desde el botón Power y pulsar Mode y '-' al mismo tiempo."
+    },
+    {
+      "question": "¿El mando marca grados Celsius pero la pantalla de la pared sigue en Fahrenheit?",
+      "answer": "Apunta el mando hacia la unidad interior y pulsa el botón de subir o bajar un grado para enviar una nueva señal IR completa. Si aun así el panel de la pared sigue en °F, desconecta el disyuntor (térmico) del aire acondicionado durante 2 minutos y vuelve a encenderlo."
+    },
+    {
+      "question": "¿Gasta más electricidad el aire acondicionado si está en Fahrenheit?",
+      "answer": "No. El compresor y los sensores de temperatura trabajan exactamente igual; solo cambia la unidad visual que se muestra en la pantalla. Lo único que debes vigilar es no poner 62°F pensando que son 22°C, porque 62°F equivalen a unos helados 16,5°C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

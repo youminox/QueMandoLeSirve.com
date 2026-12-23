@@ -1,0 +1,206 @@
+{
+  "id": 208,
+  "slug": "recuperar-control-equipo-musica-cadena-hifi-antigua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Recuperar el Mando de un Amplificador o Cadena Hi-Fi Antigua",
+  "metaDescription": "Cómo encontrar códigos IR para amplificadores vintage Pioneer, Technics, Denon, Marantz y Sony, y por qué la base de datos en la nube de SofaBaton rescata equipos de los 90.",
+  "primaryKeyword": "mando universal cadena musica hifi antigua",
+  "secondaryKeywords": [
+    "sustituir mando amplificador pioneer technics sony antiguo",
+    "codigos audio hifi"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre mando universal cadena musica hifi antigua",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "One For All Smart Control 5 URC7955"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (NEC, RC-5, SIRC según marca)",
+    "compatibility": "Amplificadores, receptores AV y cadenas Hi-Fi Pioneer, Technics, Denon, Marantz y Sony",
+    "programming": "Base de datos en la nube o códigos IR de audio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos universales básicos de supermercado suelen fallar con cadenas Hi-Fi de los años 90 porque sus memorias internas solo almacenan códigos de televisores modernos. Para recuperar el volumen motorizado y el selector de entradas en un amplificador Pioneer, Technics, Denon, Marantz o Sony antiguo, necesitas un mando conectado a una base de datos en la nube como SofaBaton U2 o un One For All con categoría Audio/AMP dedicada.",
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "El mejor para equipos vintage",
+      "bestFor": "Amplificadores estéreo, reproductores de CD y cadenas Hi-Fi de los años 80, 90 y 2000",
+      "signalType": "IR 38 kHz (alta potencia) + Bluetooth",
+      "compatibilityScope": "Más de 500.000 modelos en la nube incluyendo marcas clásicas Hi-Fi",
+      "powerOrBattery": "2× AA",
+      "priceRange": "55 € – 69 € / $59 – $69",
+      "keySpecs": [
+        "Configuración mediante app móvil buscando por modelo exacto (ej. Technics SA-EX140)",
+        "Rueda lateral y pantalla OLED para cambiar entre dispositivos",
+        "Permite reasignar cualquier tecla a entradas Phono, Tape, Tuner o CD",
+        "Botones retroiluminados al pulsar"
+      ],
+      "pros": [
+        "Incluye miles de perfiles de equipos Hi-Fi descatalogados hace décadas",
+        "Evita probar códigos de 4 dígitos a ciegas",
+        "Permite unificar el amplificador antiguo con un televisor moderno o streamer"
+      ],
+      "cons": [
+        "Precio superior al de un mando universal sencillo",
+        "Requiere un smartphone con Bluetooth para la configuración inicial"
+      ],
+      "analysis": "El SofaBaton U2 es la herramienta más eficaz cuando el mando original de un amplificador antiguo ha desaparecido y tampoco se fabrican réplicas exactas. En lugar de depender de una memoria física limitada en el propio chip del mando, descargas desde su aplicación móvil el perfil exacto buscando la marca y el número de chasis de tu cadena o receptor (por ejemplo, Sony STR-DE475 o Marantz PM6004). Su base de datos en la nube conserva códigos históricos de marcas como Technics, Kenwood, Onkyo, Aiwa o Yamaha, permitiéndote mapear funciones específicas como Phono, CD, Aux o Tape Monitor en botones físicos claros.",
+      "queryES": "SofaBaton U2 mando universal",
+      "queryUS": "SofaBaton U2 universal remote"
+    },
+    {
+      "name": "One For All Smart Control 5 URC7955",
+      "badge": "Alternativa económica con códigos AMP",
+      "bestFor": "Usuarios que prefieren programación clásica por códigos sin usar aplicaciones móviles",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores, barras, receptores AV y amplificadores (categoría AMP)",
+      "powerOrBattery": "4× AAA",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Categoría dedicada de Audio / Amplificador en su memoria",
+        "Búsqueda automática de códigos por marca",
+        "Macros de actividad (ej. encender tele y amplificador con una tecla)",
+        "Compatible con códigos clásicos RC-5 de Philips/Marantz"
+      ],
+      "pros": [
+        "No depende de aplicaciones ni cuentas en la nube",
+        "Buen alcance infrarrojo y teclas bien diferenciadas",
+        "Capaz de controlar hasta 5 aparatos distintos"
+      ],
+      "cons": [
+        "Algunos minicomponentes Aiwa o Technics muy antiguos pueden no tener teclas secundarias",
+        "Exige consultar la lista de códigos del manual para probar variantes"
+      ],
+      "analysis": "Si tu amplificador pertenece a una marca muy extendida en Europa como Denon, Marantz, Pioneer, Yamaha o Sony, el One For All Smart Control 5 (URC7955) suele resolver el problema por menos de la mitad que un mando con pantalla OLED. Incluye en su memoria interna un banco específico para receptores de audio y amplificadores estéreo (modo AMP), además de soporte para el protocolo RC-5 empleado históricamente por Marantz y Philips. Aunque no te dará acceso a funciones muy exóticas de un ecualizador gráfico antiguo, cubre sin problemas el encendido, el silencio y el control del potenciómetro motorizado de volumen.",
+      "queryES": "One For All Smart Control 5 URC7955",
+      "queryUS": "One For All Smart Control 5 URC7955"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-mandos-baratos-en-hifi",
+      "heading": "Por qué un mando universal barato no sirve para una cadena de música antigua",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de mandos universales económicos de gran superficie solo almacenan códigos de televisores y decodificadores TDT recientes. Cuando intentas hacer una búsqueda automática frente a un amplificador de los años 90, el mando recorre cientos de combinaciones pensadas para pantallas LCD y nunca llega a emitir los comandos de audio.",
+        "Además, los fabricantes de alta fidelidad utilizaban protocolos infrarrojos muy distintos entre sí. Marantz y Philips empleaban el protocolo RC-5 (codificación bifásica a 36 kHz con bit de alternancia), Sony usaba SIRC de 12, 15 o 20 bits a 40 kHz, mientras que Pioneer, Technics y Denon trabajaban con variantes propias de formato NEC o Kaseikyo. Un mando universal sin categoría dedicada de Audio/AMP raramente contiene esas tablas históricas."
+      ]
+    },
+    {
+      "id": "comprobar-si-el-equipo-tiene-receptor-ir",
+      "heading": "Paso 1: Verifica si tu amplificador vintage admite control remoto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier mando de repuesto, asegúrate de que tu equipo antiguo integraba realmente un receptor de infrarrojos. Muchos amplificadores de finales de los años 70 y principios de los 80 carecían de sensor IR, aunque tuvieran una estética moderna con indicadores LED.",
+        "Busca en el panel frontal una pequeña ventana oscura o rojiza marcada con las siglas 'IR', 'Remote Sensor' o 'SR'. En equipos modulares por componentes (típico de Technics, Pioneer o Kenwood de los 90), a veces el receptor infrarrojo no está en el amplificador, sino en el sintonizador de radio (Tuner) o en el reproductor de CD, y la señal viaja al amplificador mediante un cable trasero de sincronización llamado 'Control Bus' o 'System Remote'."
+      ],
+      "bullets": [
+        "Si ves una ruleta de volumen que gira sola (potenciómetro motorizado), el amplificador tiene receptor IR seguro.",
+        "En cadenas modulares Technics o Pioneer, revisa si falta el cable jack trasero entre el sintonizador y el amplificador."
+      ]
+    },
+    {
+      "id": "codigos-y-protocolos-por-marca-hifi",
+      "heading": "Protocolos y claves de compatibilidad en Pioneer, Technics, Denon, Marantz y Sony",
+      "level": 2,
+      "paragraphs": [
+        "Conocer la arquitectura de tu marca facilita enormemente encontrar el código correcto o saber si un repuesto actual de la misma firma es retrocompatible. Sony y Pioneer mantuvieron una coherencia notable durante casi dos décadas: un mando Sony moderno de receptor AV suele subir el volumen y cambiar entradas en un amplificador Sony ES de 1995.",
+        "En cambio, Technics (marca de Panasonic) utiliza códigos Kaseikyo de 48 bits que casi ningún mando universal básico reproduce con precisión, haciendo casi obligatorio recurrir a una base de datos en la nube como la de SofaBaton o buscar un clon específico por referencia."
+      ],
+      "table": {
+        "caption": "Protocolos IR históricos y compatibilidad en marcas Hi-Fi clásicas",
+        "headers": [
+          "Marca Hi-Fi",
+          "Protocolo IR habitual",
+          "Retrocompatibilidad con mandos actuales",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Pioneer",
+            "NEC (38 kHz / 40 kHz)",
+            "Alta en series VSX y A-Series",
+            "SofaBaton U2 o One For All (modo AMP)"
+          ],
+          [
+            "Technics",
+            "Panasonic Kaseikyo (48 bits)",
+            "Baja (códigos propios complejos)",
+            "SofaBaton U2 (búsqueda por modelo) o clon exacto"
+          ],
+          [
+            "Denon",
+            "Sharp / Denon 15-bit y Kaseikyo",
+            "Media-Alta en receptores AVR",
+            "SofaBaton U2 o repuesto Denon RC-series"
+          ],
+          [
+            "Marantz",
+            "Philips RC-5 / RC-5x (36 kHz)",
+            "Muy alta en volumen y entradas",
+            "One For All (modo AMP) o SofaBaton U2"
+          ],
+          [
+            "Sony",
+            "Sony SIRC (12/15/20 bits, 40 kHz)",
+            "Muy alta entre generaciones",
+            "Cualquier mando Audio Sony o universal con modo AMP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-si-no-existe-codigo",
+      "heading": "Qué hacer si el sensor IR está averiado o no encuentras el código",
+      "level": 2,
+      "paragraphs": [
+        "Si tras probar los perfiles en la nube de SofaBaton o los códigos de One For All el amplificador sigue sin responder, conviene descartar un fallo del propio fotodiodo receptor del equipo antiguo (algo habitual tras treinta años de polvo o condensadores secos en la fuente de espera). Si al pulsar el botón físico de encendido el equipo funciona perfecto, pero no reacciona ante ningún destello infrarrojo, el sensor frontal puede requerir limpieza interna o sustitución.",
+        "Cuando solo necesitas controlar el volumen desde el sofá para escuchar música desde un televisor o un móvil, existe un atajo muy práctico: conectar un pequeño receptor Bluetooth o streamer (como un WiiM Mini o un DAC con mando propio) a la entrada AUX o CD del amplificador, dejando el volumen del amplificador fijo a un nivel cómodo y regulando la intensidad desde el propio streamer."
+      ],
+      "callout": {
+        "label": "Truco práctico",
+        "text": "Si tu cadena Hi-Fi está conectada al televisor mediante un conversor de óptico a RCA, no olvides desactivar el volumen fijo en el televisor si este permite variar la salida, aunque lo ideal siempre es mover el potenciómetro real del amplificador para mantener la mejor relación señal-ruido."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un mando para un equipo de audio clásico",
+    "paragraphs": [
+      "Anota el modelo exacto serigrafiado en el frontal o en la chapa trasera del amplificador antes de buscar en Amazon. Si tu equipo es de Technics, Aiwa, Kenwood o JVC de los años 90, ahorra tiempo y ve directamente a un mando con base de datos en la nube como el SofaBaton U2, ya que permite buscar el modelo concreto en segundos y reasignar botones para las entradas Phono o Tape.",
+      "Para equipos Sony, Pioneer, Yamaha o Marantz, un mando universal tradicional con categoría dedicada de Audio/Amplificador como el One For All URC7955 suele bastar para recuperar encendido, volumen y selector de fuente sin depender de aplicaciones móviles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un mando de televisor Sony para subir el volumen de un amplificador Sony antiguo?",
+      "answer": "No directamente en modo TV porque los códigos SIRC de televisor y los de amplificador utilizan direcciones distintas. Sin embargo, si el mando del televisor es programable para audio o usas un mando universal en modo AMP, la compatibilidad entre generaciones de audio Sony es altísima."
+    },
+    {
+      "question": "¿Por qué en mi cadena modular por piezas solo tiene sensor IR el sintonizador o el reproductor de CD?",
+      "answer": "En los años 90 era muy común ahorrar costes montando un único receptor infrarrojo en uno de los módulos (normalmente el sintonizador o el amplificador principal) y comunicar el resto de aparatos mediante cables traseros de sincronización (System Control)."
+    },
+    {
+      "question": "¿Puedo usar el móvil con infrarrojos (Xiaomi/Redmi) para controlar mi amplificador antiguo?",
+      "answer": "Sí, aplicaciones como Mi Remote o SURE incluyen perfiles para amplificadores Pioneer, Sony, Denon y Yamaha. Es una prueba gratuita excelente para verificar que el sensor infrarrojo de tu equipo antiguo sigue vivo antes de comprar un mando físico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "mando-proyector-benq-rc02-optoma-br3075w"
+  ]
+}

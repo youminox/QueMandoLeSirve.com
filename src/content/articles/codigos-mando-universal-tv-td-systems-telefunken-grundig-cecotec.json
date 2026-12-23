@@ -1,0 +1,217 @@
+{
+  "id": 72,
+  "slug": "codigos-mando-universal-tv-td-systems-telefunken-grundig-cecotec",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos Universales para TV TD Systems, Telefunken, Grundig y Cecotec",
+  "metaDescription": "Resuelve la falta de código en marcas económicas europeas (TD Systems, Telefunken, Grundig, OK, Nevir y Cecotec) usando equivalencias Vestel y búsqueda auto.",
+  "primaryKeyword": "codigos mando universal td systems telefunken grundig cecotec",
+  "secondaryKeywords": [
+    "codigo mando universal tv ok schneider nevir",
+    "marcas blancas tv espana"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal td systems telefunken grundig cecotec",
+  "amazonBrandsModels": [
+    "One For All Contour TV URC1210",
+    "Meliconi Gumbody Light Digital"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (Vestel RC-5 / MStar / Skyworth / Arcelik)",
+    "compatibility": "TD Systems, Telefunken, Grundig, Cecotec, OK, Nevir y Schneider",
+    "programming": "Equivalencia de chasis / Búsqueda automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de mandos universales no listan TD Systems, Cecotec, OK o Nevir en su manual impreso porque estas marcas ensamblan placas base estándar de fabricantes como Vestel, Changhong, Skyworth o MStar. Para hacerlos funcionar, usa los códigos equivalentes de Vestel (1037, 2676), Telefunken o Bush (2125) en chasis turcos, o el código 0195/1223 en Grundig (Arcelik). Si tu modelo usa placa china MStar o Android TV, ejecuta la búsqueda automática.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All Contour TV URC1210",
+      "badge": "Mejor para marcas blancas",
+      "bestFor": "Televisores TD Systems, Telefunken, Grundig, Cecotec y OK en España",
+      "signalType": "IR 38 kHz + Aprendizaje IR",
+      "compatibilityScope": "Más de 700 marcas europeas y chasis Vestel / Arcelik / Changhong",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 17 € / $14 – $19",
+      "keySpecs": [
+        "Base de datos europea con códigos para TD Systems, Telefunken y Grundig",
+        "Búsqueda automática rápida (SimpleSet y escaneo completo)",
+        "Aprendizaje infrarrojo para clonar teclas de TDT o Source",
+        "Memoria permanente al sustituir las pilas"
+      ],
+      "pros": [
+        "Reconoce directamente placas Vestel, Arcelik y varios chasis chinos de TD Systems",
+        "Muy fácil de configurar incluso si la marca no aparece en el folleto",
+        "Teclas de volumen y canal de buen tamaño"
+      ],
+      "cons": [
+        "No controla funciones de voz en Cecotec o TD Systems con Android TV",
+        "Sin retroiluminación"
+      ],
+      "analysis": "El One For All Contour TV URC1210 es el mando universal más fiable cuando toca reemplazar el control de una marca blanca o económica vendida en España. Su ventaja clave reside en que su memoria no solo incluye marcas principales, sino también los códigos de los integradores OEM (Vestel, Changhong, Skyworth y Arcelik) que fabrican las placas para TD Systems, Telefunken, Grundig, OK, Schneider y Nevir. Además, su búsqueda automática recorre los protocolos europeos en pocos minutos cuando no conoces qué chasis monta exactamente tu televisor.",
+      "queryES": "One For All Contour TV URC1210",
+      "queryUS": "One For All URC1210"
+    },
+    {
+      "name": "Meliconi Gumbody Light Digital",
+      "badge": "Protección antigolpes",
+      "bestFor": "Segundas residencias, cocinas o casas con niños y televisores Grundig/Telefunken",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Televisores europeos (Grundig, Telefunken, TD Systems, Nevir, OK)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $16 – $21",
+      "keySpecs": [
+        "Cuerpo recubierto de goma blanda resistente a caídas",
+        "Base de datos italiana/europea optimizada para marcas de supermercado",
+        "Botones grandes de encendido, volumen y canales",
+        "Acceso web de consulta de códigos por modelo exacto de TV"
+      ],
+      "pros": [
+        "Soporta caídas frecuentes sin partir la carcasa ni la placa",
+        "Muy buena cobertura para Grundig, Telefunken y marcas de distribución española"
+      ],
+      "cons": [
+        "No incorpora aprendizaje tecla a tecla",
+        "Estética algo sobria"
+      ],
+      "analysis": "Meliconi mantiene una de las bases de datos mejor adaptadas al mercado europeo de televisores económicos. El Gumbody Light Digital combina esa compatibilidad con una funda de goma integrada que protege el cristal de cuarzo interno frente a golpes, convirtiéndose en una opción muy práctica para televisores de cocina o apartamento.",
+      "queryES": "Meliconi Gumbody Light Digital mando",
+      "queryUS": "Meliconi universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-secreto-de-las-marcas-blancas-vestel-arcelik-y-mstar",
+      "heading": "Por qué TD Systems, Cecotec, OK o Nevir no salen en el manual",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un televisor TD Systems, Cecotec, OK (MediaMarkt), Nevir o Schneider en España, la marca comercial que aparece en el frontal no diseña su propio protocolo infrarrojo. En su lugar, encarga el ensamblaje a grandes fabricantes OEM de Turquía o China que reutilizan el mismo chip receptor y el mismo juego de códigos en decenas de etiquetas distintas.",
+        "Conocer quién fabricó realmente tu televisor resuelve el 90 % de los bloqueos al programar un mando universal. Telefunken, muchas unidades de OK, Finlux, Hitachi europeo y algunos modelos de Toshiba comparten placas turcas de Vestel con protocolo RC-5 o NEC. Grundig pertenece al grupo Arcelik (Beko), por lo que responde a códigos Grundig/Beko. En cambio, TD Systems, Nevir y Cecotec combinan placas chinas de Changhong, Skyworth, HKC o KTC con procesadores MStar/Realtek."
+      ],
+      "bullets": [
+        "Telefunken / OK / Schneider (chasis Vestel): responden a códigos Vestel, Bush o Finlux.",
+        "Grundig (chasis Arcelik): usan códigos propios de Grundig y comparten tabla con Beko.",
+        "TD Systems y Nevir: alternan códigos de Changhong, Skyworth y Vestel según pulgadas y año.",
+        "Cecotec (gamas A-Series, V-Series, QLED): usan protocolos IR chinos estándar (Skyworth / KTC / Android TV IR)."
+      ],
+      "callout": {
+        "label": "Truco para identificar el chasis sin abrir la TV",
+        "text": "Fíjate en la distribución del menú de imagen o sintonización TDT. Si tiene barras azules o cuadrícula clásica con la palabra 'Vestel' o 'DTV' en la etiqueta trasera junto a un código tipo '17MB...', usa directamente códigos de Telefunken o Vestel."
+      }
+    },
+    {
+      "id": "tabla-codigos-marcas-economicas-europeas",
+      "heading": "Tabla de códigos y equivalencias por marca y chasis",
+      "level": 2,
+      "paragraphs": [
+        "Prueba los códigos de la siguiente tabla en el orden indicado. Si tu mando universal utiliza códigos de 3 o 5 dígitos en lugar de 4, consulta primero el apartado de Telefunken o Grundig en su folleto o utiliza el método de búsqueda automática descrito más abajo."
+      ],
+      "table": {
+        "caption": "Códigos de 4 dígitos y marcas equivalentes para TV económicas en Europa",
+        "headers": [
+          "Marca de TV",
+          "Chasis probable",
+          "Códigos 4 dígitos principales",
+          "Marcas equivalentes a probar en el manual"
+        ],
+        "rows": [
+          [
+            "Telefunken",
+            "Vestel (Turquía)",
+            "1037, 2676, 2125, 0698, 0109",
+            "Vestel, Bush, Hitachi (EU), Finlux"
+          ],
+          [
+            "Grundig",
+            "Arcelik / Beko",
+            "0195, 1223, 0556, 2127, 0037",
+            "Beko, Arcelik, Blaupunkt (EU antiguo)"
+          ],
+          [
+            "TD Systems",
+            "Changhong / Skyworth / Vestel",
+            "3434, 2125, 1037, 2676, 3668",
+            "Changhong, Skyworth, Polaroid, Haier"
+          ],
+          [
+            "Cecotec",
+            "Skyworth / KTC / MStar",
+            "3668, 3434, 2676, 4050",
+            "Skyworth, Changhong, Xiaomi (IR básico)"
+          ],
+          [
+            "OK. / Schneider",
+            "Vestel / MStar",
+            "1037, 2676, 2125, 3434",
+            "Telefunken, Vestel, SABA, Thomson"
+          ],
+          [
+            "Nevir / Engel",
+            "MStar / HKC / Vestel",
+            "2125, 1037, 3434, 0698",
+            "Vestel, Changhong, Akai (EU moderno)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-busqueda-automatica-sin-fallos",
+      "heading": "Cómo usar la búsqueda automática cuando ningún código entra",
+      "level": 2,
+      "paragraphs": [
+        "En marcas como Cecotec o TD Systems recientes (especialmente modelos Android TV o Google TV), muchos mandos universales antiguos no traen listado un código directo. La solución más efectiva es activar la búsqueda automática de frecuencias IR apuntando directamente al LED receptor del televisor.",
+        "Para hacerlo bien, enciende primero el televisor manualmente desde el botón físico trasero o inferior y déjalo en un canal de TDT o en la pantalla de inicio. Mantén pulsada la tecla SET o MAGIC de tu mando universal hasta que el piloto quede encendido, pulsa la tecla Power repetidamente (una vez cada segundo o segundo y medio, o deja que el mando escanee automáticamente según tu modelo) sin mover el brazo. En el instante en que el televisor se apague, pulsa OK o SET de inmediato para fijar el código en memoria. Si te pasas un paso por pulsar tarde, algunos mandos permiten retroceder pulsando Volumen - antes de guardar."
+      ]
+    },
+    {
+      "id": "limitaciones-en-televisores-cecotec-y-td-systems-con-android-tv",
+      "heading": "Qué esperar si tu Cecotec o TD Systems tiene mando Bluetooth con voz",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos modernos de Cecotec y TD Systems con Android TV o Google TV suelen incluir un mando Bluetooth con botón de Google Assistant. Aun así, prácticamente todos mantienen activo el receptor infrarrojo de 38 kHz en el bisel inferior para garantizar compatibilidad con mandos universales y sistemas de hostelería.",
+        "Con un mando universal IR programado mediante código equivalente o búsqueda automática podrás encender y apagar el televisor, subir y bajar el volumen, cambiar entradas HDMI y desplazarte por los menús de aplicaciones con la cruceta. Lo único que no funcionará será el micrófono de búsqueda por voz, ya que ese audio viaja exclusivamente por Bluetooth."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un mando que sí funcione en marcas económicas",
+    "paragraphs": [
+      "El error más habitual al comprar un mando para TD Systems, Cecotec, Grundig o Telefunken es adquirir un modelo universal muy antiguo de liquidación cuya base de datos terminó en 2012. Esos mandos no reconocen las tablas actuales de Changhong, Skyworth ni las revisiones recientes de Vestel.",
+      "Apuesta por un mando moderno de marca europea como el One For All Contour TV URC1210 o el Meliconi Gumbody Light Digital, que actualizan sus chips con los protocolos que realmente se venden en España. Si conservas el mando original aunque le fallen algunos botones, elegir un modelo con función de aprendizaje IR te permitirá copiar cualquier tecla rebelde como Source o Netflix en cuestión de segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué código pongo en mi mando universal para un televisor TD Systems?",
+      "answer": "Prueba primero 3434, 2125, 1037 y 2676. Si ninguno funciona, busca en el manual los códigos de Changhong o Skyworth, o inicia la búsqueda automática con la tele encendida."
+    },
+    {
+      "question": "¿Cuál es la marca equivalente a Telefunken y OK en mandos universales?",
+      "answer": "La mayoría de modelos vendidos en España usan chasis Vestel. Si Telefunken u OK no aparecen en tu manual, utiliza los códigos de Vestel, Bush, Finlux o Toshiba europeo (1037, 2676, 2125)."
+    },
+    {
+      "question": "¿Sirve un mando universal para un televisor Cecotec?",
+      "answer": "Sí para las funciones básicas (encendido, volumen, HDMI y cruceta de navegación), ya que conservan receptor infrarrojo. Debes usar la búsqueda automática o códigos Skyworth/Changhong si no aparece Cecotec en la lista."
+    },
+    {
+      "question": "¿Por qué en mi Grundig funcionan algunos botones y otros no?",
+      "answer": "Grundig ha utilizado distintos chasis de Arcelik/Beko a lo largo de los años. Si el código 0195 enciende la tele pero desordena las flechas, prueba 1223 o 0556 para ajustar el mapa completo de teclas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

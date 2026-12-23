@@ -1,0 +1,256 @@
+{
+  "id": 144,
+  "slug": "mandos-universales-bluetooth-infrarrojos-smart-tv",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mandos-universales",
+  "title": "Mejores Mandos Universales Bluetooth + Infrarrojos para Smart TV",
+  "metaDescription": "Un mando IR tradicional no maneja cajas Bluetooth. Comparamos los mejores mandos híbridos Bluetooth + IR en Amazon: SofaBaton U2, X1S, SwitchBot y WeChip.",
+  "primaryKeyword": "mandos universales bluetooth infrarrojos",
+  "secondaryKeywords": [
+    "control remoto hibrido bt ir",
+    "mando universal para fire tv apple tv smart tv"
+  ],
+  "searchIntentSummary": "Guía de compra por tipo/subcategoría: mandos universales bluetooth infrarrojos",
+  "amazonBrandsModels": [
+    "SofaBaton U2",
+    "SofaBaton X1S",
+    "SwitchBot Universal Remote",
+    "WeChip G20S Pro BT"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Híbrido Bluetooth Low Energy (BLE) + Infrarrojos 38 kHz",
+    "compatibility": "Smart TV, Fire TV Stick, Apple TV, Chromecast, Nvidia Shield y barras AV",
+    "programming": "App móvil dedicada, Hub RF/Wi-Fi o aprendizaje IR directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1776,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos universales tradicionales solo emiten infrarrojos (IR), por lo que no pueden controlar un Amazon Fire TV Stick, Chromecast con Google TV o Nvidia Shield escondidos detrás de la pantalla. Para unificar todo el salón necesitas un mando híbrido Bluetooth + IR: el SofaBaton U2 ofrece la mejor relación calidad-precio sin hub, mientras que el SofaBaton X1S y el SwitchBot Universal Remote destacan en cine en casa avanzado.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores mandos universales híbridos Bluetooth + IR",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Capacidad de equipos",
+      "Macros / Actividades",
+      "Alimentación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "SofaBaton U2",
+        "Bluetooth LE + IR directo",
+        "Hasta 15 equipos",
+        "Macros por botón + Key Remap",
+        "2× pilas AA",
+        "55 € – 65 € / $49 – $59"
+      ],
+      [
+        "SofaBaton X1S",
+        "RF + Hub (IR + BT + Wi-Fi)",
+        "Hasta 60 equipos",
+        "Actividades inteligentes con estado",
+        "Batería USB-C",
+        "175 € – 195 € / $169 – $189"
+      ],
+      [
+        "SwitchBot Universal Remote",
+        "Bluetooth + IR + Matter (vía Hub)",
+        "Múltiples + domótica",
+        "Escenas TV + luces/persianas",
+        "Batería USB-C (2000 mAh)",
+        "65 € – 75 € / $59 – $69"
+      ],
+      [
+        "WeChip G20S Pro BT",
+        "Bluetooth 5.0 + 2.4G + Air Mouse",
+        "1 equipo BT + 2 teclas IR",
+        "No (solo aprendizaje básico)",
+        "2× pilas AAA",
+        "16 € – 22 € / $17 – $23"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SofaBaton U2",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Unificar Smart TV, barra de sonido y Fire TV/Apple TV sin instalar un hub",
+      "signalType": "Bluetooth LE + IR 38 kHz",
+      "compatibilityScope": "Smart TV (Samsung, LG, Sony), Fire TV, Apple TV, Chromecast, Shield y AV",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "55 € – 65 € / $49 – $59",
+      "keySpecs": [
+        "Pantalla OLED superior con rueda lateral para cambiar entre dispositivos",
+        "Base de datos en la nube con más de 500,000 dispositivos",
+        "Reasignación libre de teclas entre equipos Bluetooth e IR",
+        "Macros secuenciales y aprendizaje infrarrojo directo"
+      ],
+      "pros": [
+        "Configuración sencilla desde el móvil en menos de diez minutos",
+        "No requiere enchufes ni cables adicionales junto al televisor",
+        "Permite controlar el volumen IR de la barra dentro del perfil Bluetooth del Fire TV"
+      ],
+      "cons": [
+        "Requiere apuntar hacia el televisor para las órdenes infrarrojas",
+        "No incorpora micrófono para comandos de voz"
+      ],
+      "analysis": "El SofaBaton U2 se ha consolidado como el estándar de entrada para quien busca jubilar tres mandos distintos sin gastar cerca de doscientos euros. Su principal ventaja frente a cualquier One For All económico es la radio Bluetooth integrada: se empareja directamente con dispositivos Amazon Fire TV, Apple TV, Chromecast con Google TV o Nvidia Shield como si fuera un teclado/mando nativo, logrando desplazamientos por los menús sin retardo. Desde su aplicación móvil puedes elegir exactamente qué hace cada botón; por ejemplo, dejar las flechas en Bluetooth y asignar los botones de volumen al receptor AV infrarrojo. Su autonomía con dos pilas AA supera fácilmente los tres meses de uso diario.",
+      "queryES": "sofabaton u2 mando universal",
+      "queryUS": "sofabaton u2 universal remote"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Mejor para cine en casa",
+      "bestFor": "Equipos ocultos en muebles cerrados, proyectores y más de 4 dispositivos",
+      "signalType": "RF (mando a Hub) + IR + Bluetooth + Wi-Fi",
+      "compatibilityScope": "Hasta 60 dispositivos IR, Bluetooth y control IP (Sonos, Roku, Hue)",
+      "powerOrBattery": "Batería recargable USB-C",
+      "priceRange": "175 € – 195 € / $169 – $189",
+      "keySpecs": [
+        "Hub central con 2 emisores IR externos para armarios cerrados",
+        "Actividades reales que recuerdan qué equipos están encendidos",
+        "Mando con pantalla a color, rueda de desplazamiento y retroiluminación por movimiento",
+        "Compatible con Alexa y Google Home para lanzar actividades por voz"
+      ],
+      "pros": [
+        "No hace falta apuntar con el mando hacia el televisor ni hacia los equipos",
+        "Cambio limpio entre actividades ('Ver TV', 'Cine', 'Consola') sin apagar dispositivos en uso",
+        "Excelente sustituto moderno de la desaparecida gama Logitech Harmony"
+      ],
+      "cons": [
+        "Precio elevado y curva de configuración inicial algo más técnica",
+        "La rueda central requiere acostumbrarse si prefieres cruceta clásica"
+      ],
+      "analysis": "Cuando tu salón incluye un proyector en el techo, un receptor AV dentro de un mueble con puertas de madera y un reproductor de streaming escondido detrás, un mando directo como el U2 no basta porque el infrarrojo no atraviesa obstáculos. El SofaBaton X1S resuelve este escenario separando la emisión: el mando se comunica por radiofrecuencia con el Hub central y es este último quien dispara las señales infrarrojas, Bluetooth y Wi-Fi hacia todos los aparatos. Además, gestiona el estado de encendido mediante Actividades inteligentes, evitando que un dispositivo se apague por error al cambiar de entrada HDMI.",
+      "queryES": "sofabaton x1s mando universal",
+      "queryUS": "sofabaton x1s universal remote"
+    },
+    {
+      "name": "SwitchBot Universal Remote",
+      "badge": "Mejor para hogar conectado",
+      "bestFor": "Usuarios que quieren controlar TV, Fire TV y domótica Matter desde un mando",
+      "signalType": "Bluetooth + IR directo + Matter (con SwitchBot Hub 2 / Mini Matter)",
+      "compatibilityScope": "Televisores, aires acondicionados IR, Fire TV, Apple TV y dispositivos Matter",
+      "powerOrBattery": "Batería interna recargable USB-C (2000 mAh)",
+      "priceRange": "65 € – 75 € / $59 – $69",
+      "keySpecs": [
+        "Pantalla de 2.4 pulgadas con rueda táctil (Touch Wheel) muy fluida",
+        "Botones físicos dedicados retroiluminados y 4 teclas de escena",
+        "Integración nativa con Apple Home / Matter si se vincula a un Hub SwitchBot",
+        "Autonomía estimada de hasta 150 días por carga"
+      ],
+      "pros": [
+        "Construcción muy cuidada y batería interna de gran duración por USB-C",
+        "Permite bajar persianas, apagar luces y encender el televisor desde el mismo mando",
+        "Funciona de forma independiente por IR y Bluetooth incluso sin comprar el Hub"
+      ],
+      "cons": [
+        "Para controlar equipos Matter o usar funciones avanzadas fuera de línea de visión necesita el SwitchBot Hub",
+        "Su base de datos de dispositivos AV complejos es más joven que la de SofaBaton"
+      ],
+      "analysis": "SwitchBot ha entrado con fuerza en el terreno de los mandos híbridos apostando por un diseño minimalista que combina cruceta física, pantalla a color y rueda táctil. Sin necesidad de accesorios extras, el mando emite infrarrojos directamente hacia tu televisor o aire acondicionado y se empareja por Bluetooth con Apple TV o Fire TV. Su factor diferencial aparece si ya tienes domótica en casa: al vincularlo con un Hub compatible con Matter de la propia marca, puedes crear una escena nocturna que apague la tele, encienda la luz tenue del pasillo y cierre las cortinas motorizadas con una sola pulsación.",
+      "queryES": "switchbot universal remote mando",
+      "queryUS": "switchbot universal remote"
+    },
+    {
+      "name": "WeChip G20S Pro BT",
+      "badge": "Opción económica Android/TV Box",
+      "bestFor": "Android TV Box, Nvidia Shield y mini PCs que necesitan puntero Air Mouse y voz",
+      "signalType": "Bluetooth 5.0 + receptor USB 2.4G + 2 botones IR aprendibles",
+      "compatibilityScope": "Android TV, Google TV, Nvidia Shield, Windows/Linux y encendido IR de TV",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "16 € – 22 € / $17 – $23",
+      "keySpecs": [
+        "Giroscopio de 6 ejes para mover un puntero en pantalla (Air Mouse)",
+        "Micrófono integrado para búsquedas por voz en Google Assistant",
+        "Teclas retroiluminadas en blanco",
+        "Botones Power y Mute programables por aprendizaje IR"
+      ],
+      "pros": [
+        "Muy barato y ligero, ideal como segundo mando o reemplazo para TV Box",
+        "Incluye micrófono funcional por Bluetooth y puntero aéreo"
+      ],
+      "cons": [
+        "Solo permite clonar dos botones IR (insuficiente para controlar un receptor AV completo)",
+        "No gestiona múltiples perfiles ni macros"
+      ],
+      "analysis": "Si tu problema no es gestionar cinco aparatos de cine en casa, sino tener un mando barato con teclado completo de navegación, puntero Air Mouse y micrófono para una Android TV Box, Nvidia Shield o proyector Android, el WeChip G20S Pro BT cumple con nota por menos de veinte euros. Opera mediante Bluetooth 5.0 o su propio dongle USB de 2.4 GHz, y reserva las teclas de encendido y silencio para aprender las señales infrarrojas de tu televisor. No sustituye a un SofaBaton en un salón complejo, pero soluciona el día a día de cajas multimedia económicas.",
+      "queryES": "wechip g20s pro bt mando",
+      "queryUS": "wechip g20s pro bt remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-mando-ir-no-sirve-para-fire-tv-chromecast",
+      "heading": "Por qué un mando infrarrojo tradicional no controla Fire TV ni Chromecast",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un mando universal clásico de 15 euros esperando manejar su Amazon Fire TV Stick o su Chromecast con Google TV, y descubren que ninguna tecla responde. El motivo es físico: esos reproductores se conectan detrás del televisor y carecen por completo de sensor receptor infrarrojo.",
+        "Tanto Amazon como Google, Nvidia Shield y las consolas actuales utilizan Bluetooth Low Energy (BLE) para recibir órdenes sin necesidad de línea de visión directa. Por eso, si quieres unificar el encendido infrarrojo de tu televisor, el volumen de tu barra de sonido y la navegación del reproductor en un solo dispositivo, necesitas obligatoriamente un mando híbrido Bluetooth + IR."
+      ]
+    },
+    {
+      "id": "diferencia-bluetooth-directo-vs-hub-rf",
+      "heading": "Mando híbrido directo vs. mando con Hub RF: qué cambia en el salón",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de los mandos híbridos existen dos arquitecturas. Los mandos directos (como SofaBaton U2 o SwitchBot Universal Remote) llevan el emisor infrarrojo en la punta del propio mando y la antena Bluetooth en su interior. Esto significa que debes apuntar hacia la tele para subir el volumen o cambiar de HDMI, aunque no necesites apuntar al Fire TV.",
+        "Los sistemas con Hub (como SofaBaton X1S) trasladan tanto el Bluetooth como los emisores IR a una pequeña caja conectada a la corriente junto a los equipos. El mando de tu mano se comunica por radiofrecuencia con el Hub, permitiéndote encender todo el sistema incluso desde otra habitación o con las puertas del mueble del televisor cerradas."
+      ],
+      "callout": {
+        "label": "Regla práctica sobre HDMI-CEC",
+        "text": "Si compras un mando híbrido con macros o actividades (U2, X1S o SwitchBot), conviene desactivar el HDMI-CEC en los ajustes de tu televisor y barra de sonido para evitar que los equipos se enciendan o cambien de entrada por duplicado."
+      }
+    },
+    {
+      "id": "que-pasa-con-la-busqueda-por-voz",
+      "heading": "La gran renuncia de los mandos híbridos: el micrófono de voz",
+      "level": 2,
+      "paragraphs": [
+        "Salvo modelos muy concretos enfocados a Android TV Box como el WeChip G20S Pro BT, la mayoría de mandos universales híbridos avanzados (SofaBaton U2, X1S y SwitchBot) no integran micrófono. Esto se debe a que plataformas como Amazon Alexa o Apple Siri restringen el acceso de audio por Bluetooth a sus mandos oficiales.",
+        "Si utilizas el dictado por voz a diario para buscar películas en YouTube o Netflix, tenlo en cuenta: con un mando híbrido ganarás orden y eliminarás tres mandos de la mesa, pero escribirás las búsquedas con el teclado en pantalla. Si la voz es irrenunciable para ti, una alternativa válida es acoplar un módulo Sideclick al mando original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mando Bluetooth + IR adecuado para tu equipo",
+    "paragraphs": [
+      "Haz primero un inventario rápido de tus equipos y su ubicación. Si tienes una Smart TV, una barra de sonido a la vista y un Fire TV Stick o Apple TV, el SofaBaton U2 cubre el cien por cien de tus necesidades por una fracción del precio de un sistema con Hub. Si además quieres integrar luces o cortinas compatibles con Matter y prefieres batería recargable USB-C, el SwitchBot Universal Remote es la alternativa más moderna.",
+      "Reserva el presupuesto del SofaBaton X1S exclusivamente para salones con proyectores, receptores AV dentro de muebles cerrados o configuraciones con más de cuatro dispositivos donde la gestión automática de estado evite discusiones familiares sobre qué mando pulsar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede un mando universal Bluetooth + IR controlar mi PlayStation 5 o Xbox?",
+      "answer": "En PlayStation 5 el soporte de mandos Bluetooth de terceros para navegación multimedia está muy limitado por Sony (suele requerir HDMI-CEC desde la tele); en Xbox Series X/S sí cuentan con receptor infrarrojo frontal compatible con SofaBaton U2 y X1S."
+    },
+    {
+      "question": "¿Cuántos dispositivos Bluetooth simultáneos puede recordar el SofaBaton U2?",
+      "answer": "Puede almacenar hasta 15 dispositivos en total combinando perfiles Bluetooth e infrarrojos, alternando entre ellos rápidamente desde la rueda lateral y la pantalla OLED."
+    },
+    {
+      "question": "¿Los mandos híbridos sirven también para aires acondicionados?",
+      "answer": "El SwitchBot Universal Remote y el SofaBaton X1S/U2 pueden aprender señales infrarrojas básicas de encendido de aire acondicionado, aunque al tener una pantalla sin los iconos de temperatura fija del split, suelen usarse principalmente para encendido/apagado rápido."
+    },
+    {
+      "question": "¿Es difícil configurar la combinación de volumen IR y navegación Bluetooth?",
+      "answer": "No. En la app de SofaBaton o SwitchBot solo tardas un par de minutos: entras en el perfil de tu Fire TV o Apple TV, eliges 'Reasignar teclas' y vinculas los botones de volumen a tu televisor o barra de sonido."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "como-programar-mando-universal-paso-a-paso"
+  ]
+}

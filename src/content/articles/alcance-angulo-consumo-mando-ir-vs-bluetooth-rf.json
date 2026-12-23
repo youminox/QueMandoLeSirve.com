@@ -1,0 +1,207 @@
+{
+  "id": 206,
+  "slug": "alcance-angulo-consumo-mando-ir-vs-bluetooth-rf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Alcance, Ángulo y Consumo: IR (38 kHz) vs Bluetooth vs RF 433 MHz",
+  "metaDescription": "Comparativa técnica de ingeniería: metros reales de alcance, ángulo del cono infrarrojo, latencia de pulsación y duración de baterías en cada tecnología.",
+  "primaryKeyword": "alcance angulo mando infrarrojo vs bluetooth rf",
+  "secondaryKeywords": [
+    "cuantos metros alcanza un control remoto",
+    "por que falla mando de lado"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre alcance angulo mando infrarrojo vs bluetooth rf",
+  "amazonBrandsModels": [
+    "One For All Evolve 4 URC7145",
+    "SofaBaton X1S"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz / Bluetooth Low Energy / RF 433 MHz",
+    "compatibility": "Televisores, decodificadores, barras de sonido y hubs",
+    "programming": "Comparativa de física de señal y consumo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1549,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un mando infrarrojo (IR a 38 kHz) alcanza entre 7 y 10 metros en línea de visión directa, con un cono útil de ±30 grados y una autonomía de 12 a 24 meses. Frente a él, Bluetooth Low Energy (BLE) y RF 433 MHz funcionan sin apuntar, atraviesan muebles y superan los 10-20 metros, aunque Bluetooth reduce la duración de las pilas a 3-8 meses por mantener el enlace activo y usar micrófono.",
+  "comparisonTable": {
+    "caption": "Especificaciones reales de transmisión: IR 38 kHz vs Bluetooth BLE vs RF 433 MHz",
+    "headers": [
+      "Parámetro técnico",
+      "Infrarrojo (IR 38 kHz)",
+      "Bluetooth (BLE 4.2 / 5.0)",
+      "Radiofrecuencia (RF 433 MHz)"
+    ],
+    "rows": [
+      [
+        "Alcance efectivo en interior",
+        "7 – 10 metros (línea directa)",
+        "10 – 12 metros (con obstáculos)",
+        "15 – 30 metros (atraviesa tabiques)"
+      ],
+      [
+        "Ángulo de apertura útil",
+        "±25° a ±35° respecto al receptor",
+        "360° (omnidireccional)",
+        "360° (omnidireccional)"
+      ],
+      [
+        "Latencia de respuesta",
+        "40 – 110 ms (según protocolo)",
+        "15 – 40 ms (tras despertar)",
+        "20 – 50 ms"
+      ],
+      [
+        "Consumo en reposo",
+        "Prácticamente nulo (< 1 µA)",
+        "Moderado (mantiene enlace / wake-up)",
+        "Muy bajo (< 2 µA)"
+      ],
+      [
+        "Autonomía típica (2× AAA)",
+        "12 – 24 meses",
+        "3 – 8 meses (menos si usa voz)",
+        "10 – 18 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Referencia IR gran angular",
+      "bestFor": "Salones amplios que buscan máxima apertura infrarroja sin apuntar con precisión",
+      "signalType": "IR 38 kHz de alta potencia",
+      "compatibilityScope": "Hasta 4 dispositivos: TV, barra de sonido, decodificador y Blu-ray",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Diodo emisor IR gran angular de hasta 160° combinados",
+        "Aprendizaje de teclas de otros mandos infrarrojos",
+        "Botones específicos para servicios de streaming",
+        "Autonomía superior al año con pilas alcalinas"
+      ],
+      "pros": [
+        "Menor sensibilidad al ángulo lateral que los mandos económicos",
+        "Permite controlar volumen de barra de sonido mientras navegas en la tele",
+        "Bajo consumo eléctrico gracias al protocolo puramente IR"
+      ],
+      "cons": [
+        "No atraviesa puertas de muebles cerrados",
+        "Carece de micrófono para búsquedas por voz"
+      ],
+      "analysis": "El One For All Evolve 4 URC7145 ejemplifica hasta dónde puede optimizarse la tecnología infrarroja tradicional. Mientras un repuesto genérico barato monta un único LED de haz estrecho que obliga a apuntar como si fuera un puntero láser, este modelo emplea un emisor de mayor potencia óptica con lente difusora capaz de rebotar señal en paredes claras y cubrir ángulos muy abiertos desde el sofá lateral. Para usuarios que solo quieren encender la tele, subir el volumen de la barra y cambiar canales de TDT sin cambiar pilas cada cuatro meses, su arquitectura puramente pasiva en reposo sigue siendo imbatible.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All Evolve 4 URC7145"
+    },
+    {
+      "name": "SofaBaton X1S",
+      "badge": "Híbrido RF + Hub IR/Bluetooth",
+      "bestFor": "Equipos guardados dentro de muebles cerrados o salas de cine doméstico",
+      "signalType": "RF (mando al Hub) + IR 38 kHz / Bluetooth / Wi-Fi (Hub a equipos)",
+      "compatibilityScope": "Más de 500.000 dispositivos IR, Bluetooth y Wi-Fi",
+      "powerOrBattery": "Batería recargable integrada USB-C",
+      "priceRange": "175 € – 210 € / $189 – $219",
+      "keySpecs": [
+        "El mando transmite por RF al Hub sin necesitar línea de visión",
+        "Incluye 2 emisores IR externos para colocar dentro de armarios",
+        "Pantalla OLED con rueda de desplazamiento",
+        "Integración con Apple TV, Nvidia Shield y receptores AV"
+      ],
+      "pros": [
+        "Elimina por completo el límite de ángulo del infrarrojo",
+        "Controla equipos escondidos en otra habitación o tras puertas opacas",
+        "Base de datos actualizada en la nube desde el móvil"
+      ],
+      "cons": [
+        "Inversión elevada frente a un mando convencional",
+        "Requiere colocar correctamente el Hub y los extensores IR"
+      ],
+      "analysis": "El SofaBaton X1S resuelve el talón de Aquiles del infrarrojo mediante una arquitectura dividida: el mando que tienes en la mano no dispara luz hacia el televisor, sino señales de radiofrecuencia (RF) omnidireccionales hacia una base receptora (Hub). Ese Hub es el encargado de emitir el haz IR potente dentro de la sala, enviar comandos por Bluetooth a un Apple TV o retransmitir la orden mediante pequeños cables emisores pegados frente al receptor de un amplificador oculto en un mueble cerrado. De este modo combina el alcance y la libertad de ángulo de la radiofrecuencia con la compatibilidad universal de los códigos IR.",
+      "queryES": "SofaBaton X1S mando universal hub",
+      "queryUS": "SofaBaton X1S universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-infrarrojo-38khz",
+      "heading": "Por qué falla tu mando infrarrojo cuando lo usas de lado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los controles remotos de televisores, aires acondicionados y barras de sonido transmiten datos mediante pulsos de luz invisible en el espectro cercano a los 940 nanómetros, modulados habitualmente a una frecuencia portadora de 38 kHz. Al tratarse de luz, obedece a las leyes básicas de la óptica: necesita un camino despejado hasta el fotodiodo receptor del aparato.",
+        "Cada LED emisor tiene un ángulo de radiación nominal (half-intensity angle) que suele oscilar entre ±20° y ±35°. Si te sientas en un extremo del sofá a 45 grados respecto al televisor, la intensidad lumínica que llega al sensor cae por debajo del umbral de detección. El problema se agrava si una barra de sonido colocada delante de la tele tapa parcialmente la esquina inferior donde está el receptor del televisor, o si las pilas han bajado de 1,5 V a 1,1 V reduciendo la corriente del diodo."
+      ],
+      "bullets": [
+        "La luz solar directa o las pantallas muy brillantes añaden ruido infrarrojo que reduce el alcance efectivo a la mitad.",
+        "Paredes blancas y techos bajos ayudan a que la señal IR rebote, mientras que salones con cortinas oscuras absorben el haz.",
+        "Limpiar la ventana acrílica frontal del mando y del televisor recupera hasta 2 metros de alcance perdido por polvo y grasa."
+      ]
+    },
+    {
+      "id": "bluetooth-ble-en-mandos",
+      "heading": "Bluetooth Low Energy (BLE): adiós a apuntar, pero con mayor consumo",
+      "level": 2,
+      "paragraphs": [
+        "Los Smart TV modernos de Samsung, LG, Sony y reproductores como Fire TV o Google TV utilizan Bluetooth Low Energy (BLE) para sus mandos principales. Al operar en la banda de 2,4 GHz, la señal es omnidireccional: puedes pulsar los botones bajo una manta o mirando hacia otro lado y el televisor responderá sin vacilar dentro de un radio de 10 a 12 metros.",
+        "El peaje de esta comodidad está en la gestión energética. Un mando IR consume cero miliamperios mientras nadie toca una tecla porque el microcontrolador duerme en corte total; en cambio, un mando Bluetooth debe mantener un vínculo lógico o reconectarse en milisegundos al despertar, además de alimentar convertidores analógico-digitales cuando incluye micrófono de voz o giroscopio (como el puntero del Magic Remote de LG). Por eso sus pilas duran entre 3 y 8 meses frente a los casi dos años de un mando IR tradicional."
+      ],
+      "callout": {
+        "label": "Dato de latencia",
+        "text": "Cuando un mando Bluetooth lleva varios minutos inactivo entra en modo suspensión profunda. La primera pulsación suele tardar entre 200 y 400 ms en despertar la radio y reestablecer el enlace; las siguientes pulsaciones bajan a unos rápidos 20 ms."
+      }
+    },
+    {
+      "id": "rf-433-mhz-y-soluciones-hibridas",
+      "heading": "RF 433 MHz: el estándar de largo alcance que atraviesa paredes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de que Bluetooth se popularizara en los televisores, la radiofrecuencia en bandas libres ISM —principalmente 433,92 MHz en Europa y 315/915 MHz en América— ya se utilizaba en decodificadores de satélite ocultos, pantallas motorizadas de proyector, ventiladores de techo y sistemas de domótica.",
+        "Al trabajar a una frecuencia mucho más baja que los 2,4 GHz del Bluetooth o el Wi-Fi, las ondas de 433 MHz sufren menos atenuación al atravesar tabiques de pladur, ladrillo o puertas de madera. Su alcance real en viviendas alcanza con facilidad los 20 o 30 metros y su consumo eléctrico es bajísimo porque el transmisor solo radia durante los milisegundos que mantienes pulsado el botón, sin necesidad de mantener un emparejamiento bidireccional constante."
+      ]
+    },
+    {
+      "id": "como-diagnosticar-problemas-alcance",
+      "heading": "Cómo diagnosticar si el fallo es de alcance, interferencia o batería",
+      "level": 2,
+      "paragraphs": [
+        "Si tu mando infrarrojo solo funciona cuando te acercas a menos de un metro del televisor, el culpable casi siempre es una caída de voltaje en las pilas o un LED emisor fatigado. La forma más rápida de comprobarlo es apuntar el mando hacia la cámara trasera de un teléfono móvil (algunos iPhone filtran el IR en la cámara principal, por lo que conviene usar la cámara frontal de selfies) y observar si el destello violeta es débil o parpadea de forma irregular.",
+        "En mandos Bluetooth, los síntomas de batería baja o interferencia en la banda de 2,4 GHz son distintos: el volumen se queda 'pegado' subiendo varios pasos seguidos o el puntero da saltos bruscos en pantalla. Alejar el router Wi-Fi unos centímetros del televisor o cambiar el canal Wi-Fi de 2,4 GHz suele estabilizar de inmediato la conexión Bluetooth del control remoto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tecnología elegir según la distribución de tu salón",
+    "paragraphs": [
+      "Si tienes los equipos a la vista frente al sofá y no necesitas dictado por voz, un mando infrarrojo de buena calidad con diodo gran angular ofrece la mejor relación entre fiabilidad, precio y autonomía de batería.",
+      "En cambio, si guardas el decodificador o el amplificador dentro de un mueble cerrado, o si el sofá está muy escorado respecto a la pantalla, te conviene dar el salto a un mando Bluetooth nativo o a un sistema con Hub RF/IR como SofaBaton o BroadLink para olvidarte de apuntar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando Bluetooth gasta las pilas mucho más rápido que el antiguo?",
+      "answer": "Porque los mandos Bluetooth alimentan un transceptor de radio a 2,4 GHz, mantienen rutinas de reconexión rápida y suelen incorporar micrófono para asistentes de voz o sensores de movimiento, consumiendo mucha más corriente que un diodo LED infrarrojo."
+    },
+    {
+      "question": "¿Cuántos metros alcanza realmente un mando de televisor normal?",
+      "answer": "Un mando infrarrojo estándar alcanza entre 7 y 10 metros en línea recta y con pilas nuevas. A partir de 30 grados de inclinación lateral respecto al televisor, la distancia efectiva suele reducirse a la mitad."
+    },
+    {
+      "question": "¿Se puede convertir un mando infrarrojo normal para que atraviese muebles?",
+      "answer": "No directamente, pero puedes usar un repetidor de infrarrojos por cable (cuesta unos 12-15 euros) que coloca un pequeño sensor fuera del mueble y retransmite la luz hacia los aparatos del interior, o usar un Hub Wi-Fi/RF como BroadLink RM4 o SofaBaton."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

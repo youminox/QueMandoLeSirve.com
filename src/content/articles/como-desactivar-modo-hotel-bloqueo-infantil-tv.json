@@ -1,0 +1,206 @@
+{
+  "id": 126,
+  "slug": "como-desactivar-modo-hotel-bloqueo-infantil-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Quitar el Modo Hotel, Modo Tienda y Bloqueo en tu TV",
+  "metaDescription": "Qué hacer cuando tu televisor Samsung, LG, Sony o Philips limita el volumen o bloquea menús: secuencias oficiales para desactivar el Modo Hotel y bloqueo infantil.",
+  "primaryKeyword": "como desactivar modo hotel bloqueo infantil tv",
+  "secondaryKeywords": [
+    "tv bloqueada botones mando no dejan subir volumen",
+    "salir modo tienda demo tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como desactivar modo hotel bloqueo infantil tv",
+  "amazonBrandsModels": [
+    "One For All URC4910",
+    "One For All URC4911"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) — Secuencias de menú de servicio y teclas físicas",
+    "compatibility": "Televisores Samsung, LG, Sony, Philips, Hisense y TCL",
+    "programming": "Secuencias de botones con mando original o universal de repuesto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu televisor no te deja subir el volumen por encima de cierto nivel, bloquea la sintonización de canales o muestra carteles publicitarios cada pocos minutos, tiene activado el Modo Hotel, el Bloqueo Infantil o el Modo Tienda (Demo). Puedes desactivarlos desde el menú de ajustes con el PIN de seguridad (normalmente 0000, 1234 o 1111) o introduciendo la secuencia secreta de botones de tu marca en el mando a distancia.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All URC4910 (Repuesto Samsung)",
+      "badge": "Mando con teclas numéricas",
+      "bestFor": "Introducir secuencias de Modo Hotel en televisores Samsung con mando Smart sin números",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Todos los televisores Samsung LED, QLED, Neo QLED y Crystal UHD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Teclado numérico completo indispensable para secuencias Mute + 1-1-9 + Enter",
+        "Funcionamiento directo sin códigos en la mayoría de modelos Samsung",
+        "Teclas dedicadas de menú, info y herramientas",
+        "Función de aprendizaje IR para barra de sonido"
+      ],
+      "pros": [
+        "Permite acceder al menú Hotel/Servicio donde los mandos minimalistas modernos no tienen teclas numéricas",
+        "No requiere configuración compleja para empezar a usarse"
+      ],
+      "cons": [
+        "Sin micrófono de voz ni Bluetooth",
+        "Exclusivo para televisores Samsung"
+      ],
+      "analysis": "Muchos televisores Samsung recientes incluyen únicamente un mando SolarCell minimalista sin teclado numérico ni tecla Info tradicional, lo que impide introducir combinaciones de servicio como Mute + 1 + 1 + 9 + Enter para salir del Modo Hotel. El One For All URC4910 soluciona este bloqueo al instante: incorpora todas las teclas clásicas por infrarrojos y resulta económico para tenerlo como respaldo en casa.",
+      "queryES": "One For All URC4910 mando Samsung",
+      "queryUS": "One For All URC4910 Samsung remote"
+    },
+    {
+      "name": "One For All URC4911 (Repuesto LG)",
+      "badge": "Ideal para secuencias LG",
+      "bestFor": "Desbloquear televisores LG con Modo Hotel o Modo Tienda mediante teclado numérico",
+      "signalType": "Infrarrojo (IR)",
+      "compatibilityScope": "Televisores LG webOS, OLED, NanoCell y UHD",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Botones físicos Settings, Info, Mute y teclado numérico 0-9",
+        "Compatible directo con receptores IR de televisores LG",
+        "Teclas de acceso rápido a aplicaciones de streaming",
+        "Aprendizaje IR para volumen de equipo externo"
+      ],
+      "pros": [
+        "Facilita mantener pulsada la tecla Settings durante 5 segundos y escribir el código 1105",
+        "Resistente y con botones grandes de lectura clara"
+      ],
+      "cons": [
+        "No sustituye el puntero aéreo del LG Magic Remote",
+        "Solo funciona por infrarrojos en línea directa"
+      ],
+      "analysis": "En televisores LG comprados de exposición o procedentes de alojamientos turísticos, acceder al menú de instalación requiere mantener pulsado Settings y teclear 1-1-0-5 + OK. El One For All URC4911 ofrece respuesta infrarroja inmediata y todos los botones físicos necesarios para completar el desbloqueo sin errores.",
+      "queryES": "One For All URC4911 mando LG",
+      "queryUS": "One For All URC4911 LG remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-modo-hotel-tienda-bloqueo-infantil",
+      "heading": "Cómo distinguir Modo Hotel, Modo Tienda y Bloqueo Infantil",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres bloqueos impiden usar el televisor con normalidad, cada uno responde a un propósito distinto y presenta síntomas fáciles de identificar antes de tocar ajustes internos.",
+        "El Modo Hotel (Hospitality Mode) limita el volumen máximo (por ejemplo, al 30 % o 40 %), oculta el menú de sintonización de canales o bloquea la selección de entradas HDMI para que el huésped no desconfigure el equipo. El Bloqueo Infantil o Control Parental exige un PIN de 4 dígitos al encender el TV, cambiar a ciertos canales o abrir el menú de configuración. Por último, el Modo Tienda (Demo/Retail) restablece el brillo al máximo tras unos minutos y muestra banners promocionales superpuestos en los bordes de la imagen."
+      ],
+      "bullets": [
+        "Si ves un icono de candado o te pide PIN de 4 cifras: es Bloqueo Infantil.",
+        "Si el volumen se detiene en un tope fijo y faltan opciones en el menú de canales: es Modo Hotel.",
+        "Si aparecen logotipos de 4K/HDR en las esquinas y la imagen vuelve a modo vívido sola: es Modo Tienda."
+      ]
+    },
+    {
+      "id": "secuencias-oficiales-por-marca",
+      "heading": "Secuencias de mando para quitar el Modo Hotel según la marca",
+      "level": 2,
+      "paragraphs": [
+        "Para desactivar el Modo Hotel en la mayoría de fabricantes necesitas un mando a distancia por infrarrojos que disponga de teclado numérico completo (0–9). Si tu mando original es minimalista sin números, puedes usar un mando clásico de la misma marca, un mando de repuesto económico o la botonera física del propio televisor según el modelo.",
+        "Una vez dentro del menú oculto de instalación o Hospitality, busca la opción llamada 'Hotel Mode', 'Hospitality Mode' o 'Pro:Idiom', cámbiala de ON a OFF y apaga el televisor desde el mando para que guarde el cambio."
+      ],
+      "table": {
+        "caption": "Combinaciones de acceso al menú Hotel/Servicio por fabricante",
+        "headers": [
+          "Marca de TV",
+          "Secuencia desde el mando (con TV encendido)",
+          "Opción a desactivar",
+          "PIN habitual (si lo pide)"
+        ],
+        "rows": [
+          [
+            "Samsung",
+            "Mute + 1 + 1 + 9 + Enter (o OK)",
+            "Hospitality Mode -> Off",
+            "0000"
+          ],
+          [
+            "LG",
+            "Mantener Settings 5 seg -> teclear 1 + 1 + 0 + 5 + OK",
+            "Hotel Mode Operation -> Off",
+            "0000 o 1234"
+          ],
+          [
+            "Sony Bravia",
+            "En Standby: Display (i+) + 5 + Vol- + Power (o Mute)",
+            "Hotel/Pro Mode -> Off",
+            "0000 o 9999"
+          ],
+          [
+            "Philips",
+            "3 + 1 + 9 + 7 + 5 + 3 + Mute",
+            "Hotel Mode -> Off",
+            "0000 o 8888"
+          ],
+          [
+            "Hisense / TCL",
+            "Ajustes -> Sonido -> Balance -> teclear 1 + 9 + 6 + 9",
+            "Hotel Mode -> Off (en menú M/Service)",
+            "0000"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Precaución en el menú de servicio",
+        "text": "Si entras por error al menú de servicio de fábrica completo en lugar del menú Hotel, no modifiques parámetros de panel, voltaje ni tipo de sintonizador. Cambia únicamente la casilla de Modo Hotel y sal apagando el televisor."
+      }
+    },
+    {
+      "id": "quitar-modo-tienda-y-bloqueo-botones",
+      "heading": "Cómo salir del Modo Tienda y desbloquear los botones físicos",
+      "level": 2,
+      "paragraphs": [
+        "Salir del Modo Tienda no requiere códigos ocultos. Entra en Ajustes generales del televisor (en Samsung: General -> Administrador del sistema -> Modo de uso; en LG: General -> Sistema -> Ajustes adicionales -> Modo Hogar/Tienda; en Android TV/Google TV: Sistema -> Acerca de -> Uso del entorno) y cambia de 'Modo Tienda' a 'Modo Casa' o 'Modo Hogar'.",
+        "Si lo que está bloqueado es la botonera física lateral o trasera del televisor (bloqueo de panel o Panel Lock), busca dentro de Ajustes -> Sistema o Seguridad la opción 'Bloqueo de botones del TV' y desactívala con el PIN. En televisores muy antiguos sin acceso por menú debido a que perdiste el PIN, el código maestro universal de fábrica suele figurar en el manual técnico (en Samsung suele ser 0-0-0-0; en LG, pulsar canales arriba/abajo y volumen en secuencia específica o teclear 0-3-2-5 en la pantalla de cambio de PIN)."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-mando-no-responde",
+      "heading": "Qué comprobar si parece bloqueado pero es un fallo del mando",
+      "level": 2,
+      "paragraphs": [
+        "A veces el televisor no tiene ningún bloqueo activado, sino que el mando a distancia ha perdido la vinculación Bluetooth o tiene una tecla atascada enviando señal continua que bloquea el receptor infrarrojo.",
+        "Para descartarlo, apunta la cámara trasera de tu teléfono móvil hacia el LED delantero del mando y pulsa un botón: si no parpadea ninguna luz violácea en la pantalla del móvil (o si parpadea sin que toques nada), el problema está en las pilas, los contactos sulfatados o una tecla hundida, no en el televisor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo necesitas un mando con teclado numérico para desbloquear tu TV",
+    "paragraphs": [
+      "Los mandos Bluetooth modernos incluidos en gamas recientes de Samsung, LG o Sony prescinden del teclado numérico físico para reducir tamaño. Aunque para ver plataformas de streaming funcionan bien, resultan insuficientes cuando necesitas introducir secuencias técnicas como 1-1-9 o 3-1-9-7-5-3-Mute.",
+      "Contar con un mando de repuesto por infrarrojos específico para tu marca (como los modelos URC4910 para Samsung o URC4911 para LG) te garantiza acceso directo a los números físicos, evita compras de segunda mano bloqueadas sin remedio y sirve como respaldo inmediato si el mando principal se queda sin batería o sufre una caída."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el PIN maestro si olvidé el código del bloqueo infantil?",
+      "answer": "Depende del fabricante: en Samsung prueba 0000; en LG, en la pantalla de introducir PIN pulsa Prog+, Prog+, Prog-, Prog+ o prueba 0325; en Sony el código de desbloqueo suele ser 9999; y en Philips 8888."
+    },
+    {
+      "question": "¿El Modo Hotel se quita restaurando el televisor de fábrica?",
+      "answer": "En la mayoría de televisores no, porque el Modo Hotel está diseñado precisamente para impedir que un huésped borre las restricciones. Debes desactivarlo primero desde su menú específico con la secuencia de teclas de tu marca."
+    },
+    {
+      "question": "¿Puedo quitar el Modo Hotel desde una aplicación del móvil?",
+      "answer": "Solo si tu teléfono móvil tiene emisor infrarrojo físico (IR Blaster, presente en varios modelos Xiaomi/Redmi/Poco) y la app incluye teclado numérico completo y teclas Info/Settings/Mute. Los mandos virtuales por Wi-Fi no suelen funcionar cuando el menú oculto está bloqueado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

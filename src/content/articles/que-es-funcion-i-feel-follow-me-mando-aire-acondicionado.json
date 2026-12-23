@@ -1,0 +1,201 @@
+{
+  "id": 77,
+  "slug": "que-es-funcion-i-feel-follow-me-mando-aire-acondicionado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Función I Feel / Follow Me: Cómo Usar el Termómetro de tu Mando",
+  "metaDescription": "Descubre cómo el sensor oculto dentro de tu mando corrige las malas lecturas de temperatura del split en el techo y dónde colocarlo para máximo confort.",
+  "primaryKeyword": "que es funcion i feel follow me aire acondicionado",
+  "secondaryKeywords": [
+    "sensor temperatura dentro del mando split",
+    "donde poner mando modo follow me"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre que es funcion i feel follow me aire acondicionado",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Gree YAN1F1"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) con transmisión periódica automática cada 3-10 minutos",
+    "compatibility": "Aires acondicionados split y minisplit Gree, Midea, Hisense, Carrier, Daikin y clones",
+    "programming": "Activación directa con botón I FEEL / FOLLOW ME / TEMP SENSOR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1332,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función I Feel (o Follow Me en Midea/Carrier) convierte al mando a distancia en un termostato portátil gracias a un termistor integrado en su placa. Al activarla, el mando mide la temperatura real junto a ti y envía esa lectura por infrarrojos al split cada pocos minutos, evitando que la unidad interior corte demasiado pronto o enfríe en exceso por estar pegada al techo.",
+  "comparisonTable": {
+    "caption": "Denominación y comportamiento de la función por fabricante",
+    "headers": [
+      "Marca / Fabricante",
+      "Nombre en el mando",
+      "Intervalo de envío IR",
+      "Icono en pantalla LCD"
+    ],
+    "rows": [
+      [
+        "Gree (y marcas OEM)",
+        "I FEEL",
+        "Cada 10 minutos aprox.",
+        "Muñeco o termómetro con casa"
+      ],
+      [
+        "Midea / Carrier / Comfee",
+        "FOLLOW ME",
+        "Cada 3 minutos aprox.",
+        "Silueta de persona"
+      ],
+      [
+        "Hisense / TCL",
+        "I FEEL",
+        "Cada 10 minutos aprox.",
+        "Termómetro o persona"
+      ],
+      [
+        "Haier / Fujitsu",
+        "TEMP / I-FEEL / SENSOR",
+        "Cada 3 a 5 minutos",
+        "Indicador de sensor activo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Mando con Follow Me",
+      "bestFor": "Minisplits Midea, Carrier, Comfee, MrCool y marcas fabricadas por Midea",
+      "signalType": "IR con sensor NTC integrado",
+      "compatibilityScope": "Equipos split inverter Midea series Xtreme, Mission, Breezeless y equivalentes OEM",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "15 € – 24 € / $16 – $25",
+      "keySpecs": [
+        "Termistor NTC integrado para función Follow Me",
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Transmisión automática de temperatura ambiente cada 3 minutos",
+        "Botón dedicado Follow Me / Boost / Eco"
+      ],
+      "pros": [
+        "Corrige la estratificación térmica en techos altos",
+        "Retroiluminación cómoda para usar de noche",
+        "Compatible con decenas de marcas blancas fabricadas por Midea"
+      ],
+      "cons": [
+        "Requiere línea de visión directa hacia el split para enviar las lecturas",
+        "Consume algo más de pila cuando Follow Me permanece activo 24 horas"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es uno de los mandos más representativos que integran la función Follow Me de serie. Su termistor interno lee la temperatura exacta del punto donde apoyes el control remoto —por ejemplo, la mesita de noche o la mesa del sofá— y la transmite por infrarrojos cada tres minutos hacia la unidad interior. Esto resulta especialmente útil en dormitorios y salones grandes donde el aire caliente se acumula arriba mientras abajo ya hace frío.",
+      "queryES": "Midea RG10A mando aire acondicionado",
+      "queryUS": "Midea RG10A remote control Follow Me"
+    },
+    {
+      "name": "Gree YAN1F1",
+      "badge": "Estándar I Feel",
+      "bestFor": "Aires acondicionados Gree, Mundoclima, Daitsu y equipos OEM de Gree",
+      "signalType": "IR con sensor I Feel",
+      "compatibilityScope": "Splits Gree Fairy, Pular, Lomo y modelos equivalentes de marcas blancas",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "12 € – 19 € / $13 – $20",
+      "keySpecs": [
+        "Botón físico I FEEL con indicador de persona en LCD",
+        "Envío automático de temperatura ambiente cada 10 minutos",
+        "Control de temperatura entre 16 °C y 30 °C",
+        "Función Turbo, Sleep y X-Fan integradas"
+      ],
+      "pros": [
+        "Muy fiable y fácil de configurar sin códigos",
+        "Mejora el ahorro energético al evitar ciclos innecesarios del compresor",
+        "Repuesto económico ampliamente disponible"
+      ],
+      "cons": [
+        "Sin retroiluminación en la mayoría de lotes estándar",
+        "Si metes el mando en un cajón, el split vuelve a su sensor interno tras ~20 minutos"
+      ],
+      "analysis": "El Gree YAN1F1 popularizó el botón I Feel en millones de hogares de España y Latinoamérica, tanto bajo la marca Gree como en equipos de Mundoclima, Daitsu o Baxi. Al pulsar I FEEL, el mando abandona el rol pasivo de simple transmisor de órdenes y comienza a enviar tramas infrarrojas periódicas con la temperatura real medida en tu zona de estancia.",
+      "queryES": "Gree YAN1F1 mando aire acondicionado",
+      "queryUS": "Gree YAN1F1 remote control I Feel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sensor-temperatura-mando",
+      "heading": "Cómo funciona el sensor oculto dentro de tu mando",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, todo aire acondicionado split o minisplit mide la temperatura de la habitación mediante una sonda ubicada en la parte superior de la unidad interior, justo detrás de los filtros de aspiración. El problema físico es evidente: el aire caliente siempre sube hacia el techo y el frío cae hacia el suelo.",
+        "En modo calor durante el invierno, el aire templado se acumula en el techo y la sonda del split cree que la habitación ya alcanzó los 22 °C cuando tú, sentado en el sofá a un metro del suelo, sigues a 18 °C. En verano ocurre lo opuesto: el split puede enfriar demasiado la zona baja antes de que la bolsa de aire caliente superior baje lo suficiente. Al activar I Feel o Follow Me, el mando lee la temperatura con su propio termistor NTC y envía esa cifra por infrarrojos para que el compresor inverter ajuste su potencia a tu altura real."
+      ]
+    },
+    {
+      "id": "donde-colocar-mando-follow-me",
+      "heading": "Dónde colocar el mando para que I Feel funcione sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Como la comunicación entre el mando y el split sigue siendo por infrarrojos (luz invisible que no atraviesa paredes ni objetos opacos), la ubicación del control remoto es determinante. Si dejas el mando boca abajo sobre la cama o dentro de un bolsillo, las tramas de temperatura nunca llegarán al receptor del aparato.",
+        "Sigue estas reglas prácticas para aprovechar el termómetro del mando:"
+      ],
+      "bullets": [
+        "Colócalo en una mesa auxiliar o mesita de noche a la altura de tu cuerpo (entre 60 cm y 1,20 m del suelo).",
+        "Asegúrate de que el emisor frontal del mando apunte de forma aproximada hacia el split interior, sin libros, jarrones ni cortinas bloqueando el camino.",
+        "Mantenlo alejado de fuentes de calor directas como lámparas incandescentes, televisores encendidos, cargadores o luz solar directa de una ventana.",
+        "No lo sujetes en la mano durante minutos ni lo dejes sobre mantas, ya que el calor corporal alterará la lectura hacia arriba."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si el split deja de recibir la señal I Feel durante dos ciclos seguidos (entre 10 y 20 minutos según la marca), la placa interior ignora automáticamente la función y vuelve a usar su sonda de retorno para evitar que el equipo quede congelado o sobrecalentado."
+      }
+    },
+    {
+      "id": "por-que-mandos-universales-baratos-no-tienen-i-feel",
+      "heading": "Por qué muchos mandos universales no incluyen I Feel real",
+      "level": 2,
+      "paragraphs": [
+        "Quienes pierden el mando original y compran un reemplazo universal básico (como los clásicos modelos de 1000 códigos por debajo de 10 euros) suelen notar que el botón I Feel no existe o no hace nada. Esto se debe a que los mandos universales económicos no incorporan el termistor de precisión ni la programación de temporizador para despertar el emisor IR cada 3 o 10 minutos.",
+        "Además, las tramas infrarrojas de I Feel llevan un paquete de datos específico de cada fabricante (Midea, Gree, Daikin) con la temperatura ambiental codificada en hexadecimal. Por eso, si valoras el confort térmico de tu minisplit, conviene comprar el mando original o un repuesto específico compatible con la referencia exacta de tu equipo."
+      ]
+    },
+    {
+      "id": "cuando-conviene-desactivar-follow-me",
+      "heading": "Cuándo conviene desactivar I Feel o Follow Me",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la función aporta gran precisión en estancias ocupadas, hay situaciones en las que es mejor apagarla. Si sales de la habitación y te llevas el mando contigo a otra sala más cálida o fría, el split intentará corregir la temperatura de la habitación original basándose en la lectura de otro cuarto. También es recomendable desactivarla si las pilas están cerca de agotarse, ya que el envío periódico constante acelera la descarga frente a un uso normal bajo demanda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si tu aire acondicionado soporta I Feel / Follow Me",
+    "paragraphs": [
+      "La forma más rápida de comprobarlo es observar el mando original que venía en la caja de tu minisplit: si tiene un botón etiquetado como I FEEL, FOLLOW ME o un icono de termómetro junto a una persona, tu unidad interior está preparada para recibir esas tramas. En caso de haber perdido el mando original, busca la etiqueta técnica en el lateral derecho o inferior de la unidad interior y verifica el fabricante real.",
+      "Marcas como Midea, Gree, Hisense, Carrier, Daitsu, Mundoclima o Haier implementan esta tecnología en la gran mayoría de sus gamas inverter desde 2016. Si necesitas reponer el control remoto, elige un modelo específico como el Midea RG10A o el Gree YAN1F1 en lugar de un universal genérico sin termómetro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La función I Feel consume mucha más pila en el mando?",
+      "answer": "Consume ligeramente más porque envía un pulso infrarrojo cada 3 a 10 minutos en lugar de hacerlo solo cuando pulsas un botón, aunque con dos pilas alcalinas AAA suele durar varios meses sin problema."
+    },
+    {
+      "question": "¿Qué pasa si el mando I Feel apunta hacia otro lado o lo guardo en un cajón?",
+      "answer": "El aire acondicionado dejará de recibir las lecturas del mando y, tras un tiempo de espera de seguridad (habitualmente entre 10 y 20 minutos), volverá automáticamente a medir con su propio sensor interno."
+    },
+    {
+      "question": "¿I Feel y Follow Me son exactamente lo mismo?",
+      "answer": "Sí, cumplen exactamente la misma función técnica. Gree, Hisense y TCL suelen llamarlo 'I Feel', mientras que Midea, Carrier y Comfee lo denominan 'Follow Me'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

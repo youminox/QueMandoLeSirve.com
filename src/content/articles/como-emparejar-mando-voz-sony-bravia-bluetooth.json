@@ -1,0 +1,206 @@
+{
+  "id": 75,
+  "slug": "como-emparejar-mando-voz-sony-bravia-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Emparejar el Mando de Voz Bluetooth en Sony Bravia",
+  "metaDescription": "Pasos exactos para vincular y resetear el mando por voz de Sony Bravia (Volumen - y botón Micrófono) cuando el micrófono de Google Assistant deja de oírte.",
+  "primaryKeyword": "como emparejar mando voz sony bravia",
+  "secondaryKeywords": [
+    "vincular bluetooth sony rmf-tx",
+    "microfono mando sony no funciona"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como emparejar mando voz sony bravia",
+  "amazonBrandsModels": [
+    "Sony RMF-TX800U",
+    "Sony RMF-TX520E"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Híbrido IR 38 kHz + Bluetooth Low Energy (BLE) para voz",
+    "compatibility": "Sony Bravia con Android TV y Google TV (series X80/X90/A80/A90)",
+    "programming": "Combinación Vol - + Botón Micrófono o menú Ajustes > Mandos y accesorios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emparejar el mando de voz de un televisor Sony Bravia por Bluetooth, acércate a menos de un metro de la pantalla y mantén pulsados a la vez los botones Volumen Menos (VOL -) y Micrófono (o Google Assistant) durante 3 a 5 segundos hasta que el LED del mando parpadee y aparezca la confirmación en el televisor.",
+  "comparisonTable": {
+    "caption": "Métodos de vinculación según estado del mando Sony Bravia",
+    "headers": [
+      "Escenario",
+      "Combinación o ruta",
+      "Duración pulsación",
+      "Indicador de éxito"
+    ],
+    "rows": [
+      [
+        "Mando nuevo o recién cambiado",
+        "VOL - + Botón Micrófono",
+        "3 a 5 segundos",
+        "Mensaje 'Emparejado' en pantalla"
+      ],
+      [
+        "Voz no responde pero botones sí",
+        "Ajustes > Mandos y accesorios > Control remoto",
+        "Seguimiento en menú",
+        "Estado cambia a 'Conectado'"
+      ],
+      [
+        "Bloqueo tras cambio de pilas",
+        "Quitar pilas + pulsar Power 5s + reinsertar",
+        "5 segundos descarga",
+        "LED rojo responde al pulsar teclas"
+      ],
+      [
+        "Reinicio completo de fábrica",
+        "Desemparejar en menú + VOL - y Micrófono",
+        "5 segundos",
+        "Nueva entrada Bluetooth en lista"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony RMF-TX800U",
+      "badge": "Repuesto oficial Google TV",
+      "bestFor": "Televisores Sony Bravia 2022-2025 con Google TV",
+      "signalType": "IR + Bluetooth Voz",
+      "compatibilityScope": "Series Bravia XR, X80K, X85K, X90K, A80K, X80L, X90L y posteriores",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "32 € – 45 € / $28 – $39",
+      "keySpecs": [
+        "Protocolo dual: infrarrojos para encendido y Bluetooth para micrófono",
+        "Chasis de aluminio cepillado con acabado resistente a huellas",
+        "4 accesos directos de streaming (Netflix, Prime Video, Disney+, YouTube)",
+        "Micrófono integrado de campo cercano para Google Assistant"
+      ],
+      "pros": [
+        "Emparejamiento instantáneo con VOL - y Micrófono",
+        "Botones firmes con excelente recorrido táctil",
+        "Compatible hacia atrás con muchos Bravia Android TV 2020-2021"
+      ],
+      "cons": [
+        "Sin retroiluminación en esta variante estándar",
+        "Precio superior frente a copias genéricas sin Bluetooth real"
+      ],
+      "analysis": "El Sony RMF-TX800U es el mando de voz Bluetooth de referencia para las generaciones recientes de Bravia con Google TV. A diferencia de los reemplazos baratos que solo copian los códigos infrarrojos, este modelo integra el transceptor Bluetooth Low Energy necesario para que Google Assistant escuche comandos de voz sin retrasos. También mantiene el emisor IR clásico de 38 kHz para el botón de encendido, de modo que puedes encender el televisor aunque el módulo Bluetooth esté en reposo profundo.",
+      "queryES": "Sony RMF-TX800U mando original voz",
+      "queryUS": "Sony RMF-TX800U voice remote control"
+    },
+    {
+      "name": "Sony RMF-TX520E",
+      "badge": "Estándar 2021-2022",
+      "bestFor": "Bravia Android TV y Google TV 2020-2022",
+      "signalType": "IR + Bluetooth Voz",
+      "compatibilityScope": "Series X80J, X85J, X90J, A80J, XH90 y XH95",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "28 € – 39 € / $25 – $35",
+      "keySpecs": [
+        "Micrófono integrado con botón dedicado de Google Assistant",
+        "Formato ergonómico alargado con teclado numérico completo",
+        "Conectividad híbrida IR y Bluetooth 4.2",
+        "Superficie texturizada antideslizante"
+      ],
+      "pros": [
+        "Incluye botones numéricos físicos para canales TDT o cable",
+        "Muy fiable al reconectar tras cortes eléctricos",
+        "Amplia disponibilidad como repuesto original"
+      ],
+      "cons": [
+        "Más largo y pesado que el RMF-TX800U",
+        "Consume pilas más rápido si se abusa del micrófono"
+      ],
+      "analysis": "Si tu televisor Sony Bravia es de la generación J o H y prefieres conservar el teclado numérico físico para cambiar de canal en la TDT o en el decodificador, el RMF-TX520E sigue siendo la opción más equilibrada. Su sistema de emparejamiento utiliza exactamente la misma secuencia de Volumen Menos y Micrófono, y destaca por mantener el enlace Bluetooth estable incluso en salones con varios routers o dispositivos Wi-Fi cercanos.",
+      "queryES": "Sony RMF-TX520E mando original",
+      "queryUS": "Sony RMF-TX520E remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-el-mando-pero-no-el-microfono",
+      "heading": "Por qué funcionan los botones del mando Sony pero no el micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al comprobar que pueden subir el volumen, cambiar de canal o abrir Netflix, pero al pulsar el botón del micrófono el televisor pide vincular el control remoto o simplemente no registra ninguna palabra. Esto ocurre porque los mandos Sony RMF-TX son dispositivos híbridos: utilizan infrarrojos (IR) para casi todas las órdenes básicas y reservan el Bluetooth exclusivamente para el audio del micrófono y la baja latencia en ciertos menús.",
+        "Cuando las pilas caen por debajo de 2,3 V en conjunto o tras una actualización del sistema operativo Google TV, el enlace Bluetooth puede desincronizarse mientras el emisor infrarrojo sigue operando con normalidad. En ese estado, el mando parece funcionar, pero el canal de datos de voz está desconectado."
+      ],
+      "bullets": [
+        "Si ves un aviso en pantalla que dice 'Habilite el micrófono' o 'Empareje el mando', el hardware IR está bien y solo falta el enlace Bluetooth.",
+        "Si el televisor ni siquiera enciende o no obedece ninguna tecla, el problema suele estar en las pilas descargadas o en suciedad sobre el receptor IR del marco inferior de la TV."
+      ]
+    },
+    {
+      "id": "pasos-emparejamiento-rapido-sony-bravia",
+      "heading": "Método rápido paso a paso: combinación VOL - y Micrófono",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento directo mediante combinación de teclas funciona tanto en mandos originales nuevos como en controles que perdieron la sincronización tras un corte de luz. No necesitas navegar por los menús si el infrarrojo sigue respondiendo, aunque conviene estar cerca del televisor para evitar interferencias durante el apretón de manos Bluetooth.",
+        "Enciende el televisor Sony Bravia usando el botón físico del propio panel o el botón Power del mando. Colócate a menos de un metro de la pantalla, apunta hacia el logotipo de Sony y ejecuta la secuencia siguiente con pilas alcalinas nuevas."
+      ],
+      "bullets": [
+        "Pulsa y mantén presionado el botón Volumen Menos (VOL -) sin soltarlo.",
+        "Sin soltar VOL -, pulsa y mantén presionado el botón del Micrófono (en modelos recientes tiene el icono de cuatro colores de Google Assistant o un micrófono clásico).",
+        "Mantén ambos botones pulsados durante 3 a 5 segundos hasta que el pequeño LED rojo o blanco del mando comience a parpadear rápidamente.",
+        "Suelta ambos botones y espera entre 5 y 10 segundos a que aparezca la notificación 'Control remoto emparejado' en la esquina superior derecha."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu mando pertenece a una serie Sony más antigua (como RMF-TX200E o RMF-TX300E con botón táctil), recuerda que los modelos RMT-TX (sin la F) son solo infrarrojos y no incluyen micrófono Bluetooth."
+      }
+    },
+    {
+      "id": "emparejar-desde-ajustes-google-tv",
+      "heading": "Cómo vincular o reconectar desde el menú de Ajustes",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la combinación directa no inicia el diálogo en pantalla, es recomendable forzar el escaneo desde la configuración de Android TV o Google TV. Este método también permite verificar si existe un mando fantasma guardado en la memoria Bluetooth del televisor que esté bloqueando nuevas conexiones.",
+        "Con las flechas de dirección del mando (que funcionan por infrarrojos incluso sin Bluetooth), entra en Ajustes (icono de engranaje), baja hasta 'Mandos y accesorios' y selecciona 'Control remoto'. Si aparece como desconectado o con un error de conexión, pulsa 'Desemparejar' o 'Olvidar', reinicia el televisor manteniendo el botón de encendido 5 segundos y repite la vinculación desde 'Conectar mediante Bluetooth'."
+      ]
+    },
+    {
+      "id": "solucion-fallos-microfono-no-escucha",
+      "heading": "Qué hacer si ya está emparejado pero Google Assistant no te oye",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el televisor confirma que el mando RMF-TX está conectado por Bluetooth, pero al hablar la barra de Google Assistant se queda inmóvil. El primer culpable suele ser la alimentación: el circuito de audio del micrófono y la transmisión Bluetooth exigen picos de corriente mucho mayores que un LED infrarrojo, por lo que unas pilas recargables de 1,2 V (2,4 V totales) o unas alcalinas gastadas provocan cortes en el micrófono antes de afectar a los botones normales.",
+        "También conviene revisar los permisos de micrófono de la aplicación Google dentro de Ajustes > Aplicaciones > Ver todas las aplicaciones > Google > Permisos. Si el permiso de micrófono fue revocado tras una actualización, el televisor ignorará el audio entrante del mando aunque el enlace Bluetooth esté activo. Como último recurso, retira las pilas del mando, mantén pulsado el botón de encendido del mando durante 5 segundos para descargar los condensadores internos e instala dos pilas alcalinas AAA nuevas de 1,5 V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un mando de voz de repuesto para Sony Bravia",
+    "paragraphs": [
+      "Al buscar un reemplazo en tiendas online, fíjate siempre en el código de serie impreso en la parte inferior del mando original. En Sony, la letra clave es la tercera: los códigos que empiezan por RMF-TX integran Bluetooth y micrófono por voz, mientras que los que empiezan por RMT-TX son exclusivamente infrarrojos. Si compras un RMT-TX o un mando genérico económico de diez euros sin chip Bluetooth, podrás controlar la televisión, pero perderás el micrófono para siempre.",
+      "Verifica también el año de tu televisor. Aunque modelos como el Sony RMF-TX800U ofrecen excelente compatibilidad retroactiva con televisores Bravia Android TV desde 2019, algunas teclas de acceso directo a plataformas cambian de serigrafía respecto a los mandos de 2017 o 2018. Si quieres mantener exactamente la distribución original con teclado numérico para TDT o cable, opta por el RMF-TX520E o la referencia exacta de tu modelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando Sony RMF-TX no entra en modo emparejamiento?",
+      "answer": "La causa más habitual es usar pilas con poca carga o pilas recargables de 1,2 V. Cambia a dos pilas alcalinas AAA nuevas de 1,5 V, descarga el mando quitando las pilas y pulsando cualquier botón 5 segundos, y vuelve a intentar VOL - más Micrófono a menos de 1 metro del televisor."
+    },
+    {
+      "question": "¿Puedo usar un mando de voz Sony nuevo en un Bravia antiguo?",
+      "answer": "Sí, siempre que el televisor Sony Bravia cuente con Bluetooth integrado (modelos Android TV de 2016 en adelante y Google TV). Los Bravia antiguos sin sistema Android o sin soporte Bluetooth solo aceptarán comandos infrarrojos."
+    },
+    {
+      "question": "¿Es normal que el mando funcione sin haberlo emparejado por Bluetooth?",
+      "answer": "Sí. Casi todos los botones del mando Sony envían señales infrarrojas de forma predeterminada. El Bluetooth solo se activa tras el emparejamiento para habilitar el micrófono de voz y reducir la latencia en la navegación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

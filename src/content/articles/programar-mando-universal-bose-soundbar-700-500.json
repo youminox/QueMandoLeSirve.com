@@ -1,0 +1,202 @@
+{
+  "id": 148,
+  "slug": "programar-mando-universal-bose-soundbar-700-500",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Programar el Mando Universal de Bose Soundbar 700 y 500",
+  "metaDescription": "Guía paso a paso desde la app Bose Music para añadir tu televisor, consola y decodificador al mando universal retroiluminado de tu barra Bose.",
+  "primaryKeyword": "como programar mando universal bose soundbar 700",
+  "secondaryKeywords": [
+    "configurar bose music app mando tv",
+    "vincular mando bose con televisor decodificador"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando universal bose soundbar 700",
+  "amazonBrandsModels": [
+    "Bose Soundbar Universal Remote",
+    "Repuesto Bose Solo 5 / TV Speaker"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Bluetooth LE (hacia la barra) + Emisor IR (desde mando y barra)",
+    "compatibility": "Bose Smart Soundbar 700, 900 y barras compatibles con mando universal",
+    "programming": "Configuración guiada desde la app Bose Music (iOS / Android)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1519,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando universal de la Bose Soundbar 700 (también compatible como accesorio opcional en la Soundbar 500) no se programa introduciendo códigos numéricos en las teclas. Todo el proceso se realiza desde la aplicación Bose Music en tu móvil: entras en Ajustes de la barra, seleccionas «Mando universal», añades la marca de tu televisor o decodificador y la app descarga el perfil IR automáticamente.",
+  "products": [
+    {
+      "name": "Bose Soundbar Universal Remote",
+      "badge": "Mando original retroiluminado",
+      "bestFor": "Propietarios de Bose Soundbar 700 o Soundbar 500 que perdieron el mando o quieren el avanzado",
+      "signalType": "Bluetooth LE + Infrarrojos (IR)",
+      "compatibilityScope": "Bose Smart Soundbar 700, Smart Soundbar 500 y Smart Soundbar 900",
+      "powerOrBattery": "4× pilas AA",
+      "priceRange": "59 € – 79 € / $59 – $79",
+      "keySpecs": [
+        "Retroiluminación contextual que solo enciende los botones activos del equipo elegido",
+        "Acabado frontal suave con cruceta metálica y 6 botones de presets de música",
+        "Comunicación Bluetooth con la barra + emisión IR hacia TV y decodificadores",
+        "Gestión íntegra de dispositivos y códigos desde la app Bose Music"
+      ],
+      "pros": [
+        "Elimina el desorden visual iluminando solo las teclas útiles en cada momento",
+        "Permite controlar TV, decodificador, Blu-ray y la propia barra",
+        "Alcance y tacto muy superiores a los mandos compactos de gama básica"
+      ],
+      "cons": [
+        "Requiere 4 pilas AA y la app Bose Music para añadir equipos externos",
+        "No es compatible con la línea antigua SoundTouch 300 ni Solo 5"
+      ],
+      "analysis": "El Bose Soundbar Universal Remote es uno de los mandos más singulares del mercado de audio porque cambia físicamente los botones iluminados según el dispositivo que hayas seleccionado arriba (TV, Cable/Sat, Blu-ray o Música). Como la barra Bose Soundbar 500 viene de serie con un mando minimalista sin pantalla ni control universal, muchos propietarios adquieren este mando de la 700 por separado para unificar el salón. Su configuración mediante la app Bose Music resulta mucho más intuitiva que buscar códigos impresos de 4 dígitos, ya que permite probar encendido y cambio de canal en tiempo real hasta dar con el perfil exacto de tu televisor.",
+      "queryES": "mando universal bose soundbar 700",
+      "queryUS": "bose soundbar universal remote 700 500"
+    },
+    {
+      "name": "Repuesto Bose Solo 5 / TV Speaker",
+      "badge": "Para barras compactas Bose",
+      "bestFor": "Quienes tienen una Bose Solo 5, Solo 10, Solo 15 o Bose TV Speaker (sin app Bose Music)",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Bose Solo 5, Solo 10 Series II, Solo 15 Series II, Bose TV Speaker",
+      "powerOrBattery": "1× pila CR2032 o 2× AA según versión",
+      "priceRange": "14 € – 24 € / $15 – $25",
+      "keySpecs": [
+        "Control directo de encendido, volumen, silencio, graves y modo Diálogo",
+        "Selección rápida de fuentes Óptico, Coaxial, AUX y Bluetooth",
+        "Compatible con códigos universales básicos en modelos Solo 5 originales",
+        "Funcionamiento inmediato sin depender de Wi-Fi ni aplicación móvil"
+      ],
+      "pros": [
+        "Alternativa económica si tu barra no pertenece a la familia Smart Soundbar",
+        "Incluye el botón de modo Diálogo clave para mejorar voces",
+        "Listo para usar al insertar la pila"
+      ],
+      "cons": [
+        "No funciona con las barras Smart Soundbar 500, 700 ni 900",
+        "No tiene retroiluminación inteligente por zonas"
+      ],
+      "analysis": "Es habitual confundir los modelos compactos de Bose con las barras conectadas de la serie Smart. Si tu barra es una Bose Solo 5 o una Bose TV Speaker, no utiliza la aplicación Bose Music ni admite el mando universal Bluetooth de la Soundbar 700. En ese caso necesitas el repuesto infrarrojo dedicado para la serie Solo/TV Speaker, que recupera las funciones esenciales de volumen, emparejamiento Bluetooth y realce de diálogos a una fracción del coste.",
+      "queryES": "mando repuesto bose solo 5 tv speaker",
+      "queryUS": "bose solo 5 tv speaker replacement remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-bose-music",
+      "heading": "Requisitos antes de empezar la programación en Bose Music",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los mandos universales clásicos de One For All o Logitech, el mando universal de la Bose Soundbar 700 trabaja emparejado con la barra de sonido por Bluetooth Low Energy. Cuando pulsas un botón para controlar el televisor, el mando puede emitir infrarrojos directamente o retransmitir la orden a través de los emisores IR de la propia barra.",
+        "Para configurarlo necesitas que la barra esté conectada a tu red Wi-Fi doméstica y dada de alta en la aplicación Bose Music (disponible en iOS y Android). Asegúrate también de tener cuatro pilas AA nuevas instaladas en el mando antes de iniciar el asistente."
+      ],
+      "callout": {
+        "label": "Nota importante sobre Bose Soundbar 500",
+        "text": "La Bose Soundbar 500 incluye de fábrica un mando sencillo sin capacidades universales. Sin embargo, si compras el Bose Soundbar Universal Remote de la 700 por separado, la app Bose Music lo detectará y te permitirá programarlo exactamente igual en tu Soundbar 500."
+      }
+    },
+    {
+      "id": "paso-a-paso-app-bose-music",
+      "heading": "Pasos en la app Bose Music para añadir TV, decodificador o consola",
+      "level": 2,
+      "paragraphs": [
+        "El asistente de Bose Music guía todo el proceso en menos de cinco minutos. Si es la primera vez que usas un mando nuevo de reemplazo, primero tendrás que enlazarlo con la barra pulsando simultáneamente los botones de Volumen - y Menú (o siguiendo la indicación en pantalla).",
+        "Una vez vinculado el mando con la barra, añade cada equipo externo siguiendo esta secuencia:"
+      ],
+      "bullets": [
+        "Abre la app Bose Music, selecciona tu Soundbar 700 o 500 y toca el icono de Ajustes (engranaje) arriba a la derecha.",
+        "Entra en la sección «Mando universal» y selecciona «Configurar un dispositivo».",
+        "Elige el tipo de equipo (Televisor, Decodificador de cable/satélite, Reproductor Blu-ray o Consola de juegos) y escribe la marca exacta.",
+        "La app enviará un primer juego de códigos de prueba. Pulsa los botones de prueba en tu mando físico (encendido, subir canal o flechas) y confirma si el aparato responde.",
+        "Si no responde a la primera, toca «Probar siguiente código» hasta dar con la combinación exacta de tu modelo y guarda el perfil."
+      ]
+    },
+    {
+      "id": "como-cambiar-dispositivo-y-luces",
+      "heading": "Cómo usar las teclas superiores y la retroiluminación contextual",
+      "level": 2,
+      "paragraphs": [
+        "Una vez programados tus equipos, verás en la fila superior del mando los iconos de Fuente: Música (icono de nota musical), Televisor, Cable/Satélite y Dispositivos auxiliares. Al tocar el icono del televisor, solo se iluminarán los botones necesarios para manejar la pantalla (encendido, guía, fuentes, flechas y colores).",
+        "Si tocas el icono de Música, los botones de fuentes de vídeo se apagan y se iluminan los seis preajustes numéricos del 1 al 6 para lanzar emisoras de radio por internet o listas de Spotify configuradas en Bose Music. Mientras tanto, el control de volumen y silencio permanece siempre activo controlando la barra Bose."
+      ],
+      "table": {
+        "caption": "Guía rápida de indicadores LED y combinaciones de botones en el mando Bose",
+        "headers": [
+          "Situación / Síntoma",
+          "Significado técnico",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Iconos superiores parpadean en blanco al pulsar",
+            "Mando buscando enlace Bluetooth con la barra",
+            "Acércate a la barra y reinicia la barra desenchufando 30 segundos"
+          ],
+          [
+            "Solo se ilumina el botón de volumen y fuente",
+            "Dispositivo aún no configurado en Bose Music",
+            "Añade la marca de tu TV o decodificador en Ajustes > Mando universal"
+          ],
+          [
+            "La TV enciende pero no cambian los canales",
+            "Código IR parcial seleccionado",
+            "Entra en Mando universal > Cambiar código y prueba el siguiente perfil"
+          ],
+          [
+            "El mando no enciende ninguna luz al moverlo",
+            "Pilas AA agotadas o mal colocadas",
+            "Sustituye las 4 pilas AA respetando la polaridad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-si-la-tv-no-responde",
+      "heading": "Qué hacer si el mando controla la barra pero no tu televisor",
+      "level": 2,
+      "paragraphs": [
+        "Si después de completar el asistente el televisor sigue sin obedecer, el motivo suele ser uno de estos dos: o tu televisor utiliza un mando exclusivamente Bluetooth (como algunos Samsung recientes en los menús internos) o la barra está bloqueando su propio emisor IR.",
+        "En la app Bose Music, entra en Ajustes > Avanzado > Emisor de IR y verifica cómo está configurado el envío de infrarrojos. Además, en televisores Samsung, LG o Sony conectados por HDMI ARC, activa HDMI-CEC (Anynet+, Simplink o Bravia Sync) para que el encendido y apagado del televisor se sincronicen automáticamente sin depender exclusivamente de la línea de visión infrarroja."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un repuesto Bose",
+    "paragraphs": [
+      "Antes de encargar un mando nuevo en tienda, confirma el modelo exacto de tu barra mirando la etiqueta inferior. El Bose Soundbar Universal Remote retroiluminado funciona únicamente con la familia Smart Soundbar (500, 700, 900 y Ultra), donde se apoya en la aplicación Bose Music.",
+      "Si tienes una Bose Solo 5, Solo 15 o Bose TV Speaker, ese mando universal Bluetooth no enlazará nunca; en ese caso debes comprar un repuesto infrarrojo específico para la serie Solo. Por último, si tu mando original de la 700 simplemente dejó de iluminarse o sufrió una caída leve, prueba primero a cambiar las cuatro pilas AA por unidades alcalinas nuevas antes de reemplazarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo programar el mando de la Bose Soundbar 700 sin la aplicación Bose Music?",
+      "answer": "No. A diferencia de los mandos universales antiguos con códigos de 4 dígitos, toda la base de datos de televisores y decodificadores reside en la nube y se carga en el mando exclusivamente a través de la app Bose Music."
+    },
+    {
+      "question": "¿Sirve el mando universal de la Bose 700 en una Bose Soundbar 500?",
+      "answer": "Sí. Aunque la Soundbar 500 viene de fábrica con un mando básico no retroiluminado, es totalmente compatible con el mando universal avanzado de la 700 si lo compras como accesorio."
+    },
+    {
+      "question": "¿Por qué no puedo controlar mi Apple TV o Fire TV Stick con el mando Bose?",
+      "answer": "El Fire TV Stick utiliza exclusivamente Bluetooth (sin receptor infrarrojo), por lo que el mando Bose no puede enviarle órdenes directas por IR. En el caso del Apple TV, sí tiene receptor IR y suele funcionar seleccionando Apple como fabricante en la app Bose Music, o activando el control por HDMI-CEC desde la TV."
+    },
+    {
+      "question": "¿Cómo reinicio el mando universal Bose si se queda bloqueado?",
+      "answer": "Retira una de las cuatro pilas AA durante al menos 30 segundos y vuelve a colocarla. Si sigue sin responder a la barra, desenchufa también la barra de sonido de la corriente durante un minuto y vuelve a emparejarlos desde Bose Music."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "mando-proyector-benq-rc02-optoma-br3075w"
+  ]
+}

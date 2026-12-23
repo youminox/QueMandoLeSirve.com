@@ -1,0 +1,267 @@
+{
+  "id": 67,
+  "slug": "mando-aire-acondicionado-midea-rg10a-r51m",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mando Midea RG10A y R51M: Compatibilidad con 15 Marcas OEM",
+  "metaDescription": "Analizamos los mandos Midea RG10A y R51M: por qué funcionan sin programar en equipos Carrier, Comfee, Cecotec, Mundoclima, Beko, Kaisai, Kayami y Giatsu.",
+  "primaryKeyword": "mando aire acondicionado midea rg10a r51m",
+  "secondaryKeywords": [
+    "repuesto mando carrier comfee cecotec",
+    "control remoto minisplit midea mundoclima"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Midea RG10A(B2S)/BGEF",
+  "amazonBrandsModels": [
+    "Midea RG10A(B2S)/BGEF",
+    "Midea R51M/E",
+    "Chunghop K-1028E",
+    "Sensibo Sky"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) protocolo Midea 48 bits",
+    "compatibility": "Midea y más de 15 marcas OEM (Carrier, Comfee, Mundoclima, Beko, Giatsu, etc.)",
+    "programming": "Sin código (Plug & Play directo con pilas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1818,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mando Midea RG10A(B2S)/BGEF (junto a su antecesor R51M/E) funciona de inmediato sin introducir códigos en aires acondicionados split y minisplits fabricados por Midea bajo más de 15 marcas blancas y comerciales, incluyendo Carrier, Comfee, Mundoclima, Cecotec, Beko, Giatsu, Kaisai, Kayami, Daizuki, Inventor y Mirage. Es el repuesto más fiable para conservar funciones reales como Swing, Eco y Follow Me.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos compatibles con splits Midea y marcas OEM",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Programación",
+      "Funciones avanzadas (Follow Me / Eco)",
+      "Conectividad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Midea RG10A(B2S)/BGEF",
+        "Repuesto OEM específico",
+        "Ninguna (directo)",
+        "Completas + pantalla retroiluminada",
+        "Infrarrojos",
+        "10 € – 15 € / $11 – $16"
+      ],
+      [
+        "Midea R51M/E",
+        "Repuesto clásico Midea",
+        "Ninguna (directo)",
+        "Completas (sin retroiluminación)",
+        "Infrarrojos",
+        "8 € – 13 € / $9 – $14"
+      ],
+      [
+        "Chunghop K-1028E",
+        "Universal 1000 en 1",
+        "Código de 3 o 4 dígitos",
+        "Básicas (frío/calor/ventilador)",
+        "Infrarrojos",
+        "7 € – 11 € / $8 – $12"
+      ],
+      [
+        "Sensibo Sky",
+        "Controlador inteligente Wi-Fi",
+        "App móvil automática",
+        "Horarios, geolocalización y app",
+        "Wi-Fi + IR",
+        "85 € – 105 € / $89 – $109"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Midea RG10A(B2S)/BGEF",
+      "badge": "Repuesto OEM más completo",
+      "bestFor": "Equipos split modernos de Midea, Carrier, Comfee, Mundoclima, Giatsu, Kaisai y Beko",
+      "signalType": "Infrarrojos (IR) con trama de estado completo",
+      "compatibilityScope": "Aires acondicionados tipo split, consola y conductos con receptor Midea moderno",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Pantalla LCD amplia con retroiluminación en color blanco/ámbar",
+        "Teclas dedicadas para Eco/Gear, Breeze Away, Boost y Follow Me (sensor integrado)",
+        "Soporte de lectura en grados Celsius (°C) y Fahrenheit (°F)",
+        "Funcionamiento inmediato sin configuración en más de 15 marcas OEM"
+      ],
+      "pros": [
+        "Incluye sensor térmico interno para la función Follow Me",
+        "Pantalla retroiluminada muy legible por la noche",
+        "Conserva las funciones específicas que los mandos universales pierden"
+      ],
+      "cons": [
+        "En equipos Midea con más de 12 años puede requerir comprobar si usaban protocolo R51",
+        "Pilas AAA no incluidas habitualmente en el paquete"
+      ],
+      "analysis": "El Midea RG10A(B2S)/BGEF es la evolución moderna de la familia de mandos de Midea Group, el mayor fabricante OEM de climatización doméstica del mundo. Como Midea fabrica las unidades interiores para marcas tan extendidas en España y Latinoamérica como Carrier (líneas residenciales), Comfee, Mundoclima, Giatsu, Kaisai, Beko, Cecotec AirClima, Kayami, Inventor y muchos modelos de Mirage, este mando funciona nada más colocar las dos pilas AAA. Su ventaja frente a un mando universal genérico es técnica: los equipos de aire acondicionado no envían órdenes sueltas, sino una trama completa con temperatura, modo, velocidad de turbina y ángulo de lamas en cada pulsación. El RG10A respeta esa trama al 100%, manteniendo activas opciones como Gear (limitación de consumo eléctrico al 50% o 75%), limpieza automática (Self Clean) y el sensor Follow Me integrado en el propio mando para medir la temperatura real junto al usuario.",
+      "queryES": "mando midea rg10a",
+      "queryUS": "midea rg10a remote control"
+    },
+    {
+      "name": "Midea R51M/E",
+      "badge": "Clásico para equipos veteranos",
+      "bestFor": "Splits Midea, Carrier y Mundoclima fabricados entre 2008 y 2019",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Unidades interiores Midea y OEM de generación anterior (R51M/E, R51/E, R51D)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Botón físico Reset empotrado para reiniciar parámetros",
+        "Teclas rápidas de Turbo, Sleep y temporizador On/Off",
+        "Cuerpo compacto con tapa protectora inferior en algunas versiones",
+        "Compatibilidad directa sin códigos con receptores R51"
+      ],
+      "pros": [
+        "Muy económico y extremadamente fácil de usar",
+        "Ideal si tu mando original roto era blanco alargado con tapa o botones ovalados"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación, difícil de leer a oscuras",
+        "No incluye funciones recientes como Breeze Away o Gear"
+      ],
+      "analysis": "Aunque el RG10A cubre la mayoría de aparatos recientes, si tu equipo de aire acondicionado tiene varios años y su mando original pertenecía a la serie R51 (como R51M/E, R51/E o R51M/BGE), comprar un R51M/E garantiza compatibilidad directa con la placa receptora antigua. Mantiene el diseño clásico con display superior y botones claros de Modo, Ventilador y Swing. Es la apuesta segura en segundas residencias o pisos de alquiler donde el aparato lleva instalado una década.",
+      "queryES": "mando aire acondicionado midea r51m",
+      "queryUS": "midea r51m remote replacement"
+    },
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Alternativa universal económica",
+      "bestFor": "Emergencias o viviendas con varios splits de marcas distintas",
+      "signalType": "Infrarrojos (IR) universal",
+      "compatibilityScope": "Más de 1.000 códigos de marcas (Midea, Daikin, Mitsubishi, LG, Fujitsu, etc.)",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "7 € – 11 € / $8 – $12",
+      "keySpecs": [
+        "Búsqueda automática de código con un botón",
+        "Soporte de modos Frío, Calor, Deshumidificación y Auto",
+        "Incluye linterna LED superior integrada",
+        "Pantalla LCD con reloj y temporizador"
+      ],
+      "pros": [
+        "Sirve para casi cualquier marca si no estás seguro de que tu equipo sea OEM de Midea",
+        "Precio muy bajo como mando de reserva"
+      ],
+      "cons": [
+        "Pierde funciones avanzadas como Follow Me, Eco Gear o limpieza automática",
+        "Requiere buscar e introducir el código manualmente"
+      ],
+      "analysis": "El Chunghop K-1028E es el estándar de facto cuando necesitas un mando universal barato que cubra mil marcas distintas. Para equipos Midea y derivados utiliza códigos en el rango 040–059, permitiendo encender el split, elegir frío o calor y ajustar temperatura y ventilador. Sin embargo, al ser un mando genérico, no enviará órdenes propietarias como la limitación de potencia Gear ni el ajuste fino de lamas horizontales y verticales que sí conserva el RG10A.",
+      "queryES": "chunghop k1028e mando aire",
+      "queryUS": "chunghop k-1028e universal ac remote"
+    },
+    {
+      "name": "Sensibo Sky",
+      "badge": "Opción Smart Wi-Fi",
+      "bestFor": "Automatizar el aire acondicionado desde el móvil, Alexa o Google Home",
+      "signalType": "Wi-Fi + Infrarrojos (IR) 360°",
+      "compatibilityScope": "Cualquier split o minisplit con mando infrarrojo con pantalla",
+      "powerOrBattery": "Alimentación por cable micro-USB 5V",
+      "priceRange": "85 € – 105 € / $89 – $109",
+      "keySpecs": [
+        "Sensores integrados de temperatura y humedad ambiental",
+        "Encendido automático por geolocalización (Geofencing)",
+        "Compatible con Alexa, Google Assistant y Siri Shortcuts",
+        "Modo Climate React para mantener temperatura objetivo sin desperdiciar energía"
+      ],
+      "pros": [
+        "Convierte cualquier split antiguo Midea o Carrier en un equipo conectado",
+        "Permite apagar el aire si te lo dejaste encendido al salir de casa"
+      ],
+      "cons": [
+        "Precio muy superior al de un mando físico de repuesto",
+        "Necesita estar enchufado a la corriente cerca del aparato"
+      ],
+      "analysis": "Si estás aprovechando el cambio de mando para ganar control remoto desde fuera de casa, el Sensibo Sky reemplaza las funciones del mando físico mediante un emisor infrarrojo conectado por Wi-Fi. Reconoce automáticamente la señal del Midea RG10A o R51M durante la instalación guiada en la app y añade programación horaria avanzada y control por voz.",
+      "queryES": "sensibo sky control aire acondicionado",
+      "queryUS": "sensibo sky smart ac controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-midea-funciona-en-15-marcas",
+      "heading": "Por qué un mando Midea funciona sin programar en más de 15 marcas",
+      "level": 2,
+      "paragraphs": [
+        "En el sector de la climatización doméstica, un puñado de gigantes industriales fabrica los equipos que luego se venden bajo decenas de etiquetas comerciales en supermercados, tiendas de bricolaje y distribuidores profesionales. Midea es el proveedor OEM detrás de gamas enteras de Carrier, Comfee, Mundoclima, Cecotec, Giatsu, Kaisai, Kayami, Beko, Inventor, Daizuki, Senville, Pioneer y buena parte de los minisplits Mirage.",
+        "Cuando estas marcas encargan una línea de splits a Midea, conservan exactamente la misma placa electrónica receptora y el mismo protocolo infrarrojo de 48 bits. Por esa razón, el mando Midea RG10A(B2S)/BGEF o el R51M/E funcionan de forma nativa sin introducir códigos: la unidad interior reconoce la señal como si fuera su mando original de fábrica."
+      ],
+      "bullets": [
+        "Marcas europeas habituales compatibles: Comfee, Mundoclima, Giatsu, Kaisai, Kayami, Beko, Cecotec AirClima, Carrier, Toshiba (gamas básicas recientes) e Inventor.",
+        "Marcas americanas habituales compatibles: Midea, Carrier, Senville, Pioneer, MrCool, Frigidaire (splits seleccionados) y Mirage (modelos fabricados por Midea)."
+      ]
+    },
+    {
+      "id": "diferencias-rg10a-vs-r51m",
+      "heading": "Diferencias prácticas entre Midea RG10A y R51M: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos mandos comparten el núcleo básico de encendido, temperatura, modo y velocidad de ventilación, existen diferencias físicas y funcionales claras. El RG10A(B2S)/BGEF es el diseño actual con pantalla de alto contraste retroiluminada, distribución de botones plana y acceso directo a funciones modernas de ahorro energético como Gear y Eco.",
+        "Por su parte, el R51M/E mantiene el formato clásico utilizado durante más de una década en unidades sin pantalla retroiluminada. En la gran mayoría de splits modernos, un R51M logra encender y regular la temperatura sin problemas, pero no enviará órdenes nuevas como Breeze Away. A la inversa, el RG10A funciona casi siempre en equipos antiguos R51, siendo la opción más recomendable salvo que busques replicar exactamente la botonera antigua."
+      ],
+      "callout": {
+        "label": "Truco para verificar compatibilidad antes de comprar",
+        "text": "Mira la etiqueta lateral de la unidad interior o el mando antiguo roto: si ves códigos como RG10A, RG10B, RG57, RG51, R51M o R51D, o si los iconos de la pantalla muestran el mismo diseño de abanico y copo de nieve, la compatibilidad es directa."
+      }
+    },
+    {
+      "id": "funciones-follow-me-y-bloqueo",
+      "heading": "Cómo aprovechar Follow Me, bloqueo infantil y cambio de °F a °C",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones más infravaloradas del Midea RG10A es Follow Me (o I Feel en otras marcas). Al activarla, el aire acondicionado deja de guiarse por el sensor de temperatura situado dentro del split junto al techo y pasa a leer la temperatura desde el termistor integrado en el propio mando cada tres minutos. Esto evita que el compresor se apague antes de tiempo cuando la zona donde estás sentado sigue caliente.",
+        "También conviene conocer dos atajos de teclado esenciales que suelen provocar dudas tras cambiar las pilas: para alternar entre grados Celsius (°C) y Fahrenheit (°F) en el RG10A, mantén pulsadas simultáneamente las teclas de subir y bajar temperatura durante tres segundos. Para activar o desactivar el bloqueo de botones frente a niños, mantén pulsados a la vez los botones Turbo y Self Clean (o los dos botones indicados con el icono de candado según la subversión)."
+      ]
+    },
+    {
+      "id": "alcance-y-solucion-de-fallos",
+      "heading": "Alcance infrarrojo, durabilidad y qué revisar si el split no responde",
+      "level": 2,
+      "paragraphs": [
+        "El emisor infrarrojo del Midea RG10A(B2S)/BGEF alcanza sin dificultad entre 8 y 10 metros en línea recta, suficiente para salones amplios o pasillos donde la unidad interior está instalada sobre una puerta. Sus botones de silicona sellada protegen la placa interna frente a humedad ambiental y condensación leve.",
+        "Si tras colocar pilas nuevas el display del mando se enciende pero el aire acondicionado no emite el pitido de recepción, comprueba primero que no esté activo el modo bloqueo infantil y apunta el mando hacia la cámara de un teléfono móvil mientras pulsas un botón para confirmar que el diodo IR parpadea."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu repuesto Midea sin equivocarte",
+    "paragraphs": [
+      "Antes de añadir el mando al carrito, comprueba si tu equipo de aire acondicionado es realmente de origen Midea y no de otro fabricante OEM como Gree o Aux. Una pista visual rápida está en la unidad interior: los splits Midea suelen mostrar el código de error E1 o EC en un display LED de dos dígitos detrás del panel frontal y sus mandos originales llevan referencias que empiezan por RG o R51.",
+      "Si confirmas que pertenece a la familia Midea o a cualquiera de las 15 marcas compatibles, elige el RG10A(B2S)/BGEF por su pantalla retroiluminada y compatibilidad extendida. Reserva el Chunghop K-1028E únicamente para casos en los que desconozcas el fabricante real del minisplit y necesites probar códigos universales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Midea RG10A sirve para aire acondicionado Carrier o Comfee?",
+      "answer": "Sí. La gran mayoría de splits residenciales de Comfee y muchos modelos de Carrier utilizan electrónica fabricada por Midea, por lo que el RG10A funciona directamente al ponerle las pilas sin programar nada."
+    },
+    {
+      "question": "¿Cómo cambiar el mando Midea RG10A de Fahrenheit (°F) a Celsius (°C)?",
+      "answer": "Mantén presionados al mismo tiempo los botones de subir (+) y bajar (-) temperatura durante unos 3 segundos hasta que la pantalla cambie de °F a °C."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el RG10A(B2S)/BGEF y el RG10A(B2S)/BGEFU1?",
+      "answer": "Son variantes del mismo mando con ligeros cambios en el soporte de solo frío o frío/calor y en la presencia de la tecla Breeze Away. Ambos comparten la misma base de señal infrarroja para encendido, temperatura, modo y ventilador."
+    },
+    {
+      "question": "¿Por qué el split pita al pulsar botones pero no enfría igual?",
+      "answer": "Revisa el icono de modo en la pantalla del mando: asegúrate de que está seleccionado el icono del copo de nieve (Cool) y no el de ventilador (Fan) o gota de agua (Dry), y comprueba que la temperatura marcada es inferior a la de la habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

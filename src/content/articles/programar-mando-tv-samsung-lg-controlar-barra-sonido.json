@@ -1,0 +1,202 @@
+{
+  "id": 185,
+  "slug": "programar-mando-tv-samsung-lg-controlar-barra-sonido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Configurar el Mando de tu TV Samsung o LG para Barras de Sonido",
+  "metaDescription": "Usa el asistente de Control Universal integrado en Tizen (Samsung) y webOS (LG) para manejar barras Bose, Sonos, Yamaha o JBL sin cambiar de mando.",
+  "primaryKeyword": "controlar barra sonido con mando samsung lg",
+  "secondaryKeywords": [
+    "universal remote setup samsung tv soundbar",
+    "sincronizar lg sound sync mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre controlar barra sonido con mando samsung lg",
+  "amazonBrandsModels": [
+    "Samsung SolarCell TM2360E",
+    "LG Magic Remote MR24GA"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "HDMI-CEC / IR 38 kHz / Bluetooth",
+    "compatibility": "Smart TVs Samsung (Tizen) y LG (webOS) con barras Bose, Sonos, Yamaha, JBL y Sony",
+    "programming": "Asistente de Control Universal integrado o activación HDMI-CEC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar una barra de sonido con el mando de tu televisor Samsung o LG tienes dos vías: conectar la barra por HDMI eARC/ARC activando HDMI-CEC (Anynet+ en Samsung o SIMPLINK en LG), o usar el asistente de Control Universal integrado en Tizen o webOS si la barra va conectada por cable óptico.",
+  "comparisonTable": {
+    "caption": "Comparativa de protocolos para controlar barras de sonido desde TV Samsung o LG",
+    "headers": [
+      "Método de conexión",
+      "Protocolo de control",
+      "¿Enciende y apaga la barra?",
+      "¿Requiere línea de visión?",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "HDMI ARC / eARC",
+        "HDMI-CEC (Anynet+ / SIMPLINK)",
+        "Sí, automático",
+        "No (va por cable HDMI)",
+        "Barras modernas (Sonos, Bose, JBL, Sony)"
+      ],
+      [
+        "Cable Óptico + Tizen/webOS",
+        "IR Blaster del mando o TV",
+        "Sí, tras configurar modelo",
+        "Sí (emisor IR hacia la barra)",
+        "Barras antiguas sin HDMI (Yamaha, Bose Solo)"
+      ],
+      [
+        "Bluetooth / LG Sound Sync",
+        "Bluetooth / Óptico propietario",
+        "Solo volumen (encendido varía)",
+        "No (radiofrecuencia 2.4 GHz)",
+        "Barras Samsung Q-Series y LG Soundbar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung SolarCell TM2360E",
+      "badge": "Mando oficial Samsung",
+      "bestFor": "Televisores Samsung Tizen con control HDMI-CEC y barras conectadas por óptico o HDMI",
+      "signalType": "Bluetooth / IR 38 kHz / USB-C + Solar",
+      "compatibilityScope": "Smart TVs Samsung 2021-2025 y barras de sonido vía Anynet+ o Control Universal",
+      "powerOrBattery": "Batería recargable solar + USB-C",
+      "priceRange": "35 € – 49 € / $38 – $52",
+      "keySpecs": [
+        "Emisor IR frontal de 38 kHz integrado",
+        "Panel fotovoltaico trasero y carga USB-C",
+        "Control directo de volumen y silencio (mute)",
+        "Compatible con asistente Anynet+ de Tizen"
+      ],
+      "pros": [
+        "No necesita pilas desechables gracias a su carga solar",
+        "Cambia automáticamente entre control IR y Bluetooth según el equipo",
+        "Botón basculante de volumen muy cómodo y preciso"
+      ],
+      "cons": [
+        "Sin teclado numérico para cambiar de entrada rápido en barras complejas",
+        "Requiere que el televisor esté encendido para configurar perfiles IR nuevos"
+      ],
+      "analysis": "El Samsung SolarCell TM2360E combina conectividad Bluetooth de baja latencia para el televisor con un diodo infrarrojo frontal capaz de emitir códigos de volumen hacia barras de sonido externas. Cuando conectas una barra Bose, Sonos o Yamaha por cable óptico, el sistema Tizen descarga la base de datos de códigos y programa el emisor IR del mando o del propio televisor para que el botón basculante de volumen actúe directamente sobre el sistema de audio.",
+      "queryES": "mando samsung solarcell tm2360e original",
+      "queryUS": "samsung solarcell remote tm2360e"
+    },
+    {
+      "name": "LG Magic Remote MR24GA",
+      "badge": "Mando oficial LG",
+      "bestFor": "Televisores LG webOS con puntero aéreo y control universal de barras por HDMI u óptico",
+      "signalType": "Bluetooth / IR 38 kHz",
+      "compatibilityScope": "Televisores LG webOS 2021-2025 (compatible con barras Bose, JBL, Denon, LG)",
+      "powerOrBattery": "2× AA incluidas",
+      "priceRange": "34 € – 48 € / $36 – $50",
+      "keySpecs": [
+        "Puntero giroscópico en pantalla para navegar rápido",
+        "Emisor IR universal integrado para barras sin HDMI",
+        "Compatible con LG Sound Sync y SIMPLINK",
+        "Micrófono para comandos de voz en webOS"
+      ],
+      "pros": [
+        "El asistente de Control Universal de LG detecta marcas muy rápido",
+        "Funciona con barras de terceros aunque usen conexión óptica",
+        "Buena ergonomía y botones físicos diferenciados"
+      ],
+      "cons": [
+        "Consume más pilas AA que un mando IR convencional por el giroscopio",
+        "El puntero puede resultar sensible si solo quieres subir volumen"
+      ],
+      "analysis": "El LG Magic Remote MR24GA actúa como centro de mando para todo el salón gracias a la base de datos de códigos IR que webOS mantiene actualizada. Si tu barra de sonido solo dispone de entrada óptica TOSLINK, el MR24GA envía las ráfagas de infrarrojos directamente al sensor de la barra al pulsar volumen o silencio, evitando tener dos controles remotos sobre la mesa.",
+      "queryES": "mando lg magic remote mr24ga original",
+      "queryUS": "lg magic remote mr24ga"
+    }
+  ],
+  "sections": [
+    {
+      "id": "activar-hdmi-cec-primera-opcion",
+      "heading": "Paso 1: prioriza HDMI ARC/eARC y activa HDMI-CEC",
+      "level": 2,
+      "paragraphs": [
+        "Antes de programar códigos infrarrojos manualmente, comprueba si tanto tu televisor como tu barra de sonido tienen un puerto HDMI etiquetado como ARC o eARC. Este canal de retorno de audio no solo envía sonido digital sin compresión, sino que habilita el bus de control HDMI-CEC para que el volumen, el silencio y el encendido se sincronicen de forma bidireccional.",
+        "En televisores Samsung, entra en Configuración > General y privacidad > Administrador de dispositivos externos y activa Anynet+ (HDMI-CEC). En televisores LG con webOS, ve a Configuración > General > Dispositivos > Ajustes de HDMI y activa SIMPLINK (HDMI-CEC). Una vez activado, selecciona la salida de audio en modo Receptor (HDMI) o HDMI (ARC) y prueba a subir el volumen con el mando de la tele."
+      ],
+      "bullets": [
+        "Usa un cable HDMI de alta velocidad (versión 1.4 o superior) conectado estrictamente al puerto marcado como ARC/eARC en ambos equipos.",
+        "Si la barra es Sonos (Beam, Arc, Ray) o Bose Smart Soundbar, la detección suele ser instantánea sin necesidad de buscar marcas en menús."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si al encender el televisor la barra tarda unos segundos en sonar o el volumen da saltos dobles, desactiva el control IR secundario en el menú del televisor para evitar que el mando envíe la orden por HDMI-CEC y por infrarrojos al mismo tiempo."
+      }
+    },
+    {
+      "id": "configurar-control-universal-samsung-tizen",
+      "heading": "Cómo configurar el Control Universal en Samsung Tizen (cable óptico)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando usas una barra de sonido veterana conectada por cable óptico digital (TOSLINK), el cable de fibra óptica no transporta comandos de control. En ese escenario, el sistema Tizen utiliza el emisor infrarrojo de tu mando SolarCell o del propio televisor para replicar las órdenes de volumen y encendido.",
+        "Para configurarlo, pulsa el botón Home (Casita), desplázate hacia la izquierda hasta Fuentes (o Dispositivos conectados) y selecciona Config. de control remoto universal. Pulsa Nuevo dispositivo, elige Sistema de Cine en Casa / Barra de sonido, escribe el fabricante exacto (por ejemplo, Yamaha, JBL, Denon o Bose) y selecciona la entrada Óptica. El televisor te pedirá hacer una prueba de encendido o volumen: si la barra responde, confirma con Sí para guardar el perfil."
+      ],
+      "bullets": [
+        "Si tu marca secundaria (como Polk Audio, Vizio o Creative) no aparece en los resultados principales, escribe el nombre completo en el buscador del asistente.",
+        "Durante la prueba de señal, apunta el mando directamente hacia el receptor IR de la barra de sonido, no hacia el televisor."
+      ]
+    },
+    {
+      "id": "configurar-control-universal-lg-webos",
+      "heading": "Cómo configurar el Control Universal y LG Sound Sync en webOS",
+      "level": 2,
+      "paragraphs": [
+        "En televisores LG, el menú equivalente se encuentra dentro del Panel de Casa (Home Dashboard) o manteniendo pulsado el botón de Entradas (el icono del enchufe) en el Magic Remote. Selecciona Ajustes de control universal, elige el puerto Óptico donde está conectada la barra y selecciona Barra de sonido como tipo de dispositivo.",
+        "webOS te mostrará entre uno y cuatro perfiles de código IR por fabricante. Prueba el Perfil 1 pulsando el botón de prueba de volumen en pantalla; si la barra no reacciona, pulsa No para que el televisor cargue el Perfil 2 hasta dar con la frecuencia exacta. Además, si tu barra es de la marca LG, puedes activar LG Sound Sync (Óptico o Bluetooth) desde Ajustes > Sonido > Salida de sonido para sincronizar volumen sin configurar códigos."
+      ]
+    },
+    {
+      "id": "problemas-comunes-sin-respuesta",
+      "heading": "Qué hacer si el mando sigue sin controlar el volumen de la barra",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual ocurre cuando la barra de sonido está colocada justo delante del televisor y bloquea el receptor IR de la tele, o cuando un mueble oscuro impide que la señal rebote hacia la barra. Otro problema frecuente en barras Bose Solo o Yamaha antiguas es que el modo de aprendizaje IR de la barra entra en conflicto con señales CEC residuales de otros aparatos como consolas o decodificadores.",
+        "Desconecta durante 60 segundos tanto el televisor como la barra de la toma eléctrica para reiniciar el apretón de manos HDMI-CEC. Si usas conexión óptica, verifica con la cámara de tu teléfono móvil si el diodo frontal del mando Samsung o LG parpadea en violeta al pulsar Volumen +: si no emite luz, el mando sigue enviando órdenes solo por Bluetooth al televisor y debes repetir el asistente de Control Universal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene comprar un mando universal frente a usar el de la TV",
+    "paragraphs": [
+      "En el 90% de los salones actuales basta con el mando original Samsung SolarCell o LG Magic Remote gracias al puente HDMI-CEC y al asistente IR integrado. No necesitas gastar dinero en un mando universal adicional si solo buscas encender la tele, subir el volumen de la barra y cambiar entre dos entradas HDMI.",
+      "Sin embargo, tiene sentido adquirir un mando universal programable (o un modelo oficial de repuesto) cuando el emisor IR de tu mando original está averiado, cuando necesitas cambiar modos de ecualización DSP en la barra (Modo Noche, Diálogo, Bajos) que el mando de la tele no incluye, o si tu barra no figura en la base de datos de Tizen o webOS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo controlar una barra Sonos Ray o Beam con el mando de mi Samsung o LG?",
+      "answer": "Sí. En la Sonos Beam (HDMI ARC/eARC) basta con activar Anynet+ en Samsung o SIMPLINK en LG. En la Sonos Ray, que solo usa cable óptico, debes completar el asistente de Control Universal de la TV seleccionando un perfil IR (incluso puedes usar el código de una TV Philips o Sony antigua si la app de Sonos te pide aprender el mando)."
+    },
+    {
+      "question": "¿Por qué aparece un icono de volumen con un símbolo de prohibido o rayas en la TV?",
+      "answer": "Es normal cuando la salida de audio está fijada en Óptico o HDMI ARC: el televisor te indica que está delegando el control de volumen al equipo externo y no a sus altavoces internos. Mientras el volumen real de la barra suba y baje, el sistema funciona correctamente."
+    },
+    {
+      "question": "¿Funciona este método si conecto la barra por Bluetooth al televisor?",
+      "answer": "Sí, al emparejar la barra por Bluetooth el televisor controla directamente la ganancia de audio desde su sistema operativo. El único inconveniente frente a HDMI ARC es un ligero retardo labial en algunos modelos y que muchas barras no se encienden automáticamente al prender la TV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "mando-proyector-benq-rc02-optoma-br3075w"
+  ]
+}

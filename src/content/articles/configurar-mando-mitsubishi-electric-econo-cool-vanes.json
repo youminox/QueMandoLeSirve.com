@@ -1,0 +1,217 @@
+{
+  "id": 154,
+  "slug": "configurar-mando-mitsubishi-electric-econo-cool-vanes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Guía del Mando Mitsubishi Electric: Econo Cool, Vane y Reset",
+  "metaDescription": "Aprende a utilizar Econo Cool para ahorrar hasta un 20%, ajustar las lamas Wide Vane, corregir errores de hora y resetear mandos Mitsubishi Electric SG15D.",
+  "primaryKeyword": "configurar mando mitsubishi electric econo cool",
+  "secondaryKeywords": [
+    "botones ocultos mando mitsubishi msz",
+    "resetear reloj mando sg15d"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre configurar mando mitsubishi electric econo cool",
+  "amazonBrandsModels": [
+    "Mitsubishi Electric SG15D",
+    "Mitsubishi Electric KM09A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario Mitsubishi Electric",
+    "compatibility": "Splits Mitsubishi Electric MSZ-HR, MSZ-AP, MSZ-LN, MSZ-HJ y MSZ-SF",
+    "programming": "Sin programación (funciones integradas en SG15D y KM09A)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1441,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para activar Econo Cool en un mando Mitsubishi Electric (SG15D o KM09A), selecciona el modo frío (copo de nieve) y pulsa el botón ECONO COOL: el split subirá automáticamente la temperatura consignada 2 °C mientras oscila la lama para mantener la sensación térmica y ahorrar hasta un 20 % eléctrico. Con VANE ajustas la inclinación vertical, con WIDE VANE las lamas horizontales y en el orificio RESET reinicias reloj y errores de pantalla.",
+  "comparisonTable": {
+    "caption": "Guía de funciones y botones clave en mandos Mitsubishi Electric SG15D / KM09A",
+    "headers": [
+      "Botón o indicador",
+      "Modo compatible",
+      "Qué hace exactamente",
+      "Consejo de uso"
+    ],
+    "rows": [
+      [
+        "ECONO COOL",
+        "Solo modo Frío (Cool)",
+        "Sube consigna 2 °C y activa oscilación inteligente",
+        "Ideal por la tarde/noche para ahorrar hasta un 20 %"
+      ],
+      [
+        "VANE",
+        "Todos los modos",
+        "Cambia el ángulo vertical de la lama (Auto, 5 posiciones, Swing)",
+        "En frío apunta arriba; en calor apunta abajo"
+      ],
+      [
+        "WIDE VANE",
+        "Modelos con doble lama",
+        "Orienta o hace oscilar el deflector lateral izquierdo/derecho",
+        "Evita chorro directo sobre el sofá o la cama"
+      ],
+      [
+        "FAN",
+        "Todos los modos",
+        "Alterna Auto, Silencioso (Quiet), Bajo, Medio y Alto",
+        "Usa Silencioso para dormir sin ruido aerodinámico"
+      ],
+      [
+        "CLOCK + Flechas",
+        "En espera o encendido",
+        "Ajusta la hora interna para el temporizador ON/OFF",
+        "Imprescindible tras cada cambio de pilas"
+      ],
+      [
+        "RESET (orificio)",
+        "Cualquier estado",
+        "Reinicia el microcontrolador del mando y borra bloqueos",
+        "Pulsar con un clip durante 2 segundos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mitsubishi Electric SG15D",
+      "badge": "Repuesto oficial moderno",
+      "bestFor": "Splits Mitsubishi Electric recientes (MSZ-HR, MSZ-AP, MSZ-LN, MSZ-DM) que aprovechan Econo Cool y Wide Vane",
+      "signalType": "IR 38 kHz propietario",
+      "compatibilityScope": "Gama doméstica Mitsubishi Electric MSZ reciente (reemplaza SG15D, SG15H, SG11D)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Teclas dedicadas ECONO COOL, VANE y WIDE VANE",
+        "Temporizador ON/OFF independiente con ajuste por intervalos de 10 minutos",
+        "Orificio RESET frontal accesible con un clip",
+        "Lectura clara de modos mediante iconos estándar Mitsubishi"
+      ],
+      "pros": [
+        "Permite aprovechar al máximo el ahorro de Econo Cool y el control de lamas",
+        "Funciona de inmediato sin introducir códigos",
+        "Pantalla limpia sin menús confusos"
+      ],
+      "cons": [
+        "Sin retroiluminación nocturna",
+        "Incompatible con unidades Mitsubishi Heavy Industries (SRK)"
+      ],
+      "analysis": "Si tu mando original Mitsubishi Electric ha perdido sensibilidad en el botón ECONO COOL, muestra segmentos rotos en el reloj o sufrió sulfatación por pilas viejas, el Mitsubishi Electric SG15D devuelve todas las funciones exactas de fábrica. A diferencia de los mandos universales genéricos que omiten la oscilación inteligente de Econo Cool o confunden los pasos de la lama Wide Vane, este repuesto directo mantiene intacta la lógica del fabricante para las series MSZ-HR, MSZ-AP y MSZ-SF.",
+      "queryES": "mando Mitsubishi Electric SG15D",
+      "queryUS": "Mitsubishi Electric SG15D remote"
+    },
+    {
+      "name": "Mitsubishi Electric KM09A",
+      "badge": "Alternativa series clásicas",
+      "bestFor": "Splits Mitsubishi Electric de generaciones previas (MSZ-HC, MSZ-HJ, MSZ-GE, MSH)",
+      "signalType": "IR 38 kHz propietario",
+      "compatibilityScope": "Reemplaza KM09A, KM09D, KM05E, KM07E y KM06E",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 21 € / $14 – $23",
+      "keySpecs": [
+        "Botón ECONO COOL y selector VANE integrado",
+        "Teclas grandes de temperatura en disposición vertical",
+        "Temporizador horario sencillo",
+        "Sin configuración previa"
+      ],
+      "pros": [
+        "Compatible con equipos Mitsubishi Electric con varios años de servicio",
+        "Botones cómodos y resistentes al desgaste",
+        "Precio contenido"
+      ],
+      "cons": [
+        "No incluye botón WIDE VANE para lamas laterales motorizadas",
+        "Incompatible con Mitsubishi Heavy Industries"
+      ],
+      "analysis": "En splits Mitsubishi Electric de la gama MSZ-HJ o MSZ-GE que carecen de lamas horizontales motorizadas, el KM09A ofrece la distribución exacta de botones con Econo Cool y control vertical Vane sin teclas sobrantes que no tengan efecto en la unidad interior.",
+      "queryES": "mando Mitsubishi Electric KM09A",
+      "queryUS": "Mitsubishi Electric KM09A remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-econo-cool-mitsubishi",
+      "heading": "Cómo funciona Econo Cool y por qué ahorra hasta un 20 %",
+      "level": 2,
+      "paragraphs": [
+        "Econo Cool no es un simple modo ECO que limita la potencia del compresor; es un algoritmo térmico que combina una subida automática de 2 °C en la temperatura consignada con un movimiento periódico específico de la lama horizontal. Al alternar ráfagas suaves de aire en distintos ángulos, tu piel percibe el mismo frescor que con una temperatura dos grados más baja de forma continua.",
+        "Para activarlo, pon el equipo en modo Frío (icono del copo de nieve) y pulsa ECONO COOL. Verás que el indicador aparece en la pantalla LCD del mando y la lama comienza un ciclo automático programado; mientras Econo Cool esté activo no podrás fijar manualmente el ángulo VANE ni cambiar a modo calor, ya que el sistema gestiona el flujo por sí mismo. Para desactivarlo, pulsa ECONO COOL otra vez o toca el botón VANE."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si pulsas ECONO COOL estando en modo Calor (sol) o Ventilador, el mando no activará la función porque está diseñada exclusivamente para refrigeración."
+      }
+    },
+    {
+      "id": "ajuste-lamas-vane-y-wide-vane",
+      "heading": "Ajuste correcto de las lamas con VANE y WIDE VANE",
+      "level": 2,
+      "paragraphs": [
+        "El botón VANE controla la dirección vertical del flujo de aire en seis pasos: modo automático (el split elige según frío o calor), cinco ángulos fijos desde horizontal hasta casi vertical hacia abajo, y el modo Swing de oscilación continua. Por física básica, en verano conviene orientar la lama en posición horizontal alta para que el aire frío descienda de forma uniforme por toda la estancia; en invierno, inclínala hacia abajo para que el aire caliente no quede atrapado en el techo.",
+        "En modelos compatibles como los MSZ-AP o MSZ-LN, el botón WIDE VANE controla las lamas internas verticales que dirigen el aire hacia la izquierda, el centro, la derecha o en abanico abierto. Si tienes la unidad colocada frente a la cama o el sofá, orientar WIDE VANE hacia un lateral evita molestias en garganta y cuello sin reducir la potencia del equipo."
+      ],
+      "bullets": [
+        "Posición 1 (horizontal): óptima en refrigeración para evitar corrientes frías directas.",
+        "Posición 4–5 (hacia abajo): óptima en calefacción para calentar el suelo y evitar estratificación.",
+        "Modo Swing: recomendable al encender el split durante los primeros 15 minutos para homogeneizar la sala."
+      ]
+    },
+    {
+      "id": "ajustar-reloj-y-temporizador-on-off",
+      "heading": "Cómo poner en hora el mando y programar el temporizador ON/OFF",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que cambias las pilas del mando Mitsubishi Electric, la pantalla muestra la hora parpadeando en 0:00 (o 12:00 AM). Si intentas usar el temporizador de encendido o apagado automático sin haber fijado antes la hora real, el split se encenderá o apagará a deshoras.",
+        "Para ajustar el reloj, pulsa el botón empotrado CLOCK con la punta de un bolígrafo o un clip hasta que los dígitos parpadeen, ajusta la hora exacta con las teclas de flecha TIME/TEMP y vuelve a pulsar CLOCK para confirmar. A partir de ese momento puedes pulsar START para programar la hora de encendido automático o STOP para la hora de apagado automático; si pulsas cualquiera de ellos una segunda vez, el temporizador queda cancelado."
+      ]
+    },
+    {
+      "id": "resetear-mando-sg15d-y-bloquear-botones",
+      "heading": "Cómo resetear el mando SG15D si la pantalla se bloquea o falla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el mando muestra todos los iconos a la vez, se queda congelado o deja de enviar señal aunque las pilas sean nuevas, realiza un reinicio por hardware. Localiza el pequeño orificio etiquetado como RESET en la parte frontal inferior (justo debajo de los botones de temporizador o junto a CLOCK) e introduce un clip enderezado durante dos segundos.",
+        "La pantalla LCD se iluminará por completo un instante y volverá al estado de fábrica con el reloj en 0:00. Si tras hacer el reset el mando sigue sin emitir señal infrarroja al comprobarlo con la cámara del móvil, limpia los contactos metálicos de las pilas o sustituye el mando por un SG15D nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si decides reemplazar tu mando Mitsubishi Electric",
+    "paragraphs": [
+      "Antes de comprar un repuesto nuevo por un supuesto fallo del mando, asegúrate de que el problema no sea una configuración bloqueada en modo calor/frío (por ejemplo, en instalaciones multisplit donde una unidad interior está en frío y otra pide calor, provocando que el split parpadee y no obedezca). Hacer un RESET en el mando y apagar el diferencial eléctrico del aire acondicionado durante 3 minutos resuelve muchos bloqueos de comunicación.",
+      "Si confirmas que el mando está dañado físicamente, revisa el código en su parte trasera o la etiqueta del split: para series MSZ-HR, MSZ-AP o MSZ-LN elige el SG15D; para gamas más antiguas como MSZ-HJ o MSZ-GE elige el KM09A. Recuerda que ninguno de estos mandos sirve para aparatos Mitsubishi Heavy Industries (SRK)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué al pulsar ECONO COOL sube 2 grados la temperatura en pantalla?",
+      "answer": "Es su funcionamiento normal. Econo Cool eleva automáticamente la consigna 2 °C y compensa esa subida mediante una oscilación rítmica de la lama para mantener el mismo confort térmico ahorrando electricidad."
+    },
+    {
+      "question": "¿Cómo quito el parpadeo de 0:00 en la pantalla de mi mando Mitsubishi?",
+      "answer": "Pulsa el botón empotrado CLOCK con un clip o palillo, ajusta la hora actual con las flechas y vuelve a pulsar CLOCK para fijarla."
+    },
+    {
+      "question": "¿Qué hago si mi mando Mitsubishi Electric no responde tras cambiar las pilas?",
+      "answer": "Pulsa el orificio RESET durante dos segundos con un clip para reiniciar la placa del mando. Asegúrate de usar pilas alcalinas AAA nuevas y no mezclar pilas usadas con nuevas."
+    },
+    {
+      "question": "¿Por qué el botón WIDE VANE no mueve nada en mi split?",
+      "answer": "Algunos modelos básicos de entrada (como ciertos MSZ-HR) tienen lamas verticales manuales sin motor lateral. En esos equipos, el botón WIDE VANE del mando no tiene efecto físico y las aletas internas se ajustan con la mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

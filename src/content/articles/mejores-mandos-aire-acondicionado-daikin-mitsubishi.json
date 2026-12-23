@@ -1,0 +1,266 @@
+{
+  "id": 151,
+  "slug": "mejores-mandos-aire-acondicionado-daikin-mitsubishi",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Mejores Mandos para Aire Acondicionado Daikin y Mitsubishi",
+  "metaDescription": "Guía de compra de mandos directos y compatibles para splits Daikin (ARC480/ARC433) y Mitsubishi Electric (SG15D/KM09A) frente a Mitsubishi Heavy.",
+  "primaryKeyword": "mejores mandos aire acondicionado daikin mitsubishi",
+  "secondaryKeywords": [
+    "repuesto clima daikin mitsubishi electric heavy",
+    "mando inverter japones"
+  ],
+  "searchIntentSummary": "Comparativa de catálogo por marca para mejores mandos aire acondicionado daikin mitsubishi",
+  "amazonBrandsModels": [
+    "Daikin ARC480A1",
+    "Daikin ARC433A1",
+    "Mitsubishi Electric SG15D",
+    "Mitsubishi Electric KM09A"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz propietario (trama larga de estado completo)",
+    "compatibility": "Splits Inverter Daikin (ARC480/ARC433) y Mitsubishi Electric (MSZ/MSH)",
+    "programming": "Sin código (reemplazo directo) o búsqueda automática en universales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 1898,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reemplazar el mando de un aire acondicionado japonés sin perder funciones de lamas o ahorro energético, elige siempre un repuesto específico por referencia: Daikin ARC480A1 para splits Sensira/Perfera recientes, Daikin ARC433A1 para series FTXS/ATXS clásicas, Mitsubishi Electric SG15D para gamas MSZ-HR/AP/LN y KM09A para equipos MSZ antiguos. Nunca confundas Mitsubishi Electric con Mitsubishi Heavy Industries, ya que sus protocolos infrarrojos son incompatibles.",
+  "comparisonTable": {
+    "caption": "Comparativa de mandos directos para Daikin y Mitsubishi Electric",
+    "headers": [
+      "Modelo",
+      "Marca compatible",
+      "Series habituales",
+      "Funciones clave",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Daikin ARC480A1",
+        "Daikin",
+        "Sensira, Comfora, Perfera (FTXF/FTXP/FTXM)",
+        "Econo, Powerful, Comfort, Swing",
+        "16 € – 26 € / $18 – $29"
+      ],
+      [
+        "Daikin ARC433A1",
+        "Daikin",
+        "Series FTXS, ATXS, FTXN, FTXG",
+        "Mold Proof, Temporizador ON/OFF, Swing",
+        "14 € – 24 € / $16 – $26"
+      ],
+      [
+        "Mitsubishi Electric SG15D",
+        "Mitsubishi Electric",
+        "MSZ-HR, MSZ-AP, MSZ-LN, MSZ-SF",
+        "Econo Cool, Wide Vane, Temporizador",
+        "14 € – 22 € / $15 – $24"
+      ],
+      [
+        "Mitsubishi Electric KM09A",
+        "Mitsubishi Electric",
+        "MSZ-HC, MSZ-HJ, MSH, MSZ-GE",
+        "Econo Cool, Vane, Modo I-See según unidad",
+        "13 € – 21 € / $14 – $23"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Daikin ARC480A1",
+      "badge": "Mejor para Daikin actuales",
+      "bestFor": "Splits Daikin Inverter de última generación (Sensira FTXF, Comfora FTXP, Perfera FTXM)",
+      "signalType": "IR 38 kHz propietario Daikin",
+      "compatibilityScope": "Reemplaza toda la familia ARC480 (ARC480A1, ARC480A2, ARC480A6, ARC480A8, ARC480A53)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "16 € – 26 € / $18 – $29",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste con lectura clara de consigna y modo",
+        "Botones directos para Econo, Powerful y Comfort",
+        "Control independiente de oscilación vertical y horizontal",
+        "Sin programación: funciona al instante al colocar las pilas"
+      ],
+      "pros": [
+        "Mantiene las funciones exclusivas Inverter de Daikin sin recortes",
+        "Cubre decenas de variantes ARC480Axx de fábrica",
+        "Tacto firme en la cruceta de temperatura con pasos de 0,5 °C o 1 °C según unidad"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación integrada",
+        "No sirve para unidades Daikin muy antiguas de la serie ARC433 o BRC"
+      ],
+      "analysis": "Los splits Daikin actuales utilizan una trama infrarroja larga que envía en cada pulsación el estado completo del equipo (modo, temperatura, ventilador, posición de lamas y perfil Econo). Por eso un mando universal genérico suele quedarse corto o ignorar el modo Comfort que evita corrientes directas. El Daikin ARC480A1 replica exactamente el lenguaje de las series Sensira, Comfora y Perfera vendidas tanto en Europa como en Latinoamérica. Al insertar las dos pilas AAA, el equipo responde de inmediato con el pitido de confirmación habitual. Es la compra más segura si en la parte trasera de tu mando viejo ponía ARC480A1, A2, A6 o A53, o si la unidad interior lleva código FTXF, FTXP o FTXM.",
+      "queryES": "mando aire acondicionado Daikin ARC480A1",
+      "queryUS": "Daikin ARC480A1 replacement remote"
+    },
+    {
+      "name": "Daikin ARC433A1",
+      "badge": "Clásico Daikin FTXS/ATXS",
+      "bestFor": "Equipos Daikin de gama media y alta fabricados entre 2008 y 2018 (series FTXS, ATXS, FTXN)",
+      "signalType": "IR 38 kHz propietario Daikin",
+      "compatibilityScope": "Compatible con ARC433A1, ARC433A21, ARC433A46, ARC433A70, ARC433A87 y ARC433B70",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Tapa deslizante inferior para proteger botones secundarios",
+        "Programación horaria ON/OFF con reloj digital integrado",
+        "Modo Powerful y función Quiet de unidad exterior/interior",
+        "Emisor IR de largo alcance (hasta 8 metros)"
+      ],
+      "pros": [
+        "Sustituye a toda la extensa familia ARC433 sin configurar códigos",
+        "Protege las teclas de reloj y temporizador bajo la tapa inferior",
+        "Muy fiable en splits Daikin antiguos que siguen funcionando tras 10 años"
+      ],
+      "cons": [
+        "Diseño algo más voluminoso que la serie ARC480",
+        "La tapa deslizante puede aflojarse si se fuerza lateralmente"
+      ],
+      "analysis": "Muchos splits Daikin instalados hace una década siguen operando sin problemas, pero su mando original sufre roturas en la pantalla LCD o sulfatación en los contactos de las pilas. El Daikin ARC433A1 resuelve ese problema de raíz porque comparte el mapa de tramas infrarrojas de toda la serie ARC433 (A1, A21, A46, A70, A87 y B70). Bajo su tapa deslizante inferior aloja el ajuste de reloj, el temporizador de encendido y apagado y los botones de reinicio, manteniendo en la zona superior solo lo esencial: encendido, modo, temperatura, ventilador y Swing. Antes de comprarlo, comprueba la etiqueta de la unidad interior para confirmar que empieza por FTXS, ATXS, FTXG o FTXN.",
+      "queryES": "mando aire acondicionado Daikin ARC433A1",
+      "queryUS": "Daikin ARC433A1 replacement remote"
+    },
+    {
+      "name": "Mitsubishi Electric SG15D",
+      "badge": "Top ventas Mitsubishi",
+      "bestFor": "Splits Mitsubishi Electric modernos (MSZ-HR, MSZ-AP, MSZ-LN, MSZ-SF, MSZ-EF)",
+      "signalType": "IR 38 kHz propietario Mitsubishi Electric",
+      "compatibilityScope": "Reemplaza SG15D, SG15H, SG11D, SG162 y modelos de la serie MSZ-HR/AP/DM",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Botón dedicado Econo Cool para ahorro automático",
+        "Control independiente de Vane (vertical) y Wide Vane (horizontal)",
+        "Temporizador programable ON/OFF en pasos de 10 minutos",
+        "Botón Reset empotrado para reinicio rápido del controlador"
+      ],
+      "pros": [
+        "Conserva Econo Cool, algo que casi ningún mando universal activa bien",
+        "Lectura muy nítida de grados en Celsius",
+        "Funcionamiento directo sin búsqueda de códigos"
+      ],
+      "cons": [
+        "No compatible con equipos Mitsubishi Heavy Industries (SRK/SRC)",
+        "Sin luz de fondo en la pantalla"
+      ],
+      "analysis": "El Mitsubishi Electric SG15D es el estándar de facto para la enorme mayoría de splits domésticos MSZ vendidos en España y Latinoamérica durante los últimos años. Su mayor ventaja frente a un mando universal genérico es la conservación íntegra de la función Econo Cool —que optimiza la oscilación de la lama para ahorrar hasta un 20 % eléctrico sin pérdida de confort— y el ajuste fino de Wide Vane en unidades que disponen de lamas laterales motorizadas. Además, el panel LCD muestra con claridad el modo frío, calor, deshumidificación o ventilación mediante iconos inequívocos. Si tu unidad interior tiene referencia MSZ-HR, MSZ-AP o MSZ-DM, este es el repuesto directo correcto.",
+      "queryES": "mando Mitsubishi Electric SG15D",
+      "queryUS": "Mitsubishi Electric SG15D remote control"
+    },
+    {
+      "name": "Mitsubishi Electric KM09A",
+      "badge": "Series clásicas MSZ",
+      "bestFor": "Splits Mitsubishi Electric de generaciones anteriores (MSZ-HC, MSZ-HJ, MSZ-GE, MSH)",
+      "signalType": "IR 38 kHz propietario Mitsubishi Electric",
+      "compatibilityScope": "Reemplaza KM09A, KM09D, KM05E, KM07E, KM06E y KM12B",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "13 € – 21 € / $14 – $23",
+      "keySpecs": [
+        "Teclas grandes de temperatura en formato vertical intuitivo",
+        "Modos automáticos, frío, calor, dry y ventilador",
+        "Función Econo Cool y control de ángulo Vane",
+        "Carcasa compacta y ergonómica en blanco mate"
+      ],
+      "pros": [
+        "Compatibilidad amplia con splits Mitsubishi Electric con más de 7–12 años",
+        "Botones físicos bien espaciados y fáciles de pulsar a oscuras por tacto",
+        "Precio ajustado respecto a repuestos de servicio técnico oficial"
+      ],
+      "cons": [
+        "No incluye control de lamas horizontales (Wide Vane) para gamas altas nuevas",
+        "Incompatible con Mitsubishi Heavy Industries"
+      ],
+      "analysis": "Cuando un split Mitsubishi Electric de la serie MSZ-HJ, MSZ-HC o MSZ-GE pierde su mando original KM09A o KM05E, utilizar un repuesto de la serie SG moderna a veces deja desalineadas ciertas funciones del receptor o del temporizador. El Mitsubishi Electric KM09A mantiene la codificación clásica de esa generación, garantizando que el selector de modos, la velocidad silenciosa del ventilador y la inclinación de la lama superior respondan con precisión. Su disposición de botones separa claramente el encendido/apagado en color destacado de las teclas de temperatura, evitando cambios accidentales de modo en viviendas de alquiler o habitaciones infantiles.",
+      "queryES": "mando Mitsubishi Electric KM09A",
+      "queryUS": "Mitsubishi Electric KM09A remote control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mitsubishi-electric-vs-heavy",
+      "heading": "Mitsubishi Electric vs Mitsubishi Heavy: el error que arruina la compra",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al buscar un mando de repuesto para aire acondicionado es asumir que todos los aparatos Mitsubishi comparten el mismo protocolo infrarrojo. En realidad, Mitsubishi Electric (unidades que empiezan por MSZ, MSH o MFZ) y Mitsubishi Heavy Industries (unidades que empiezan por SRK o FDC) son dos fabricantes independientes con códigos IR totalmente distintos.",
+        "Si compras un Mitsubishi Electric SG15D para un split Mitsubishi Heavy SRK-ZS, el aparato no emitirá ni un pitido. Antes de pedir el repuesto, mira la pegatina lateral o inferior de la unidad interior instalada en la pared: si el código empieza por MSZ, necesitas un mando Electric (SG15D o KM09A); si empieza por SRK, debes buscar mandos específicos de Mitsubishi Heavy como el RLA502A700B o RLA502A001S."
+      ],
+      "bullets": [
+        "Mitsubishi Electric: unidades interiores MSZ-HR, MSZ-AP, MSZ-LN, MSZ-HJ, MSZ-GE.",
+        "Mitsubishi Heavy Industries: unidades interiores SRK-ZS, SRK-ZSP, SRK-ZJ.",
+        "Daikin: unidades interiores FTXF, FTXP, FTXM, FTXS, ATXS, FTXB."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Comprueba siempre las tres primeras letras del modelo en la etiqueta de la unidad interior (split de pared), nunca te fíes solo del logotipo frontal."
+      }
+    },
+    {
+      "id": "daikin-arc480-frente-arc433",
+      "heading": "Cómo saber si tu Daikin necesita un ARC480 o un ARC433",
+      "level": 2,
+      "paragraphs": [
+        "Daikin divide sus mandos domésticos en familias definidas por las seis primeras letras de su referencia trasera. Las series ARC480 (A1, A2, A6, A53) corresponden a splits Inverter recientes como Sensira, Comfora, Emura o Perfera, caracterizados por un cuerpo recto sin tapa deslizante y botones directos para Powerful y Econo.",
+        "Por su parte, la familia ARC433 (A1, A21, A46, A70, A87) pertenece a splits Daikin anteriores y lleva una tapa deslizante inferior que oculta el reloj y la programación semanal. Aunque algunos códigos básicos de encendido coinciden parcialmente, usar un ARC433 en un Sensira moderno puede impedir el ajuste de las lamas o generar errores de sincronización en el temporizador."
+      ]
+    },
+    {
+      "id": "repuesto-directo-vs-mando-universal",
+      "heading": "Mando específico por marca frente a mando universal de aire",
+      "level": 2,
+      "paragraphs": [
+        "Un mando universal de aire acondicionado como el Chunghop K-1028E o KT-9018E puede encender tanto un Daikin como un Mitsubishi mediante códigos de búsqueda, pero presenta dos limitaciones claras en equipos Inverter japoneses. Primero, suele agrupar las teclas especiales y no replica funciones propias como Econo Cool de Mitsubishi o Comfort Airflow de Daikin.",
+        "Segundo, los mandos universales requieren introducir un código de tres o cuatro dígitos cada vez que se agotan las pilas si no guardan memoria no volátil. Por una diferencia de precio mínima (apenas 4 a 8 euros respecto a un universal), un repuesto directo por referencia ofrece exactamente los mismos modos, el control fino de lamas y cero configuración."
+      ]
+    },
+    {
+      "id": "comprobar-mando-antes-de-comprar",
+      "heading": "Cómo verificar si falla el mando o el receptor del split",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un mando nuevo, comprueba que el problema no esté en el receptor infrarrojo de la unidad interior. Abre la cámara de fotos de tu teléfono móvil (en muchos iPhone funciona mejor la cámara frontal porque no lleva filtro IR tan estricto) y apunta el LED superior del mando hacia la lente mientras pulsas el botón de encendido.",
+        "Si ves un destello violeta o blanco parpadeando en la pantalla del teléfono, el mando emite señal y el fallo podría estar en el receptor del split o en la placa electrónica. Si no hay ningún destello tras cambiar las pilas por unas alcalinas nuevas y limpiar los resortes metálicos, el mando está averiado y toca sustituirlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando para Daikin o Mitsubishi",
+    "paragraphs": [
+      "Lo primero es leer el código exacto impreso en la parte trasera del mando viejo (por ejemplo, ARC480A1, ARC433A70, SG15D o KM09A). Si perdiste el mando y no tienes esa referencia, anota el modelo completo de la unidad interior en la etiqueta lateral del split: en Daikin suele empezar por FTX o ATX, y en Mitsubishi Electric por MSZ.",
+      "Evita comprar mandos con la advertencia «solo frío» si tu aparato es bomba de calor (frío y calor). Aunque la carcasa parezca idéntica, algunos clones económicos omiten el icono del sol en la placa lógica o bloquean el rango de calefacción. Por último, utiliza siempre pilas alcalinas AAA de buena calidad y retíralas si el aire acondicionado va a estar apagado varios meses en invierno o verano para evitar que el ácido sulfatado dañe la placa del mando nuevo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mando Daikin ARC480A1 para un Daikin ARC480A53?",
+      "answer": "Sí. Toda la familia ARC480Axx comparte el protocolo infrarrojo principal de los splits Daikin modernos, por lo que el ARC480A1 controla encendido, temperatura, modos, ventilador y lamas en unidades que traían de fábrica el ARC480A2, A6 o A53."
+    },
+    {
+      "question": "¿Puedo usar un mando Mitsubishi Electric SG15D en un Mitsubishi Heavy SRK?",
+      "answer": "No. Mitsubishi Electric y Mitsubishi Heavy Industries utilizan códigos infrarrojos completamente incompatibles. Revisa la etiqueta del split: si empieza por MSZ compra SG15D o KM09A; si empieza por SRK necesitas un mando específico de Mitsubishi Heavy."
+    },
+    {
+      "question": "¿Hay que programar o meter códigos en estos mandos de repuesto?",
+      "answer": "No. Tanto los Daikin ARC480A1/ARC433A1 como los Mitsubishi Electric SG15D/KM09A son mandos dedicados por marca: basta con colocar dos pilas AAA nuevas y apuntar al equipo."
+    },
+    {
+      "question": "¿Qué hago si mi aire acondicionado Daikin o Mitsubishi no pita al pulsar el mando nuevo?",
+      "answer": "Comprueba primero la polaridad de las pilas y realiza la prueba de la cámara del móvil para confirmar que el LED infrarrojo parpadea. Si emite luz pero el split no responde, prueba el botón físico de encendido de emergencia bajo la tapa frontal del split para descartar un fallo de corriente en la unidad interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}

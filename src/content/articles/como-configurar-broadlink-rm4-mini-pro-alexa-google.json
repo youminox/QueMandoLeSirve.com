@@ -1,0 +1,201 @@
+{
+  "id": 31,
+  "slug": "como-configurar-broadlink-rm4-mini-pro-alexa-google",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Configurar BroadLink RM4 Mini y Pro con Alexa y Google Home",
+  "metaDescription": "Tutorial completo desde cero: red Wi-Fi 2.4 GHz, vinculación de la skill de Alexa y Google Home, clonado de mandos raros y creación de escenas de voz.",
+  "primaryKeyword": "como configurar broadlink rm4 mini pro alexa google",
+  "secondaryKeywords": [
+    "conectar broadlink wifi 2.4 ghz",
+    "clonar mando aire acondicionado app broadlink"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como configurar broadlink rm4 mini pro alexa google",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Mini",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2.4 GHz + IR 38 kHz (+ RF 433 MHz en Pro)",
+    "compatibility": "Televisores, minisplits, equipos de sonido y ventiladores",
+    "programming": "App BroadLink + Skill Alexa / Google Home"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar un BroadLink RM4 Mini o RM4 Pro desde cero, conecta el teléfono a una red Wi-Fi de 2.4 GHz (nunca 5 GHz), descarga la app oficial BroadLink y añade el dispositivo manteniendo pulsado el botón de reset hasta que el LED azul parpadee rápido. Después, agrega tus equipos por marca o aprendizaje manual y vincula la skill de BroadLink en Alexa o Google Home para controlarlos por voz.",
+  "comparisonTable": {
+    "caption": "Requisitos de red y compatibilidad de comandos por voz en BroadLink RM4",
+    "headers": [
+      "Parámetro técnico",
+      "BroadLink RM4 Mini",
+      "BroadLink RM4 Pro"
+    ],
+    "rows": [
+      [
+        "Banda Wi-Fi obligatoria",
+        "2.4 GHz (802.11 b/g/n)",
+        "2.4 GHz (802.11 b/g/n)"
+      ],
+      [
+        "App oficial actual",
+        "BroadLink (icono azul; no usar la antigua ihc)",
+        "BroadLink (icono azul; no usar la antigua ihc)"
+      ],
+      [
+        "Comandos nativos en Alexa",
+        "Encender/apagar TV, volumen, canales, temperatura AC",
+        "Todo lo anterior + escenas para botones RF"
+      ],
+      [
+        "Sensor de temperatura HTS2",
+        "Compatible mediante cable USB opcional",
+        "Compatible mediante cable USB opcional"
+      ],
+      [
+        "Alimentación recomendada",
+        "Cargador USB 5V / 1A (evitar puertos USB de TV que se apagan)",
+        "Cargador USB 5V / 1A estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroadLink RM4 Mini",
+      "badge": "Mejor para TV y aire",
+      "bestFor": "Automatizar televisor y aire acondicionado en una habitación",
+      "signalType": "Wi-Fi 2.4 GHz + Infrarrojo (IR) 360°",
+      "compatibilityScope": "Más de 50.000 modelos IR de TV, splits, barras y decodificadores",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "24 € – 32 € / $25 – $33",
+      "keySpecs": [
+        "Emisión infrarroja omnidireccional de hasta 8 metros",
+        "Aprendizaje manual de códigos IR desconocidos",
+        "Compatible con sensor externo HTS2 de temperatura y humedad",
+        "Integración directa con Amazon Alexa y Google Assistant"
+      ],
+      "pros": [
+        "Tamaño muy compacto que pasa desapercibido en cualquier mueble",
+        "Configuración guiada rápida una vez conectado a 2.4 GHz",
+        "Excelente relación calidad-precio para un dormitorio o salón"
+      ],
+      "cons": [
+        "No emite señales de radiofrecuencia RF 433 MHz",
+        "No incluye enchufe adaptador a pared en muchas versiones"
+      ],
+      "analysis": "El BroadLink RM4 Mini es la puerta de entrada más práctica para convertir mandos infrarrojos clásicos en dispositivos controlables por voz. Si solo quieres encender el aire acondicionado antes de llegar a casa o pedirle a Alexa que apague el televisor del dormitorio, ofrece exactamente las mismas capacidades infrarrojas y de software que el modelo Pro a un coste inferior.",
+      "queryES": "BroadLink RM4 Mini mando wifi",
+      "queryUS": "BroadLink RM4 Mini IR universal remote"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Versión IR + RF",
+      "bestFor": "Salones con ventilador de techo, persianas o pantalla RF",
+      "signalType": "Wi-Fi 2.4 GHz + IR + RF 433 MHz",
+      "compatibilityScope": "Equipos IR más motores y luces RF de código fijo",
+      "powerOrBattery": "Micro-USB 5V 1A",
+      "priceRange": "38 € – 48 € / $40 – $49",
+      "keySpecs": [
+        "Módulo RF 433.92 MHz integrado para código fijo",
+        "Emisor IR de largo alcance en 360 grados",
+        "Creación de escenas combinadas IR + RF",
+        "Compatible con sensor HTS2"
+      ],
+      "pros": [
+        "Unifica mandos infrarrojos y de radiofrecuencia en una sola app",
+        "Las señales RF atraviesan muebles y tabiques",
+        "Muy útil para pantallas de proyector y ventiladores"
+      ],
+      "cons": [
+        "No clona mandos de garaje con código rodante",
+        "Algo más voluminoso que el RM4 Mini"
+      ],
+      "analysis": "El BroadLink RM4 Pro añade radiofrecuencia en 433.92 MHz sobre la misma plataforma de aplicación. En el día a día esto significa poder crear una rutina de voz única que apague la luz del ventilador por RF, encienda el proyector por IR y baje la pantalla motorizada con un solo comando.",
+      "queryES": "BroadLink RM4 Pro mando wifi",
+      "queryUS": "BroadLink RM4 Pro IR RF remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-red-wifi-24ghz",
+      "heading": "Paso 1: Cómo conectar BroadLink a una red Wi-Fi de 2.4 GHz sin errores",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los fallos durante la instalación inicial ocurren por culpa de los routers modernos con banda unificada (band steering), que mezclan 2.4 GHz y 5 GHz bajo el mismo nombre de red. Los chips Wi-Fi del BroadLink RM4 Mini y Pro solo operan en 2.4 GHz; si tu móvil está en 5 GHz durante el emparejamiento, el proceso se quedará colgado al 90 %.",
+        "Entra en la configuración de tu router y separa temporalmente las dos redes o desactiva la banda de 5 GHz durante cinco minutos. Enchufa el BroadLink a un cargador de pared USB (evita conectarlo al USB del televisor, porque se apagará al apagar la tele) y verifica que el LED azul parpadea rápido."
+      ],
+      "bullets": [
+        "Abre la app BroadLink (icono azul), pulsa el símbolo + y elige Añadir dispositivo > Control remoto universal.",
+        "Selecciona tu modelo exacto (RM4 Mini o RM4 Pro) e introduce la contraseña de tu Wi-Fi 2.4 GHz.",
+        "Espera unos 20 segundos hasta que la app confirme la conexión y asígnale una habitación."
+      ]
+    },
+    {
+      "id": "agregar-equipos-y-clonar-mandos",
+      "heading": "Paso 2: Añadir televisores, aire acondicionado y clonar mandos raros",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del perfil de tu RM4 en la app, pulsa 'Añadir electrodoméstico' y selecciona la categoría (TV, Aire acondicionado, Ventilador, Barra de sonido). Si eliges una marca conocida como Samsung, LG o Daikin, la aplicación te mostrará tres o cuatro plantillas preconfiguradas para que pruebes el botón de encendido hasta dar con la que responde.",
+        "Si tu aparato es de una marca blanca que no figura en el listado, utiliza la opción 'No encuentro la marca / Aprender mando'. Pulsa el botón virtual en la pantalla del móvil y, cuando la app te lo indique, apunta el mando original a unos 5 centímetros del BroadLink y presiona la tecla física correspondiente."
+      ],
+      "callout": {
+        "label": "Consejo para aires acondicionados",
+        "text": "Si clonas un mando de aire acondicionado botón a botón, recuerda que los minisplits envían temperatura y modo juntos. Lo más cómodo es guardar dos botones virtuales independientes: uno con 'Frío 23 grados' y otro con 'Apagar'."
+      }
+    },
+    {
+      "id": "vincular-alexa-y-google-home",
+      "heading": "Paso 3: Vincular la skill en Alexa y Google Home",
+      "level": 2,
+      "paragraphs": [
+        "Una vez probados los controles en la app de BroadLink, abre la aplicación de Amazon Alexa en tu teléfono, ve a Más > Skills y juegos, busca 'BroadLink' y pulsa Activar para usar. Inicia sesión con el mismo correo y contraseña de tu cuenta BroadLink y ejecuta 'Detectar dispositivos'.",
+        "En Google Home el proceso es equivalente: pulsa Añadir (+) > Configurar dispositivo > Funciona con Google, busca BroadLink y vincula tu cuenta. Ten en cuenta que Alexa y Google muestran de forma nativa los televisores y aires acondicionados, mientras que los mandos aprendidos de forma manual o los ventiladores RF suelen aparecer como 'Escenas'."
+      ]
+    },
+    {
+      "id": "crear-escenas-de-voz",
+      "heading": "Paso 4: Crear rutinas de voz útiles para botones RF o mandos clonados",
+      "level": 2,
+      "paragraphs": [
+        "Si un ventilador o una barra de sonido clonada manualmente no aparece como dispositivo estándar en Alexa, crea una Escena dentro de la pestaña correspondiente de la app BroadLink (por ejemplo, 'Encender ventilador').",
+        "Al instante, esa escena aparecerá dentro de las Rutinas de Alexa. Así podrás decir 'Alexa, modo cine' para que encienda el proyector, baje la pantalla motorizada RF y encienda la barra de sonido en un único comando natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de instalar tu hub BroadLink",
+    "paragraphs": [
+      "Coloca el RM4 en un estante abierto y sin puertas de cristal opaco delante: la señal infrarroja rebota ligeramente en paredes claras, pero no atraviesa madera ni metal. Si el aire acondicionado está en la pared contraria a tu mueble de TV, sitúa el hub en una mesa auxiliar lateral con visión hacia ambos.",
+      "Valora añadir el cable sensor HTS2 si tu prioridad es automatizar el aire acondicionado según la temperatura real de la habitación, ya que el RM4 base no mide grados por sí solo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué Alexa no encuentra mi ventilador o equipo clonado manualmente?",
+      "answer": "Alexa solo importa automáticamente televisores, decodificadores y aires acondicionados creados desde la base de datos oficial. Para mandos aprendidos botón a botón o equipos RF, debes crear una Escena en la app de BroadLink y dispararla mediante una Rutina de Alexa."
+    },
+    {
+      "question": "¿Funciona BroadLink RM4 si se va internet en casa?",
+      "answer": "Los comandos de voz por Alexa o Google Home requieren conexión a internet, igual que el control desde fuera de casa. En red local, la app móvil puede seguir enviando órdenes si el teléfono y el RM4 comparten el mismo router Wi-Fi."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la app ihc y la app BroadLink?",
+      "answer": "La aplicación ihc quedó obsoleta para la serie RM4. Los modelos RM4 Mini y RM4 Pro deben configurarse obligatoriamente en la app actual llamada simplemente BroadLink (de icono azul)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

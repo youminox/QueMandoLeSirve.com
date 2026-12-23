@@ -1,0 +1,297 @@
+{
+  "id": 23,
+  "slug": "mando-proyector-epson-219863500",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Mando Proyector Epson 219863500: Análisis y Series Compatibles",
+  "metaDescription": "Guía del mando de repuesto Epson 219863500 / 1547200 para proyectores Epson Home Cinema, PowerLite y EB-Series: funciones de keystone, zoom y alternativas.",
+  "primaryKeyword": "mando proyector epson 219863500",
+  "secondaryKeywords": [
+    "repuesto control remoto epson powerlite eb",
+    "mando epson home cinema 1547200"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de Epson 219863500",
+  "amazonBrandsModels": [
+    "Epson 219863500",
+    "Epson 1547200",
+    "One For All Smart Control 5 URC7955",
+    "BroadLink RM4 Pro"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz específico Epson (doble receptor)",
+    "compatibility": "Epson EB-Series, PowerLite y Home Cinema",
+    "programming": "Sin código (Plug & Play inmediato)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Epson 219863500 es el mando de repuesto directo más versátil para proyectores Epson de oficina, aula y cine en casa (series EB, PowerLite y Home Cinema). No requiere programación: colocas dos pilas AA y recuperas de inmediato el ajuste trapezoidal (Keystone), el selector directo de fuentes HDMI, la pausa de imagen (A/V Mute) y la navegación por menús.",
+  "comparisonTable": {
+    "caption": "Comparativa del Epson 219863500 frente a alternativas originales, universales y domóticas",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Keystone y A/V Mute",
+      "Alimentación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Epson 219863500",
+        "Repuesto Epson",
+        "Sí (dedicados)",
+        "2× pilas AA",
+        "Proyectores EB, PowerLite y Home Cinema"
+      ],
+      [
+        "Epson 1547200",
+        "OEM clásico",
+        "Sí (completo)",
+        "2× pilas AA",
+        "Aulas con ID múltiple y Home Cinema"
+      ],
+      [
+        "One For All URC7955",
+        "Universal 5 en 1",
+        "Aprendizaje IR",
+        "4× pilas AAA",
+        "Salas con proyector, AVR y TV Box"
+      ],
+      [
+        "BroadLink RM4 Pro",
+        "Hub Wi-Fi IR/RF",
+        "App móvil / Voz",
+        "USB 5V",
+        "Proyectores en techo y automatización"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epson 219863500",
+      "badge": "Repuesto más fiable",
+      "bestFor": "Sustituir mandos perdidos en proyectores Epson EB-Series, PowerLite y Home Cinema",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Más de 80 modelos: EB-S41, EB-X41, EB-W05, EB-U05, EH-TW650, PowerLite X39, W39",
+      "powerOrBattery": "2× pilas AA (no incluidas)",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Teclas de Keystone, Zoom y Aspect",
+        "Botón A/V Mute para ocultar imagen",
+        "Selector directo HDMI, USB y LAN",
+        "Plug & Play sin códigos"
+      ],
+      "pros": [
+        "Conserva el 100% de las funciones de calibración",
+        "Alcance IR potente incluso rebotando en pantalla",
+        "Botón Freeze y E-Zoom para presentaciones"
+      ],
+      "cons": [
+        "Sin retroiluminación para salas a oscuras",
+        "Clones baratos tienen clic algo más seco"
+      ],
+      "analysis": "A diferencia de un televisor, un proyector no puede manejarse bien con un mando universal genérico porque carece de teclas críticas como Keystone (corrección trapezoidal), Freeze, A/V Mute o relación de aspecto. El Epson 219863500 resuelve ese problema al replicar la matriz infrarroja estándar utilizada por Epson durante más de una década en sus gamas de oficina, educación y cine doméstico. Basta con insertar dos pilas AA para acceder al menú de calibración, cambiar entre HDMI 1 y HDMI 2 o activar el modo Eco de la lámpara. Su diodo IR alcanza proyectores colgados en techo a seis o siete metros, incluso rebotando la señal sobre la pantalla blanca.",
+      "queryES": "mando proyector Epson 219863500 repuesto",
+      "queryUS": "Epson 219863500 projector replacement remote"
+    },
+    {
+      "name": "Epson 1547200",
+      "badge": "Referencia OEM clásica",
+      "bestFor": "Proyectores Epson PowerLite y Home Cinema con soporte multi-ID",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Amplia compatibilidad histórica Epson (PowerLite, EX, VS y EH-TW)",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Soporta función ID (1 a 9) para varios proyectores",
+        "Botón Split Screen y User",
+        "Control completo de menú y color",
+        "Ergonomía original de fábrica"
+      ],
+      "pros": [
+        "Permite controlar proyectores por separado en una sala",
+        "Excelente calidad de serigrafía y botones",
+        "Válido para series veteranas EMP y PowerLite"
+      ],
+      "cons": [
+        "Más caro y con menor stock original",
+        "En uso doméstico ofrece lo mismo que el 219863500"
+      ],
+      "analysis": "El Epson 1547200 es la referencia histórica sobre la que se basan la mayoría de los repuestos actuales, incluido el 219863500. Si gestionas un auditorio o aula donde hay dos proyectores Epson juntos y necesitas asignarles un ID distinto para no encender ambos a la vez, el 1547200 es la opción indicada. Para el usuario doméstico con un solo proyector en casa, la experiencia diaria con el 219863500 es idéntica a un precio menor.",
+      "queryES": "mando proyector Epson 1547200",
+      "queryUS": "Epson 1547200 projector remote control"
+    },
+    {
+      "name": "One For All Smart Control 5 (URC7955)",
+      "badge": "Todo en uno cine en casa",
+      "bestFor": "Unificar proyector Epson, barra o receptor AV y Fire TV/Apple TV",
+      "signalType": "Infrarrojos + Aprendizaje IR",
+      "compatibilityScope": "Hasta 5 dispositivos simultáneos (TV, Proyector, Audio, Streaming)",
+      "powerOrBattery": "4× pilas AAA",
+      "priceRange": "28 € – 36 € / $32 – $40",
+      "keySpecs": [
+        "Macros de actividad ('Ver Cine')",
+        "Configuración rápida vía app SimpleSet",
+        "Aprendizaje IR botón a botón",
+        "Control de volumen cruzado hacia AVR"
+      ],
+      "pros": [
+        "Elimina tres mandos en salas de cine",
+        "Botones de goma suaves y cómodos",
+        "Asigna volumen al amplificador automáticamente"
+      ],
+      "cons": [
+        "No trae teclas serigrafiadas de Keystone",
+        "Sin mando viejo no puedes copiar teclas raras"
+      ],
+      "analysis": "En una sala de cine en casa casi siempre usas un Fire TV, Apple TV o Blu-ray conectado a un receptor AV. El One For All URC7955 permite encender el proyector Epson, elegir el HDMI del amplificador y subir el volumen con un solo mando. Funciona mejor como complemento diario una vez que ya calibraste el Keystone con el Epson 219863500.",
+      "queryES": "One For All Smart Control 5 URC7955",
+      "queryUS": "One For All Smart Control 5 URC7955"
+    },
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Alternativa inteligente",
+      "bestFor": "Proyectores colgados en alto o integración con Alexa y Google Home",
+      "signalType": "Wi-Fi a Infrarrojos 360° + RF 433 MHz",
+      "compatibilityScope": "Proyectores Epson y pantallas motorizadas RF en la misma app",
+      "powerOrBattery": "Cable USB 5V",
+      "priceRange": "38 € – 48 € / $40 – $50",
+      "keySpecs": [
+        "Emisor IR omnidireccional de 360°",
+        "Controla pantallas motorizadas RF 433 MHz",
+        "Rutinas por voz con Alexa y Google",
+        "Perfiles Epson en la nube"
+      ],
+      "pros": [
+        "Baja la pantalla y enciende el proyector por voz",
+        "No requiere apuntar hacia el techo",
+        "Perfiles preconfigurados para series EB y EH-TW"
+      ],
+      "cons": [
+        "Necesita Wi-Fi 2,4 GHz y usar el móvil",
+        "Menos ágil que un botón físico"
+      ],
+      "analysis": "Si tu proyector está instalado en una estantería alta o su sensor queda parcialmente tapado, el BroadLink RM4 Pro envía la señal IR en 360 grados por toda la sala. Además suma radiofrecuencia de 433 MHz para controlar pantallas motorizadas desde el teléfono o mediante rutinas de voz.",
+      "queryES": "BroadLink RM4 Pro mando universal wifi",
+      "queryUS": "BroadLink RM4 Pro universal IR RF remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-epson-219863500",
+      "heading": "Series y modelos de proyectores Epson compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Epson mantiene el mismo protocolo infrarrojo desde hace más de doce años. Por eso, la referencia 219863500 (equivalente funcional de la 1547200 o 1626366) funciona en casi todos los proyectores 3LCD de la marca sin emparejamiento previo.",
+        "La única excepción son ciertos proyectores láser corporativos o interactivos de ultra corta distancia (EB-685Wi o EB-1485Fi) que añaden botones de lápiz digital. Incluso en ellos, el 219863500 enciende el equipo, cambia de HDMI y ajusta el volumen."
+      ],
+      "table": {
+        "caption": "Compatibilidad verificada del mando Epson 219863500 por familia",
+        "headers": [
+          "Familia Epson",
+          "Modelos representativos",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "Serie EB-S / EB-X / EB-W / EB-U",
+            "EB-S41, EB-X41, EB-W05, EB-U05, EB-U42",
+            "100% total (Keystone, A/V Mute, Zoom)"
+          ],
+          [
+            "Home Cinema / EH-TW",
+            "EH-TW650, EH-TW740, Home Cinema 1060, 2150",
+            "100% total en menú, imagen y HDMI"
+          ],
+          [
+            "Serie PowerLite",
+            "PowerLite S39, X39, W39, 1781W, 980W",
+            "100% total sin programación"
+          ],
+          [
+            "Interactivos / Láser Pro",
+            "EB-685Wi, EB-695Wi, EB-L610U",
+            "90% (básicas y menú; sin lápiz)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "botones-clave-proyector",
+      "heading": "Funciones críticas que no debes perder al elegir repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Quien intenta usar un mando universal de televisor en un proyector Epson descubre pronto que solo consigue encenderlo y subir el volumen. En un proyector, los botones más valiosos están fuera del teclado numérico.",
+        "El Epson 219863500 conserva las teclas de uso diario que resultan incómodas de pulsar en el chasis cuando el equipo está colgado del techo:"
+      ],
+      "bullets": [
+        "A/V Mute: oculta la imagen y silencia el audio sin apagar la lámpara.",
+        "Keystone / E-Zoom: corrige el trapecio y el tamaño digital sin mover el trípode.",
+        "Source Search y HDMI: salta directo a la entrada activa sin recorrer puertos vacíos.",
+        "Color Mode: alterna entre Cine, Dinámico y Presentación según la luz."
+      ]
+    },
+    {
+      "id": "diagnostico-sensor-ir-epson",
+      "heading": "Cómo comprobar si el fallo es del mando o del sensor del proyector",
+      "level": 2,
+      "paragraphs": [
+        "Muchos proyectores Epson tienen dos receptores IR: frontal y trasero. Si el mando no responde, entra en el menú usando los botones físicos del proyector y comprueba que 'Receptor remoto' esté en 'Frontal/Trasero' y no desactivado.",
+        "Revisa también el ajuste 'ID de proyector'. Si el equipo estuvo en un colegio o empresa, puede tener asignado un ID distinto de 0 (por ejemplo, ID 1). Devuélvelo a 'Desactivado' en el menú Avanzado para que obedezca a cualquier mando 219863500."
+      ],
+      "callout": {
+        "label": "Prueba rápida de cámara",
+        "text": "Apunta el emisor del mando hacia la cámara de tu móvil y pulsa Power. Si ves un destello violeta en pantalla, el mando emite señal correctamente."
+      }
+    },
+    {
+      "id": "original-vs-compatible-epson",
+      "heading": "Diferencias prácticas entre el repuesto compatible y el original",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven el repuesto OEM original y clones compatibles por la mitad de precio. El protocolo IR y la velocidad de respuesta son idénticos en ambos casos.",
+        "La diferencia está en el plástico de la tapa de pilas y en la durabilidad de la serigrafía. Para aulas o empresas de uso diario conviene el original; para cine en casa ocasional, el compatible cumple sin problemas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un mando para tu proyector Epson",
+    "paragraphs": [
+      "Confirma primero si tu proyector Epson usa mando IR con pilas AA (como el 219863500 / 1547200) o si pertenece a la gama ultraportátil con Android TV integrado (como los EpiqVision Mini EF-11 / EF-12). Estos modelos inteligentes usan mandos Bluetooth con micrófono de Google Assistant que no son intercambiables con el 219863500.",
+      "Si tu proyector es un modelo clásico de lámpara o láser sin Android TV integrado, el Epson 219863500 funcionará al instante. Verifica únicamente si necesitas soporte multi-ID para controlar dos equipos en la misma sala; para un solo proyector, el 219863500 es la compra más directa y económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mando Epson 219863500 necesita códigos o programación?",
+      "answer": "No. Funciona directamente al insertar dos pilas AA gracias a los comandos pregrabados de Epson."
+    },
+    {
+      "question": "¿Sirve para proyectores Epson con Android TV como el EpiqVision EF-12?",
+      "answer": "No para navegar por Android TV ni usar voz. Esos modelos requieren mando Bluetooth específico."
+    },
+    {
+      "question": "¿Funciona aunque el proyector esté colgado boca abajo en el techo?",
+      "answer": "Sí. Los proyectores en techo mantienen activos sus receptores frontal y trasero, y el 219863500 tiene potencia suficiente."
+    },
+    {
+      "question": "¿Qué hago si el botón A/V Mute no hace nada en mi modelo?",
+      "answer": "Verifica en el menú que el receptor remoto no esté limitado solo al sensor trasero y que la fuente esté activa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc",
+    "como-activar-hdmi-cec-anynet-simplink-bravia-sync",
+    "controlar-barra-sonido-cable-optico-mando-tv"
+  ]
+}

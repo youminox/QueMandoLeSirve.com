@@ -1,0 +1,188 @@
+{
+  "id": 119,
+  "slug": "como-programar-mando-seki-slim-grande",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-universales",
+  "title": "Cómo Programar un Mando SeKi Slim o SeKi Grande en 2 Minutos",
+  "metaDescription": "Aprende a copiar encendido, volumen, canales y mute desde tu mando original al SeKi Slim o Grande para dejarlo listo para una persona mayor.",
+  "primaryKeyword": "como programar mando seki slim grande",
+  "secondaryKeywords": [
+    "configurar mando botones grandes seki",
+    "copiar mando tv a seki"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como programar mando seki slim grande",
+  "amazonBrandsModels": [
+    "SeKi Grande",
+    "SeKi Slim"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR Learning (clonado 38 kHz)",
+    "compatibility": "Cualquier TV, TDT o equipo con mando IR",
+    "programming": "Copia botón a botón frente a frente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos SeKi Slim y SeKi Grande no utilizan códigos numéricos de marcas: se programan copiando directamente cada botón desde el mando original de tu televisor o decodificador. Para configurarlos, enfrenta ambos mandos a 3 centímetros de distancia, mantén pulsados los botones de aprendizaje del SeKi hasta que el LED rojo quede fijo, pulsa la tecla que quieres grabar en el SeKi y presiona la tecla equivalente en el mando original.",
+  "products": [
+    {
+      "name": "SeKi Grande",
+      "badge": "Con teclado numérico XXL",
+      "bestFor": "Personas mayores que ven televisión abierta/TDT y marcan números de canal",
+      "signalType": "IR Learning",
+      "compatibilityScope": "Televisores, decodificadores TDT, barras de sonido y cajas de cable por IR",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "15 € – 19 € / $16 – $20",
+      "keySpecs": [
+        "Teclas numéricas del 0 al 9 extragrandes con alto contraste",
+        "Botones diferenciados para Volumen +/-, Programa +/- y Silencio (Mute)",
+        "Dos botones superiores dedicados (A/B o Power + AV) programables",
+        "Memoria EEPROM no volátil que conserva los códigos al cambiar las pilas"
+      ],
+      "pros": [
+        "Permite teclear directamente el canal deseado sin recorrer toda la lista",
+        "Muy resistente a caídas y con letras blancas grandes sobre fondo oscuro"
+      ],
+      "cons": [
+        "Necesitas un mando original operativo (o prestado) para copiarle los botones",
+        "No controla dispositivos puramente Bluetooth como Fire TV Stick"
+      ],
+      "analysis": "El SeKi Grande es uno de los mandos adaptados más recomendables cuando una persona mayor está acostumbrada a usar los números del 0 al 9 para ir directo a su canal habitual. Al funcionar mediante clonado infrarrojo botón a botón, puedes incluso combinar dos equipos distintos en el mismo mando: por ejemplo, asignar el botón superior izquierdo al encendido del televisor, el botón AV/Input a la caja del decodificador y los botones de volumen a una barra de sonido.",
+      "queryES": "SeKi Grande mando botones grandes personas mayores",
+      "queryUS": "SeKi Grande large button learning remote"
+    },
+    {
+      "name": "SeKi Slim",
+      "badge": "El más sencillo (7 botones)",
+      "bestFor": "Evitar por completo que se desconfigure el televisor pulsando botones erróneos",
+      "signalType": "IR Learning",
+      "compatibilityScope": "Cualquier televisor, decodificador o equipo de música por infrarrojos",
+      "powerOrBattery": "2 pilas AAA",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Solo 7 teclas esenciales: Power, Mute, Vol+, Vol-, P+, P- y entrada AV",
+        "Cuerpo estrecho, ligero y de fácil agarre",
+        "Bloqueo total de ajustes de imagen, idioma o sintonización del televisor",
+        "Retiene la programación en memoria aunque se agoten las pilas"
+      ],
+      "pros": [
+        "Imposible pulsar sin querer el botón de Menú o cambiar de entrada HDMI",
+        "Se programa en menos de un minuto con solo copiar 6 o 7 teclas"
+      ],
+      "cons": [
+        "Sin teclado numérico para saltar del canal 1 al 25 directamente",
+        "No sirve si no tienes un mando IR funcional desde el cual clonar las señales"
+      ],
+      "analysis": "Si el problema principal en casa es que tu familiar pulsa accidentalmente el botón de Netflix, el menú de configuración o la fuente HDMI y deja la pantalla en negro, el SeKi Slim elimina esa frustración de raíz. Al ofrecer únicamente siete botones grandes y espaciados, reduce el uso del televisor a encender, subir o bajar el volumen, cambiar de canal secuencialmente y silenciar.",
+      "queryES": "SeKi Slim mando sencillo 7 botones mayores",
+      "queryUS": "SeKi Slim simplified 7 button remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-antes-de-programar-seki",
+      "heading": "1. Requisitos previos antes de empezar el clonado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los mandos universales tradicionales que traen una lista de códigos de 4 dígitos, toda la familia SeKi (Slim, Grande, Medium, Easy) viene completamente vacía de fábrica. Son mandos de aprendizaje puro (IR Learning), lo que significa que graban el pulso infrarrojo exacto de otro mando.",
+        "Antes de comenzar, asegúrate de cumplir tres condiciones básicas: coloca dos pilas AAA nuevas en el SeKi y pilas en buen estado en el mando original; apoya ambos mandos sobre una mesa plana enfrentando sus puntas superiores (donde están los emisores infrarrojos) a una distancia de entre 2 y 5 centímetros; y evita la luz solar directa o focos halógenos justo encima de la mesa, ya que pueden interferir con el sensor."
+      ]
+    },
+    {
+      "id": "paso-a-paso-programar-seki-slim-y-grande",
+      "heading": "2. Paso a paso para programar el SeKi Slim y el SeKi Grande",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento es prácticamente idéntico en ambos modelos y te llevará menos de dos minutos completar toda la botonera. Sigue la secuencia indicada en la tabla sin dejar pasar más de 10 segundos entre pulsaciones, o el mando saldrá del modo de aprendizaje por seguridad."
+      ],
+      "table": {
+        "caption": "Secuencia exacta de programación para SeKi Slim y SeKi Grande",
+        "headers": [
+          "Paso",
+          "Acción en SeKi Slim",
+          "Acción en SeKi Grande",
+          "Respuesta del LED rojo"
+        ],
+        "rows": [
+          [
+            "1. Entrar en modo copia",
+            "Mantén pulsados Power + Vol- durante 3 a 5 segundos",
+            "Mantén pulsados Power + Vol+ (o Vol- según versión) durante 5 segundos",
+            "El LED rojo se enciende fijo y brillante"
+          ],
+          [
+            "2. Elegir botón a grabar",
+            "Pulsa una vez la tecla del SeKi que quieres programar (ej. Vol+)",
+            "Pulsa una vez la tecla del SeKi que quieres programar (ej. número 1)",
+            "El LED rojo empieza a parpadear lentamente"
+          ],
+          [
+            "3. Enviar señal original",
+            "Mantén pulsada 1-2 seg la tecla equivalente en el mando original",
+            "Mantén pulsada 1-2 seg la tecla equivalente en el mando original",
+            "El LED parpadea rápido 2-3 veces y vuelve a quedar fijo"
+          ],
+          [
+            "4. Repetir y guardar",
+            "Repite pasos 2 y 3 con el resto de teclas; pulsa Power+Vol- o espera 10 seg",
+            "Repite pasos 2 y 3 con el resto de teclas; pulsa Power+Vol+ o espera 10 seg",
+            "El LED se apaga indicando que los códigos quedaron guardados"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Truco para combinar dos aparatos",
+        "text": "Si usas un televisor antiguo conectado a un decodificador TDT externo, graba el botón Power y el Volumen desde el mando del televisor, y graba los botones de Canal +/- (y los números en el SeKi Grande) desde el mando del decodificador TDT. Así tu familiar solo usará un mando."
+      }
+    },
+    {
+      "id": "solucion-problemas-led-no-copia",
+      "heading": "3. Qué hacer si el LED no parpadea o el botón no responde",
+      "level": 2,
+      "paragraphs": [
+        "Si al pulsar el botón del mando original el LED rojo del SeKi no realiza el parpadeo rápido de confirmación, casi siempre se debe a una distancia incorrecta (demasiado juntos o demasiado lejos; prueba a separarlos exactamente 3 cm) o a que el mando original tiene las pilas débiles.",
+        "También debes comprobar que el mando original no sea Bluetooth. Muchos televisores modernos de Samsung (SolarCell), LG (Magic Remote) o Sony Bravia combinan Bluetooth e infrarrojos: en esos mandos, casi todos los botones emiten por Bluetooth una vez enlazados a la tele, excepto el botón de encendido. Si ese es tu caso, tendrás que desvincular temporalmente el mando original del televisor para que vuelva a emitir por infrarrojos, o usar un mando infrarrojo estándar de la misma marca para copiar las teclas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "SeKi Slim o SeKi Grande: cuál conviene según el usuario",
+    "paragraphs": [
+      "La elección entre ambos modelos depende exclusivamente de los hábitos de quien va a usar el televisor. Si la persona mayor suele hacer zapping subiendo y bajando de canal de uno en uno, o si solo ve dos o tres emisoras contadas, el SeKi Slim de siete botones es la opción más segura porque reduce al mínimo cualquier posibilidad de error.",
+      "Por el contrario, si acostumbra a marcar el canal 24 o el 35 directamente, el SeKi Grande conserva esa comodidad gracias a sus teclas numéricas gigantes de alto contraste. En ambos casos, recuerda guardar el mando original en un cajón tras finalizar la copia: lo necesitarás únicamente si algún día cambias de televisor y quieres reprogramar el SeKi desde cero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borra la programación del SeKi Slim o Grande al cambiar las pilas?",
+      "answer": "No. Ambos modelos guardan los códigos infrarrojos en una memoria interna permanente, por lo que puedes cambiar las pilas agotadas con tranquilidad sin tener que volver a programarlo."
+    },
+    {
+      "question": "¿Puedo programar un SeKi si ya perdí el mando original de mi televisor?",
+      "answer": "No directamente, porque el SeKi no trae códigos preinstalados de fábrica. Necesitarás pedir prestado un mando original o un mando universal económico que controle esa marca de televisor para copiarle los botones."
+    },
+    {
+      "question": "¿Sirve el SeKi Grande para un Amazon Fire TV Stick o Google Chromecast?",
+      "answer": "No. Esos reproductores funcionan exclusivamente por Bluetooth o Wi-Fi Direct y no tienen receptor infrarrojo para recibir señales de un mando SeKi."
+    },
+    {
+      "question": "¿Cómo borro un botón que grabé equivocado en el SeKi?",
+      "answer": "No hace falta resetear todo el mando: simplemente vuelve a entrar en el modo de aprendizaje (Power + Vol-), pulsa el botón que quedó mal grabado y envía encima la señal correcta desde el mando original para sobrescribirlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mandos-distancia-mas-vendidos-amazon",
+    "mejores-alternativas-logitech-harmony",
+    "mejores-mandos-universales-tv",
+    "mandos-universales-personas-mayores-botones-grandes"
+  ]
+}

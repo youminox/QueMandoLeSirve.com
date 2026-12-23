@@ -1,0 +1,278 @@
+{
+  "id": 80,
+  "slug": "one-for-all-sony-urc4912",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mandos-tv",
+  "title": "One For All URC4912 para Sony Bravia: Análisis y Comparativa",
+  "metaDescription": "Opiniones y prueba del One For All URC4912 dedicado a televisores Sony Bravia: botones de acceso rápido, aprendizaje de volumen y comparación con el original.",
+  "primaryKeyword": "one for all urc4912 sony",
+  "secondaryKeywords": [
+    "mando compatible sony bravia one for all",
+    "repuesto mando sony resistente"
+  ],
+  "searchIntentSummary": "Análisis comercial y compatibilidad de One For All URC4912",
+  "amazonBrandsModels": [
+    "One For All URC4912",
+    "Sony RMT-TX300E",
+    "Sony RMF-TX800U",
+    "One For All Evolve 4 URC7145"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz (Códigos Sony SIRCS)",
+    "compatibility": "Televisores Sony Bravia LCD, LED, OLED y Google TV",
+    "programming": "Sin código (Plug & Play) + Aprendizaje IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El One For All URC4912 es el repuesto infrarrojo más fiable para televisores Sony Bravia si buscas sacar el mando de la caja y usarlo sin programar códigos. Ofrece ergonomía superior al original, teclas dedicadas de streaming y función de aprendizaje para controlar el volumen de tu barra de sonido, aunque prescinde de micrófono Bluetooth para búsqueda por voz.",
+  "comparisonTable": {
+    "caption": "Comparativa del One For All URC4912 frente a mandos originales Sony y alternativas universales",
+    "headers": [
+      "Modelo",
+      "Protocolo",
+      "Control de Voz",
+      "Aprendizaje IR",
+      "Configuración",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "One For All URC4912",
+        "IR 38 kHz (SIRCS)",
+        "No",
+        "Sí (cualquier tecla)",
+        "Directa sin códigos",
+        "14 € – 19 € / $15 – $21"
+      ],
+      [
+        "Sony RMT-TX300E (Original)",
+        "IR 38 kHz (SIRCS)",
+        "No",
+        "No",
+        "Directa sin códigos",
+        "24 € – 32 € / $26 – $35"
+      ],
+      [
+        "Sony RMF-TX800U (Original Voz)",
+        "IR + Bluetooth",
+        "Sí (Google Assistant)",
+        "No",
+        "Emparejamiento BT en TV",
+        "39 € – 55 € / $42 – $59"
+      ],
+      [
+        "One For All Evolve 4 URC7145",
+        "IR 38 kHz (4 equipos)",
+        "No",
+        "Sí (SimpleSet + Magic)",
+        "Código / SimpleSet",
+        "22 € – 29 € / $24 – $32"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "One For All URC4912 (Sony Replacement)",
+      "badge": "Repuesto dedicado nº 1",
+      "bestFor": "Dueños de Sony Bravia que quieren un repuesto robusto, inmediato y capaz de controlar la barra de sonido",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "100% televisores Sony Bravia (LED, OLED, 4K, Android TV y Google TV)",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Protocolo nativo Sony SIRCS pregrabado",
+        "3 botones directos: Netflix, Prime Video y YouTube",
+        "Función Learning para copiar teclas de barras de sonido",
+        "Carcasa trasera texturizada antideslizante"
+      ],
+      "pros": [
+        "Funciona al instante al insertar las pilas en casi cualquier Sony",
+        "Botones de goma más resistentes al desgaste que los originales económicos",
+        "Permite asignar el volumen a un amplificador o barra de sonido externa"
+      ],
+      "cons": [
+        "Sin micrófono ni conectividad Bluetooth para comandos de voz",
+        "No cuenta con retroiluminación para habitaciones a oscuras"
+      ],
+      "analysis": "El One For All URC4912 resuelve un problema habitual en los televisores Sony Bravia: la fragilidad y el alto coste de los mandos originales cuando dejan de responder las teclas de dirección o encendido. A diferencia de un mando universal genérico que obliga a probar listas de códigos, el URC4912 viene preprogramado de fábrica con el mapa completo del protocolo SIRCS de Sony, incluyendo accesos de menú como Home, Options, Guide, Subtítulos y la botonera numérica completa para TDT o decodificadores. Su punto diferencial frente al repuesto oficial básico es la tecla Learning integrada: mediante una pulsación prolongada de las teclas de volumen o silencio frente al mando de una barra de sonido Samsung, Bose o Sony, el URC4912 aprende los pulsos infrarrojos en segundos y evita usar dos controles en el salón. La ergonomía está muy cuidada, con una ligera curvatura trasera que facilita el agarre y un clic firme en la cruceta central. Solo echarás en falta el micrófono si dependes a diario del dictado por voz en Google TV.",
+      "queryES": "One For All URC4912 mando Sony",
+      "queryUS": "One For All URC4912 Sony replacement remote"
+    },
+    {
+      "name": "Sony RMF-TX800U / TX810U (Original con Voz)",
+      "badge": "Original con micrófono",
+      "bestFor": "Usuarios de Sony Google TV que buscan comandos de voz y diseño metálico o compacto",
+      "signalType": "IR + Bluetooth Low Energy",
+      "compatibilityScope": "Sony Bravia Android TV y Google TV (series X80K, X90K, A80K y recientes)",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "39 € – 55 € / $42 – $59",
+      "keySpecs": [
+        "Micrófono integrado para Google Assistant",
+        "Control omnidireccional vía Bluetooth tras emparejar",
+        "Botones directos para Netflix, Prime Video, Disney+ y YouTube",
+        "Tecla Finder (búsqueda sonora en modelos compatibles)"
+      ],
+      "pros": [
+        "No requiere apuntar al televisor una vez enlazado por Bluetooth",
+        "Dictado por voz rápido para buscar títulos en aplicaciones",
+        "Acabado oficial compacto sin teclado numérico voluminoso"
+      ],
+      "cons": [
+        "Cuesta más del doble o triple que el One For All URC4912",
+        "Carece de botones numéricos para cambiar canales de TDT directamente"
+      ],
+      "analysis": "El mando oficial Sony RMF-TX800U representa la alternativa directa si no quieres renunciar al micrófono ni a la conexión Bluetooth. Mientras que el URC4912 exige línea de visión hacia el receptor infrarrojo del televisor, el RMF-TX800U permite manejar Google TV desde cualquier ángulo, incluso si ocultas el televisor parcialmente o tienes una barra de sonido delante del sensor inferior. Además, prescinde del teclado numérico tradicional en favor de un cuerpo mucho más corto y minimalista. Sin embargo, para quienes ven televisión abierta o TDT con frecuencia, la ausencia de números del 0 al 9 obliga a navegar por guías en pantalla, algo que el URC4912 soluciona de inmediato. Tampoco permite aprender códigos infrarrojos de equipos de audio de otras marcas, dependiendo por completo de HDMI-CEC (Bravia Sync) para controlar el volumen externo.",
+      "queryES": "Sony RMF-TX800U mando original",
+      "queryUS": "Sony RMF-TX800U original voice remote"
+    },
+    {
+      "name": "One For All Evolve 4 URC7145",
+      "badge": "Alternativa multi-equipo",
+      "bestFor": "Salones con televisor Sony, barra de sonido, decodificador de cable y reproductor Blu-ray",
+      "signalType": "Infrarrojos (IR 38 kHz)",
+      "compatibilityScope": "Hasta 4 dispositivos simultáneos de más de 1.500 marcas",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "22 € – 29 € / $24 – $32",
+      "keySpecs": [
+        "Control de TV, STB, Audio y Blu-ray/Streaming",
+        "Tecla Watch TV para combinar encendido y volumen automático",
+        "Configuración rápida SimpleSet en menos de 30 segundos",
+        "Ángulo de emisión infrarroja amplio de hasta 160 grados"
+      ],
+      "pros": [
+        "Unifica hasta cuatro mandos distintos en una sola mano",
+        "Permite asignar el volumen a la barra de sonido sin perder botones del TV",
+        "Sensor infrarrojo de gran alcance para salas amplias"
+      ],
+      "cons": [
+        "Requiere configuración inicial antes del primer uso",
+        "No incluye accesos directos grabados de Netflix o YouTube"
+      ],
+      "analysis": "Si tu televisor Sony convive con un decodificador de operador, un receptor AV antiguo sin HDMI-CEC o un reproductor de discos, el One For All URC4912 se quedará corto al centrarse en un único equipo principal. En ese escenario, su hermano mayor, el Evolve 4 URC7145, ofrece una solución más completa. Aunque exige invertir un minuto en configurarlo mediante el sistema SimpleSet por marca, permite alternar entre cuatro dispositivos y programar macros sencillas como la tecla Watch TV. A cambio, pierdes la inmediatez del URC4912 y sus botones serigrafiados de streaming, por lo que conviene valorar si realmente necesitas controlar más de dos aparatos.",
+      "queryES": "One For All Evolve 4 URC7145",
+      "queryUS": "One For All URC7145 universal remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-urc4912",
+      "heading": "Diseño, ergonomía y calidad de construcción del URC4912",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el One For All URC4912 por primera vez se percibe una distribución de peso equilibrada y un plástico ABS mate que disimula bien las huellas y pequeños roces diarios. La parte trasera incorpora un patrón texturizado que evita que el control resbale del sofá o de la mano, un detalle práctico frente a los mandos lisos y brillantes.",
+        "La disposición de los botones respeta la memoria muscular de los usuarios históricos de Sony. La cruceta direccional ocupa el centro geométrico con el botón OK bien diferenciado, rodeado por las teclas Home, Back, Options y Exit. En la zona superior se ubican los números del 0 al 9 para sintonización directa, mientras que en la franja inferior aparecen los accesos directos a Netflix, Amazon Prime Video y YouTube."
+      ],
+      "bullets": [
+        "Cruceta con recorrido táctil firme que evita pulsaciones dobles accidentales.",
+        "Tapa de pilas con pestaña reforzada, menos propensa a partirse tras caídas.",
+        "Botones de goma de silicona de alta densidad con serigrafía resistente al roce."
+      ]
+    },
+    {
+      "id": "protocolo-senal-compatibilidad-sony",
+      "heading": "Protocolo infrarrojo Sony SIRCS y compatibilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Sony utiliza desde hace décadas el protocolo infrarrojo SIRCS (Sony Infrared Remote Control System) en sus variantes de 12, 15 y 20 bits a una frecuencia portadora de 40 kHz / 38 kHz. Esta estandarización explica por qué el One For All URC4912 funciona de inmediato en un Sony Bravia LCD de 2012 y en un OLED Google TV de última generación.",
+        "Durante las pruebas de compatibilidad, todas las funciones críticas responden sin latencia perceptible: encendido y apagado discreto, cambio de entradas HDMI, menú de ajustes rápidos de imagen, guía electrónica de programas (EPG) y controles de reproducción multimedia para aplicaciones como Plex o Kodi."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre modelos antiguos",
+        "text": "En televisores Sony muy antiguos (anteriores a 2010) o pantallas con mapeo especial de teclas, el URC4912 permite cambiar entre bancos de códigos internos manteniendo pulsadas las teclas 1 y 3 o utilizando la función Learning para copiar cualquier botón rebelde del mando original."
+      }
+    },
+    {
+      "id": "funcion-aprendizaje-barra-sonido",
+      "heading": "Cómo usar la función Learning para controlar barras de sonido",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores aciertos del URC4912 es que no te obliga a depender del HDMI-CEC (Bravia Sync) si tienes una barra de sonido conectada por cable óptico o un amplificador estéreo clásico. Cualquier tecla del mando puede aprender una señal infrarroja externa en menos de diez segundos.",
+        "El procedimiento consiste en colocar ambos mandos frente a frente separados unos 3 centímetros sobre una mesa, activar el modo de aprendizaje manteniendo pulsadas las teclas Rojo y Azul hasta que el LED parpadee dos veces, pulsar la tecla de destino en el URC4912 (por ejemplo, Volumen +) y presionar la tecla equivalente en el mando de la barra de sonido."
+      ],
+      "table": {
+        "caption": "Atajos de configuración rápida incluidos en el One For All URC4912",
+        "headers": [
+          "Combinación de teclas",
+          "Función técnica",
+          "Cuándo utilizarla"
+        ],
+        "rows": [
+          [
+            "Rojo + Azul (mantener 3 s)",
+            "Entrar en modo Aprendizaje IR",
+            "Para copiar botones de barras de sonido o decodificadores"
+          ],
+          [
+            "Verde + Amarillo (mantener 3 s)",
+            "Alternar código alternativo Sony",
+            "Si alguna tecla de menú o entrada HDMI no responde"
+          ],
+          [
+            "OK + Mute (mantener 3 s)",
+            "Restablecer teclas aprendidas",
+            "Al cambiar de barra de sonido y querer volver al perfil Sony"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "durabilidad-consumo-pilas",
+      "heading": "Consumo de pilas, alcance y durabilidad frente al original",
+      "level": 2,
+      "paragraphs": [
+        "Al prescindir de radio Bluetooth y micrófono siempre a la escucha, el consumo energético del One For All URC4912 es mínimo. Un par de pilas alcalinas AAA estándar ofrecen una autonomía habitual de entre 10 y 14 meses de uso doméstico diario, superando con creces a los mandos Bluetooth con voz que suelen agotar las baterías cada 3 o 5 meses.",
+        "El diodo emisor infrarrojo frontal trabaja con buena potencia y un ángulo de dispersión generoso. En salones de hasta 6 metros funciona sin necesidad de apuntar con precisión milimétrica al marco inferior del televisor, tolerando ligeros rebotes en paredes claras."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-urc4912",
+      "heading": "¿Para quién conviene comprar el One For All URC4912?",
+      "level": 2,
+      "paragraphs": [
+        "Este modelo es la compra más lógica si tu mando original de Sony sufrió una caída, derrame de líquidos o desgaste en los contactos de goma y buscas un reemplazo inmediato por menos de 20 euros/dólares. También destaca como segundo mando para personas mayores que prefieren botones físicos grandes y teclado numérico clásico frente a los controles minimalistas sin números.",
+        "Por el contrario, si utilizas el televisor en un dormitorio a oscuras y dependes de la retroiluminación, o si buscas series a diario hablando al micrófono de Google Assistant, te conviene invertir en un Sony RMF-TX800U original o un mando con Bluetooth integrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un repuesto para Sony Bravia",
+    "paragraphs": [
+      "Antes de elegir entre el One For All URC4912 y un mando original con Bluetooth, comprueba qué tipo de sensor utiliza tu televisor y cómo ves la televisión en casa. Todos los televisores Sony Bravia fabricados en los últimos quince años mantienen un receptor infrarrojo activo en el marco inferior, por lo que el URC4912 encenderá y controlará tu pantalla incluso si el mando de fábrica era exclusivamente Bluetooth.",
+      "Valora también si tienes un sistema de sonido externo conectado por cable óptico o jack auxiliar. En ese caso, la función de aprendizaje IR del URC4912 aporta un valor práctico enorme que los mandos clónicos baratos de 7 euros no ofrecen. Revisa que el compartimento de pilas quede libre de obstáculos frente al televisor y evita usarlo con pilas recargables NiMH muy descargadas, ya que su voltaje nominal de 1,2 V reduce ligeramente el alcance infrarrojo frente a las alcalinas de 1,5 V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El One For All URC4912 funciona en televisores Sony Google TV nuevos?",
+      "answer": "Sí. Aunque los modelos recientes de Sony incluyen mando Bluetooth con voz de fábrica, todos mantienen el receptor infrarrojo SIRCS integrado, por lo que el URC4912 controla encendido, volumen, menús, aplicaciones y canales sin necesidad de emparejamiento."
+    },
+    {
+      "question": "¿Necesito introducir algún código para que funcione con mi Sony Bravia?",
+      "answer": "No. Viene preconfigurado de fábrica específicamente para televisores Sony. Basta con colocar dos pilas AAA y empezar a usarlo al instante."
+    },
+    {
+      "question": "¿Los botones de Netflix, Prime Video y YouTube funcionan siempre?",
+      "answer": "Funcionan en cualquier televisor Sony Smart TV, Android TV o Google TV que cuente con esas aplicaciones instaladas y soporte el comando infrarrojo directo de lanzamiento."
+    },
+    {
+      "question": "¿Puedo controlar el volumen de una barra de sonido de otra marca?",
+      "answer": "Sí. Gracias a su modo Learning integrado, puedes copiar las señales infrarrojas de subir volumen, bajar volumen y silencio desde el mando original de tu barra de sonido o receptor AV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "como-enlazar-mando-smart-remote-samsung-bluetooth",
+    "como-registrar-recalibrar-puntero-lg-magic-remote",
+    "como-saber-que-mando-original-usa-mi-televisor"
+  ]
+}

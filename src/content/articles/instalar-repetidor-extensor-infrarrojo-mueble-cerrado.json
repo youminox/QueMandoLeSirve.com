@@ -1,0 +1,188 @@
+{
+  "id": 114,
+  "slug": "instalar-repetidor-extensor-infrarrojo-mueble-cerrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-proyectores-sonido",
+  "title": "Cómo Instalar un Repetidor Infrarrojo para Equipos en Mueble Cerrado",
+  "metaDescription": "Dónde pegar exactamente los micro-emisores sobre el receptor de cada aparato y cómo evitar la saturación óptica dentro de muebles de madera cerrados.",
+  "primaryKeyword": "como instalar repetidor infrarrojo mueble cerrado",
+  "secondaryKeywords": [
+    "colocar emisores ir repeater decodificador avr",
+    "ocultar equipos sin perder mando"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como instalar repetidor infrarrojo mueble cerrado",
+  "amazonBrandsModels": [
+    "Bafx Products IR Repeater Kit",
+    "Cable Matters USB IR Repeater"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojo (IR) 38 kHz / Banda ancha 20–60 kHz",
+    "compatibility": "Receptores AV, decodificadores TV, Blu-ray, consolas y barras ocultas",
+    "programming": "Instalación física cableada (sin códigos ni software)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1288,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar equipos guardados dentro de un mueble cerrado, coloca el receptor externo del repetidor infrarrojo en una zona visible bajo el televisor, conecta el bloque distribuidor en el interior y pega cada micro-emisor (gota adhesiva) directamente sobre la pequeña ventana receptora IR del frontal de cada aparato. Si un equipo no responde o repite pulsaciones, separa el emisor unos 2 a 4 centímetros para evitar saturación óptica.",
+  "products": [
+    {
+      "name": "Bafx Products IR Repeater Kit",
+      "badge": "Estándar de confianza",
+      "bestFor": "Muebles cerrados con 4 a 8 aparatos (AVR, decodificador, Apple TV, Blu-ray)",
+      "signalType": "Cableado IR banda dual (20–60 kHz)",
+      "compatibilityScope": "Compatible con prácticamente todos los equipos AV, incluidos decodificadores de operadoras",
+      "powerOrBattery": "Alimentador 5V/12V incluido",
+      "priceRange": "28 € – 38 € / $29 – $35",
+      "keySpecs": [
+        "Soporta hasta 8 emisores simultáneos (expansible a 12)",
+        "Bloque distribuidor metálico compacto para ocultar tras el mueble",
+        "Receptor IR discreto de 3 metros con LED azul de confirmación",
+        "Compatible con señales estándar de 38 kHz y frecuencias altas de 56 kHz"
+      ],
+      "pros": [
+        "Incluye emisores duales para cubrir varios equipos con un solo cable",
+        "Muy fiable frente a interferencias de televisores de plasma o LED brillantes"
+      ],
+      "cons": [
+        "Requiere un enchufe libre para el adaptador de corriente",
+        "El LED azul del receptor puede resultar llamativo en salas totalmente a oscuras"
+      ],
+      "analysis": "El kit repetidor de Bafx Products es una referencia clásica para instalaciones limpias en muebles de madera o armarios técnicos. Su mayor virtud frente a los extensores baratos de un solo cable es su bloque distribuidor activo y su compatibilidad con receptores de banda ancha (20 a 60 kHz), algo esencial si guardas decodificadores de operadoras de cable o satélite que no trabajan en el estándar habitual de 38 kHz.",
+      "queryES": "Bafx Products repetidor infrarrojo IR",
+      "queryUS": "Bafx Products IR Repeater Kit"
+    },
+    {
+      "name": "Cable Matters USB IR Repeater",
+      "badge": "Más limpio y sin enchufe",
+      "bestFor": "Instalaciones sencillas alimentadas directamente desde el puerto USB del televisor",
+      "signalType": "Cableado IR 38 kHz",
+      "compatibilityScope": "Hasta 4 dispositivos dentro de mueble cerrado",
+      "powerOrBattery": "USB 5V (desde TV o receptor AV)",
+      "priceRange": "15 € – 22 € / $16 – $19",
+      "keySpecs": [
+        "Alimentación directa por cable USB integrado de 1,8 m",
+        "4 emisores IR en un solo arnés compacto sin caja distribuidora grande",
+        "Instalación en menos de 5 minutos sin herramientas",
+        "Receptor pequeño fácil de ocultar bajo el marco del televisor"
+      ],
+      "pros": [
+        "No desperdicia tomas de corriente en la regleta",
+        "Precio muy accesible para ocultar decodificador y amplificador"
+      ],
+      "cons": [
+        "Si alimentas el USB desde el televisor, el repetidor se apaga cuando apagas la tele (impide controlar un equipo de audio independiente con la tele apagada)",
+        "Cables algo más cortos que un kit profesional con bloque"
+      ],
+      "analysis": "El Cable Matters USB IR Repeater simplifica al máximo la instalación cuando solo quieres ocultar dos o tres aparatos bajo la pantalla. Al tomar los 5 V directamente del puerto USB del televisor o de un cargador móvil antiguo, eliminas cajas intermedias. Solo recuerda conectarlo a un cargador USB siempre activo si pretendes escuchar música en tu receptor AV con la televisión apagada.",
+      "queryES": "Cable Matters repetidor infrarrojo USB",
+      "queryUS": "Cable Matters USB IR Repeater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-repetidor-ir-mueble",
+      "heading": "Cómo funciona un repetidor infrarrojo y sus tres piezas",
+      "level": 2,
+      "paragraphs": [
+        "La madera maciza, la melamina y muchas puertas lacadas bloquean el 100 % de la luz infrarroja que emite cualquier mando a distancia. Un repetidor o extensor IR cableado traslada esa señal óptica al interior del mueble convirtiéndola temporalmente en impulsos eléctricos por un cable fino.",
+        "Todo kit fiable consta de tres elementos: el ojo receptor externo (que queda a la vista fuera del mueble recogiendo la señal de tu mando), el bloque distribuidor o concentrador (oculto dentro del mueble y conectado a la corriente o USB) y los micro-emisores o blasters (pequeñas cápsulas con adhesivo 3M que disparan la señal reconstruida frente a cada aparato)."
+      ],
+      "table": {
+        "caption": "Guía de colocación y distancia óptima para cada componente del repetidor IR",
+        "headers": [
+          "Componente",
+          "Ubicación recomendada",
+          "Error frecuente a evitar",
+          "Solución rápida"
+        ],
+        "rows": [
+          [
+            "Ojo receptor externo",
+            "Borde inferior del marco del TV o esquina superior del mueble",
+            "Pegarlo detrás de la barra de sonido o bajo luz solar directa",
+            "Alejarlo de focos halógenos y ventanas para evitar ruido IR"
+          ],
+          [
+            "Bloque distribuidor",
+            "Parte trasera interior del mueble con ventilación",
+            "Alimentarlo desde un USB del TV que se apaga en standby",
+            "Usar un cargador USB 5V fijo si usas audio sin encender el TV"
+          ],
+          [
+            "Micro-emisor (gota adhesiva)",
+            "Justo sobre la ventana del receptor IR del aparato",
+            "Pegarlo sobre el display numérico en lugar del sensor IR",
+            "Localizar el sensor exacto con la linterna del móvil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "localizar-sensor-ir-exacto",
+      "heading": "Cómo encontrar el receptor IR exacto de un aparato oscuro",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al instalar un repetidor es pegar el micro-emisor en el lugar equivocado. Muchos receptores AV Denon, Yamaha o Marantz y decodificadores modernos tienen frontales de plástico negro brillante o pantallas ahumadas que ocultan por completo el fotodiodo receptor.",
+        "Para localizarlo sin adivinar, ilumina el frontal del aparato de cerca con la linterna del teléfono móvil en un ángulo inclinado. Verás un pequeño círculo o cuadrado ligeramente más oscuro o con un reflejo rojizo/violáceo tras el cristal. Otra técnica infalible es tapar el frontal con una cartulina dejando solo una rendija de un centímetro e ir deslizándola mientras pulsas subir volumen con el mando hasta descubrir el punto exacto donde deja de responder."
+      ]
+    },
+    {
+      "id": "evitar-saturacion-optica-y-rebotes",
+      "heading": "El problema de la saturación óptica y los comandos duplicados",
+      "level": 2,
+      "paragraphs": [
+        "A veces pegas el micro-emisor exactamente sobre el sensor del aparato y el resultado es frustrante: el volumen sube de dos en dos pasos, el cursor salta tres líneas o el equipo no responde nada. Esto se conoce como saturación óptica del fotodiodo.",
+        "Los emisores de un repetidor trabajan a milímetros de distancia, por lo que su haz puede cegar al receptor interno del decodificador o receptor AV. Si te ocurre esto, despega la gota emisora de la carcasa y colócala en la balda inferior del mueble a unos 3 o 5 centímetros apuntando hacia el frontal, o bien coloca un pequeño trozo de cinta adhesiva translúcida entre el emisor y el sensor para atenuar la intensidad."
+      ],
+      "callout": {
+        "label": "Regla de oro para muebles con puerta",
+        "text": "Si el frontal interior del mueble queda a menos de 2 cm de la puerta cerrada, aprovecha el propio rebote de la madera interior: un blaster IR de potencia estándar fijado al techo de la balda puede controlar dos aparatos a la vez sin pegote alguno en sus carcasas."
+      }
+    },
+    {
+      "id": "refrigeracion-y-cables-ocultos",
+      "heading": "Precaución térmica al encerrar amplificadores y decodificadores",
+      "level": 2,
+      "paragraphs": [
+        "Solucionar el control remoto es solo la mitad del proyecto cuando guardas equipos AV en un mueble cerrado. Amplificadores, receptores AV y decodificadores de fibra generan calor constante incluso en reposo.",
+        "Antes de cerrar las puertas definitivamente, deja al menos 10 centímetros libres por encima del amplificador y abre un pasacables o rejilla en la trasera del mueble para que el aire caliente escape; de lo contrario, el equipo entrará en modo protección térmica aunque el repetidor infrarrojo funcione a la perfección."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tipo de repetidor IR te conviene elegir",
+    "paragraphs": [
+      "Si solo ocultas un decodificador o un reproductor Blu-ray bajo el televisor y quieres una instalación rápida sin ocupar enchufes, un repetidor alimentado por USB como el de Cable Matters es suficiente y discreto.",
+      "Para muebles cerrados con tres o más dispositivos (especialmente si incluyen decodificadores de operadoras de pago o receptores AV de gama media-alta), elige un kit con bloque activo de banda ancha como el de Bafx Products. Además de admitir más emisores, evita pérdidas de señal en equipos exigentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un repetidor IR sirve para mandos Bluetooth como el del Fire TV o Apple TV?",
+      "answer": "No. Los repetidores infrarrojos solo transmiten luz IR (38–56 kHz). Sin embargo, el Apple TV sí conserva receptor IR compatible con repetidores, mientras que para un Fire TV Stick no hace falta repetidor porque su mando Bluetooth atraviesa puertas de madera sin problemas."
+    },
+    {
+      "question": "¿Puedo usar un solo emisor para controlar dos aparatos apilados?",
+      "answer": "Sí, si colocas un emisor tipo blaster sin pegarlo directamente a la carcasa (por ejemplo, fijado en el interior de la puerta cerrada apuntando hacia ambos equipos a 15–20 cm de distancia)."
+    },
+    {
+      "question": "¿El ojo receptor externo se ve mucho debajo del televisor?",
+      "answer": "Suelen medir entre 1 y 2 centímetros de ancho en plástico negro mate, por lo que pasan casi desapercibidos bajo el bisel inferior del televisor o junto al pie de la barra de sonido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-proyectores-barras-sonido",
+    "mando-barra-sonido-bose-universal",
+    "mando-proyector-epson-219863500",
+    "barra-sonido-no-sube-volumen-mando-tv-hdmi-arc"
+  ]
+}

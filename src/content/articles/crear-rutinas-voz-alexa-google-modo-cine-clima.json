@@ -1,0 +1,211 @@
+{
+  "id": 146,
+  "slug": "crear-rutinas-voz-alexa-google-modo-cine-clima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-inteligentes-wifi",
+  "title": "Cómo Crear Rutinas de Voz («Modo Cine» y Clima) con un Hub IR",
+  "metaDescription": "Ejemplos paso a paso de rutinas inteligentes que encienden TV, barra de sonido y aire a 24°C o apagan todo el salón al decir «Alexa, buenas noches».",
+  "primaryKeyword": "crear rutinas voz alexa google modo cine aire",
+  "secondaryKeywords": [
+    "automatizar tv barra sonido aire acondicionado",
+    "escenas domotica infrarrojos"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre crear rutinas voz alexa google modo cine aire",
+  "amazonBrandsModels": [
+    "BroadLink RM4 Pro",
+    "SwitchBot Hub 2"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Wi-Fi 2,4 GHz + Emisor IR 360° (+ RF 433 MHz opcional)",
+    "compatibility": "Alexa, Google Home, TV, barras de sonido y aire acondicionado split",
+    "programming": "Escenas en app del hub + Rutinas en Alexa / Google Home"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1508,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear rutinas de voz como «Alexa, modo cine» o «Ok Google, buenas noches» con equipos tradicionales sin Wi-Fi, necesitas un hub emisor de infrarrojos conectado a tu red de 2,4 GHz. Primero creas una escena dentro de la app del hub (por ejemplo BroadLink o SwitchBot) intercalando pausas de 2 a 5 segundos entre cada equipo y después la vinculas como acción en la app de Alexa o Google Home.",
+  "products": [
+    {
+      "name": "BroadLink RM4 Pro",
+      "badge": "Hub IR + RF 433 MHz",
+      "bestFor": "Salones que combinan TV, aire acondicionado y persianas o luces por radiofrecuencia",
+      "signalType": "Wi-Fi 2,4 GHz + IR 38 kHz + RF 433 MHz",
+      "compatibilityScope": "Aires acondicionados split, televisores, barras de sonido, persianas RF",
+      "powerOrBattery": "Cable USB 5 V (admite cable sensor HTS2 de temperatura y humedad)",
+      "priceRange": "39 € – 49 € / $42 – $52",
+      "keySpecs": [
+        "Emisión infrarroja omnidireccional de 360° con hasta 8 metros de alcance",
+        "Radiofrecuencia fija de 433 MHz para cortinas motorizadas y enchufes RF",
+        "Compatible con escenas en Alexa y Google Assistant mediante skill nativa",
+        "Admite sensor externo HTS2 para disparar rutinas de clima por temperatura"
+      ],
+      "pros": [
+        "Excelente base de datos de mandos de aire acondicionado y equipos antiguos",
+        "Permite combinar comandos IR (TV/clima) y RF (luces/persianas) en la misma escena",
+        "Muy estable en ejecuciones secuenciales con retardos personalizados"
+      ],
+      "cons": [
+        "No incluye adaptador de pared USB en la mayoría de paquetes",
+        "Solo se conecta a redes Wi-Fi de 2,4 GHz"
+      ],
+      "analysis": "El BroadLink RM4 Pro sigue siendo una de las piezas más versátiles para automatizar rutinas completas de salón porque añade radiofrecuencia de 433 MHz al emisor infrarrojo tradicional. En una rutina de modo cine, eso te permite bajar la persiana motorizada o atenuar una tira LED RF al mismo tiempo que enciendes la pantalla y la barra de sonido. Su aplicación permite crear escenas paso a paso con tiempos de espera exactos en segundos, evitando que los comandos infrarrojos choquen en el aire y asegurando que el televisor cambie de entrada HDMI solo después de haber arrancado por completo.",
+      "queryES": "broadlink rm4 pro emisor infrarrojos rf",
+      "queryUS": "broadlink rm4 pro ir rf universal remote hub"
+    },
+    {
+      "name": "SwitchBot Hub 2",
+      "badge": "Hub IR + Matter + Termostato",
+      "bestFor": "Quienes buscan automatizar aire acondicionado con termómetro integrado y soporte Matter",
+      "signalType": "Wi-Fi 2,4 GHz + IR + Bluetooth Low Energy + Matter",
+      "compatibilityScope": "Apple Home (Matter), Alexa, Google Home, equipos IR y ecosistemas SwitchBot",
+      "powerOrBattery": "Cable USB-C con sensor de temperatura y humedad integrado en el cable",
+      "priceRange": "69 € – 79 € / $69 – $79",
+      "keySpecs": [
+        "Pantalla frontal con lectura de temperatura, humedad y dos botones táctiles físicos",
+        "Emisor infrarrojo de doble rango para cubrir habitaciones amplias",
+        "Puente Matter sobre Wi-Fi para exponer escenas y clima a Apple Home y Alexa",
+        "Clonación Smart Learning rápida apuntando con el mando original"
+      ],
+      "pros": [
+        "Integra sensor ambiental preciso sin comprar accesorios aparte",
+        "Botones físicos frontales para lanzar «Modo Cine» aunque falle el Wi-Fi o la voz",
+        "Compatible con Apple HomeKit vía Matter además de Alexa y Google"
+      ],
+      "cons": [
+        "No emite señal de radiofrecuencia RF 433 MHz",
+        "Precio superior al de un hub infrarrojo básico"
+      ],
+      "analysis": "El SwitchBot Hub 2 destaca cuando el clima del salón forma parte central de tus rutinas. Al integrar sensor de temperatura y humedad directamente en su cable de alimentación, puede ejecutar automatizaciones reales de confort sin depender solo de tu voz: por ejemplo, encender el aire acondicionado split en modo frío a 24 °C únicamente si la sala supera los 27 °C entre las 14:00 y las 20:00. Además, sus dos botones capacitivos frontales permiten lanzar rutinas nocturnas en silencio sin hablarle al altavoz inteligente si ya hay alguien durmiendo en casa.",
+      "queryES": "switchbot hub 2 matter termometro",
+      "queryUS": "switchbot hub 2 matter smart ir remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-rutina-ir",
+      "heading": "Cómo funciona una rutina de voz sobre equipos infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "Los televisores antiguos, barras de sonido y equipos de aire acondicionado minisplit no escuchan directamente a Alexa ni a Google Assistant. Para integrarlos en una rutina de voz necesitas un puente infrarrojo Wi-Fi colocado en la misma estancia con línea de visión hacia los receptores de esos aparatos.",
+        "El flujo técnico siempre sigue dos capas: primero configuras cada aparato como un mando virtual dentro de la aplicación del hub (BroadLink, SwitchBot o Tuya/Smart Life) y, si quieres encadenar varios aparatos con pausas exactas, creas una escena local en esa misma app. Después, Alexa o Google Home simplemente disparan esa escena cuando pronuncias la frase elegida."
+      ],
+      "callout": {
+        "label": "Por qué fallan las rutinas sin pausas",
+        "text": "Un televisor tarda entre 4 y 8 segundos en arrancar su sistema operativo tras recibir el pulso de encendido. Si envías la orden de cambiar a HDMI 2 medio segundo después del encendido, la pantalla la ignorará. Intercala siempre esperas de al menos 5 segundos antes de cambiar entradas."
+      }
+    },
+    {
+      "id": "ejemplo-modo-cine",
+      "heading": "Ejemplo práctico 1: Rutina «Modo Cine» (TV + barra de sonido + entrada HDMI)",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo de la rutina «Modo Cine» es preparar todo el sistema audiovisual con una sola frase: «Alexa, modo cine» o «Ok Google, hora de película». Para evitar el clásico problema del botón Power único (que apaga la TV si ya estaba encendida), conviene usar comandos discretos de encendido si tu televisor los soporta o asegurarte de que partes con todo apagado.",
+        "En la app del hub crea una nueva escena llamada Cine y añade las acciones en este orden exacto, respetando los tiempos de espera entre tramas infrarrojas para que no haya colisiones de señal en la habitación."
+      ],
+      "table": {
+        "caption": "Secuencia recomendada para la escena «Modo Cine»",
+        "headers": [
+          "Paso",
+          "Dispositivo",
+          "Acción enviada",
+          "Pausa posterior"
+        ],
+        "rows": [
+          [
+            "1",
+            "Iluminación inteligente / RF",
+            "Atenuar lámpara de pie al 15% o apagar luz de techo",
+            "1 segundo"
+          ],
+          [
+            "2",
+            "Televisor",
+            "Encender (Power On)",
+            "6 segundos"
+          ],
+          [
+            "3",
+            "Barra de sonido",
+            "Encender y seleccionar entrada HDMI ARC o Óptico",
+            "2 segundos"
+          ],
+          [
+            "4",
+            "Televisor",
+            "Cambiar a entrada HDMI 1 (consola / reproductor)",
+            "1 segundo"
+          ],
+          [
+            "5",
+            "Barra de sonido",
+            "Activar perfil de audio Movie / Clear Voice",
+            "Fin de rutina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplo-clima-y-buenas-noches",
+      "heading": "Ejemplo práctico 2: Rutinas de clima y apagado total «Buenas noches»",
+      "level": 2,
+      "paragraphs": [
+        "Los mandos de aire acondicionado split no envían una orden aislada como «subir un grado», sino un paquete infrarrojo completo con todo el estado actual: modo (frío/calor), temperatura objetivo, velocidad del ventilador y oscilación de lamas. Por eso, en las rutinas de clima es mucho más fiable programar un estado cerrado concreto.",
+        "Por ejemplo, para la frase «Alexa, refresca el salón» puedes fijar la orden directa: Encender Aire + Modo Frío + 24 °C + Ventilador Auto. Del mismo modo, en la rutina «Buenas noches» conviene enviar Apagar TV, Apagar barra de sonido, Apagar aire acondicionado y apagar las luces del salón con 1 segundo de separación entre cada envío IR."
+      ],
+      "bullets": [
+        "Usa nombres cortos para las escenas en la app del hub (ej. «Cine», «Salón Off») para evitar confusiones al vincularlas.",
+        "En Alexa, añade la escena desde Rutinas > Añadir acción > Hogar digital > Escenas.",
+        "En Google Home, utiliza Automatizaciones > Personal > Añadir iniciador por voz y selecciona la escena importada del fabricante."
+      ]
+    },
+    {
+      "id": "trucos-evitar-fallos-infrarrojos",
+      "heading": "Cómo evitar que el comando IR falle o desincronice el televisor",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de las rutinas infrarrojas es el estado desconocido: si alguien encendió el televisor manualmente con su mando físico y luego dices «Modo Cine», un botón de Power único lo apagará. Para mitigarlo, busca en la base de datos de tu hub si existe el código discreto «Power On» y «Power Off» por separado para tu marca de TV.",
+        "Si tu televisor no tiene códigos discretos pero sí tiene Chromecast, Apple TV o consola conectada por HDMI-CEC, un truco muy limpio consiste en encender el reproductor o enviarle contenido desde Alexa/Google para que él despierte al televisor automáticamente por HDMI, dejando al hub IR únicamente la tarea de ajustar el aire acondicionado y los modos de audio de la barra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de montar tus rutinas",
+    "paragraphs": [
+      "Antes de elegir el hub infrarrojo, comprueba dónde irá colocado en el salón. La señal IR rebota en paredes claras, pero no atraviesa puertas de madera ni muebles cerrados. Sitúa el emisor en una estantería despejada desde donde tenga ángulo directo tanto hacia el receptor del televisor como hacia la unidad interior del aire acondicionado split.",
+      "Si además de aparatos infrarrojos tienes persianas motorizadas, ventiladores de techo o enchufes antiguos por radiofrecuencia de 433 MHz, elige un modelo híbrido como el BroadLink RM4 Pro. Si solo manejas equipos IR y quieres que el aire acondicionado se regule solo según los grados reales de la habitación o integrarlo en Apple Home, el SwitchBot Hub 2 te ahorrará comprar sensores aparte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo crear una rutina de aire acondicionado a 24 °C con Google Home y Alexa?",
+      "answer": "Sí. Siempre que el hub IR tenga configurado tu modelo de aire acondicionado split, puedes crear una escena o ajustar directamente desde Alexa/Google Home el modo frío y la temperatura exacta a 24 °C dentro de una rutina por voz."
+    },
+    {
+      "question": "¿Por qué mi rutina enciende la TV pero no cambia al canal o entrada HDMI?",
+      "answer": "Casi siempre ocurre por falta de tiempo de espera entre acciones. El televisor necesita varios segundos tras recibir la orden de encendido para empezar a escuchar comandos HDMI. Añade una pausa de 5 a 7 segundos entre el encendido y el cambio de fuente."
+    },
+    {
+      "question": "¿Funcionan estas rutinas si tengo el mando original del aire acondicionado perdido?",
+      "answer": "Sí, en la mayoría de casos. Tanto BroadLink como SwitchBot disponen de bases de datos en la nube con miles de códigos por marca (Daikin, Mitsubishi, Fujitsu, LG, Haier) que puedes probar directamente desde la app sin tener el mando físico."
+    },
+    {
+      "question": "¿Necesito un altavoz Echo o Google Nest para usar rutinas de voz?",
+      "answer": "No es obligatorio tener el altavoz físico, ya que puedes lanzar las rutinas desde la app de Alexa o Google Assistant en tu móvil, aunque un altavoz inteligente en el salón hace la experiencia mucho más rápida y cómoda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-inteligentes-wifi-infrarrojos",
+    "broadlink-rm4-mini-vs-rm4-pro",
+    "switchbot-hub-2-matter-analisis",
+    "broadlink-rm4-mini-analisis-opiniones"
+  ]
+}

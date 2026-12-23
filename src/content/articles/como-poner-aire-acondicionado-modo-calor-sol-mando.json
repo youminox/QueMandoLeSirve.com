@@ -1,0 +1,205 @@
+{
+  "id": 48,
+  "slug": "como-poner-aire-acondicionado-modo-calor-sol-mando",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Cómo Poner el Aire en Modo Calor (Sol) y Por Qué Tarda en Arrancar",
+  "metaDescription": "Configura correctamente la bomba de calor desde tu mando, entiende la pausa de precalentamiento de 3–5 minutos (anti-cold draft) y evita errores de temperatura.",
+  "primaryKeyword": "como poner aire acondicionado en modo calor con el mando",
+  "secondaryKeywords": [
+    "simbolo sol bomba de calor tarda en calentar",
+    "aire acondicionado no tira calor configuracion"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como poner aire acondicionado en modo calor con el mando",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR 38 kHz para bomba de calor",
+    "compatibility": "Splits y minisplits con válvula de 4 vías (Frío/Calor)",
+    "programming": "Botón MODE hasta símbolo Sol (Heat)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para poner tu aire acondicionado en modo calor, pulsa el botón MODE en el mando hasta que aparezca el icono del sol (o la palabra HEAT) y sube la temperatura entre 21 °C y 24 °C, siempre por encima de los grados de la habitación. Es completamente normal que la unidad interior tarde de 3 a 5 minutos en echar aire mientras precalienta el serpentín (función anti-cold draft).",
+  "comparisonTable": {
+    "caption": "Guía rápida de tiempos y síntomas al activar la bomba de calor",
+    "headers": [
+      "Estado del equipo",
+      "Qué hace el split",
+      "Duración normal",
+      "¿Requiere intervención?"
+    ],
+    "rows": [
+      [
+        "Precalentamiento inicial",
+        "Compresor exterior en marcha, turbina interior parada o al mínimo",
+        "3 a 5 minutos",
+        "No, es protección anti-aire frío"
+      ],
+      [
+        "Desescarche (Defrost)",
+        "Se para dentro y parpadea el LED de calor; sale vapor fuera",
+        "5 a 10 minutos",
+        "No, derrite hielo en la unidad exterior"
+      ],
+      [
+        "Consigna inferior a la sala",
+        "Solo ventila o permanece en espera sin calentar",
+        "Indefinido",
+        "Sí, sube el mando a 22–25 °C"
+      ],
+      [
+        "Lamas orientadas arriba",
+        "El aire caliente se queda en el techo",
+        "Continuo",
+        "Sí, apunta las lamas hacia abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Repuesto universal económico",
+      "bestFor": "Recuperar el modo calor si tu mando original se perdió o no muestra el icono del sol",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Más de 1000 modelos de splits y minisplits con bomba de calor",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Tecla directa para modo calor (Heat) y modo frío (Cool)",
+        "Búsqueda automática de código apuntando al equipo",
+        "Pantalla retroiluminada con temperatura y temporizador",
+        "Compatible con Mitsubishi, Daikin, Fujitsu, LG, Samsung, Gree y Haier"
+      ],
+      "pros": [
+        "Botones físicos dedicados para pasar a calor sin recorrer todos los modos",
+        "Muy barato y rápido de configurar en menos de un minuto",
+        "Muestra claramente el icono del sol y los grados objetivo"
+      ],
+      "cons": [
+        "Construcción ligera de plástico sencillo",
+        "No incluye funciones propietarias muy avanzadas de gamas altas"
+      ],
+      "analysis": "Cuando un mando original se rompe o alguien compra por error un mando de reemplazo configurado solo para frío, el Chunghop K-1028E es la solución más rápida para recuperar la calefacción del split. Incorpora una tecla dedicada exclusivamente a Heat (calor) junto a la de Cool (frío), evitando confusiones en invierno. Si al probar un código de tu marca el equipo pita pero no activa la bomba de calor, su búsqueda automática permite encontrar el código exacto de la variante frío/calor en segundos.",
+      "queryES": "Chunghop K-1028E mando universal aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    },
+    {
+      "name": "One For All URC1035",
+      "badge": "Mayor robustez y garantía",
+      "bestFor": "Mandos de sustitución duraderos con excelente alcance infrarrojo",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Splits, bombas de calor y aires de ventana principales del mercado",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "19 € – 26 € / $21 – $28",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste con retroiluminación",
+        "Memoria permanente al cambiar las pilas",
+        "Selección directa de temperatura, Swing y velocidad",
+        "Soporte técnico y listado oficial de códigos por marca"
+      ],
+      "pros": [
+        "No pierde el código programado cuando se agotan las pilas",
+        "Plástico y botones muy superiores a los universales sin marca",
+        "Alcance infrarrojo estable para splits instalados a gran altura"
+      ],
+      "cons": [
+        "Precio aproximadamente el doble que el Chunghop K-1028E",
+        "Requiere introducir el código de 4 dígitos la primera vez"
+      ],
+      "analysis": "El One For All URC1035 es una alternativa muy fiable para hogares donde el mando del aire acondicionado sufre caídas frecuentes o cambios continuos de pilas. Su memoria no volátil conserva la configuración de tu bomba de calor incluso si pasa semanas sin baterías, y su pantalla muestra con claridad el icono del sol y la orientación de las lamas hacia abajo para aprovechar mejor el aire caliente.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All URC1035 universal AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pasos-configurar-mando-modo-calor",
+      "heading": "Pasos exactos para activar el modo calor en cualquier mando",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender el equipo, apunta con el mando hacia la unidad interior y pulsa repetidamente el botón MODE hasta que el cursor o el icono en la pantalla LCD se sitúe sobre el sol (en algunos mandos aparece la palabra HEAT). Si vienes de usar el modo verano, pasarás normalmente por Cool, Dry y Fan antes de llegar al sol.",
+        "A continuación, ajusta la temperatura objetivo entre 21 °C y 24 °C. Es fundamental que la cifra marcada en el mando sea al menos 2 °C superior a la temperatura actual de la habitación; si la sala está a 20 °C y dejas el mando en 19 °C, la bomba de calor interpretará que ya hace suficiente calor y no arrancará."
+      ],
+      "bullets": [
+        "Orienta las lamas (botón Swing) apuntando hacia el suelo, ya que el aire caliente tiende a subir hacia el techo.",
+        "Deja la velocidad del ventilador en Auto o Media para repartir el calor de forma uniforme sin corrientes molestas.",
+        "En equipos multisplit (varias unidades interiores conectadas a una sola máquina exterior), todas las habitaciones encendidas deben estar en modo calor o el sistema entrará en conflicto."
+      ]
+    },
+    {
+      "id": "por-que-tarda-3-a-5-minutos-en-echar-aire",
+      "heading": "Por qué tarda 3 a 5 minutos en arrancar: el precalentamiento anti-cold draft",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno por el que muchos usuarios piensan que su aire acondicionado está estropeado en invierno es el silencio inicial. Al pulsar el botón de encendido con el símbolo del sol, escucharás un pitido en el split, se abrirá la compuerta frontal y la turbina interior permanecerá completamente parada durante tres a cinco minutos.",
+        "Este retraso es una función de protección llamada anti-cold draft (prevención de corriente fría). Mientras el ventilador interior espera, la unidad exterior arranca el compresor, invierte el flujo mediante la válvula de cuatro vías y calienta el gas refrigerante hasta llevar el serpentín interior por encima de los 35–40 °C. Solo cuando la sonda detecta que la batería está caliente, el ventilador empieza a girar para no echarte aire helado encima."
+      ],
+      "callout": {
+        "label": "No cambies de modo durante la espera",
+        "text": "Si pulsas varios botones o pasas de calor a frío impaciente durante esos primeros minutos, obligas al compresor a reiniciar sus tiempos de seguridad (3 minutos mínimos entre paradas) y tardará todavía más en calentar."
+      }
+    },
+    {
+      "id": "que-es-el-desescarche-o-defrost-en-invierno",
+      "heading": "Qué ocurre si deja de echar aire caliente a mitad de uso (Desescarche)",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona fría y húmeda y notas que tras una hora funcionando el split se detiene, cierra un poco las lamas y parpadea una luz en la consola interior, el equipo ha entrado en ciclo de desescarche o Defrost.",
+        "Al extraer calor del aire exterior por debajo de 5 °C, el radiador de la máquina de la fachada acumula escarcha. Durante unos 5 a 10 minutos, el sistema invierte momentáneamente el ciclo para derretir ese hielo exterior (a veces verás salir vapor blanco de la unidad de fuera) y después retoma la calefacción automáticamente."
+      ]
+    },
+    {
+      "id": "problemas-si-no-sale-el-sol-o-no-calienta",
+      "heading": "Qué hacer si no aparece el icono del sol en el mando o sigue saliendo aire frío",
+      "level": 2,
+      "paragraphs": [
+        "Si recorres todas las opciones del botón MODE y nunca aparece el sol, comprueba la etiqueta técnica en el lateral de la unidad interior: algunos equipos antiguos o básicos de gama económica son solo frío (Cooling Only) y no incorporan válvula de inversión.",
+        "Si sabes con certeza que tu aparato es bomba de calor pero el sol no aparece en pantalla, es probable que estés usando un mando universal mal codificado en modo solo frío o con la memoria bloqueada. En ese caso, realiza un reset retirando las pilas durante 5 minutos o reemplázalo por un mando universal compatible con tecla Heat dedicada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo cambiar de mando para gestionar bien la bomba de calor",
+    "paragraphs": [
+      "Un mando con pantalla ilegible o sin el código correcto de tu marca puede impedir que actives el modo calor o que ajustes correctamente la posición inferior de las lamas, haciendo que el calor se acumule en el techo mientras tú sigues pasando frío.",
+      "Si tu mando original se ha averiado, el Chunghop K-1028E resuelve la papeleta por alrededor de 10 euros gracias a sus teclas separadas de frío y calor. Si prefieres un repuesto robusto que no pierda la configuración al cambiar pilas, el One For All URC1035 es la apuesta más duradera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A cuántos grados es recomendable poner el aire acondicionado en modo calor?",
+      "answer": "Lo ideal para confort y eficiencia energética está entre 21 °C y 23 °C. Subir el mando a 28 °C o 30 °C no hace que la habitación se caliente más rápido, pero dispara el consumo eléctrico del compresor."
+    },
+    {
+      "question": "¿Por qué en un sistema multisplit una habitación no calienta si otra está en modo frío?",
+      "answer": "Porque todas las unidades interiores comparten el mismo compresor exterior. Si el dormitorio está en Cool y el salón en Heat, la máquina entra en conflicto de modo y bloquea una de las dos estancias hasta que coincidan en calor."
+    },
+    {
+      "question": "¿Cómo saber si mi aire acondicionado tiene bomba de calor?",
+      "answer": "Revisa la pegatina técnica en el lateral del split o en la unidad exterior: debe indicar capacidad de calefacción (Heating Capacity en kW o BTU/h) además de refrigeración, y el mando original debe mostrar el icono del sol."
+    },
+    {
+      "question": "¿Es malo apagar el aire justo cuando está haciendo el desescarche?",
+      "answer": "No se rompe, pero es mejor esperar esos pocos minutos a que termine el ciclo para que la unidad exterior quede limpia de hielo antes de detenerse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "chunghop-k-1028e-mando-universal-aire-acondicionado",
+    "sensibo-sky-vs-tado-v3-control-aire-acondicionado",
+    "chunghop-kt-9018e-mando-aire-acondicionado"
+  ]
+}

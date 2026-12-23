@@ -1,0 +1,200 @@
+{
+  "id": 68,
+  "slug": "codigos-mando-universal-tv-panasonic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Códigos de Mando Universal para TV Panasonic Viera y OLED",
+  "metaDescription": "Tabla de códigos universales de 3, 4 y 5 dígitos para televisores Panasonic Viera LCD, Plasma y OLED, con guía de verificación de teclas de menú.",
+  "primaryKeyword": "codigos mando universal tv panasonic",
+  "secondaryKeywords": [
+    "codigo control universal panasonic viera",
+    "programar mando panasonic"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre codigos mando universal tv panasonic",
+  "amazonBrandsModels": [
+    "One For All URC4915",
+    "Panasonic N2QAYB000829"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos (IR) protocolo Panasonic Kaseikyo",
+    "compatibility": "Televisores Panasonic Viera Plasma, LCD, LED y OLED",
+    "programming": "Código de 3, 4 o 5 dígitos / Aprendizaje IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de mando universal más fiables para televisores Panasonic Viera (LCD, Plasma y OLED) son 0650, 1636 y 0250 en mandos de 4 dígitos (One For All, Philips, Steren), y 11480 o 10250 en mandos de 5 dígitos (RCA, GE). En televisores Panasonic conviene verificar tras programar que las teclas EXIT, V-TOOLS y el botón OK funcionen correctamente.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "One For All URC4915 (Mando de reemplazo Panasonic)",
+      "badge": "Alternativa sin códigos",
+      "bestFor": "Cualquier televisor Panasonic Viera LCD, Plasma o Smart TV OLED sin configurar códigos",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "100% de televisores Panasonic fabricados desde 2005 hasta la actualidad",
+      "powerOrBattery": "2× pilas AAA",
+      "priceRange": "15 € – 20 € / $16 – $22",
+      "keySpecs": [
+        "No necesita programación inicial en el 95% de los modelos Panasonic",
+        "Incluye teclas dedicadas como VIERA Tools, Guide, Info y Apps",
+        "Función de aprendizaje IR para copiar botones de una barra de sonido",
+        "Botones grandes con acabado resistente al desgaste"
+      ],
+      "pros": [
+        "Evita problemas de mapeo en los botones de menú y aplicaciones",
+        "Controla el volumen de una barra de sonido mediante aprendizaje sin cambiar de mando"
+      ],
+      "cons": [
+        "No incluye micrófono para búsquedas por voz en Panasonic OLED recientes"
+      ],
+      "analysis": "Los televisores Panasonic emplean un protocolo infrarrojo propio (Kaseikyo de 48 bits) con teclas muy específicas como Viera Tools, Aspect o Apps que suelen quedar mal asignadas en los mandos universales genéricos. El One For All URC4915 está diseñado exclusivamente para replicar la disposición y los códigos internos de Panasonic, de modo que funciona al instante tras insertar las pilas.",
+      "queryES": "one for all urc4915 panasonic",
+      "queryUS": "one for all panasonic replacement remote"
+    },
+    {
+      "name": "Panasonic N2QAYB000829 (Repuesto tipo original)",
+      "badge": "Repuesto clásico Viera",
+      "bestFor": "Televisores Panasonic Viera LED y Plasma con acceso directo a menú de imagen",
+      "signalType": "Infrarrojos (IR)",
+      "compatibilityScope": "Series Viera TX-L, TX-P, TX-40 y modelos equivalentes en América",
+      "powerOrBattery": "2× pilas AA",
+      "priceRange": "9 € – 15 € / $10 – $16",
+      "keySpecs": [
+        "Distribución exacta del mando clásico Panasonic Viera",
+        "Teclas de teletexto, subtítulos, Aspect y 3D/Viera Link",
+        "Funciona directamente sin emparejamiento ni códigos"
+      ],
+      "pros": [
+        "Respeta al 100% la nomenclatura del manual de tu televisor Panasonic",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "No sirve para otras marcas si cambias de televisor en el futuro"
+      ],
+      "analysis": "Si tu televisor Panasonic Viera funciona perfectamente pero el mando original tiene teclas desgastadas o sulfatadas por las pilas, el repuesto equivalente N2QAYB000829 recupera la ergonomía original y todas las teclas de ajuste de relación de aspecto y menús técnicos sin necesidad de programar nada.",
+      "queryES": "mando panasonic n2qayb000829",
+      "queryUS": "panasonic n2qayb000829 remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "particularidades-infrarrojo-panasonic",
+      "heading": "Particularidades del infrarrojo Panasonic y el pulsado largo de encendido",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas como LG o Samsung que usan señales cortas, muchos televisores Panasonic Viera —especialmente los modelos Plasma y las gamas LED y OLED europeas— requieren una ráfaga infrarroja ligeramente más larga en el botón POWER para encenderse desde el modo de espera (standby). Esto se implementó para evitar encendidos accidentales por ruido eléctrico o pulsaciones involuntarias.",
+        "Cuando pruebes códigos en un mando universal, no des un toque rápido de una décima de segundo al botón de encendido: mantén pulsado POWER durante medio segundo completo. Muchos usuarios descartan códigos totalmente válidos como el 0650 o el 1636 simplemente porque pulsan demasiado rápido durante la prueba."
+      ]
+    },
+    {
+      "id": "tabla-codigos-tv-panasonic",
+      "heading": "Tabla de códigos universales para televisores Panasonic",
+      "level": 2,
+      "paragraphs": [
+        "Localiza la columna correspondiente al formato de dígitos que utiliza tu control remoto universal y prueba los códigos de izquierda a derecha hasta obtener respuesta completa en encendido, volumen y menú."
+      ],
+      "table": {
+        "caption": "Códigos de programación para Panasonic Viera (LCD, Plasma, LED y OLED)",
+        "headers": [
+          "Gama de TV Panasonic",
+          "Códigos de 3 dígitos",
+          "Códigos de 4 dígitos (One For All / Philips / Steren)",
+          "Códigos de 5 dígitos (RCA / GE / DirecTV)"
+        ],
+        "rows": [
+          [
+            "Panasonic Viera OLED / 4K Smart TV",
+            "051, 250, 650",
+            "0650, 1636, 1650, 2745",
+            "11480, 11636, 11650"
+          ],
+          [
+            "Panasonic Viera LCD / LED",
+            "051, 226, 250",
+            "0650, 0250, 0226, 1480",
+            "10250, 11480, 10226"
+          ],
+          [
+            "Panasonic Viera Plasma",
+            "051, 250, 121",
+            "0650, 0250, 0108, 1291",
+            "10250, 11291, 10051"
+          ],
+          [
+            "Panasonic CRT / Modelos antiguos",
+            "051, 055, 080",
+            "0051, 0055, 0121, 0650",
+            "10051, 10055, 10650"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "verificacion-teclas-criticas",
+      "heading": "Cómo verificar si el código elegido es realmente el correcto",
+      "level": 2,
+      "paragraphs": [
+        "En televisores Panasonic, es frecuente que varios códigos de la misma familia logren encender la pantalla y subir el volumen, pero fallen al intentar cambiar de entrada HDMI o salir de un menú de ajustes. Antes de dar por buena la programación, realiza estas cuatro comprobaciones."
+      ],
+      "bullets": [
+        "Pulsa AV / INPUT o SOURCE: debe abrir el selector de entradas HDMI y permitir desplazarte con las flechas.",
+        "Pulsa MENU y luego OK: comprueba que el botón central confirma la selección y no actúa como silencio o salida.",
+        "Pulsa EXIT o RETURN: en Panasonic, algunos códigos parciales dejan atrapado al usuario dentro del menú sin tecla de retorno funcional.",
+        "Prueba los botones de colores (rojo, verde, amarillo, azul) si utilizas teletexto, HbbTV o funciones interactivas de TDT."
+      ],
+      "callout": {
+        "label": "Modo Hotel en televisores Panasonic",
+        "text": "Si tu televisor Panasonic venía de un hotel o residencia y el volumen está limitado o no te deja acceder al menú de sintonización, ningún código universal lo desbloqueará hasta desactivar el Hotel Mode desde el menú técnico del televisor."
+      }
+    },
+    {
+      "id": "busqueda-automatica-panasonic",
+      "heading": "Búsqueda automática si ningún código de la tabla funciona",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un televisor Panasonic antiguo o de importación no responde a ninguno de los códigos directos de 3, 4 o 5 dígitos, recurre a la búsqueda automática del mando universal. Con la pantalla encendida, mantén pulsada la tecla SETUP hasta que el piloto LED quede fijo y pulsa el botón TV.",
+        "A continuación, pulsa POWER repetidamente cada segundo (dejando medio segundo de pulsación en cada intento para respetar el retardo de Panasonic) hasta que el televisor se apague. En ese instante, pulsa OK o ENTER para fijar el código en memoria."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo usar un código universal y cuándo comprar un repuesto Panasonic",
+    "paragraphs": [
+      "Un mando universal programado con el código 0650 o 11480 es suficiente si utilizas un reproductor externo como Chromecast, Apple TV o un decodificador de fibra y solo necesitas la TV para encender, cambiar al puerto HDMI correspondiente y regular el sonido.",
+      "Si en cambio utilizas el sintonizador TDT integrado, grabas programas por USB o entras habitualmente en los ajustes de imagen de tu televisor Viera u OLED, la experiencia con un mando dedicado como el One For All URC4915 o el repuesto N2QAYB000829 es muy superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el código universal más compatible con Panasonic Viera?",
+      "answer": "El código 0650 en mandos de 4 dígitos y el 11480 o 10250 en mandos de 5 dígitos son los que cubren el mayor porcentaje de televisores Panasonic Viera LCD, Plasma y OLED."
+    },
+    {
+      "question": "¿Por qué tengo que dejar pulsado el botón de encendido en mi TV Panasonic?",
+      "answer": "Panasonic diseñó sus receptores infrarrojos con un retardo de seguridad de unos 0,5 segundos para evitar encendidos accidentales. Pulsa el botón POWER de forma sostenida medio segundo para que la pantalla responda."
+    },
+    {
+      "question": "¿Funcionan los códigos universales en los nuevos Panasonic OLED con Fire TV o Google TV?",
+      "answer": "Sí, los televisores Panasonic recientes siguen manteniendo receptor infrarrojo compatible con el protocolo clásico para encendido, volumen y navegación básica, aunque el control por voz requiere un mando Bluetooth."
+    },
+    {
+      "question": "¿Qué hago si el botón AV/Input no cambia de HDMI con el código 0250?",
+      "answer": "Prueba el código 0650 o 1636, ya que corresponden a la tabla moderna de Panasonic donde el selector de entradas y las teclas de menú de Smart TV están mapeados correctamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

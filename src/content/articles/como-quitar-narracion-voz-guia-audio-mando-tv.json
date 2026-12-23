@@ -1,0 +1,199 @@
+{
+  "id": 138,
+  "slug": "como-quitar-narracion-voz-guia-audio-mando-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mandos-tv",
+  "title": "Cómo Quitar la Voz que Narra Todo en tu TV (Samsung, LG y Sony)",
+  "metaDescription": "Atajos directos con el mando a distancia para desactivar Voice Guide, Guía de Audio o TalkBack si se activó por accidente en tu televisor.",
+  "primaryKeyword": "como quitar narracion voz guia audio tv mando",
+  "secondaryKeywords": [
+    "televisor habla solo quitar voice guide samsung lg sony",
+    "desactivar talkback smart tv"
+  ],
+  "searchIntentSummary": "Guía técnica educativa y solución práctica sobre como quitar narracion voz guia audio tv mando",
+  "amazonBrandsModels": [
+    "Samsung BN59-01312A",
+    "LG Magic Remote MR23GA"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "IR / Bluetooth Smart Remote",
+    "compatibility": "Samsung Tizen, LG webOS, Sony Google TV / Android TV, Hisense",
+    "programming": "Atajo de botón mantenido (Volumen / Mute / AD)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu televisor empezó a leer en voz alta cada menú, canal o cambio de volumen, se ha activado el modo de accesibilidad (Voice Guide, Guía de Audio o TalkBack) mediante un atajo accidental del mando. En Samsung se desactiva manteniendo pulsado el botón de Volumen durante 2 segundos; en Sony manteniendo el botón Mute 3 segundos; y en LG pulsando tres veces seguidas el botón AD/SAP o Mute.",
+  "products": [
+    {
+      "name": "Samsung BN59-01312A",
+      "badge": "Mando con atajo directo",
+      "bestFor": "Televisores Samsung QLED y Crystal UHD con Tizen",
+      "signalType": "Bluetooth + IR",
+      "compatibilityScope": "Samsung Smart TV series Q60-Q90, RU, TU y AU",
+      "powerOrBattery": "2× AA",
+      "priceRange": "19 € – 28 € / $21 – $31",
+      "keySpecs": [
+        "Tecla basculante de Volumen que abre el menú rápido de accesibilidad",
+        "Control por voz con Bixby y accesos directos a streaming",
+        "Enlace Bluetooth sin necesidad de apuntar al panel",
+        "Acabado metálico compacto con pocos botones"
+      ],
+      "pros": [
+        "Permite activar o desactivar Voice Guide en 2 segundos manteniendo la tecla de volumen",
+        "Muy cómodo y rápido en menús de Tizen",
+        "Robusto frente al uso diario"
+      ],
+      "cons": [
+        "Precisamente esa tecla basculante facilita activar la guía de voz sin querer al apoyarlo",
+        "No incluye teclado numérico físico"
+      ],
+      "analysis": "El Samsung BN59-01312A es uno de los mandos minimalistas más populares de Samsung y, curiosamente, el responsable habitual de que muchos usuarios activen la narración por accidente. Su interruptor basculante de Volumen es muy sensible a pulsaciones largas: si se queda presionado contra un cojín o lo mantienes pulsado hacia abajo durante dos segundos en lugar de dar toques cortos, Tizen despliega inmediatamente los Accesos Directos de Accesibilidad o activa directamente Voice Guide. Si necesitas un reemplazo porque el tuyo falló, este modelo original mantiene intacta esa función rápida y el control Bluetooth.",
+      "queryES": "Samsung BN59-01312A mando original",
+      "queryUS": "Samsung BN59-01312A remote control"
+    },
+    {
+      "name": "LG Magic Remote MR23GA",
+      "badge": "Mando oficial LG webOS",
+      "bestFor": "Televisores LG OLED, QNED y NanoCell (2021-2024)",
+      "signalType": "Bluetooth + IR + Puntero",
+      "compatibilityScope": "LG webOS 6.0, webOS 22, webOS 23 y webOS 24",
+      "powerOrBattery": "2× AA",
+      "priceRange": "29 € – 42 € / $32 – $45",
+      "keySpecs": [
+        "Puntero giroscópico en pantalla y rueda central de desplazamiento",
+        "Botón AD/SAP o atajo triple en Mute para Guía de Audio",
+        "Micrófono integrado para ThinQ AI y Alexa",
+        "Control universal IR para decodificadores y barras de sonido"
+      ],
+      "pros": [
+        "Navegación muy ágil por menús de accesibilidad con el puntero",
+        "Compatible con múltiples generaciones de LG OLED y LED",
+        "Buena ergonomía curva"
+      ],
+      "cons": [
+        "El botón de silencio (Mute) pulsado tres veces seguidas dispara la accesibilidad",
+        "Consume pilas más rápido que un mando IR estándar"
+      ],
+      "analysis": "En televisores LG con webOS, el LG Magic Remote MR23GA facilita muchísimo navegar hasta los ajustes de accesibilidad gracias a su puntero en pantalla, pero también incluye atajos ocultos que confunden a menudo. Pulsar tres veces seguidas el botón de Silencio (Mute) o mantener pulsado el botón AD/SAP activa al instante la Guía de Audio o la Audiodescripción para personas con discapacidad visual. Si tu mando original perdió el giroscopio o tiene botones gastados, el MR23GA es el repuesto oficial recomendado para recuperar el control completo.",
+      "queryES": "LG Magic Remote MR23GA original",
+      "queryUS": "LG Magic Remote MR23GA remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-activa-sola-la-voz-en-la-tv",
+      "heading": "Por qué el televisor empieza a narrar todo de repente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una Smart TV comienza a leer en voz alta el número de canal, el nivel de volumen o cada icono por el que pasas, no es un fallo de software ni una actualización defectuosa. Todas las marcas integran por normativa un lector de pantalla para accesibilidad visual (llamado Voice Guide en Samsung, Guía de Audio en LG o TalkBack en Google TV/Android TV).",
+        "Para que una persona con baja visión pueda activarlo sin navegar por menús complejos, los fabricantes programan atajos físicos directos en el mando a distancia. Basta con sentarse encima del mando, dejarlo presionado entre los cojines del sofá o pulsar repetidamente una tecla intentando bajar el volumen para disparar la narración."
+      ],
+      "callout": {
+        "label": "Diferencia importante",
+        "text": "Si la voz solo narra lo que ocurre en películas o series (por ejemplo 'el protagonista entra en la habitación') pero NO lee los menús de la tele, lo que está activo es la Audiodescripción (AD) de la emisión, no el lector de pantalla."
+      }
+    },
+    {
+      "id": "atajos-rapidos-samsung-lg-sony-hisense",
+      "heading": "Atajos directos con el mando por marca (sin entrar al menú)",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida de silenciar la voz que narra todo es repetir el mismo atajo de accesibilidad con el mando a distancia. A continuación tienes la combinación exacta para las cuatro marcas más habituales en España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Atajos de mando para desactivar la guía de voz en Smart TV",
+        "headers": [
+          "Marca de TV",
+          "Nombre de la función",
+          "Atajo rápido en el mando",
+          "Ruta en el menú (si falla el atajo)"
+        ],
+        "rows": [
+          [
+            "Samsung (Tizen)",
+            "Voice Guide / Guía de voz",
+            "Mantener pulsado Volumen (arriba o abajo) 2 segundos",
+            "Ajustes > General > Accesibilidad > Ajustes de guía de voz"
+          ],
+          [
+            "LG (webOS)",
+            "Guía de Audio / Audio Guidance",
+            "Pulsar botón Mute (Silencio) 3 veces seguidas rápido",
+            "Ajustes > General > Accesibilidad > Guía de Audio"
+          ],
+          [
+            "Sony / TCL (Google TV)",
+            "TalkBack / Lector de pantalla",
+            "Mantener pulsado botón Mute 3 segundos (o Vol + y Vol - a la vez)",
+            "Ajustes > Sistema > Accesibilidad > Servicios > TalkBack"
+          ],
+          [
+            "Hisense (VIDAA)",
+            "Guía de voz / Audiodescripción",
+            "Mantener pulsado botón AD o Subtítulos 3 segundos",
+            "Ajustes > Accesibilidad > Guía de voz / Descripción de audio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-desactivar-desde-ajustes-cuando-cambia-la-navegacion",
+      "heading": "Cómo navegar por el menú si TalkBack bloquea las flechas",
+      "level": 2,
+      "paragraphs": [
+        "En televisores Sony, Philips, TCL o Xiaomi con Android TV o Google TV, cuando TalkBack está activo puede cambiar la forma en que responden las teclas del mando, provocando que un toque en OK solo seleccione el elemento y tengas que pulsar dos veces para confirmar, o que el desplazamiento sea más lento.",
+        "Si el atajo de mantener pulsados los dos botones de volumen (Volumen + y Volumen - simultáneamente durante 3 segundos) o el botón Mute no funciona en tu modelo concreto, ve manualmente a la rueda de Ajustes en la esquina superior derecha, entra en Sistema (o Preferencias del dispositivo), selecciona Accesibilidad, baja hasta TalkBack y desactiva el interruptor."
+      ],
+      "bullets": [
+        "En Samsung antiguos (2015-2017) con mando clásico de números, el atajo puede ser pulsar el botón AD/SUBT y desmarcar Guía de Voz en la ventana emergente.",
+        "En LG, si al pulsar 3 veces Mute se abre el menú lateral de Accesibilidad en lugar de apagarse directamente, desmarca 'Guía de Audio' y también 'Audiodescripción' si estaba marcada."
+      ]
+    },
+    {
+      "id": "evitar-que-vuelva-a-activarse-por-error",
+      "heading": "Cómo bloquear el atajo para que no vuelva a ocurrir",
+      "level": 2,
+      "paragraphs": [
+        "Si en casa hay niños pequeños o personas mayores que suelen mantener pulsados los botones de volumen o silencio sin darse cuenta, conviene deshabilitar el propio atajo de accesibilidad una vez que hayas apagado la voz.",
+        "En Google TV y Android TV puedes entrar en Ajustes > Sistema > Accesibilidad > Acceso directo de accesibilidad y desactivar la casilla 'Habilitar acceso directo'. En Samsung, dentro de Accesibilidad, desactiva la opción 'Accesos directos de accesibilidad' o limita el menú rápido de volumen. De este modo, aunque alguien apoye el mando en el sofá, el televisor nunca volverá a hablar solo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar si el mando no obedece al intentar quitar la voz",
+    "paragraphs": [
+      "En ocasiones el usuario intenta aplicar el atajo de mantener pulsado el botón de Volumen o Mute durante 3 segundos, pero el televisor no reacciona porque el mando tiene las pilas bajas o el botón concreto está desgastado internamente y corta la señal continua. Cuando un botón falla en pulsación larga, envía ráfagas intermitentes en lugar de una señal sostenida.",
+      "Si notas que el atajo no responde tras cambiar las pilas por unas alcalinas nuevas, utiliza la ruta manual del menú de Ajustes o recurre a la aplicación móvil oficial de la marca (SmartThings en Samsung, LG ThinQ en LG o Google TV en móviles Android/iOS) para desactivar la Guía de Audio cómodamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi tele Samsung solo lee los menús pero las películas se oyen normal?",
+      "answer": "Porque está activada la función Voice Guide (Guía de voz) de Tizen. Mantén pulsada la tecla basculante de Volumen hacia arriba o hacia abajo durante 2 segundos y selecciona desactivar en la ventana que aparece."
+    },
+    {
+      "question": "¿Qué hago si en mi televisor LG habla una voz durante las series explicando las escenas?",
+      "answer": "Eso es la Audiodescripción (AD) de la cadena de televisión o plataforma, no la Guía de Audio del menú. Pulsa el botón AD/SAP del mando LG (o entra en Ajustes > Accesibilidad > Descripción de audio) y desactívala."
+    },
+    {
+      "question": "¿En qué mandos funciona el atajo de pulsar Volumen + y Volumen - a la vez?",
+      "answer": "Funciona de forma nativa en la mayoría de televisores con Android TV y Google TV (Sony Bravia, TCL, Hisense Google TV, Philips y Chromecast). Debes mantener ambos botones presionados durante 3 segundos seguidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-repuesto-smart-tv",
+    "lg-magic-remote-mr24ga-mr23ga",
+    "samsung-solarcell-tm2360e-bn59-01432a",
+    "sony-bravia-rmf-tx800u-rmf-tx520e"
+  ]
+}

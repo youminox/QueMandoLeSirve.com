@@ -1,0 +1,270 @@
+{
+  "id": 209,
+  "slug": "chunghop-k-1028e-vs-kt-9018e",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mandos-aire-acondicionado",
+  "title": "Chunghop K-1028E vs KT-9018E: ¿Qué Mando de Aire Comprar?",
+  "metaDescription": "Analizamos paso a paso las diferencias entre el Chunghop K-1028E (1000 códigos) y el KT-9018E (4000 códigos): pantalla, facilidad de búsqueda y compatibilidad.",
+  "primaryKeyword": "chunghop k-1028e vs kt-9018e",
+  "secondaryKeywords": [
+    "1000 en 1 vs 4000 codigos aire acondicionado",
+    "cual mando chunghop comprar"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara: chunghop k-1028e vs kt-9018e",
+  "amazonBrandsModels": [
+    "Chunghop K-1028E",
+    "Chunghop KT-9018E",
+    "One For All URC1035"
+  ],
+  "remoteSpecBadge": {
+    "signalProtocol": "Infrarrojos IR 38 kHz unidireccional",
+    "compatibility": "Equipos split, minisplit y ventana (1000 vs 4000 códigos)",
+    "programming": "Código manual 4 dígitos o búsqueda automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 1895,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Chunghop K-1028E (1000 en 1) basta para marcas comerciales como Daikin, Mitsubishi, LG, Samsung o Fujitsu y resulta más rápido de escanear. El Chunghop KT-9018E (4000 en 1) merece la pena si tienes un minisplit de marca blanca, distribuidor local o equipo antiguo anterior a 2005, ya que su base de datos cuadruplica los códigos y reduce la probabilidad de funciones cruzadas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Chunghop K-1028E vs Chunghop KT-9018E vs alternativa One For All",
+    "headers": [
+      "Característica",
+      "Chunghop K-1028E",
+      "Chunghop KT-9018E",
+      "One For All URC1035"
+    ],
+    "rows": [
+      [
+        "Base de códigos IR",
+        "1000 en 1 (000 a 999)",
+        "4000 en 1 (0000 a 3999)",
+        "Base propietaria por marca"
+      ],
+      [
+        "Tiempo de búsqueda auto",
+        "6 a 12 minutos aprox.",
+        "15 a 30 minutos aprox.",
+        "2 a 5 minutos"
+      ],
+      [
+        "Pantalla LCD",
+        "Básica, sin retroiluminación",
+        "Amplia, dígitos grandes",
+        "Retroiluminada de alto contraste"
+      ],
+      [
+        "Acceso directo por marca",
+        "No (solo código o escaneo)",
+        "Sí, teclas dedicadas para marcas top",
+        "Sí, búsqueda rápida por marca"
+      ],
+      [
+        "Extras útiles",
+        "Linterna LED, reloj, timer",
+        "Reloj, timer ON/OFF, °C/°F",
+        "Soporte de pared incluido"
+      ],
+      [
+        "Rango de precio habitual",
+        "8 € – 12 € / $9 – $13",
+        "10 € – 15 € / $11 – $16",
+        "18 € – 24 € / $20 – $26"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chunghop K-1028E",
+      "badge": "Más vendido y compacto",
+      "bestFor": "Equipos split y minisplit de marcas principales (2005–2024)",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "1000 códigos para Daikin, LG, Samsung, Fujitsu, Gree, Midea, Haier y Carrier",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "8 € – 12 € / $9 – $13",
+      "keySpecs": [
+        "Memoria interna de 1000 códigos (000–999)",
+        "Búsqueda automática y entrada manual directa",
+        "Linterna LED superior integrada",
+        "Temporizador de encendido y apagado"
+      ],
+      "pros": [
+        "Escaneo automático más corto si no conoces el código",
+        "Botón de linterna práctico para habitaciones a oscuras",
+        "Precio muy económico y fácil de reponer"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación",
+        "Sin teclas de acceso directo por fabricante"
+      ],
+      "analysis": "El Chunghop K-1028E es el mando universal de aire acondicionado más extendido por una razón sencilla: cubre prácticamente todo el parque de equipos domésticos fabricados en los últimos veinte años con una curva de configuración corta. Al manejar rangos de 000 a 999, cuando lanzas la búsqueda automática el barrido completo rara vez supera los diez minutos, frente a la espera mucho mayor de los modelos de 4000 códigos. Su emisor infrarrojo alcanza entre 7 y 8 metros con ángulo de apertura decente hacia el receptor del split. Incluye funciones completas de modo frío, calor, deshumidificación, ventilador, oscilación de lamas (swing) y reloj con temporizador. Su punto débil es la ausencia de luz en el LCD y la falta de atajos por marca, pero como reemplazo directo cumple sin complicaciones.",
+      "queryES": "Chunghop K-1028E mando universal aire acondicionado",
+      "queryUS": "Chunghop K-1028E universal AC remote"
+    },
+    {
+      "name": "Chunghop KT-9018E",
+      "badge": "Mayor cobertura de marcas",
+      "bestFor": "Minisplits de marca blanca, distribuidores OEM y equipos antiguos",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "4000 códigos incluyendo marcas asiáticas menos comunes y modelos OEM",
+      "powerOrBattery": "2× AAA (no incluidas)",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Base ampliada de 4000 códigos infrarrojos",
+        "Teclas de acceso rápido para marcas frecuentes",
+        "Cambio directo entre grados Celsius y Fahrenheit",
+        "Función de memoria permanente al cambiar pilas"
+      ],
+      "pros": [
+        "Cuadruplica los códigos del K-1028E para equipos difíciles",
+        "Teclas directas que evitan recorrer miles de códigos en marcas comunes",
+        "Números grandes y buena separación entre botones"
+      ],
+      "cons": [
+        "El escaneo automático completo puede tardar más de 20 minutos",
+        "Carcasa algo más voluminosa que la del K-1028E"
+      ],
+      "analysis": "El Chunghop KT-9018E ataca el problema donde el K-1028E a veces se queda corto: equipos de aire acondicionado remarcados por cadenas de bricolaje, hipermercados o instaladores locales que utilizan placas electrónicas de fabricantes chinos como Aux, Chigo, TCL o Galanz con tramas infrarrojas menos estándar. Gracias a sus 4000 códigos, suele ofrecer no solo un código que enciende el equipo, sino el código exacto que respeta la velocidad del ventilador y la orientación de las aletas sin desajustes. Para compensar el tamaño de la biblioteca, incorpora botones de acceso rápido por marca en la zona inferior; manteniendo pulsada la tecla de tu fabricante durante unos segundos el mando salta directamente por sus códigos específicos. También permite alternar entre °C y °F fácilmente, un detalle muy valorado en Latinoamérica.",
+      "queryES": "Chunghop KT-9018E mando aire acondicionado 4000",
+      "queryUS": "Chunghop KT-9018E universal AC remote 4000"
+    },
+    {
+      "name": "One For All URC1035",
+      "badge": "Alternativa de gama superior",
+      "bestFor": "Quienes buscan pantalla retroiluminada y plásticos más sólidos",
+      "signalType": "IR 38 kHz",
+      "compatibilityScope": "Aires acondicionados split y ventana de marcas internacionales",
+      "powerOrBattery": "2× AAA",
+      "priceRange": "18 € – 24 € / $20 – $26",
+      "keySpecs": [
+        "Pantalla LCD con retroiluminación real",
+        "Soporte magnético o de pared incluido en la caja",
+        "Configuración guiada por código de marca",
+        "Construcción robusta con tacto firme en botonera"
+      ],
+      "pros": [
+        "Se lee perfectamente de noche sin encender la luz del dormitorio",
+        "Incluye soporte para colgar junto a la puerta",
+        "Garantía y manual en español bien traducido"
+      ],
+      "cons": [
+        "Cuesta casi el doble que los modelos Chunghop",
+        "Menor variedad de códigos para marcas blancas raras"
+      ],
+      "analysis": "Si comparas los dos Chunghop pero te frena la calidad de sus plásticos o el hecho de que ninguno ilumine la pantalla por la noche, el One For All URC1035 es la alternativa lógica. No intenta competir en cifras brutas de códigos, sino en ergonomía diaria: su pantalla retroiluminada permite ajustar la temperatura a las tres de la madrugada sin despertar a nadie con la lámpara o la linterna. Además, su base de datos está filtrada para marcas con presencia sólida en Europa y América, evitando códigos redundantes que ralentizan el emparejamiento.",
+      "queryES": "One For All URC1035 mando aire acondicionado",
+      "queryUS": "One For All URC1035 AC remote"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-1000-vs-4000-codigos",
+      "heading": "1000 códigos frente a 4000: cuándo se nota de verdad",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, pasar de 1000 a 4000 códigos parece una ventaja absoluta a favor del KT-9018E, pero en la práctica la diferencia depende por completo de la placa receptora de tu split o minisplit. Los fabricantes de primer nivel como Daikin, Mitsubishi Electric, Panasonic, LG o Samsung mantienen familias de protocolos IR muy estables que ocupan los primeros bloques de memoria en ambos mandos.",
+        "Donde el KT-9018E marca distancia es en equipos con electrónica OEM de segunda o tercera generación, aparatos portátiles con salida de tubo y modelos antiguos que requieren una longitud de trama específica para activar el modo calor o el botón de turbo. Con el K-1028E puede ocurrir que un código encienda el compresor pero no mueva las lamas o marque 24 °C en el mando mientras el split recibe 22 °C; con el KT-9018E tienes más variantes dentro de la misma familia para afinar el emparejamiento."
+      ],
+      "bullets": [
+        "Para Daikin, Fujitsu, Mitsubishi, LG o Samsung posteriores a 2008: el K-1028E cubre el 95 % de casos.",
+        "Para marcas blancas, Aires portátiles, Mirage antiguos, York o TCL OEM: el KT-9018E ofrece mayor tasa de acierto.",
+        "Ambos mantienen la memoria al cambiar las pilas si no tardas más de unos minutos, aunque conviene anotar el código encontrado."
+      ]
+    },
+    {
+      "id": "pantalla-botones-y-uso-nocturno",
+      "heading": "Pantalla, botonera y ergonomía en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos modelos de Chunghop incorpora retroiluminación real en la pantalla LCD, algo habitual en esta franja de precio. El K-1028E compensa esta carencia con un pequeño LED blanco en el borde superior que funciona como linterna independiente, útil para buscar las pilas o iluminar el suelo, pero incómodo para leer la pantalla mientras ajustas grados.",
+        "El KT-9018E apuesta por una pantalla ligeramente más grande y con números de temperatura más gruesos, lo que facilita la lectura a media distancia o con poca luz ambiental. En cuanto a distribución de teclas, el K-1028E tiene una disposición más compacta y simétrica, mientras que el KT-9018E reserva la parte inferior para los botones de búsqueda rápida por marca (Gree, Midea, Haier, Daikin, LG, Samsung, etc.)."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En mandos de aire acondicionado, la pantalla muestra el estado interno del mando y envía toda la configuración en cada pulsación (modo + temperatura + ventilador). Si el receptor del split pierde una señal por un obstáculo, la pantalla del mando quedará desincronizada respecto al aparato hasta la siguiente pulsación válida."
+      }
+    },
+    {
+      "id": "velocidad-programacion-y-atajos",
+      "heading": "Facilidad de configuración y tiempo de búsqueda automática",
+      "level": 2,
+      "paragraphs": [
+        "Si conservas el manual o encuentras tu marca en la tabla impresa del paquete, programar cualquiera de los dos lleva menos de treinta segundos: mantienes pulsado SET, seleccionas el código con las flechas de temperatura y confirmas con OK. El problema surge cuando la tabla no incluye tu marca exacta y debes recurrir al escaneo automático.",
+        "En ese escenario, el Chunghop K-1028E es claramente más ágil. Recorrer 1000 posiciones a razón de un pulso por segundo requiere como máximo unos 16 minutos en el peor caso, y habitualmente el split pita en los primeros 4 o 5 minutos. El KT-9018E, si lo dejas en barrido secuencial desde el código 0001, puede tardar más de media hora en llegar a bloques altos, motivo por el cual conviene usar siempre sus teclas de marca o probar primero los bloques de Midea y Gree (que fabrican para decenas de marcas blancas)."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico durante la configuración inicial",
+        "headers": [
+          "Escenario de uso",
+          "Chunghop K-1028E",
+          "Chunghop KT-9018E"
+        ],
+        "rows": [
+          [
+            "Tienes el código exacto de la tabla",
+            "30 segundos (entrada manual)",
+            "30 segundos (entrada manual)"
+          ],
+          [
+            "Marca conocida sin tabla a mano",
+            "Escaneo general (3–10 min)",
+            "Tecla rápida de marca (1–3 min)"
+          ],
+          [
+            "Marca blanca desconocida",
+            "Escaneo general (5–15 min)",
+            "Escaneo amplio (10–30 min)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "veredicto-cual-elegir",
+      "heading": "Veredicto final: qué Chunghop te conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Chunghop K-1028E si buscas un reemplazo rápido, económico y compacto para un split de marca conocida instalado en los últimos quince o veinte años. Su menor número de códigos juega a tu favor cuando necesitas hacer una búsqueda automática sin tabla, y su linterna integrada es un extra práctico en dormitorios.",
+        "Elige el Chunghop KT-9018E si tu aire acondicionado es de una marca poco habitual, un equipo portátil, un minisplit antiguo o si ya probaste un mando de 1000 códigos que solo lograba encender el aparato sin controlar correctamente la velocidad del ventilador o las lamas. También es mejor opción si valoras dígitos más grandes en pantalla o el cambio directo entre Celsius y Fahrenheit."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un mando Chunghop",
+    "paragraphs": [
+      "Antes de decidir entre el K-1028E y el KT-9018E, comprueba si tu equipo de aire acondicionado funciona realmente por infrarrojos estándar y no mediante termostato cableado de pared o radiofrecuencia propietaria. Si el split tiene una pequeña ventana oscura o sensor en la unidad interior donde apuntabas con el mando original, cualquiera de estos dos modelos infrarrojos es compatible a nivel físico.",
+      "Ten en cuenta también que ningún mando universal de aire acondicionado replica funciones muy específicas de aplicaciones Wi-Fi modernas, como sensores de presencia inteligente, autolimpieza avanzada o control de flujo 3D independiente por cada lama. Lo que sí garantizan ambos modelos es el control fiable de encendido, apagado, temperatura grado a grado, modos de climatización, velocidad de turbina, oscilación vertical básica y temporizador. Por último, evita dejar pilas alcalinas baratas olvidadas durante todo el invierno dentro del mando, ya que el sulfatado de las baterías es la primera causa de avería en las pistas de la placa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Chunghop K-1028E para aire acondicionado portátil o de ventana?",
+      "answer": "Sí, siempre que el equipo portátil o de ventana disponga de receptor infrarrojo en el panel frontal. Al tener protocolos estándar similares a los splits, suelen responder en los bloques iniciales o mediante búsqueda automática."
+    },
+    {
+      "question": "¿Por qué el mando pita pero el split no hace caso a la temperatura exacta?",
+      "answer": "Ocurre cuando has seleccionado un código secundario de la misma familia. Aunque el receptor reconoce el pulso de encendido, la codificación de grados o modo está desplazada; vuelve a lanzar la búsqueda para localizar el siguiente código compatible de tu marca."
+    },
+    {
+      "question": "¿Se borran los códigos cuando se agotan las pilas?",
+      "answer": "Ambos modelos conservan el código en memoria no volátil durante un cambio rápido de baterías, aunque algunos lotes antiguos del K-1028E pueden resetearse al código 000 si pasan varios días sin pilas. Anota tu código de 3 o 4 dígitos en una etiqueta pegada en la tapa trasera."
+    },
+    {
+      "question": "¿Alguno de los dos modelos es compatible con Alexa o Google Home?",
+      "answer": "No directamente, porque ambos emiten únicamente señal infrarroja de 38 kHz sin chip Wi-Fi. Si quieres control por voz, necesitarás un puente inteligente como el BroadLink RM4 Mini apuntando al split."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mandos-universales-aire-acondicionado",
+    "codigos-mando-universal-aire-acondicionado-por-marca",
+    "como-programar-mando-universal-aire-acondicionado-chunghop",
+    "significado-simbolos-iconos-mando-aire-acondicionado"
+  ]
+}
