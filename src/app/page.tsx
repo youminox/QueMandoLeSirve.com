@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RemoteCompatibilityFinder from "@/components/RemoteCompatibilityFinder";
 import SignalProtocolMatrix from "@/components/SignalProtocolMatrix";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -178,6 +179,9 @@ export default function HomePage() {
           ))}
         </div>
       </div>
+
+      {/* 2b. Live Amazon ES Star Remotes Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 3. MANDATORY FEATURED VISUAL GALLERY — 100% REAL .WEBP < 100 KB PHOTOS ONLY */}
       {featuredWithPhotos.length > 0 && (

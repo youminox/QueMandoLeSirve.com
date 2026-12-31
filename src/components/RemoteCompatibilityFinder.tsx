@@ -10,6 +10,16 @@ import {
 } from "@/lib/remote-finder-data";
 import AmazonButton from "@/components/AmazonButton";
 import { openChat, PREFILL_FINDER_EVENT } from "@/lib/chat-constants";
+import {
+  AMAZON_TAG_ES,
+  detectUserAmazonRegion,
+  type AmazonStoreRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  type AmazonLiveProduct,
+} from "@/lib/amazon-creators-client";
 
 export default function RemoteCompatibilityFinder({
   publishedSlugs = [],
@@ -23,8 +33,21 @@ export default function RemoteCompatibilityFinder({
   const [selectedEntryId, setSelectedEntryId] = useState<string>("samsung-qled-oled-2022-2025");
   const [searchQuery, setSearchQuery] = useState("");
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveOem, setLiveOem] = useState<AmazonLiveProduct | null>(null);
+  const [liveUniversal, setLiveUniversal] = useState<AmazonLiveProduct | null>(null);
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (ev: Event) => {
+      const detail = (ev as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("qmls-region-change", onRegion);
+    return () => window.removeEventListener("qmls-region-change", onRegion);
+  }, []);
 
   useEffect(() => {
     const onPrefill = (ev: Event) => {
@@ -98,6 +121,46 @@ export default function RemoteCompatibilityFinder({
   }
 
   const hasPublishedGuide = activeEntry.guideSlug && publishedSet.has(activeEntry.guideSlug);
+
+  useEffect(() => {
+    if (region !== "ES") {
+      setLiveOem(null);
+      setLiveUniversal(null);
+      return;
+    }
+
+    let cancelled = false;
+    const queries = [activeEntry.oemQueryES, activeEntry.universalQueryES].filter(Boolean);
+    fetchAmazonBundle({
+      searchQueries: queries,
+      country: "ES",
+      partnerTag: AMAZON_TAG_ES,
+    }).then((res) => {
+      if (cancelled) return;
+      if (!res.live) {
+        setLiveOem(null);
+        setLiveUniversal(null);
+        return;
+      }
+      const oemHits = res.searches[activeEntry.oemQueryES] || [];
+      const uniHits = res.searches[activeEntry.universalQueryES] || [];
+      setLiveOem(oemHits.find((h) => h.in_stock && !h.is_out_of_stock) || oemHits[0] || null);
+      setLiveUniversal(
+        uniHits.find((h) => h.in_stock && !h.is_out_of_stock) || uniHits[0] || null
+      );
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [region, activeEntry.id, activeEntry.oemQueryES, activeEntry.universalQueryES]);
+
+  const oemFetched =
+    region === "ES" && liveOem?.price_display ? formatAmazonFetchedAt(liveOem.fetched_at) : "";
+  const uniFetched =
+    region === "ES" && liveUniversal?.price_display
+      ? formatAmazonFetchedAt(liveUniversal.fetched_at)
+      : "";
 
   return (
     <div
@@ -261,9 +324,65 @@ export default function RemoteCompatibilityFinder({
             <strong className="text-slate-200">Modelos ejemplo:</strong> {activeEntry.exampleModels}
           </p>
 
+          {region === "ES" && liveOem && (liveOem.image_medium_url || liveOem.price_display) && (
+            <div className="mt-3.5 flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] p-2.5">
+              {(liveOem.image_medium_url || liveOem.image_large_url) && (
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-white p-1">
+                  <img
+                    src={liveOem.image_medium_url || liveOem.image_large_url || ""}
+                    alt={activeEntry.oemRemoteName}
+                    loading="lazy"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+              )}
+              <div className="min-w-0 flex-1">
+                {liveOem.price_display && (
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <span className="font-display text-lg font-black text-white">
+                      {liveOem.price_display}
+                    </span>
+                    {liveOem.list_price_display &&
+                      liveOem.list_price_display !== liveOem.price_display && (
+                        <span className="font-mono text-xs text-slate-400 line-through">
+                          {liveOem.list_price_display}
+                        </span>
+                      )}
+                    {typeof liveOem.savings_percentage === "number" &&
+                      liveOem.savings_percentage > 0 && (
+                        <span className="rounded bg-emerald-500 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-white">
+                          -{liveOem.savings_percentage}%
+                        </span>
+                      )}
+                  </div>
+                )}
+                {liveOem.in_stock && !liveOem.is_out_of_stock && liveOem.price_display ? (
+                  <p className="mt-0.5 font-mono text-[10px] font-bold text-emerald-400">
+                    ✓ En stock en Amazon.es
+                  </p>
+                ) : liveOem.is_out_of_stock ? (
+                  <p className="mt-0.5 font-mono text-[10px] font-bold text-amber-300">
+                    ⚠️ Temporalmente sin stock
+                  </p>
+                ) : null}
+                {oemFetched && (
+                  <p className="mt-0.5 font-mono text-[9px] text-slate-400">
+                    Actualizado: {oemFetched}
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
+
           <div className="mt-4 flex flex-wrap items-center gap-2.5">
             <AmazonButton
-              spec={{ queryES: activeEntry.oemQueryES, queryUS: activeEntry.oemQueryUS }}
+              spec={{
+                queryES: activeEntry.oemQueryES,
+                queryUS: activeEntry.oemQueryUS,
+                asinES: liveOem?.asin,
+              }}
+              liveUrl={region === "ES" ? liveOem?.detail_page_url || null : null}
+              regionOverride={region}
               label="Ver mando exacto"
               showRegionToggle
             />
@@ -305,12 +424,69 @@ export default function RemoteCompatibilityFinder({
             <strong className="text-[#38bdf8]">Sincronización:</strong> {activeEntry.pairingTip}
           </p>
 
+          {region === "ES" &&
+            liveUniversal &&
+            (liveUniversal.image_medium_url || liveUniversal.price_display) && (
+              <div className="mt-3 flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] p-2.5">
+                {(liveUniversal.image_medium_url || liveUniversal.image_large_url) && (
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white p-1">
+                    <img
+                      src={liveUniversal.image_medium_url || liveUniversal.image_large_url || ""}
+                      alt={activeEntry.universalName}
+                      loading="lazy"
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                )}
+                <div className="min-w-0 flex-1">
+                  {liveUniversal.price_display && (
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <span className="font-display text-base font-black text-white">
+                        {liveUniversal.price_display}
+                      </span>
+                      {liveUniversal.list_price_display &&
+                        liveUniversal.list_price_display !== liveUniversal.price_display && (
+                          <span className="font-mono text-[11px] text-slate-400 line-through">
+                            {liveUniversal.list_price_display}
+                          </span>
+                        )}
+                      {typeof liveUniversal.savings_percentage === "number" &&
+                        liveUniversal.savings_percentage > 0 && (
+                          <span className="rounded bg-emerald-500 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-white">
+                            -{liveUniversal.savings_percentage}%
+                          </span>
+                        )}
+                    </div>
+                  )}
+                  {liveUniversal.in_stock &&
+                  !liveUniversal.is_out_of_stock &&
+                  liveUniversal.price_display ? (
+                    <p className="mt-0.5 font-mono text-[10px] font-bold text-emerald-400">
+                      ✓ En stock en Amazon.es
+                    </p>
+                  ) : liveUniversal.is_out_of_stock ? (
+                    <p className="mt-0.5 font-mono text-[10px] font-bold text-amber-300">
+                      ⚠️ Temporalmente sin stock
+                    </p>
+                  ) : null}
+                  {uniFetched && (
+                    <p className="mt-0.5 font-mono text-[9px] text-slate-400">
+                      Actualizado: {uniFetched}
+                    </p>
+                  )}
+                </div>
+              </div>
+            )}
+
           <div className="mt-3.5 flex flex-wrap items-center gap-2">
             <AmazonButton
               spec={{
                 queryES: activeEntry.universalQueryES,
                 queryUS: activeEntry.universalQueryUS,
+                asinES: liveUniversal?.asin,
               }}
+              liveUrl={region === "ES" ? liveUniversal?.detail_page_url || null : null}
+              regionOverride={region}
               label="Ver alternativa universal"
               variant="secondary"
             />

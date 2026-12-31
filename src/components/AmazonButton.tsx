@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import {
+  AMAZON_TAG_ES,
   buildAmazonUrl,
   detectUserAmazonRegion,
   setUserAmazonRegion,
@@ -15,6 +16,20 @@ interface AmazonButtonProps {
   variant?: "primary" | "secondary" | "compact";
   className?: string;
   showRegionToggle?: boolean;
+  liveUrl?: string | null;
+  regionOverride?: AmazonStoreRegion;
+}
+
+function normalizeLiveEsUrl(url: string): string {
+  try {
+    const parsed = new URL(url);
+    if (!parsed.searchParams.get("tag")) {
+      parsed.searchParams.set("tag", AMAZON_TAG_ES);
+    }
+    return parsed.toString();
+  } catch {
+    return url;
+  }
 }
 
 export default function AmazonButton({
@@ -23,20 +38,26 @@ export default function AmazonButton({
   variant = "primary",
   className = "",
   showRegionToggle = false,
+  liveUrl = null,
+  regionOverride,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    setDetectedRegion(detectUserAmazonRegion());
     const onRegion = (ev: Event) => {
       const detail = (ev as CustomEvent<AmazonStoreRegion>).detail;
-      if (detail === "ES" || detail === "US") setRegion(detail);
+      if (detail === "ES" || detail === "US") setDetectedRegion(detail);
     };
     window.addEventListener("qmls-region-change", onRegion);
     return () => window.removeEventListener("qmls-region-change", onRegion);
   }, []);
 
-  const href = buildAmazonUrl(spec, region);
+  const region = regionOverride ?? detectedRegion;
+  const href =
+    region === "ES" && liveUrl
+      ? normalizeLiveEsUrl(liveUrl)
+      : buildAmazonUrl(spec, region);
   const storeBadge = region === "ES" ? "Amazon.es" : "Amazon.com";
 
   const baseClass =
@@ -51,7 +72,7 @@ export default function AmazonButton({
       <a
         href={href}
         target="_blank"
-        rel="nofollow sponsored"
+        rel="nofollow sponsored noopener noreferrer"
         className={baseClass}
       >
         <span>{label}</span>
@@ -64,7 +85,7 @@ export default function AmazonButton({
           <button
             type="button"
             onClick={() => setUserAmazonRegion("ES")}
-            className={`rounded-md px-2 py-1 transition-colors ${
+            className={`rounded-md px-2 py-1 transition-colors cursor-pointer ${
               region === "ES" ? "bg-[#0b141e] text-white" : "text-slate-600 hover:text-[#0b141e]"
             }`}
           >
@@ -73,7 +94,7 @@ export default function AmazonButton({
           <button
             type="button"
             onClick={() => setUserAmazonRegion("US")}
-            className={`rounded-md px-2 py-1 transition-colors ${
+            className={`rounded-md px-2 py-1 transition-colors cursor-pointer ${
               region === "US" ? "bg-[#0b141e] text-white" : "text-slate-600 hover:text-[#0b141e]"
             }`}
           >

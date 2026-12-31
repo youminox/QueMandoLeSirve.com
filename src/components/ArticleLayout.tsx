@@ -7,7 +7,7 @@ import {
 } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 
 function slugifyHeading(text: string, idx: number): string {
   const base = text
@@ -20,6 +20,19 @@ function slugifyHeading(text: string, idx: number): string {
 }
 
 function DataTable({ table }: { table: ArticleTable }) {
+  // Modo Híbrido Estricto: omit static/hardcoded price columns from editorial comparison tables
+  const keepIndices = table.headers
+    .map((h, idx) => ({ h, idx }))
+    .filter(({ h }) => !/precio/i.test(h))
+    .map(({ idx }) => idx);
+
+  const visibleHeaders =
+    keepIndices.length > 0 ? keepIndices.map((i) => table.headers[i]) : table.headers;
+  const visibleRows =
+    keepIndices.length > 0
+      ? table.rows.map((row) => keepIndices.map((i) => row[i] ?? ""))
+      : table.rows;
+
   return (
     <div className="my-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs">
       <table className="w-full min-w-[540px] border-collapse text-left text-xs sm:text-sm">
@@ -30,7 +43,7 @@ function DataTable({ table }: { table: ArticleTable }) {
         )}
         <thead>
           <tr className="bg-[#0b141e] text-white">
-            {table.headers.map((h) => (
+            {visibleHeaders.map((h) => (
               <th key={h} className="px-4 py-3 font-display text-xs font-bold tracking-wide">
                 {h}
               </th>
@@ -38,7 +51,7 @@ function DataTable({ table }: { table: ArticleTable }) {
           </tr>
         </thead>
         <tbody className="divide-y divide-slate-200">
-          {table.rows.map((row, rIdx) => (
+          {visibleRows.map((row, rIdx) => (
             <tr key={rIdx} className={rIdx % 2 === 0 ? "bg-white" : "bg-slate-50/70"}>
               {row.map((cell, cIdx) => (
                 <td
@@ -357,9 +370,7 @@ export default function ArticleLayout({
                     ? "Análisis del modelo protagonista y alternativas en Amazon"
                     : "Comparativa individual de los mejores modelos en Amazon"}
                 </h2>
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                ))}
+                <AmazonLiveComparisonBlock products={article.products} />
               </section>
             )}
 
@@ -399,9 +410,7 @@ export default function ArticleLayout({
             {article.type === "informational" && article.products && article.products.length > 0 && (
               <section id="mando-recomendado" className="scroll-mt-24">
                 <h2>Mando compatible recomendado en Amazon para este caso</h2>
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                ))}
+                <AmazonLiveComparisonBlock products={article.products} />
               </section>
             )}
 
