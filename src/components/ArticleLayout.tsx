@@ -209,7 +209,7 @@ export default function ArticleLayout({
               hasPhoto ? "lg:grid-cols-12" : "max-w-4xl"
             }`}
           >
-            <div className={hasPhoto ? "lg:col-span-7" : ""}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
               <div className="flex flex-wrap items-center gap-2">
                 {cluster && (
                   <Link
@@ -289,7 +289,7 @@ export default function ArticleLayout({
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="overflow-hidden rounded-3xl border border-white/15 bg-[#132030] shadow-2xl">
                   <img
                     src={article.image}
@@ -323,7 +323,7 @@ export default function ArticleLayout({
 
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Primary Content Column */}
-          <article className="prose-qmls lg:col-span-8">
+          <article className="min-w-0 prose-qmls lg:col-span-8">
             {/* Direct Answer / Quick Verdict Box (Featured Snippets + Dwell Time) */}
             <div className="mb-8 rounded-2xl border-l-4 border-[#0ea5e9] bg-white p-5 shadow-xs sm:p-6">
               <p className="font-mono text-xs font-extrabold uppercase tracking-wider text-[#0369a1]">
@@ -480,7 +480,7 @@ export default function ArticleLayout({
           </article>
 
           {/* Desktop Sticky Sidebar */}
-          <aside className="space-y-6 lg:col-span-4">
+          <aside className="min-w-0 space-y-6 lg:col-span-4">
             <div className="sticky top-22 space-y-6">
               {tocItems.length > 0 && (
                 <div className="hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:block">
